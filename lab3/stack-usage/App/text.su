@@ -1,0 +1,5 @@
+App/text.c:3:6:text_append	8	static
+App/text.c:11:6:text_start	8	static
+App/text.c:17:6:text_u64	48	static
+App/text.c:31:6:text_i32	16	static
+App/text.c:39:6:text_key	16	static

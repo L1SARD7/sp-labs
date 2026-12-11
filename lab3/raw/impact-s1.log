@@ -1,0 +1,127 @@
+BOOT lab=3 build=src-a44612f2dea3 clock=SysTick64 units=us domain=Wokwi console=115200 auto=fixture-check fixture=source-v5
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=60 t_us=378884 domain=Wokwi
+FIXTURE_SELFTEST_BEGIN
+SAVE t_us=395270 duration_us=399956 status=OK generation=1
+EVT t_us=804098 event_us=403692 latency_us=400406 name=probe_reaction source=PA9
+STATUS t_us=820286 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=837794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=855791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=873792 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=891794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=903640 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=921794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=939791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=957794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=975791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=993794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1011794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1023649 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1041794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1059794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1077794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1095791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1113794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+FIXTURE_SELFTEST events_seen=1 commands_seen=18 result=PASS
+RUN scenario=S1 seconds=60 t_us=1400349 domain=Wokwi
+
+CONSOLE_READY input_echo=ON backspace=ON
+Type status and press Enter.
+> auto off
+CMD received="auto off"> period 20
+CMD received="period 20"> s1
+CMD received="s1"
+RUN scenario=S1 seconds=60 t_us=1450269 domain=Wokwi
+> auto off
+CMD received="auto off"> EVENT seq=1 t_ms=1577 type=IMPACT value=2200 crc=OK
+EVENT seq=2 t_ms=1977 type=IMPACT value=2200 crc=OK
+EVENT seq=3 t_ms=2378 type=IMPACT value=2200 crc=OK
+EVENT seq=4 t_ms=2778 type=IMPACT value=2200 crc=OK
+EVENT seq=5 t_ms=3178 type=IMPACT value=2200 crc=OK
+EVENT seq=6 t_ms=3577 type=IMPACT value=2200 crc=OK
+EVENT seq=7 t_ms=3977 type=IMPACT value=2200 crc=OK
+EVENT seq=8 t_ms=4378 type=IMPACT value=2200 crc=OK
+EVENT seq=9 t_ms=4778 type=IMPACT value=2200 crc=OK
+EVENT seq=10 t_ms=5178 type=IMPACT value=2200 crc=OK
+EVENT seq=11 t_ms=5577 type=IMPACT value=2200 crc=OK
+EVENT seq=12 t_ms=5977 type=IMPACT value=2200 crc=OK
+EVENT seq=13 t_ms=6377 type=IMPACT value=2200 crc=OK
+EVENT seq=14 t_ms=6778 type=IMPACT value=2200 crc=OK
+EVENT seq=15 t_ms=7177 type=IMPACT value=2200 crc=OK
+EVENT seq=16 t_ms=7578 type=IMPACT value=2200 crc=OK
+EVENT seq=17 t_ms=7977 type=IMPACT value=2200 crc=OK
+EVENT seq=18 t_ms=8377 type=IMPACT value=2200 crc=OK
+EVENT seq=19 t_ms=8778 type=IMPACT value=2200 crc=OK
+EVENT seq=20 t_ms=9177 type=IMPACT value=2200 crc=OK
+EVENT seq=21 t_ms=9577 type=IMPACT value=2200 crc=OK
+EVENT seq=22 t_ms=9978 type=IMPACT value=2200 crc=OK
+EVENT seq=23 t_ms=10378 type=IMPACT value=2200 crc=OK
+EVENT seq=24 t_ms=10777 type=IMPACT value=2200 crc=OK
+EVENT seq=25 t_ms=11178 type=IMPACT value=2200 crc=OK
+EVENT seq=26 t_ms=11578 type=IMPACT value=2200 crc=OK
+EVENT seq=27 t_ms=11977 type=IMPACT value=2200 crc=OK
+EVENT seq=28 t_ms=12377 type=IMPACT value=2200 crc=OK
+EVENT seq=29 t_ms=12778 type=IMPACT value=2200 crc=OK
+EVENT seq=30 t_ms=13177 type=IMPACT value=2200 crc=OK
+log
+CMD received="log"
+LOG_BEGIN count=30
+RECORD seq=1 t_ms=1577 type=IMPACT value=2200 crc=OK
+RECORD seq=2 t_ms=1977 type=IMPACT value=2200 crc=OK
+RECORD seq=3 t_ms=2378 type=IMPACT value=2200 crc=OK
+RECORD seq=4 t_ms=2778 type=IMPACT value=2200 crc=OK
+RECORD seq=5 t_ms=3178 type=IMPACT value=2200 crc=OK
+RECORD seq=6 t_ms=3577 type=IMPACT value=2200 crc=OK
+RECORD seq=7 t_ms=3977 type=IMPACT value=2200 crc=OK
+RECORD seq=8 t_ms=4378 type=IMPACT value=2200 crc=OK
+RECORD seq=9 t_ms=4778 type=IMPACT value=2200 crc=OK
+RECORD seq=10 t_ms=5178 type=IMPACT value=2200 crc=OK
+RECORD seq=11 t_ms=5577 type=IMPACT value=2200 crc=OK
+RECORD seq=12 t_ms=5977 type=IMPACT value=2200 crc=OK
+RECORD seq=13 t_ms=6377 type=IMPACT value=2200 crc=OK
+RECORD seq=14 t_ms=6778 type=IMPACT value=2200 crc=OK
+RECORD seq=15 t_ms=7177 type=IMPACT value=2200 crc=OK
+RECORD seq=16 t_ms=7578 type=IMPACT value=2200 crc=OK
+RECORD seq=17 t_ms=7977 type=IMPACT value=2200 crc=OK
+RECORD seq=18 t_ms=8377 type=IMPACT value=2200 crc=OK
+RECORD seq=19 t_ms=8778 type=IMPACT value=2200 crc=OK
+RECORD seq=20 t_ms=9177 type=IMPACT value=2200 crc=OK
+RECORD seq=21 t_ms=9577 type=IMPACT value=2200 crc=OK
+RECORD seq=22 t_ms=9978 type=IMPACT value=2200 crc=OK
+RECORD seq=23 t_ms=10378 type=IMPACT value=2200 crc=OK
+RECORD seq=24 t_ms=10777 type=IMPACT value=2200 crc=OK
+RECORD seq=25 t_ms=11178 type=IMPACT value=2200 crc=OK
+RECORD seq=26 t_ms=11578 type=IMPACT value=2200 crc=OK
+RECORD seq=27 t_ms=11977 type=IMPACT value=2200 crc=OK
+RECORD seq=28 t_ms=12377 type=IMPACT value=2200 crc=OK
+RECORD seq=29 t_ms=12778 type=IMPACT value=2200 crc=OK
+RECORD seq=30 t_ms=13177 type=IMPACT value=2200 crc=OK
+LOG_END> save
+CMD received="save"
+> SAVE t_us=13880958 duration_us=406202 status=OK generation=2
+verify
+CMD received="verify"
+SAVED status=OK generation=2 records=30
+> stats
+CMD received="stats"
+REPORT build=src-a44612f2dea3 scenario=S1 window_us=13089500 imu_period_us=20000
+STAT name=imu n=614 min_us=6133 avg_us=6452 max_us=12697
+STAT name=ntc n=14 min_us=1197 avg_us=1207 max_us=1211
+STAT name=lid n=4169 min_us=127 avg_us=138 max_us=225
+STAT name=command n=5 min_us=3332 avg_us=89186 max_us=230969
+STAT name=storage n=1 min_us=406202 avg_us=406202 max_us=406202
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=105 min_us=75 avg_us=3183 max_us=5912
+STAT name=loop_work n=4169 min_us=402 avg_us=1575 max_us=423464
+STAT name=loop_period n=4168 min_us=1998 avg_us=3137 max_us=424998
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=5 min_us=1290 avg_us=10758 max_us=15738
+JITTER name=imu n=613 min_us=-1994 max_us=405000 avg_abs_us=1388 missed=40
+HIST name=imu 579 13 18 0 0 3
+JITTER name=ntc n=13 min_us=-1985 max_us=77058 avg_abs_us=6618 missed=0
+HIST name=ntc 4 3 5 0 1 0
+LOAD busy_us=5409975 window_us=13089500 permille=413
+MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=5 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=184172 first_ntc_us=185442
+END_REPORT

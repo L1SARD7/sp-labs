@@ -1,0 +1,12 @@
+Source: LR3_STM32_Wokwi_console_v2.zip, source build src-5b9dccdb39e4
+Scope: native HOST_MODEL algorithm tests, not a live Wokwi run and not timings for src-a44612f2dea3
+Commands: make build/host/tests build/host/recorder-tests; build/host/tests; build/host/recorder-tests
+Exit code: 0
+
+rm -f build/host/*.gcda
+gcc -std=c11 -O0 -g -Wall -Wextra -Werror --coverage -Ifirmware/Contracts -Ifirmware/Devices -Ifirmware/App tests/test_lab2.c firmware/Contracts/transport.c firmware/Devices/mpu6050.c firmware/Devices/nor.c firmware/Devices/ntc.c firmware/Devices/w25q64.c firmware/App/journal.c firmware/App/lab2.c firmware/App/lid.c firmware/App/performance.c firmware/App/recorder.c firmware/App/snapshot.c firmware/App/text.c -lm -o "build/host/tests"
+gcc -std=c11 -O0 -g -Wall -Wextra -Werror --coverage -Ifirmware/Contracts -Ifirmware/Devices -Ifirmware/App tests/test_recorder.c firmware/Contracts/transport.c firmware/Devices/mpu6050.c firmware/Devices/nor.c firmware/Devices/ntc.c firmware/Devices/w25q64.c firmware/App/journal.c firmware/App/lab2.c firmware/App/lid.c firmware/App/performance.c firmware/App/recorder.c firmware/App/snapshot.c firmware/App/text.c -lm -o "build/host/recorder-tests"
+Host tests: 5 suites PASS (MPU-6050, NTC, lid, SPI NOR, application)
+HOST_MODEL S3: probes=35 max_latency_us=188522 missed=315 rx_dropped=5355 (virtual time)
+Lab 3 HOST tests: 8 suites PASS (journal/CRC, 792 cuts, FR, blocking model, wrap/virtual 1h, fixture auto gate, human console, transport bytes)
+

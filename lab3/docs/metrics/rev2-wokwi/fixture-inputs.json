@@ -1,0 +1,422 @@
+[
+  {
+    "time_us": 0.0,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 0.0,
+    "name": "EN",
+    "value": 0
+  },
+  {
+    "time_us": 70545497.475,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 70938934.65,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 80544290.95,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 80937725.60000001,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 90545090.35000001,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 90938518.0,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 100544038.875,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 100937310.175,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 110544827.775,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 110938101.325,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 120674475.175,
+    "name": "EN",
+    "value": 1
+  },
+  {
+    "time_us": 121182237.9,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 121575879.2,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 122694592.9,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 123087847.7,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 124183167.15,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 124576816.675,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 125694512.15,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 126087785.2,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 127183111.65,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 127576753.675,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 128693454.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 129086723.22500001,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 130182059.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 130575692.2,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 131694392.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 132087660.2,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 133182981.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 133576629.175,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 134693315.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 135086598.225,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 136181933.15,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 136575567.2,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 137694266.9,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 138087535.2,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 139182862.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 139576504.175,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 140694208.9,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 141087472.7,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 142181808.15,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 142575441.7,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 143693131.65,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 144086410.725,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 145181737.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 145575379.70000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 146693084.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 147086348.225,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 148182668.9,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 148576317.175,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 149693008.65,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 150086285.725,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 151182608.9,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 151576254.675,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 152693950.9,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 153087223.20000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 154181558.15,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 154575191.70000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 155693887.9,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 156087160.20000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 157181496.65,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 157575129.70000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 158692844.65,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 159086097.725,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 160182424.15,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 160576066.675,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 161693784.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 162087035.70000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 163181371.65,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 163575004.20000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 164692700.15,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 165085972.725,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 166182291.875,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 166575941.675,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 167693659.125,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 168086910.70000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 169181237.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 169574879.20000002,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 170692575.4,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 171085848.225,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 172182167.125,
+    "name": "GO",
+    "value": 1
+  },
+  {
+    "time_us": 172575817.175,
+    "name": "GO",
+    "value": 0
+  },
+  {
+    "time_us": 180823912.525,
+    "name": "EN",
+    "value": 0
+  }
+]

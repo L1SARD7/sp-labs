@@ -1,0 +1,479 @@
+{
+  "source": "User chat message, 2026-11-19; saved source is selected verbatim lines, not full capture",
+  "build": "src-a44612f2dea3",
+  "reports": [
+    {
+      "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60001614 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 3000,
+          "min_us": 6132,
+          "avg_us": 6142,
+          "max_us": 6147
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1198,
+          "avg_us": 1208,
+          "max_us": 1210
+        },
+        "loop_period": {
+          "n": 20969,
+          "min_us": 1998,
+          "avg_us": 2861,
+          "max_us": 9002
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2999,
+          "min_us": -1008,
+          "max_us": 1001,
+          "avg_abs_us": 22,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -1009,
+          "max_us": 1010,
+          "avg_abs_us": 1000,
+          "missed": 0
+        }
+      },
+      "hist": {},
+      "lines": [
+        "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60001614 imu_period_us=20000",
+        "STAT name=imu n=3000 min_us=6132 avg_us=6142 max_us=6147",
+        "STAT name=ntc n=60 min_us=1198 avg_us=1208 max_us=1210",
+        "STAT name=loop_period n=20969 min_us=1998 avg_us=2861 max_us=9002",
+        "JITTER name=imu n=2999 min_us=-1008 max_us=1001 avg_abs_us=22 missed=0",
+        "JITTER name=ntc n=59 min_us=-1009 max_us=1010 avg_abs_us=1000 missed=0",
+        "LOAD busy_us=21657689 window_us=60001614 permille=360",
+        "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+        "COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=0",
+        "STARTUP first_imu_us=184172 first_ntc_us=185442",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 21657689,
+        "window_us": 60001614,
+        "permille": 360
+      },
+      "mem": {
+        "stack_used": 444,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 184172,
+        "first_ntc_us": 185442
+      },
+      "build": "src-a44612f2dea3",
+      "scenario": "S1",
+      "window_us": "60001614",
+      "imu_period_us": "20000"
+    },
+    {
+      "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60001470 imu_period_us=10000",
+      "stats": {
+        "imu": {
+          "n": 6000,
+          "min_us": 6131,
+          "avg_us": 6142,
+          "max_us": 6190
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1198,
+          "avg_us": 1208,
+          "max_us": 1211
+        },
+        "loop_period": {
+          "n": 11968,
+          "min_us": 1998,
+          "avg_us": 5013,
+          "max_us": 9002
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 5999,
+          "min_us": -1005,
+          "max_us": 1004,
+          "avg_abs_us": 12,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -1012,
+          "max_us": 1007,
+          "avg_abs_us": 983,
+          "missed": 0
+        }
+      },
+      "hist": {},
+      "lines": [
+        "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60001470 imu_period_us=10000",
+        "STAT name=imu n=6000 min_us=6131 avg_us=6142 max_us=6190",
+        "STAT name=ntc n=60 min_us=1198 avg_us=1208 max_us=1211",
+        "STAT name=loop_period n=11968 min_us=1998 avg_us=5013 max_us=9002",
+        "JITTER name=imu n=5999 min_us=-1005 max_us=1004 avg_abs_us=12 missed=0",
+        "JITTER name=ntc n=59 min_us=-1012 max_us=1007 avg_abs_us=983 missed=0",
+        "LOAD busy_us=38786750 window_us=60001470 permille=646",
+        "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+        "COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=0",
+        "STARTUP first_imu_us=184172 first_ntc_us=185442",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 38786750,
+        "window_us": 60001470,
+        "permille": 646
+      },
+      "mem": {
+        "stack_used": 444,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 184172,
+        "first_ntc_us": 185442
+      },
+      "build": "src-a44612f2dea3",
+      "scenario": "S1",
+      "window_us": "60001470",
+      "imu_period_us": "10000"
+    },
+    {
+      "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60007255 imu_period_us=5000",
+      "stats": {
+        "imu": {
+          "n": 7493,
+          "min_us": 6136,
+          "avg_us": 6161,
+          "max_us": 6188
+        },
+        "ntc": {
+          "n": 61,
+          "min_us": 1198,
+          "avg_us": 1208,
+          "max_us": 1211
+        },
+        "loop_period": {
+          "n": 7492,
+          "min_us": 7998,
+          "avg_us": 8008,
+          "max_us": 9002
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 7492,
+          "min_us": 2982,
+          "max_us": 4010,
+          "avg_abs_us": 3008,
+          "missed": 4507
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": -7024,
+          "max_us": 1037,
+          "avg_abs_us": 1803,
+          "missed": 0
+        }
+      },
+      "hist": {},
+      "lines": [
+        "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60007255 imu_period_us=5000",
+        "STAT name=imu n=7493 min_us=6136 avg_us=6161 max_us=6188",
+        "STAT name=ntc n=61 min_us=1198 avg_us=1208 max_us=1211",
+        "STAT name=loop_period n=7492 min_us=7998 avg_us=8008 max_us=9002",
+        "JITTER name=imu n=7492 min_us=2982 max_us=4010 avg_abs_us=3008 missed=4507",
+        "JITTER name=ntc n=60 min_us=-7024 max_us=1037 avg_abs_us=1803 missed=0",
+        "LOAD busy_us=47431392 window_us=60007255 permille=790",
+        "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+        "COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=0",
+        "STARTUP first_imu_us=184172 first_ntc_us=185442",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 47431392,
+        "window_us": 60007255,
+        "permille": 790
+      },
+      "mem": {
+        "stack_used": 444,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 184172,
+        "first_ntc_us": 185442
+      },
+      "build": "src-a44612f2dea3",
+      "scenario": "S1",
+      "window_us": "60007255",
+      "imu_period_us": "5000"
+    },
+    {
+      "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60007206 imu_period_us=2000",
+      "stats": {
+        "imu": {
+          "n": 7493,
+          "min_us": 6172,
+          "avg_us": 6190,
+          "max_us": 6193
+        },
+        "ntc": {
+          "n": 61,
+          "min_us": 1198,
+          "avg_us": 1209,
+          "max_us": 1211
+        },
+        "loop_period": {
+          "n": 7492,
+          "min_us": 7998,
+          "avg_us": 8008,
+          "max_us": 9001
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 7492,
+          "min_us": 5981,
+          "max_us": 7010,
+          "avg_abs_us": 6008,
+          "missed": 22507
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": -7007,
+          "max_us": 1012,
+          "avg_abs_us": 1799,
+          "missed": 0
+        }
+      },
+      "hist": {},
+      "lines": [
+        "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60007206 imu_period_us=2000",
+        "STAT name=imu n=7493 min_us=6172 avg_us=6190 max_us=6193",
+        "STAT name=ntc n=61 min_us=1198 avg_us=1209 max_us=1211",
+        "STAT name=loop_period n=7492 min_us=7998 avg_us=8008 max_us=9001",
+        "JITTER name=imu n=7492 min_us=5981 max_us=7010 avg_abs_us=6008 missed=22507",
+        "JITTER name=ntc n=60 min_us=-7007 max_us=1012 avg_abs_us=1799 missed=0",
+        "LOAD busy_us=47668063 window_us=60007206 permille=794",
+        "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+        "COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=0",
+        "STARTUP first_imu_us=184172 first_ntc_us=185442",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 47668063,
+        "window_us": 60007206,
+        "permille": 794
+      },
+      "mem": {
+        "stack_used": 444,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 184172,
+        "first_ntc_us": 185442
+      },
+      "build": "src-a44612f2dea3",
+      "scenario": "S1",
+      "window_us": "60007206",
+      "imu_period_us": "2000"
+    },
+    {
+      "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60007173 imu_period_us=1000",
+      "stats": {
+        "imu": {
+          "n": 7493,
+          "min_us": 6172,
+          "avg_us": 6195,
+          "max_us": 6197
+        },
+        "ntc": {
+          "n": 61,
+          "min_us": 1197,
+          "avg_us": 1209,
+          "max_us": 1211
+        },
+        "loop_period": {
+          "n": 7492,
+          "min_us": 7998,
+          "avg_us": 8008,
+          "max_us": 9002
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 7492,
+          "min_us": 6982,
+          "max_us": 8003,
+          "avg_abs_us": 7008,
+          "missed": 52506
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": -7000,
+          "max_us": 1008,
+          "avg_abs_us": 1799,
+          "missed": 0
+        }
+      },
+      "hist": {},
+      "lines": [
+        "REPORT build=src-a44612f2dea3 scenario=S1 window_us=60007173 imu_period_us=1000",
+        "STAT name=imu n=7493 min_us=6172 avg_us=6195 max_us=6197",
+        "STAT name=ntc n=61 min_us=1197 avg_us=1209 max_us=1211",
+        "STAT name=loop_period n=7492 min_us=7998 avg_us=8008 max_us=9002",
+        "JITTER name=imu n=7492 min_us=6982 max_us=8003 avg_abs_us=7008 missed=52506",
+        "JITTER name=ntc n=60 min_us=-7000 max_us=1008 avg_abs_us=1799 missed=0",
+        "LOAD busy_us=47706309 window_us=60007173 permille=795",
+        "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+        "COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=0",
+        "STARTUP first_imu_us=184172 first_ntc_us=185442",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 47706309,
+        "window_us": 60007173,
+        "permille": 795
+      },
+      "mem": {
+        "stack_used": 444,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 184172,
+        "first_ntc_us": 185442
+      },
+      "build": "src-a44612f2dea3",
+      "scenario": "S1",
+      "window_us": "60007173",
+      "imu_period_us": "1000"
+    }
+  ],
+  "summary": [
+    {
+      "period_ms": 20.0,
+      "requested_hz": 50.0,
+      "actual_hz": 49.99865503617953,
+      "missed": 0,
+      "load_reported_percent": 36.0,
+      "load_exact_percent": 36.095177373062,
+      "imu_avg_us": 6142,
+      "imu_jitter_max_us": 1001
+    },
+    {
+      "period_ms": 10.0,
+      "requested_hz": 100.0,
+      "actual_hz": 99.99755006002353,
+      "missed": 0,
+      "load_reported_percent": 64.6,
+      "load_exact_percent": 64.64299957984363,
+      "imu_avg_us": 6142,
+      "imu_jitter_max_us": 1004
+    },
+    {
+      "period_ms": 5.0,
+      "requested_hz": 200.0,
+      "actual_hz": 124.86823468262295,
+      "missed": 4507,
+      "load_reported_percent": 79.0,
+      "load_exact_percent": 79.04276241264493,
+      "imu_avg_us": 6161,
+      "imu_jitter_max_us": 4010
+    },
+    {
+      "period_ms": 2.0,
+      "requested_hz": 500.0,
+      "actual_hz": 124.86833664610214,
+      "missed": 22507,
+      "load_reported_percent": 79.4,
+      "load_exact_percent": 79.43723125519291,
+      "imu_avg_us": 6190,
+      "imu_jitter_max_us": 7010
+    },
+    {
+      "period_ms": 1.0,
+      "requested_hz": 1000.0,
+      "actual_hz": 124.86840531547787,
+      "missed": 52506,
+      "load_reported_percent": 79.5,
+      "load_exact_percent": 79.5010106541763,
+      "imu_avg_us": 6195,
+      "imu_jitter_max_us": 8003
+    }
+  ],
+  "conclusion": "In tested S1 windows 50 and 100 Hz had no missed IMU polls; at requested 200, 500 and 1000 Hz achieved rate saturated around 124.87 Hz. Exact no-miss boundary was not measured."
+}

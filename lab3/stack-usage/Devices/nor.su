@@ -1,0 +1,4 @@
+Devices/nor.c:6:17:wait_ready	40	static
+Devices/nor.c:36:10:nor_read	104	static
+Devices/nor.c:55:10:nor_program	112	static
+Devices/nor.c:84:10:nor_erase_sector	32	static

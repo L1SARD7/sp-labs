@@ -1,0 +1,4 @@
+{
+  "name": "W25Q64 test flash",
+  "pins": ["CS", "DO", "WP", "GND", "DI", "SCK", "HOLD", "VCC"]
+}

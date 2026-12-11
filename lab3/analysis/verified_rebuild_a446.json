@@ -1,0 +1,50 @@
+{
+  "build": "src-a44612f2dea3",
+  "machine_image_identical": true,
+  "bin_sha256": "64b4177dec019507aea719a247dd00cb7e7d78b497895b3cf846295a529be76e",
+  "su_files": 33,
+  "chain": {
+    "main": {
+      "bytes": 8,
+      "kind": "static",
+      "source": "Core/Src/main.su"
+    },
+    "recorder_step": {
+      "bytes": 64,
+      "kind": "static",
+      "source": "App/recorder.su"
+    },
+    "snapshot_save": {
+      "bytes": 40,
+      "kind": "static",
+      "source": "App/snapshot.su"
+    },
+    "nor_program": {
+      "bytes": 112,
+      "kind": "static",
+      "source": "Devices/nor.su"
+    },
+    "wait_ready": {
+      "bytes": 40,
+      "kind": "static",
+      "source": "Devices/nor.su"
+    },
+    "spi_exchange": {
+      "bytes": 40,
+      "kind": "static",
+      "source": "Platform/board.su"
+    },
+    "HAL_SPI_TransmitReceive": {
+      "bytes": 32,
+      "kind": "static",
+      "source": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_spi.su"
+    }
+  },
+  "partial_chain_bytes": 336,
+  "fixture_frame": {
+    "bytes": 48,
+    "kind": "static",
+    "source": "App/recorder.su"
+  },
+  "compiler": "GNU Arm GCC 13.3.Rel1, original Makefile -Os -fstack-usage"
+}

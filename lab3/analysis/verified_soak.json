@@ -1,0 +1,178 @@
+{
+  "source": "/workspace/scratch/b468c4ec11a2/upload/Вставлений текст(20261119-215306).txt",
+  "library_file_id": "libfile_c52b3943cdd0819188b901499de475f4",
+  "source_capture": "Tail only; begins at t_us=2710159903. One complete automatic hour REPORT and post-run verify/log/status are present. Initial MEM/BOOT not in this attachment.",
+  "report": {
+    "header": "REPORT build=src-a44612f2dea3 scenario=S2 window_us=3600000177 imu_period_us=20000",
+    "stats": {
+      "imu": {
+        "n": 172820,
+        "min_us": 6132,
+        "avg_us": 6144,
+        "max_us": 6202
+      },
+      "ntc": {
+        "n": 3600,
+        "min_us": 1199,
+        "avg_us": 1206,
+        "max_us": 1211
+      },
+      "lid": {
+        "n": 1188185,
+        "min_us": 132,
+        "avg_us": 165,
+        "max_us": 183
+      },
+      "command": {
+        "n": 3600,
+        "min_us": 9171,
+        "avg_us": 10300,
+        "max_us": 10424
+      },
+      "storage": {
+        "n": 359,
+        "min_us": 391883,
+        "avg_us": 392281,
+        "max_us": 393458
+      },
+      "event": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "uart_tx": {
+        "n": 3959,
+        "min_us": 183,
+        "avg_us": 8319,
+        "max_us": 8601
+      },
+      "loop_work": {
+        "n": 1188186,
+        "min_us": 423,
+        "avg_us": 1509,
+        "max_us": 419185
+      },
+      "loop_period": {
+        "n": 1188184,
+        "min_us": 1998,
+        "avg_us": 3029,
+        "max_us": 421000
+      },
+      "probe_latency": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "command_latency": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      }
+    },
+    "jitter": {
+      "imu": {
+        "n": 172819,
+        "min_us": -2005,
+        "max_us": 401007,
+        "avg_abs_us": 833,
+        "missed": 7180
+      },
+      "ntc": {
+        "n": 3599,
+        "min_us": -1012,
+        "max_us": 1009,
+        "avg_abs_us": 26,
+        "missed": 0
+      }
+    },
+    "hist": {
+      "imu": [
+        172375,
+        27,
+        58,
+        0,
+        0,
+        359
+      ],
+      "ntc": [
+        3513,
+        19,
+        67,
+        0,
+        0,
+        0
+      ]
+    },
+    "lines": [
+      "REPORT build=src-a44612f2dea3 scenario=S2 window_us=3600000177 imu_period_us=20000",
+      "STAT name=imu n=172820 min_us=6132 avg_us=6144 max_us=6202",
+      "STAT name=ntc n=3600 min_us=1199 avg_us=1206 max_us=1211",
+      "STAT name=lid n=1188185 min_us=132 avg_us=165 max_us=183",
+      "STAT name=command n=3600 min_us=9171 avg_us=10300 max_us=10424",
+      "STAT name=storage n=359 min_us=391883 avg_us=392281 max_us=393458",
+      "STAT name=event n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=uart_tx n=3959 min_us=183 avg_us=8319 max_us=8601",
+      "STAT name=loop_work n=1188186 min_us=423 avg_us=1509 max_us=419185",
+      "STAT name=loop_period n=1188184 min_us=1998 avg_us=3029 max_us=421000",
+      "STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0",
+      "JITTER name=imu n=172819 min_us=-2005 max_us=401007 avg_abs_us=833 missed=7180",
+      "HIST name=imu 172375 27 58 0 0 359",
+      "JITTER name=ntc n=3599 min_us=-1012 max_us=1009 avg_abs_us=26 missed=0",
+      "HIST name=ntc 3513 19 67 0 0 0",
+      "LOAD busy_us=1441059145 window_us=3600000177 permille=400",
+      "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+      "COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=359",
+      "STARTUP first_imu_us=184172 first_ntc_us=185442",
+      "END_REPORT"
+    ],
+    "load": {
+      "busy_us": 1441059145,
+      "window_us": 3600000177,
+      "permille": 400
+    },
+    "mem": {
+      "stack_used": 444,
+      "heap_attempts": 0,
+      "heap_used": 0,
+      "stack_reserved": 3072,
+      "journal_bytes": 776,
+      "snapshot_bytes": 804
+    },
+    "counts": {
+      "commands": 0,
+      "rx_dropped": 0,
+      "rx_ore": 0,
+      "probes": 0,
+      "event_dropped": 0,
+      "sensor_errors": 0,
+      "oversized_commands": 0,
+      "saves": 359
+    },
+    "startup": {
+      "first_imu_us": 184172,
+      "first_ntc_us": 185442
+    },
+    "build": "src-a44612f2dea3",
+    "scenario": "S2",
+    "window_us": "3600000177",
+    "imu_period_us": "20000"
+  },
+  "duration_s": 3600.000177,
+  "visible_saves_n": 90,
+  "visible_generation_first": 271,
+  "visible_generation_last": 360,
+  "visible_saves_all_ok": true,
+  "verify": {
+    "status": "OK",
+    "generation": 360,
+    "records": 0
+  },
+  "final_status": "STATUS t_us=3623866079 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0",
+  "imu_achieved_hz": 48.00555319528252,
+  "missed_percent_of_180000": 3.988888888888889,
+  "note": "Empty journal; completed hour stability test and snapshot validation. Does not establish nonempty payload retention in this hour. End stack highwater 444 bytes; initial highwater absent, so no within-run growth comparison."
+}

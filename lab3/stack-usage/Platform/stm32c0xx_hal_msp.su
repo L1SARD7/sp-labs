@@ -1,0 +1,5 @@
+Platform/stm32c0xx_hal_msp.c:3:6:HAL_UART_MspInit	40	static
+Platform/stm32c0xx_hal_msp.c:16:6:HAL_I2C_MspInit	40	static
+Platform/stm32c0xx_hal_msp.c:29:6:HAL_I2C_MspDeInit	8	static
+Platform/stm32c0xx_hal_msp.c:37:6:HAL_ADC_MspInit	40	static
+Platform/stm32c0xx_hal_msp.c:47:6:HAL_SPI_MspInit	40	static

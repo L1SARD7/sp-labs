@@ -1,0 +1,209 @@
+{
+  "source": "Chat log 20.11.2026; local log is explicitly a selected excerpt",
+  "build": "src-a44612f2dea3",
+  "reports": [
+    {
+      "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=16304170 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 816,
+          "min_us": 877,
+          "avg_us": 888,
+          "max_us": 928
+        },
+        "ntc": {
+          "n": 17,
+          "min_us": 1192,
+          "avg_us": 1201,
+          "max_us": 1204
+        },
+        "loop_work": {
+          "n": 7723,
+          "min_us": 402,
+          "avg_us": 513,
+          "max_us": 12751
+        },
+        "loop_period": {
+          "n": 7723,
+          "min_us": 1998,
+          "avg_us": 2109,
+          "max_us": 13999
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 815,
+          "min_us": -5900,
+          "max_us": 2999,
+          "avg_abs_us": 990,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 16,
+          "min_us": -6878,
+          "max_us": 1003,
+          "avg_abs_us": 1303,
+          "missed": 0
+        }
+      },
+      "hist": {},
+      "lines": [
+        "REPORT build=src-a44612f2dea3 scenario=S1 window_us=16304170 imu_period_us=20000",
+        "STAT name=imu n=816 min_us=877 avg_us=888 max_us=928",
+        "STAT name=ntc n=17 min_us=1192 avg_us=1201 max_us=1204",
+        "STAT name=loop_work n=7723 min_us=402 avg_us=513 max_us=12751",
+        "STAT name=loop_period n=7723 min_us=1998 avg_us=2109 max_us=13999",
+        "JITTER name=imu n=815 min_us=-5900 max_us=2999 avg_abs_us=990 missed=0",
+        "JITTER name=ntc n=16 min_us=-6878 max_us=1003 avg_abs_us=1303 missed=0",
+        "LOAD busy_us=1846107 window_us=16304170 permille=113",
+        "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+        "COUNTS commands=3 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=816 oversized_commands=0 saves=0",
+        "STARTUP first_imu_us=0 first_ntc_us=172161",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 1846107,
+        "window_us": 16304170,
+        "permille": 113
+      },
+      "mem": {
+        "stack_used": 444,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 3,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 816,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 0,
+        "first_ntc_us": 172161
+      },
+      "build": "src-a44612f2dea3",
+      "scenario": "S1",
+      "window_us": "16304170",
+      "imu_period_us": "20000"
+    },
+    {
+      "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=183170504 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 9153,
+          "min_us": 877,
+          "avg_us": 1218,
+          "max_us": 22001
+        },
+        "ntc": {
+          "n": 184,
+          "min_us": 1192,
+          "avg_us": 1203,
+          "max_us": 1210
+        },
+        "loop_work": {
+          "n": 85392,
+          "min_us": 402,
+          "avg_us": 561,
+          "max_us": 141356
+        },
+        "loop_period": {
+          "n": 85392,
+          "min_us": 1998,
+          "avg_us": 2144,
+          "max_us": 143000
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 9152,
+          "min_us": -10003,
+          "max_us": 123000,
+          "avg_abs_us": 937,
+          "missed": 6
+        },
+        "ntc": {
+          "n": 183,
+          "min_us": -6878,
+          "max_us": 4257,
+          "avg_abs_us": 1037,
+          "missed": 0
+        }
+      },
+      "hist": {},
+      "lines": [
+        "REPORT build=src-a44612f2dea3 scenario=S1 window_us=183170504 imu_period_us=20000",
+        "STAT name=imu n=9153 min_us=877 avg_us=1218 max_us=22001",
+        "STAT name=ntc n=184 min_us=1192 avg_us=1203 max_us=1210",
+        "STAT name=loop_work n=85392 min_us=402 avg_us=561 max_us=141356",
+        "STAT name=loop_period n=85392 min_us=1998 avg_us=2144 max_us=143000",
+        "JITTER name=imu n=9152 min_us=-10003 max_us=123000 avg_abs_us=937 missed=6",
+        "JITTER name=ntc n=183 min_us=-6878 max_us=4257 avg_abs_us=1037 missed=0",
+        "LOAD busy_us=24424712 window_us=183170504 permille=133",
+        "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+        "COUNTS commands=5 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=8582 oversized_commands=0 saves=0",
+        "STARTUP first_imu_us=173164414 first_ntc_us=172161",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 24424712,
+        "window_us": 183170504,
+        "permille": 133
+      },
+      "mem": {
+        "stack_used": 444,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 5,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 8582,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 173164414,
+        "first_ntc_us": 172161
+      },
+      "build": "src-a44612f2dea3",
+      "scenario": "S1",
+      "window_us": "183170504",
+      "imu_period_us": "20000"
+    }
+  ],
+  "selftest": "mpu=BUS ntc=OK lid=CLOSED flash=OK",
+  "fixture": "PASS",
+  "journal": [
+    {
+      "seq": 1,
+      "t_ms": 688,
+      "type": "MPU_FAULT",
+      "value": 3,
+      "crc": "OK"
+    },
+    {
+      "seq": 2,
+      "t_ms": 173059,
+      "type": "MPU_RECOVERED",
+      "value": 0,
+      "crc": "OK"
+    }
+  ],
+  "fault_to_recovered_ms": 172371,
+  "first_imu_after_recovery_s": 173.164414,
+  "time_origin_note": "STARTUP uses MCU clock_us; journal t_ms uses (clock_us - recorder.started_us)/1000. Do not subtract those timestamps directly or infer the unrecorded switch-release latency."
+}

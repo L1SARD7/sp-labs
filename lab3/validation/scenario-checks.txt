@@ -1,0 +1,7 @@
+Scenario syntax: PASS (PyYAML load)
+Two scenarios with 30 pulses each: PASS
+Pulse delay 40ms and return accelZ=1: PASS
+Controls reference existing parts: PASS
+Marker D0 separate from stimulus PA9: PASS
+Firmware files are not included or changed.
+Live Wokwi CLI execution: NOT RUN in this environment.

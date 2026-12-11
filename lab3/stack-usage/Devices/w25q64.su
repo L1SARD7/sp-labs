@@ -1,0 +1,3 @@
+Devices/w25q64.c:27:17:read_status	24	static
+Devices/w25q64.c:13:17:read_scratch	32	static
+Devices/w25q64.c:52:10:w25q64_selftest	64	static

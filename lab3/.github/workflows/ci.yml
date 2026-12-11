@@ -1,0 +1,17 @@
+name: STM32 Lab 3 CI
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare the ARM compiler container
+        run: make toolchain
+      - name: Compile the STM32 firmware
+        run: make build
+      - name: Check dependencies and run portable tests
+        run: make test
+      - name: Measure host coverage
+        run: make coverage

@@ -1,0 +1,11 @@
+Platform/i2c_gpio.c:6:13:delay_half_period	16	static
+Platform/i2c_gpio.c:27:13:input	8	static
+Platform/i2c_gpio.c:32:17:clock_high	16	static
+Platform/i2c_gpio.c:74:17:clock_bit	24	static
+Platform/i2c_gpio.c:89:17:write_byte	32	static
+Platform/i2c_gpio.c:44:17:start_condition	16	static
+Platform/i2c_gpio.c:159:17:set_pointer	16	static
+Platform/i2c_gpio.c:62:17:stop_condition	16	static
+Platform/i2c_gpio.c:121:10:i2c_gpio_start	48	static
+Platform/i2c_gpio.c:171:10:i2c_gpio_read	40	static
+Platform/i2c_gpio.c:187:10:i2c_gpio_write	16	static

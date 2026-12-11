@@ -1,0 +1,9 @@
+App/journal.c:3:6:put_u32	0	static
+App/journal.c:10:10:get_u32	8	static
+App/journal.c:19:10:crc32_bytes	20	static
+App/journal.c:32:6:journal_clear	8	static
+App/journal.c:37:16:journal_raw	0	static
+App/journal.c:43:7:journal_append	40	static
+App/journal.c:60:6:record_decode	32	static
+App/journal.c:71:6:journal_get	8	static
+App/journal.c:76:13:event_name	0	static

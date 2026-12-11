@@ -1,0 +1,7 @@
+Devices/mpu6050.c:30:16:axis_mg	8	static
+Devices/mpu6050.c:38:17:decode	32	static
+Devices/mpu6050.c:11:10:mpu6050_init	24	static
+Devices/mpu6050.c:47:10:mpu6050_decode_accel	8	static
+Devices/mpu6050.c:52:10:mpu6050_decode_accel_4g	8	static
+Devices/mpu6050.c:57:10:mpu6050_accel	32	static
+Devices/mpu6050.c:67:10:mpu6050_accel_4g	32	static

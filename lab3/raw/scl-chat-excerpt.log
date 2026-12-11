@@ -1,0 +1,13 @@
+# Selected verbatim lines from the user-pasted physical SCL fault session, 20.11.2026.
+# This is an excerpt, not a complete REPORT or serial capture.
+STATUS t_us=18879224 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVENT seq=1 t_ms=26847 type=MPU_FAULT value=2 crc=OK
+STATUS t_us=34944050 mpu=TIMEOUT norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STAT name=imu n=1953 min_us=1764 avg_us=4631 max_us=10034
+COUNTS commands=5 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=678 oversized_commands=0 saves=0
+EVENT seq=2 t_ms=79298 type=MPU_RECOVERED value=0 crc=OK
+STATUS t_us=101687052 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STAT name=imu n=5225 min_us=1759 avg_us=3957 max_us=21796
+COUNTS commands=7 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=2618 oversized_commands=0 saves=0
+RECORD seq=1 t_ms=26847 type=MPU_FAULT value=2 crc=OK
+RECORD seq=2 t_ms=79298 type=MPU_RECOVERED value=0 crc=OK

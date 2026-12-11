@@ -1,0 +1,1837 @@
+{
+  "build": "src-a44612f2dea3",
+  "marker_scope": "Simulator set-control marker; not MPU DRDY. Product response is the first UART start bit of its EVENT line. REACT is the separate PA9 probe response, not the product impact.",
+  "runs": {
+    "s1": {
+      "raw_log": "/workspace/scratch/b468c4ec11a2/upload/impact-s1.log",
+      "raw_vcd": "/workspace/scratch/b468c4ec11a2/upload/impact-s1.vcd",
+      "log_sha256": "f0f3f3e88cc937ba139ef5079a1684de6b4702ae951102e5cb84a9e713febed2",
+      "vcd_sha256": "df6960f0a042fbddd9ac32dd222eb5dbea85675a7b9fb8185068960eeae62981",
+      "resolution_us": 0.001,
+      "markers": 30,
+      "marker_width_us": {
+        "n": 30,
+        "min": 40000.0,
+        "median": 40000.0,
+        "avg": 40000.0,
+        "max": 40000.0
+      },
+      "marker_period_us": {
+        "n": 29,
+        "min": 400000.0,
+        "median": 400000.0,
+        "avg": 400000.0,
+        "max": 400000.0
+      },
+      "detected_impacts": 30,
+      "missed_impacts": 0,
+      "product_uart_latency_us": {
+        "n": 30,
+        "min": 13992.5,
+        "median": 14066.375,
+        "avg": 14503.5,
+        "max": 15067.75
+      },
+      "pulses_fully_inside_flash": 0,
+      "pulses_with_imu_read_overlap": 30,
+      "all_report_fields_match_uart_vcd": true,
+      "all_product_events_match_uart_vcd": true,
+      "reports": [
+        {
+          "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=13089500 imu_period_us=20000",
+          "stats": {
+            "imu": {
+              "n": 614,
+              "min_us": 6133,
+              "avg_us": 6452,
+              "max_us": 12697
+            },
+            "ntc": {
+              "n": 14,
+              "min_us": 1197,
+              "avg_us": 1207,
+              "max_us": 1211
+            },
+            "lid": {
+              "n": 4169,
+              "min_us": 127,
+              "avg_us": 138,
+              "max_us": 225
+            },
+            "command": {
+              "n": 5,
+              "min_us": 3332,
+              "avg_us": 89186,
+              "max_us": 230969
+            },
+            "storage": {
+              "n": 1,
+              "min_us": 406202,
+              "avg_us": 406202,
+              "max_us": 406202
+            },
+            "event": {
+              "n": 0,
+              "min_us": 0,
+              "avg_us": 0,
+              "max_us": 0
+            },
+            "uart_tx": {
+              "n": 105,
+              "min_us": 75,
+              "avg_us": 3183,
+              "max_us": 5912
+            },
+            "loop_work": {
+              "n": 4169,
+              "min_us": 402,
+              "avg_us": 1575,
+              "max_us": 423464
+            },
+            "loop_period": {
+              "n": 4168,
+              "min_us": 1998,
+              "avg_us": 3137,
+              "max_us": 424998
+            },
+            "probe_latency": {
+              "n": 0,
+              "min_us": 0,
+              "avg_us": 0,
+              "max_us": 0
+            },
+            "command_latency": {
+              "n": 5,
+              "min_us": 1290,
+              "avg_us": 10758,
+              "max_us": 15738
+            }
+          },
+          "jitter": {
+            "imu": {
+              "n": 613,
+              "min_us": -1994,
+              "max_us": 405000,
+              "avg_abs_us": 1388,
+              "missed": 40
+            },
+            "ntc": {
+              "n": 13,
+              "min_us": -1985,
+              "max_us": 77058,
+              "avg_abs_us": 6618,
+              "missed": 0
+            }
+          },
+          "hist": {
+            "imu": [
+              579,
+              13,
+              18,
+              0,
+              0,
+              3
+            ],
+            "ntc": [
+              4,
+              3,
+              5,
+              0,
+              1,
+              0
+            ]
+          },
+          "lines": [
+            "REPORT build=src-a44612f2dea3 scenario=S1 window_us=13089500 imu_period_us=20000",
+            "STAT name=imu n=614 min_us=6133 avg_us=6452 max_us=12697",
+            "STAT name=ntc n=14 min_us=1197 avg_us=1207 max_us=1211",
+            "STAT name=lid n=4169 min_us=127 avg_us=138 max_us=225",
+            "STAT name=command n=5 min_us=3332 avg_us=89186 max_us=230969",
+            "STAT name=storage n=1 min_us=406202 avg_us=406202 max_us=406202",
+            "STAT name=event n=0 min_us=0 avg_us=0 max_us=0",
+            "STAT name=uart_tx n=105 min_us=75 avg_us=3183 max_us=5912",
+            "STAT name=loop_work n=4169 min_us=402 avg_us=1575 max_us=423464",
+            "STAT name=loop_period n=4168 min_us=1998 avg_us=3137 max_us=424998",
+            "STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0",
+            "STAT name=command_latency n=5 min_us=1290 avg_us=10758 max_us=15738",
+            "JITTER name=imu n=613 min_us=-1994 max_us=405000 avg_abs_us=1388 missed=40",
+            "HIST name=imu 579 13 18 0 0 3",
+            "JITTER name=ntc n=13 min_us=-1985 max_us=77058 avg_abs_us=6618 missed=0",
+            "HIST name=ntc 4 3 5 0 1 0",
+            "LOAD busy_us=5409975 window_us=13089500 permille=413",
+            "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+            "COUNTS commands=5 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1",
+            "STARTUP first_imu_us=184172 first_ntc_us=185442",
+            "END_REPORT"
+          ],
+          "load": {
+            "busy_us": 5409975,
+            "window_us": 13089500,
+            "permille": 413
+          },
+          "mem": {
+            "stack_used": 444,
+            "heap_attempts": 0,
+            "heap_used": 0,
+            "stack_reserved": 3072,
+            "journal_bytes": 776,
+            "snapshot_bytes": 804
+          },
+          "counts": {
+            "commands": 5,
+            "rx_dropped": 0,
+            "rx_ore": 0,
+            "probes": 0,
+            "event_dropped": 0,
+            "sensor_errors": 0,
+            "oversized_commands": 0,
+            "saves": 1
+          },
+          "startup": {
+            "first_imu_us": 184172,
+            "first_ntc_us": 185442
+          },
+          "build": "src-a44612f2dea3",
+          "scenario": "S1",
+          "window_us": "13089500",
+          "imu_period_us": "20000"
+        }
+      ],
+      "verify": [
+        [
+          "OK",
+          "2",
+          "30"
+        ]
+      ],
+      "flash_scope_all_pulses_us": {
+        "n": 2,
+        "min": 399904.25,
+        "median": 403023.0875,
+        "avg": 403023.0875,
+        "max": 406141.925
+      },
+      "save_comparison": [
+        {
+          "scenario": "DIAG",
+          "software_start_us": 395270,
+          "software_duration_us": 399956,
+          "status": "OK",
+          "generation": 1,
+          "gpio_start_us": 398394.25,
+          "gpio_duration_us": 399904.25,
+          "difference_us": 51.75
+        },
+        {
+          "scenario": "S1",
+          "software_start_us": 13880958,
+          "software_duration_us": 406202,
+          "status": "OK",
+          "generation": 2,
+          "gpio_start_us": 13883809.575000001,
+          "gpio_duration_us": 406141.9249999989,
+          "difference_us": 60.07500000111759
+        }
+      ],
+      "probe_latency_with_fixture_us": {
+        "n": 1,
+        "min": 400406,
+        "median": 400406,
+        "avg": 400406,
+        "max": 400406
+      },
+      "pulse_rows": [
+        {
+          "pulse": 1,
+          "marker_on_vcd_us": 1673669.0,
+          "marker_off_vcd_us": 1713669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 1687719.25,
+          "product_uart_latency_us": 14050.25,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 2,
+          "marker_on_vcd_us": 2073669.0,
+          "marker_off_vcd_us": 2113669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 2087738.0,
+          "product_uart_latency_us": 14069.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 3,
+          "marker_on_vcd_us": 2473669.0,
+          "marker_off_vcd_us": 2513669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 2488736.75,
+          "product_uart_latency_us": 15067.75,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 4,
+          "marker_on_vcd_us": 2873669.0,
+          "marker_off_vcd_us": 2913669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 2888729.0,
+          "product_uart_latency_us": 15060.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 5,
+          "marker_on_vcd_us": 3273669.0,
+          "marker_off_vcd_us": 3313669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 3288727.0,
+          "product_uart_latency_us": 15058.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 6,
+          "marker_on_vcd_us": 3673669.0,
+          "marker_off_vcd_us": 3713669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 3687722.25,
+          "product_uart_latency_us": 14053.25,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 7,
+          "marker_on_vcd_us": 4073669.0,
+          "marker_off_vcd_us": 4113669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 4087711.25,
+          "product_uart_latency_us": 14042.25,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 8,
+          "marker_on_vcd_us": 4473669.0,
+          "marker_off_vcd_us": 4513669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 4488711.25,
+          "product_uart_latency_us": 15042.25,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 9,
+          "marker_on_vcd_us": 4873669.0,
+          "marker_off_vcd_us": 4913669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 4888703.25,
+          "product_uart_latency_us": 15034.25,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 10,
+          "marker_on_vcd_us": 5273669.0,
+          "marker_off_vcd_us": 5313669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 5288736.5,
+          "product_uart_latency_us": 15067.5,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 11,
+          "marker_on_vcd_us": 5673669.0,
+          "marker_off_vcd_us": 5713669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 5687732.0,
+          "product_uart_latency_us": 14063.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 12,
+          "marker_on_vcd_us": 6073669.0,
+          "marker_off_vcd_us": 6113669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 6087732.75,
+          "product_uart_latency_us": 14063.75,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 13,
+          "marker_on_vcd_us": 6473669.0,
+          "marker_off_vcd_us": 6513669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 6487722.5,
+          "product_uart_latency_us": 14053.5,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 14,
+          "marker_on_vcd_us": 6873669.0,
+          "marker_off_vcd_us": 6913669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 6888714.75,
+          "product_uart_latency_us": 15045.75,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 15,
+          "marker_on_vcd_us": 7273669.0,
+          "marker_off_vcd_us": 7313669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 7287699.75,
+          "product_uart_latency_us": 14030.75,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 16,
+          "marker_on_vcd_us": 7673669.0,
+          "marker_off_vcd_us": 7713669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 7688720.0,
+          "product_uart_latency_us": 15051.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 17,
+          "marker_on_vcd_us": 8073669.0,
+          "marker_off_vcd_us": 8113669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 8087703.75,
+          "product_uart_latency_us": 14034.75,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 18,
+          "marker_on_vcd_us": 8473669.0,
+          "marker_off_vcd_us": 8513669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 8487693.0,
+          "product_uart_latency_us": 14024.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 19,
+          "marker_on_vcd_us": 8873669.0,
+          "marker_off_vcd_us": 8913669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 8888693.0,
+          "product_uart_latency_us": 15024.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 20,
+          "marker_on_vcd_us": 9273669.0,
+          "marker_off_vcd_us": 9313669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 9287685.0,
+          "product_uart_latency_us": 14016.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 21,
+          "marker_on_vcd_us": 9673669.0,
+          "marker_off_vcd_us": 9713669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 9687686.5,
+          "product_uart_latency_us": 14017.5,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 22,
+          "marker_on_vcd_us": 10073669.0,
+          "marker_off_vcd_us": 10113669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 10088676.75,
+          "product_uart_latency_us": 15007.75,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 23,
+          "marker_on_vcd_us": 10473669.0,
+          "marker_off_vcd_us": 10513669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 10488707.5,
+          "product_uart_latency_us": 15038.5,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 24,
+          "marker_on_vcd_us": 10873669.0,
+          "marker_off_vcd_us": 10913669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 10887704.5,
+          "product_uart_latency_us": 14035.5,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 25,
+          "marker_on_vcd_us": 11273669.0,
+          "marker_off_vcd_us": 11313669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 11288694.75,
+          "product_uart_latency_us": 15025.75,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 26,
+          "marker_on_vcd_us": 11673669.0,
+          "marker_off_vcd_us": 11713669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 11688689.5,
+          "product_uart_latency_us": 15020.5,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 27,
+          "marker_on_vcd_us": 12073669.0,
+          "marker_off_vcd_us": 12113669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 12087686.25,
+          "product_uart_latency_us": 14017.25,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 28,
+          "marker_on_vcd_us": 12473669.0,
+          "marker_off_vcd_us": 12513669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 12487672.0,
+          "product_uart_latency_us": 14003.0,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 29,
+          "marker_on_vcd_us": 12873669.0,
+          "marker_off_vcd_us": 12913669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 12888664.75,
+          "product_uart_latency_us": 14995.75,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        },
+        {
+          "pulse": 30,
+          "marker_on_vcd_us": 13273669.0,
+          "marker_off_vcd_us": 13313669.0,
+          "width_us": 40000.0,
+          "detected": true,
+          "flash_full_cover": false,
+          "flash_overlap_us": 0,
+          "imu_read_overlap_n": 2,
+          "first_uart_event_vcd_us": 13287661.5,
+          "product_uart_latency_us": 13992.5,
+          "flash_start_vcd_us": null,
+          "flash_end_vcd_us": null
+        }
+      ],
+      "vcd_first_us": 0.0,
+      "vcd_last_transition_us": 14690876.200000001
+    },
+    "s3": {
+      "raw_log": "/workspace/scratch/b468c4ec11a2/upload/impact-s3.log",
+      "raw_vcd": "/workspace/scratch/b468c4ec11a2/upload/impact-s3.vcd",
+      "log_sha256": "2731a2311722c5f6ea98636863155e184e4a811a63effc71f0bc58d907dd86b3",
+      "vcd_sha256": "3b9b0a8d6464d0026107d9e67ff90c47e177b6d2104f7b3e340a9b6649191ce7",
+      "resolution_us": 0.001,
+      "markers": 30,
+      "marker_width_us": {
+        "n": 30,
+        "min": 40000.0,
+        "median": 40000.0,
+        "avg": 40000.0,
+        "max": 40000.0
+      },
+      "marker_period_us": {
+        "n": 29,
+        "min": 1500000.0,
+        "median": 1500000.0,
+        "avg": 1500000.0,
+        "max": 1500000.0
+      },
+      "detected_impacts": 0,
+      "missed_impacts": 30,
+      "product_uart_latency_us": {
+        "n": 0
+      },
+      "pulses_fully_inside_flash": 30,
+      "pulses_with_imu_read_overlap": 0,
+      "all_report_fields_match_uart_vcd": true,
+      "all_product_events_match_uart_vcd": true,
+      "reports": [
+        {
+          "header": "REPORT build=src-a44612f2dea3 scenario=S3 window_us=60001486 imu_period_us=20000",
+          "stats": {
+            "imu": {
+              "n": 2299,
+              "min_us": 6133,
+              "avg_us": 6143,
+              "max_us": 6203
+            },
+            "ntc": {
+              "n": 60,
+              "min_us": 1198,
+              "avg_us": 1208,
+              "max_us": 1211
+            },
+            "lid": {
+              "n": 12276,
+              "min_us": 126,
+              "avg_us": 146,
+              "max_us": 160
+            },
+            "command": {
+              "n": 725,
+              "min_us": 69,
+              "avg_us": 9690,
+              "max_us": 12541
+            },
+            "storage": {
+              "n": 35,
+              "min_us": 399405,
+              "avg_us": 399537,
+              "max_us": 399668
+            },
+            "event": {
+              "n": 35,
+              "min_us": 9799,
+              "avg_us": 10170,
+              "max_us": 10291
+            },
+            "uart_tx": {
+              "n": 761,
+              "min_us": 176,
+              "avg_us": 8370,
+              "max_us": 11791
+            },
+            "loop_work": {
+              "n": 12277,
+              "min_us": 416,
+              "avg_us": 3355,
+              "max_us": 424661
+            },
+            "loop_period": {
+              "n": 12275,
+              "min_us": 1998,
+              "avg_us": 4887,
+              "max_us": 426002
+            },
+            "probe_latency": {
+              "n": 35,
+              "min_us": 313616,
+              "avg_us": 362023,
+              "max_us": 401681
+            },
+            "command_latency": {
+              "n": 630,
+              "min_us": 424840,
+              "avg_us": 657366,
+              "max_us": 1926359
+            }
+          },
+          "jitter": {
+            "imu": {
+              "n": 2298,
+              "min_us": -10004,
+              "max_us": 416345,
+              "avg_abs_us": 7042,
+              "missed": 701
+            },
+            "ntc": {
+              "n": 59,
+              "min_us": -19040,
+              "max_us": 18050,
+              "avg_abs_us": 4847,
+              "missed": 0
+            }
+          },
+          "hist": {
+            "imu": [
+              1660,
+              49,
+              468,
+              85,
+              1,
+              35
+            ],
+            "ntc": [
+              0,
+              28,
+              11,
+              20,
+              0,
+              0
+            ]
+          },
+          "lines": [
+            "REPORT build=src-a44612f2dea3 scenario=S3 window_us=60001486 imu_period_us=20000",
+            "STAT name=imu n=2299 min_us=6133 avg_us=6143 max_us=6203",
+            "STAT name=ntc n=60 min_us=1198 avg_us=1208 max_us=1211",
+            "STAT name=lid n=12276 min_us=126 avg_us=146 max_us=160",
+            "STAT name=command n=725 min_us=69 avg_us=9690 max_us=12541",
+            "STAT name=storage n=35 min_us=399405 avg_us=399537 max_us=399668",
+            "STAT name=event n=35 min_us=9799 avg_us=10170 max_us=10291",
+            "STAT name=uart_tx n=761 min_us=176 avg_us=8370 max_us=11791",
+            "STAT name=loop_work n=12277 min_us=416 avg_us=3355 max_us=424661",
+            "STAT name=loop_period n=12275 min_us=1998 avg_us=4887 max_us=426002",
+            "STAT name=probe_latency n=35 min_us=313616 avg_us=362023 max_us=401681",
+            "STAT name=command_latency n=630 min_us=424840 avg_us=657366 max_us=1926359",
+            "JITTER name=imu n=2298 min_us=-10004 max_us=416345 avg_abs_us=7042 missed=701",
+            "HIST name=imu 1660 49 468 85 1 35",
+            "JITTER name=ntc n=59 min_us=-19040 max_us=18050 avg_abs_us=4847 missed=0",
+            "HIST name=ntc 0 28 11 20 0 0",
+            "LOAD busy_us=37353963 window_us=60001486 permille=622",
+            "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+            "COUNTS commands=630 rx_dropped=5355 rx_ore=0 probes=35 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=35",
+            "STARTUP first_imu_us=184172 first_ntc_us=185442",
+            "END_REPORT"
+          ],
+          "load": {
+            "busy_us": 37353963,
+            "window_us": 60001486,
+            "permille": 622
+          },
+          "mem": {
+            "stack_used": 444,
+            "heap_attempts": 0,
+            "heap_used": 0,
+            "stack_reserved": 3072,
+            "journal_bytes": 776,
+            "snapshot_bytes": 804
+          },
+          "counts": {
+            "commands": 630,
+            "rx_dropped": 5355,
+            "rx_ore": 0,
+            "probes": 35,
+            "event_dropped": 0,
+            "sensor_errors": 0,
+            "oversized_commands": 0,
+            "saves": 35
+          },
+          "startup": {
+            "first_imu_us": 184172,
+            "first_ntc_us": 185442
+          },
+          "build": "src-a44612f2dea3",
+          "scenario": "S3",
+          "window_us": "60001486",
+          "imu_period_us": "20000"
+        },
+        {
+          "header": "REPORT build=src-a44612f2dea3 scenario=S1 window_us=670714 imu_period_us=20000",
+          "stats": {
+            "imu": {
+              "n": 4,
+              "min_us": 6133,
+              "avg_us": 6167,
+              "max_us": 6198
+            },
+            "ntc": {
+              "n": 1,
+              "min_us": 1199,
+              "avg_us": 1199,
+              "max_us": 1199
+            },
+            "lid": {
+              "n": 4,
+              "min_us": 147,
+              "avg_us": 149,
+              "max_us": 150
+            },
+            "command": {
+              "n": 3,
+              "min_us": 3334,
+              "avg_us": 75820,
+              "max_us": 218076
+            },
+            "storage": {
+              "n": 1,
+              "min_us": 393308,
+              "avg_us": 393308,
+              "max_us": 393308
+            },
+            "event": {
+              "n": 0,
+              "min_us": 0,
+              "avg_us": 0,
+              "max_us": 0
+            },
+            "uart_tx": {
+              "n": 34,
+              "min_us": 75,
+              "avg_us": 873,
+              "max_us": 6245
+            },
+            "loop_work": {
+              "n": 3,
+              "min_us": 13803,
+              "avg_us": 216416,
+              "max_us": 410747
+            },
+            "loop_period": {
+              "n": 3,
+              "min_us": 15002,
+              "avg_us": 217666,
+              "max_us": 412000
+            },
+            "probe_latency": {
+              "n": 0,
+              "min_us": 0,
+              "avg_us": 0,
+              "max_us": 0
+            },
+            "command_latency": {
+              "n": 4,
+              "min_us": 9168,
+              "avg_us": 12148,
+              "max_us": 13958
+            }
+          },
+          "jitter": {
+            "imu": {
+              "n": 3,
+              "min_us": -4993,
+              "max_us": 392002,
+              "avg_abs_us": 200997,
+              "missed": 30
+            },
+            "ntc": {
+              "n": 0,
+              "min_us": 0,
+              "max_us": 0,
+              "avg_abs_us": 0,
+              "missed": 0
+            }
+          },
+          "hist": {
+            "imu": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            "ntc": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "lines": [
+            "REPORT build=src-a44612f2dea3 scenario=S1 window_us=670714 imu_period_us=20000",
+            "STAT name=imu n=4 min_us=6133 avg_us=6167 max_us=6198",
+            "STAT name=ntc n=1 min_us=1199 avg_us=1199 max_us=1199",
+            "STAT name=lid n=4 min_us=147 avg_us=149 max_us=150",
+            "STAT name=command n=3 min_us=3334 avg_us=75820 max_us=218076",
+            "STAT name=storage n=1 min_us=393308 avg_us=393308 max_us=393308",
+            "STAT name=event n=0 min_us=0 avg_us=0 max_us=0",
+            "STAT name=uart_tx n=34 min_us=75 avg_us=873 max_us=6245",
+            "STAT name=loop_work n=3 min_us=13803 avg_us=216416 max_us=410747",
+            "STAT name=loop_period n=3 min_us=15002 avg_us=217666 max_us=412000",
+            "STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0",
+            "STAT name=command_latency n=4 min_us=9168 avg_us=12148 max_us=13958",
+            "JITTER name=imu n=3 min_us=-4993 max_us=392002 avg_abs_us=200997 missed=30",
+            "HIST name=imu 0 0 1 0 0 2",
+            "JITTER name=ntc n=0 min_us=0 max_us=0 avg_abs_us=0 missed=0",
+            "HIST name=ntc 0 0 0 0 0 0",
+            "LOAD busy_us=647233 window_us=670714 permille=964",
+            "MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804",
+            "COUNTS commands=4 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1",
+            "STARTUP first_imu_us=184172 first_ntc_us=185442",
+            "END_REPORT"
+          ],
+          "load": {
+            "busy_us": 647233,
+            "window_us": 670714,
+            "permille": 964
+          },
+          "mem": {
+            "stack_used": 444,
+            "heap_attempts": 0,
+            "heap_used": 0,
+            "stack_reserved": 3072,
+            "journal_bytes": 776,
+            "snapshot_bytes": 804
+          },
+          "counts": {
+            "commands": 4,
+            "rx_dropped": 0,
+            "rx_ore": 0,
+            "probes": 0,
+            "event_dropped": 0,
+            "sensor_errors": 0,
+            "oversized_commands": 0,
+            "saves": 1
+          },
+          "startup": {
+            "first_imu_us": 184172,
+            "first_ntc_us": 185442
+          },
+          "build": "src-a44612f2dea3",
+          "scenario": "S1",
+          "window_us": "670714",
+          "imu_period_us": "20000"
+        }
+      ],
+      "verify": [
+        [
+          "OK",
+          "37",
+          "0"
+        ]
+      ],
+      "flash_scope_all_pulses_us": {
+        "n": 37,
+        "min": 393256.25,
+        "median": 399543.5,
+        "avg": 399328.22973,
+        "max": 399904.25
+      },
+      "save_comparison": [
+        {
+          "scenario": "DIAG",
+          "software_start_us": 395270,
+          "software_duration_us": 399956,
+          "status": "OK",
+          "generation": 1,
+          "gpio_start_us": 398394.25,
+          "gpio_duration_us": 399904.25,
+          "difference_us": 51.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 1964607,
+          "software_duration_us": 399615,
+          "status": "OK",
+          "generation": 2,
+          "gpio_start_us": 1967699.25,
+          "gpio_duration_us": 399562.25,
+          "difference_us": 52.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 3475551,
+          "software_duration_us": 399668,
+          "status": "OK",
+          "generation": 3,
+          "gpio_start_us": 3478610.5,
+          "gpio_duration_us": 399617.0,
+          "difference_us": 51.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 4964612,
+          "software_duration_us": 399613,
+          "status": "OK",
+          "generation": 4,
+          "gpio_start_us": 4967641.5,
+          "gpio_duration_us": 399560.5,
+          "difference_us": 52.5
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 6474579,
+          "software_duration_us": 399641,
+          "status": "OK",
+          "generation": 5,
+          "gpio_start_us": 6477575.75,
+          "gpio_duration_us": 399590.0,
+          "difference_us": 51.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 7963612,
+          "software_duration_us": 399611,
+          "status": "OK",
+          "generation": 6,
+          "gpio_start_us": 7966579.0,
+          "gpio_duration_us": 399559.25,
+          "difference_us": 51.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 9475601,
+          "software_duration_us": 399616,
+          "status": "OK",
+          "generation": 7,
+          "gpio_start_us": 9478535.75,
+          "gpio_duration_us": 399564.25,
+          "difference_us": 51.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 10964617,
+          "software_duration_us": 399608,
+          "status": "OK",
+          "generation": 8,
+          "gpio_start_us": 10967521.25,
+          "gpio_duration_us": 399555.5,
+          "difference_us": 52.5
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 12474738,
+          "software_duration_us": 399482,
+          "status": "OK",
+          "generation": 9,
+          "gpio_start_us": 12477611.0,
+          "gpio_duration_us": 399430.0,
+          "difference_us": 52.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 13963615,
+          "software_duration_us": 399602,
+          "status": "OK",
+          "generation": 10,
+          "gpio_start_us": 13966457.25,
+          "gpio_duration_us": 399549.75,
+          "difference_us": 52.25
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 15475747,
+          "software_duration_us": 399475,
+          "status": "OK",
+          "generation": 11,
+          "gpio_start_us": 15478557.75,
+          "gpio_duration_us": 399422.5,
+          "difference_us": 52.5
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 16964619,
+          "software_duration_us": 399602,
+          "status": "OK",
+          "generation": 12,
+          "gpio_start_us": 16967398.75,
+          "gpio_duration_us": 399549.75,
+          "difference_us": 52.25
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 18474750,
+          "software_duration_us": 399470,
+          "status": "OK",
+          "generation": 13,
+          "gpio_start_us": 18477499.0,
+          "gpio_duration_us": 399416.5,
+          "difference_us": 53.5
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 19963624,
+          "software_duration_us": 399602,
+          "status": "OK",
+          "generation": 14,
+          "gpio_start_us": 19966340.5,
+          "gpio_duration_us": 399550.0,
+          "difference_us": 52.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 21475777,
+          "software_duration_us": 399445,
+          "status": "OK",
+          "generation": 15,
+          "gpio_start_us": 21478461.75,
+          "gpio_duration_us": 399393.25,
+          "difference_us": 51.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 22964623,
+          "software_duration_us": 399597,
+          "status": "OK",
+          "generation": 16,
+          "gpio_start_us": 22967278.25,
+          "gpio_duration_us": 399544.0,
+          "difference_us": 53.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 24474790,
+          "software_duration_us": 399431,
+          "status": "OK",
+          "generation": 17,
+          "gpio_start_us": 24477413.25,
+          "gpio_duration_us": 399378.25,
+          "difference_us": 52.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 25963620,
+          "software_duration_us": 399607,
+          "status": "OK",
+          "generation": 18,
+          "gpio_start_us": 25966212.25,
+          "gpio_duration_us": 399554.25,
+          "difference_us": 52.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 27475790,
+          "software_duration_us": 399432,
+          "status": "OK",
+          "generation": 19,
+          "gpio_start_us": 27478351.0,
+          "gpio_duration_us": 399379.75,
+          "difference_us": 52.25
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 28964619,
+          "software_duration_us": 399606,
+          "status": "OK",
+          "generation": 20,
+          "gpio_start_us": 28967148.75,
+          "gpio_duration_us": 399553.25,
+          "difference_us": 52.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 30474791,
+          "software_duration_us": 399429,
+          "status": "OK",
+          "generation": 21,
+          "gpio_start_us": 30477289.5,
+          "gpio_duration_us": 399376.25,
+          "difference_us": 52.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 31963624,
+          "software_duration_us": 399598,
+          "status": "OK",
+          "generation": 22,
+          "gpio_start_us": 31966090.5,
+          "gpio_duration_us": 399546.25,
+          "difference_us": 51.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 33475793,
+          "software_duration_us": 399428,
+          "status": "OK",
+          "generation": 23,
+          "gpio_start_us": 33478228.0,
+          "gpio_duration_us": 399376.0,
+          "difference_us": 52.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 34964619,
+          "software_duration_us": 399606,
+          "status": "OK",
+          "generation": 24,
+          "gpio_start_us": 34967023.75,
+          "gpio_duration_us": 399554.0,
+          "difference_us": 52.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 36474809,
+          "software_duration_us": 399408,
+          "status": "OK",
+          "generation": 25,
+          "gpio_start_us": 36477181.5,
+          "gpio_duration_us": 399356.25,
+          "difference_us": 51.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 37963619,
+          "software_duration_us": 399597,
+          "status": "OK",
+          "generation": 26,
+          "gpio_start_us": 37965961.25,
+          "gpio_duration_us": 399545.0,
+          "difference_us": 52.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 39475806,
+          "software_duration_us": 399418,
+          "status": "OK",
+          "generation": 27,
+          "gpio_start_us": 39478116.5,
+          "gpio_duration_us": 399365.5,
+          "difference_us": 52.5
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 40964632,
+          "software_duration_us": 399596,
+          "status": "OK",
+          "generation": 28,
+          "gpio_start_us": 40966911.5,
+          "gpio_duration_us": 399543.5,
+          "difference_us": 52.5
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 42474806,
+          "software_duration_us": 399410,
+          "status": "OK",
+          "generation": 29,
+          "gpio_start_us": 42477054.25,
+          "gpio_duration_us": 399357.25,
+          "difference_us": 52.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 43963631,
+          "software_duration_us": 399589,
+          "status": "OK",
+          "generation": 30,
+          "gpio_start_us": 43965848.5,
+          "gpio_duration_us": 399536.25,
+          "difference_us": 52.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 45475798,
+          "software_duration_us": 399421,
+          "status": "OK",
+          "generation": 31,
+          "gpio_start_us": 45477984.0,
+          "gpio_duration_us": 399368.75,
+          "difference_us": 52.25
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 46964631,
+          "software_duration_us": 399588,
+          "status": "OK",
+          "generation": 32,
+          "gpio_start_us": 46966786.0,
+          "gpio_duration_us": 399535.0,
+          "difference_us": 53.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 48474814,
+          "software_duration_us": 399406,
+          "status": "OK",
+          "generation": 33,
+          "gpio_start_us": 48476937.5,
+          "gpio_duration_us": 399353.25,
+          "difference_us": 52.75
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 49963622,
+          "software_duration_us": 399601,
+          "status": "OK",
+          "generation": 34,
+          "gpio_start_us": 49965714.75,
+          "gpio_duration_us": 399548.0,
+          "difference_us": 53.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 51475814,
+          "software_duration_us": 399405,
+          "status": "OK",
+          "generation": 35,
+          "gpio_start_us": 51477875.75,
+          "gpio_duration_us": 399352.0,
+          "difference_us": 53.0
+        },
+        {
+          "scenario": "S3",
+          "software_start_us": 52964631,
+          "software_duration_us": 399594,
+          "status": "OK",
+          "generation": 36,
+          "gpio_start_us": 52966661.0,
+          "gpio_duration_us": 399540.75,
+          "difference_us": 53.25
+        },
+        {
+          "scenario": "S1",
+          "software_start_us": 61649915,
+          "software_duration_us": 393308,
+          "status": "OK",
+          "generation": 37,
+          "gpio_start_us": 61651763.25,
+          "gpio_duration_us": 393256.25,
+          "difference_us": 51.75
+        }
+      ],
+      "probe_latency_with_fixture_us": {
+        "n": 36,
+        "min": 313616,
+        "median": 359693.5,
+        "avg": 363089.805556,
+        "max": 401681
+      },
+      "pulse_rows": [
+        {
+          "pulse": 1,
+          "marker_on_vcd_us": 2055495.75,
+          "marker_off_vcd_us": 2095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 1967699.25,
+          "flash_end_vcd_us": 2367261.5
+        },
+        {
+          "pulse": 2,
+          "marker_on_vcd_us": 3555495.75,
+          "marker_off_vcd_us": 3595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 3478610.5,
+          "flash_end_vcd_us": 3878227.5
+        },
+        {
+          "pulse": 3,
+          "marker_on_vcd_us": 5055495.75,
+          "marker_off_vcd_us": 5095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 4967641.5,
+          "flash_end_vcd_us": 5367202.0
+        },
+        {
+          "pulse": 4,
+          "marker_on_vcd_us": 6555495.75,
+          "marker_off_vcd_us": 6595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 6477575.75,
+          "flash_end_vcd_us": 6877165.75
+        },
+        {
+          "pulse": 5,
+          "marker_on_vcd_us": 8055495.75,
+          "marker_off_vcd_us": 8095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 7966579.0,
+          "flash_end_vcd_us": 8366138.25
+        },
+        {
+          "pulse": 6,
+          "marker_on_vcd_us": 9555495.75,
+          "marker_off_vcd_us": 9595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 9478535.75,
+          "flash_end_vcd_us": 9878100.0
+        },
+        {
+          "pulse": 7,
+          "marker_on_vcd_us": 11055495.75,
+          "marker_off_vcd_us": 11095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 10967521.25,
+          "flash_end_vcd_us": 11367076.75
+        },
+        {
+          "pulse": 8,
+          "marker_on_vcd_us": 12555495.75,
+          "marker_off_vcd_us": 12595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 12477611.0,
+          "flash_end_vcd_us": 12877041.0
+        },
+        {
+          "pulse": 9,
+          "marker_on_vcd_us": 14055495.75,
+          "marker_off_vcd_us": 14095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 13966457.25,
+          "flash_end_vcd_us": 14366007.0
+        },
+        {
+          "pulse": 10,
+          "marker_on_vcd_us": 15555495.75,
+          "marker_off_vcd_us": 15595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 15478557.75,
+          "flash_end_vcd_us": 15877980.25
+        },
+        {
+          "pulse": 11,
+          "marker_on_vcd_us": 17055495.75,
+          "marker_off_vcd_us": 17095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 16967398.75,
+          "flash_end_vcd_us": 17366948.5
+        },
+        {
+          "pulse": 12,
+          "marker_on_vcd_us": 18555495.75,
+          "marker_off_vcd_us": 18595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 18477499.0,
+          "flash_end_vcd_us": 18876915.5
+        },
+        {
+          "pulse": 13,
+          "marker_on_vcd_us": 20055495.75,
+          "marker_off_vcd_us": 20095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 19966340.5,
+          "flash_end_vcd_us": 20365890.5
+        },
+        {
+          "pulse": 14,
+          "marker_on_vcd_us": 21555495.75,
+          "marker_off_vcd_us": 21595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 21478461.75,
+          "flash_end_vcd_us": 21877855.0
+        },
+        {
+          "pulse": 15,
+          "marker_on_vcd_us": 23055495.75,
+          "marker_off_vcd_us": 23095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 22967278.25,
+          "flash_end_vcd_us": 23366822.25
+        },
+        {
+          "pulse": 16,
+          "marker_on_vcd_us": 24555495.75,
+          "marker_off_vcd_us": 24595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 24477413.25,
+          "flash_end_vcd_us": 24876791.5
+        },
+        {
+          "pulse": 17,
+          "marker_on_vcd_us": 26055495.75,
+          "marker_off_vcd_us": 26095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 25966212.25,
+          "flash_end_vcd_us": 26365766.5
+        },
+        {
+          "pulse": 18,
+          "marker_on_vcd_us": 27555495.75,
+          "marker_off_vcd_us": 27595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 27478351.0,
+          "flash_end_vcd_us": 27877730.75
+        },
+        {
+          "pulse": 19,
+          "marker_on_vcd_us": 29055495.75,
+          "marker_off_vcd_us": 29095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 28967148.75,
+          "flash_end_vcd_us": 29366702.0
+        },
+        {
+          "pulse": 20,
+          "marker_on_vcd_us": 30555495.75,
+          "marker_off_vcd_us": 30595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 30477289.5,
+          "flash_end_vcd_us": 30876665.75
+        },
+        {
+          "pulse": 21,
+          "marker_on_vcd_us": 32055495.75,
+          "marker_off_vcd_us": 32095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 31966090.5,
+          "flash_end_vcd_us": 32365636.75
+        },
+        {
+          "pulse": 22,
+          "marker_on_vcd_us": 33555495.75,
+          "marker_off_vcd_us": 33595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 33478228.0,
+          "flash_end_vcd_us": 33877604.0
+        },
+        {
+          "pulse": 23,
+          "marker_on_vcd_us": 35055495.75,
+          "marker_off_vcd_us": 35095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 34967023.75,
+          "flash_end_vcd_us": 35366577.75
+        },
+        {
+          "pulse": 24,
+          "marker_on_vcd_us": 36555495.75,
+          "marker_off_vcd_us": 36595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 36477181.5,
+          "flash_end_vcd_us": 36876537.75
+        },
+        {
+          "pulse": 25,
+          "marker_on_vcd_us": 38055495.75,
+          "marker_off_vcd_us": 38095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 37965961.25,
+          "flash_end_vcd_us": 38365506.25
+        },
+        {
+          "pulse": 26,
+          "marker_on_vcd_us": 39555495.75,
+          "marker_off_vcd_us": 39595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 39478116.5,
+          "flash_end_vcd_us": 39877482.0
+        },
+        {
+          "pulse": 27,
+          "marker_on_vcd_us": 41055495.75,
+          "marker_off_vcd_us": 41095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 40966911.5,
+          "flash_end_vcd_us": 41366455.0
+        },
+        {
+          "pulse": 28,
+          "marker_on_vcd_us": 42555495.75,
+          "marker_off_vcd_us": 42595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 42477054.25,
+          "flash_end_vcd_us": 42876411.5
+        },
+        {
+          "pulse": 29,
+          "marker_on_vcd_us": 44055495.75,
+          "marker_off_vcd_us": 44095495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 43965848.5,
+          "flash_end_vcd_us": 44365384.75
+        },
+        {
+          "pulse": 30,
+          "marker_on_vcd_us": 45555495.75,
+          "marker_off_vcd_us": 45595495.75,
+          "width_us": 40000.0,
+          "detected": false,
+          "flash_full_cover": true,
+          "flash_overlap_us": 40000.0,
+          "imu_read_overlap_n": 0,
+          "first_uart_event_vcd_us": null,
+          "product_uart_latency_us": null,
+          "flash_start_vcd_us": 45477984.0,
+          "flash_end_vcd_us": 45877352.75
+        }
+      ],
+      "vcd_first_us": 0.0,
+      "vcd_last_transition_us": 62427043.95
+    }
+  }
+}

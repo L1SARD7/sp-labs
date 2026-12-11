@@ -1,0 +1,13 @@
+{
+  "cli": "0.29.1 (0aa185144b92)",
+  "simulation_api": "1.0.0-20261117-ga10e9732",
+  "firmware_build": "src-a44612f2dea3",
+  "scope": "Prepared scenario files, with observed pulse widths/periods verified against actual VCD. Original firmware executable retained.",
+  "files": {
+    "chips/w25q64.chip.json": "13b22ca807cdf51380e7dcf91caa51ca49e2c7bfdcd42ecd7fa01c0ca6e26f55",
+    "chips/lab3-source-v5.chip.json": "f779a1531ad16d2a04cbcfa1cf611d7907330478838e8299e38cb14b9f6e2c8f",
+    "diagram-impact.json": "4dea2c5d1c6604bc9740c0d893169de093cb5ef1fdabdc35d3b8fe841956cf42",
+    "impact-s1-30.yaml": "c0bb3e3d190eeb762ca17368100428af5903e1452fb391facaaa8efc49f3e7e5",
+    "impact-s3-30.yaml": "9bc2ee43c276ba6880cecc095cb82e770dab27bb97eb8c1f02a024368e1e555e"
+  }
+}

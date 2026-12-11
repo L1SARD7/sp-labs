@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "name": "Lab3 source V5 GPIO UART",
+  "pins": ["GO", "EN", "GND", "EVENT", "TX"]
+}

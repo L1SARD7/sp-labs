@@ -1,0 +1,3 @@
+App/performance.c:3:6:perf_add	16	static
+App/performance.c:15:6:period_due	32	static
+App/performance.c:25:6:jitter_add	20	static

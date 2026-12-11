@@ -1,0 +1,11 @@
+{
+  "firmware_build": "src-a44612f2dea3",
+  "scope": "Completed short SCL clamp/recovery capture; D0 actual SCL; no C/WASM changes",
+  "files": {
+    "scl-timeout.yaml": "3af03bbca3080388ce9d68d5959fbcfe0cf9fb921f9a1bf6353dee25153c2405",
+    "diagram-scl-timeout.json": "1b4e0148d4579da9da94b580ac81550ba8bc4acef6df295cbab6b8757b83304d",
+    "README_SCL_UA.md": "e1b3a090f534ea08f7c7f8fed6152127cd146861e62cda6dbcceddcfae6ac062",
+    "chips/w25q64.chip.json": "13b22ca807cdf51380e7dcf91caa51ca49e2c7bfdcd42ecd7fa01c0ca6e26f55",
+    "chips/lab3-source-v5.chip.json": "f779a1531ad16d2a04cbcfa1cf611d7907330478838e8299e38cb14b9f6e2c8f"
+  }
+}

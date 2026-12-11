@@ -1,0 +1,25 @@
+/workspace/scratch/b468c4ec11a2/lr3_finalize/measured_build_a446/firmware.elf  :
+section               size        addr
+.isr_vector            192   134217728
+.text                27616   134217920
+.rodata               2372   134245536
+.ARM                     8   134247908
+.init_array              4   134247916
+.fini_array              4   134247920
+.data                   92   536870912
+.bss                  4364   536871008
+._user_heap_stack     3076   536875372
+.ARM.attributes         40           0
+.debug_info         126098           0
+.debug_abbrev        16410           0
+.debug_aranges        3960           0
+.debug_rnglists       5057           0
+.debug_line          90349           0
+.debug_str           19817           0
+.comment                69           0
+.debug_frame         12424           0
+.debug_loclists      48772           0
+.debug_line_str        534           0
+Total               361258
+
+

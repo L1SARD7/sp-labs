@@ -1,0 +1,2 @@
+WASM NOR API tests: PASS (commands, busy timing and erase/program)
+WASM GPIO-UART tests: PASS (startup identity, UART 115200 8N1 decoded from TX edges, EN/GO, 35 pulses, 9800 payload bytes, no UART API imports)

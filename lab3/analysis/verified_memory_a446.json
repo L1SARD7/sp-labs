@@ -1,0 +1,109 @@
+{
+  "build": "src-a44612f2dea3",
+  "source_archive": "LR3_STM32_Wokwi_console.zip",
+  "flash_bytes": 30288,
+  "flash_capacity": 32768,
+  "flash_remaining": 2480,
+  "flash_percent": 92.431640625,
+  "data_bytes": 92,
+  "bss_bytes": 4364,
+  "static_sections_bytes": 4456,
+  "static_ram_end_offset": 4460,
+  "linker_ram_bytes": 7536,
+  "ram_capacity": 12288,
+  "ram_remaining_after_linker_reservations": 4752,
+  "stack_reserved": 3072,
+  "stack_observed": 444,
+  "stack_remaining": 2628,
+  "recorder_bytes": 2464,
+  "rx_queue_bytes": 1024,
+  "su_scope": "33 .su from an unmodified rebuild of archived a446 sources; firmware.bin is byte-identical to the archived executable.",
+  "sections": {
+    ".isr_vector": {
+      "size": 192,
+      "address": 134217728
+    },
+    ".text": {
+      "size": 27616,
+      "address": 134217920
+    },
+    ".rodata": {
+      "size": 2372,
+      "address": 134245536
+    },
+    ".ARM": {
+      "size": 8,
+      "address": 134247908
+    },
+    ".init_array": {
+      "size": 4,
+      "address": 134247916
+    },
+    ".fini_array": {
+      "size": 4,
+      "address": 134247920
+    },
+    ".data": {
+      "size": 92,
+      "address": 536870912
+    },
+    ".bss": {
+      "size": 4364,
+      "address": 536871008
+    },
+    "._user_heap_stack": {
+      "size": 3076,
+      "address": 536875372
+    },
+    ".ARM.attributes": {
+      "size": 40,
+      "address": 0
+    },
+    ".debug_info": {
+      "size": 126098,
+      "address": 0
+    },
+    ".debug_abbrev": {
+      "size": 16410,
+      "address": 0
+    },
+    ".debug_aranges": {
+      "size": 3960,
+      "address": 0
+    },
+    ".debug_rnglists": {
+      "size": 5057,
+      "address": 0
+    },
+    ".debug_line": {
+      "size": 90349,
+      "address": 0
+    },
+    ".debug_str": {
+      "size": 19817,
+      "address": 0
+    },
+    ".comment": {
+      "size": 69,
+      "address": 0
+    },
+    ".debug_frame": {
+      "size": 12424,
+      "address": 0
+    },
+    ".debug_loclists": {
+      "size": 48772,
+      "address": 0
+    },
+    ".debug_line_str": {
+      "size": 534,
+      "address": 0
+    }
+  },
+  "sha256": {
+    "firmware.map": "952cb1b422ff89384c089973267f125c01bc74f3d12775c007cd2497001c8303",
+    "firmware.hex": "6f8c89999deea5e610ac8d1908f4a425598997213f832850c355cd00a5750182",
+    "firmware.elf": "533d8861212d53079ba75cc13442feb3290a3f7194865c89c11c2d83186671c7",
+    "firmware.bin": "64b4177dec019507aea719a247dd00cb7e7d78b497895b3cf846295a529be76e"
+  }
+}

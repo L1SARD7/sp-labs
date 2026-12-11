@@ -1,0 +1,37 @@
+# Selected verbatim lines from the user's startup/recovery chat log, 20.11.2026.
+# Repeated fixture STATUS lines and some STAT/HIST lines are omitted.
+BOOT lab=3 build=src-a44612f2dea3 clock=SysTick64 units=us domain=Wokwi console=115200 auto=fixture-check fixture=source-v5
+SELFTEST mpu=BUS ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+EVENT seq=1 t_ms=688 type=MPU_FAULT value=3 crc=OK
+FIXTURE_SELFTEST events_seen=1 commands_seen=18 result=PASS
+STATUS t_us=14502035 mpu=BUS norm_mg=0 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+REPORT build=src-a44612f2dea3 scenario=S1 window_us=16304170 imu_period_us=20000
+STAT name=imu n=816 min_us=877 avg_us=888 max_us=928
+STAT name=ntc n=17 min_us=1192 avg_us=1201 max_us=1204
+STAT name=loop_work n=7723 min_us=402 avg_us=513 max_us=12751
+STAT name=loop_period n=7723 min_us=1998 avg_us=2109 max_us=13999
+JITTER name=imu n=815 min_us=-5900 max_us=2999 avg_abs_us=990 missed=0
+JITTER name=ntc n=16 min_us=-6878 max_us=1003 avg_abs_us=1303 missed=0
+LOAD busy_us=1846107 window_us=16304170 permille=113
+MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=3 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=816 oversized_commands=0 saves=0
+STARTUP first_imu_us=0 first_ntc_us=172161
+END_REPORT
+EVENT seq=2 t_ms=173059 type=MPU_RECOVERED value=0 crc=OK
+STATUS t_us=181707059 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+REPORT build=src-a44612f2dea3 scenario=S1 window_us=183170504 imu_period_us=20000
+STAT name=imu n=9153 min_us=877 avg_us=1218 max_us=22001
+STAT name=ntc n=184 min_us=1192 avg_us=1203 max_us=1210
+STAT name=loop_work n=85392 min_us=402 avg_us=561 max_us=141356
+STAT name=loop_period n=85392 min_us=1998 avg_us=2144 max_us=143000
+JITTER name=imu n=9152 min_us=-10003 max_us=123000 avg_abs_us=937 missed=6
+JITTER name=ntc n=183 min_us=-6878 max_us=4257 avg_abs_us=1037 missed=0
+LOAD busy_us=24424712 window_us=183170504 permille=133
+MEM stack_used=444 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=5 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=8582 oversized_commands=0 saves=0
+STARTUP first_imu_us=173164414 first_ntc_us=172161
+END_REPORT
+LOG_BEGIN count=2
+RECORD seq=1 t_ms=688 type=MPU_FAULT value=3 crc=OK
+RECORD seq=2 t_ms=173059 type=MPU_RECOVERED value=0 crc=OK
+LOG_END

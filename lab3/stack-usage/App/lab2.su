@@ -1,0 +1,5 @@
+App/lab2.c:32:17:init_mpu_on_gpio	80	static
+App/lab2.c:41:13:selftest	280	static
+App/lab2.c:20:13:nack_capture.isra	120	static
+App/lab2.c:87:6:lab2_init	16	static
+App/lab2.c:98:6:lab2_step	288	static

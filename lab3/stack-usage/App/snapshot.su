@@ -1,0 +1,3 @@
+App/snapshot.c:9:13:valid	40	static
+App/snapshot.c:25:10:snapshot_scan	32	static
+App/snapshot.c:45:10:snapshot_save	40	static

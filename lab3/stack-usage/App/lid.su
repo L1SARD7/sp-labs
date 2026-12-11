@@ -1,0 +1,2 @@
+App/lid.c:5:6:lid_init	0	static
+App/lid.c:10:6:lid_update	8	static

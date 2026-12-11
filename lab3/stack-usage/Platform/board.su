@@ -1,0 +1,16 @@
+Platform/board.c:275:13:delay_ms	8	static
+Platform/board.c:209:17:start_gpio_i2c	8	static
+Platform/board.c:281:12:read_command	16	static
+Platform/board.c:263:13:set_lid_led	8	static
+Platform/board.c:257:13:lid_is_open	8	static
+Platform/board.c:269:17:millis	8	static
+Platform/board.c:236:17:read_adc	16	static
+Platform/board.c:169:17:i2c_status.part.0	8	static
+Platform/board.c:196:17:write_register	32	static
+Platform/board.c:181:17:read_registers	24	static
+Platform/board.c:220:17:spi_exchange	40	static
+Platform/board.c:288:5:_write	8	static
+Platform/board.c:300:13:serial_write	8	static
+Platform/board.c:321:14:board_start	88	static
+Platform/board.c:340:6:board_idle	8	static
+Platform/board.c:345:6:SysTick_Handler	8	static

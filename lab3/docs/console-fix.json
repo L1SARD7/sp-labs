@@ -1,0 +1,21 @@
+{
+  "build": "src-a44612f2dea3",
+  "baseline_build": "src-63c3cd4ae3b5",
+  "purpose": "Manual console editing and diagnostics",
+  "flash_bytes": 30288,
+  "linker_ram_bytes": 7536,
+  "tests": {
+    "lab2_suites": 5,
+    "recorder_suites": 7,
+    "analyzer_tests": 6,
+    "chips": "PASS on focused rerun after fixture copy"
+  },
+  "wokwi_interactive_validation": "Pending user run",
+  "sha256": {
+    "build/firmware.elf": "533d8861212d53079ba75cc13442feb3290a3f7194865c89c11c2d83186671c7",
+    "build/firmware.hex": "6f8c89999deea5e610ac8d1908f4a425598997213f832850c355cd00a5750182",
+    "build/firmware.bin": "64b4177dec019507aea719a247dd00cb7e7d78b497895b3cf846295a529be76e",
+    "chips/w25q64.chip.wasm": "ac33d1d7565ef7be975c7e8eab82943c2be014d12cf93e6bfc7da086a2481e60",
+    "chips/lab3-source-v5.chip.wasm": "55ee0f8140c9745efd072eccc32e262d2a5c6b949549ff8e5cbe5be5d5dc10c7"
+  }
+}

@@ -1,0 +1,16 @@
+python3 tools/check_layers.py
+Layer check: Contracts, Devices and App dependencies OK
+build/host/tests
+Host tests: 5 suites PASS (MPU-6050, NTC, lid, SPI NOR, application)
+build/host/recorder-tests
+HOST_MODEL S3: probes=35 max_latency_us=188522 missed=315 rx_dropped=5355 (virtual time)
+Lab 3 HOST tests: 7 suites PASS (journal/CRC, 792 cuts, FR, blocking model, wrap/virtual 1h, fixture auto gate, human console)
+python3 tests/test_analysis.py
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+node tools/test_chips.cjs
+WASM NOR API tests: PASS (commands, busy timing and erase/program)
+WASM GPIO-UART tests: PASS (startup identity, UART 115200 8N1 decoded from TX edges, EN/GO, 35 pulses, 9800 payload bytes, no UART API imports)

@@ -1,0 +1,132 @@
+{
+  "source": "User-pasted complete Wokwi log 20.11.2026; no VCD attachment supplied in this message",
+  "build": "src-a44612f2dea3",
+  "fixture": "PASS",
+  "stimulus": "Per provided test procedure: fault switch common moved from imu:SDA to imu:SCL, then SCL held low while running. Current user diagram/VCD not independently attached.",
+  "initial_status": {
+    "t_us": 18879224,
+    "mpu": "OK",
+    "norm_mg": 1000,
+    "ntc": "OK",
+    "temp_c10": 250,
+    "lid": "CLOSED",
+    "records": 0,
+    "seq": 0
+  },
+  "fault_status": {
+    "t_us": 34944050,
+    "mpu": "TIMEOUT",
+    "norm_mg": 1000,
+    "ntc": "OK",
+    "temp_c10": 250,
+    "lid": "CLOSED",
+    "records": 1,
+    "seq": 1
+  },
+  "recovered_status": {
+    "t_us": 101687052,
+    "mpu": "OK",
+    "norm_mg": 1000,
+    "ntc": "OK",
+    "temp_c10": 250,
+    "lid": "CLOSED",
+    "records": 2,
+    "seq": 2
+  },
+  "journal": [
+    {
+      "seq": 1,
+      "t_ms": 26847,
+      "type": "MPU_FAULT",
+      "value": 2,
+      "crc": "OK"
+    },
+    {
+      "seq": 2,
+      "t_ms": 79298,
+      "type": "MPU_RECOVERED",
+      "value": 0,
+      "crc": "OK"
+    }
+  ],
+  "fault_to_recovered_ms": 52451,
+  "reports": [
+    {
+      "scenario": "S1",
+      "window_us": 39058348,
+      "imu_period_us": 20000,
+      "imu": {
+        "n": 1953,
+        "min_us": 1764,
+        "avg_us": 4631,
+        "max_us": 10034
+      },
+      "ntc": {
+        "n": 40,
+        "min_us": 1197,
+        "avg_us": 1207,
+        "max_us": 1209
+      },
+      "imu_jitter": {
+        "n": 1389,
+        "min_us": -5998,
+        "max_us": 6997,
+        "avg_abs_us": 54,
+        "missed": 0
+      },
+      "ntc_missed": 0,
+      "load_permille": 289,
+      "stack_used": 444,
+      "stack_reserved": 3072,
+      "heap_attempts": 0,
+      "heap_used": 0,
+      "sensor_errors": 678,
+      "rx_dropped": 0,
+      "rx_ore": 0,
+      "event_dropped": 0,
+      "saves": 0,
+      "commands": 5,
+      "first_imu_us": 184172,
+      "first_ntc_us": 185442
+    },
+    {
+      "scenario": "S1",
+      "window_us": 104623319,
+      "imu_period_us": 20000,
+      "imu": {
+        "n": 5225,
+        "min_us": 1759,
+        "avg_us": 3957,
+        "max_us": 21796
+      },
+      "ntc": {
+        "n": 105,
+        "min_us": 1197,
+        "avg_us": 1207,
+        "max_us": 1210
+      },
+      "imu_jitter": {
+        "n": 4661,
+        "min_us": -16005,
+        "max_us": 137009,
+        "avg_abs_us": 84,
+        "missed": 6
+      },
+      "ntc_missed": 0,
+      "load_permille": 259,
+      "stack_used": 444,
+      "stack_reserved": 3072,
+      "heap_attempts": 0,
+      "heap_used": 0,
+      "sensor_errors": 2618,
+      "rx_dropped": 0,
+      "rx_ore": 0,
+      "event_dropped": 0,
+      "saves": 0,
+      "commands": 7,
+      "first_imu_us": 184172,
+      "first_ntc_us": 185442
+    }
+  ],
+  "scope": "TIMEOUT and recovery with live console/NTC and journal confirmed by UART. Full STAT imu mixes normal reads, failed polls and reinitialization; do not call its min/avg/max the exact clock timeout. Exact switch assertion/release latency unavailable without marker. IMU jitter count differs from full STAT count because period20 reset jitter after monitoring started."
+}
