@@ -1,0 +1,13 @@
+BOOT lab=2 rev=2 board=C031C6 baud=115200 commands=t,n
+TRACE mode=SELFTEST
+I2C transport=GPIO idle=OK
+SELFTEST mpu=OK id=0x68 bus=GPIO x_mg=0 y_mg=0 z_mg=1000 norm_mg=1000
+SELFTEST ntc=OK adc=2048 temp_c10=250 lid=OPEN
+SELFTEST flash=OK jedec=EF4017 wrote=1 data=4C5232A5
+TRACE bus=I2C case=unused_address addr=0x69
+ANOMALY bus=I2C addr=0x69 expected=NACK actual=NACK
+SAMPLE t_ms=1211 mpu=OK x_mg=0 y_mg=0 z_mg=1000 norm_mg=1000 ntc=OK adc=2048 temp_c10=250 lid=OPEN
+SAMPLE t_ms=2211 mpu=OK x_mg=0 y_mg=0 z_mg=1000 norm_mg=1000 ntc=OK adc=2048 temp_c10=250 lid=OPEN
+SAMPLE t_ms=3211 mpu=OK x_mg=0 y_mg=0 z_mg=1000 norm_mg=1000 ntc=OK adc=2048 temp_c10=250 lid=OPEN
+SAMPLE t_ms=4211 mpu=OK x_mg=0 y_mg=0 z_mg=1000 norm_mg=1000 ntc=OK adc=2048 temp_c10=250 lid=OPEN
+SAMPLE t_ms=5211 mpu=OK x_mg=0 y_mg=0 z_mg=1000 norm_mg=1000 ntc=OK adc=2048 temp_c10=250 lid=OPEN

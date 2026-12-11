@@ -1,0 +1,21 @@
+digraph Components {
+  graph [bgcolor="white", charset="UTF-8", rankdir=TB, nodesep=0.43, ranksep=0.43, pad=0.12];
+  node [shape=box, style=filled, fillcolor="#f4f4f4", color="#333333",
+    fontname="DejaVu Sans", fontsize=15, margin="0.16,0.10"];
+  edge [color="#333333", arrowsize=0.72];
+  core [label="Core\nЗапуск і головний цикл"];
+  app [label="App\nСамоперевірка й опитування"];
+  devices [label="Devices\nMPU-6050, NTC, W25Q64"];
+  contracts [label="Contracts\nI²C, SPI, ADC, GPIO і UART", fillcolor="#e9e9e9"];
+  board [label="Platform\nSTM32 і прив’язка пінів"];
+  hal [label="Drivers\nSTM32 HAL / CMSIS"];
+  {rank=same; app; board;}
+  {rank=same; devices; hal;}
+  core -> app;
+  core -> board;
+  app -> devices;
+  app -> contracts;
+  devices -> contracts;
+  board -> contracts;
+  board -> hal;
+}

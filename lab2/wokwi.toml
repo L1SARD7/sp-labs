@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+firmware = "build/firmware.hex"
+elf = "build/firmware.elf"
+vcdFile = "lr2-stand.vcd"
+
+[[chip]]
+name = "w25q64"
+binary = "chips/w25q64.chip.wasm"

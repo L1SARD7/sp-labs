@@ -1,0 +1,28 @@
+#ifndef LR2_BOARD_STM32_H
+#define LR2_BOARD_STM32_H
+
+#include "stm32c0xx_hal.h"
+
+#define I2C_GPIO GPIOB
+enum { I2C_SCL_BIT = 8, I2C_SDA_BIT = 9 };
+#define I2C_SCL (1U << I2C_SCL_BIT)
+#define I2C_SDA (1U << I2C_SDA_BIT)
+#define I2C_AF GPIO_AF6_I2C1
+
+#define ADC_GPIO GPIOA
+#define ADC_NTC GPIO_PIN_0
+#define ADC_MARK GPIO_PIN_4
+#define LID_GPIO GPIOA
+#define LID_INPUT GPIO_PIN_1
+#define LID_LED GPIO_PIN_5
+
+#define VCP_GPIO GPIOA
+#define VCP_PINS (GPIO_PIN_2 | GPIO_PIN_3)
+#define VCP_AF GPIO_AF1_USART2
+
+#define FLASH_GPIO GPIOB
+#define FLASH_CS GPIO_PIN_0
+#define FLASH_SPI_PINS (GPIO_PIN_3 | GPIO_PIN_4 | GPIO_PIN_5)
+#define FLASH_SPI_AF GPIO_AF0_SPI1
+
+#endif
