@@ -1,0 +1,9 @@
+{
+  "result": "UNUSABLE_FLAT_AO_ID",
+  "source": "/workspace/scratch/b468c4ec11a2/upload/qp-trace.vcd",
+  "source_sha256": "602a5a86fd524b4361530a13642cc41c19ec7f88aa52a64bd38a60bde4ed98e8",
+  "resolution_us": 0.001,
+  "closed_intervals": 0,
+  "timing_scope": "selected AO wall intervals, includes IRQ and switch tails",
+  "open_final_interval_excluded": true
+}

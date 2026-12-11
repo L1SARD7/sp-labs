@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "build_id": "src-9824e92b48cf",
+  "domain": "ARM_INSTRUCTIONS_WITH_MODELED_EXCEPTION_CONTEXT_NOT_WOKWI",
+  "cases": [
+    "thread_psp",
+    "uart_handler",
+    "handler_masked",
+    "thread_msp",
+    "thread_masked",
+    "thread_critical",
+    "tracked_uart_active",
+    "tracked_nested_active",
+    "tracked_mask_active",
+    "bootstrap",
+    "idle_thread_resumes",
+    "uart_does_not_repend",
+    "tick_does_not_repend",
+    "masked_thread_waits",
+    "critical_thread_waits",
+    "tracked_irq_waits",
+    "tracked_mask_waits",
+    "linked_idle_task_reaches_poll"
+  ]
+}

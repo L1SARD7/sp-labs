@@ -1,0 +1,6 @@
+digraph G {
+graph [fontname="DejaVu Sans",rankdir=TB,pad="0.2",bgcolor="white"]; node [fontname="DejaVu Sans",shape=box,style="rounded,filled",fillcolor="#eef4fa",color="#35546e",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=9,color="#35546e"];
+rankdir=LR; label="QP/C product events and owners";
+ISR [label="UART / PA9 / tick ISR",fillcolor="#fceccf"];Console [label="Console QP2 / native2\nUART owner"];Controller [label="Controller QP4 / native4\njournal / lid / S1-S3"];Sensor [label="Sensor QP3 / native3\nADC, MPU policy"];Bus [label="Bus QP5 / native4\nI2C owner"];Logger [label="Logger QP1 / native1\nSPI NOR owner"];
+ISR -> Console [label="COMMAND / TX_DONE"];ISR -> Controller [label="PROBE"];Console -> Controller [label="COMMAND / TX_ACK"];Sensor -> Bus [label="BUS_REQ"];Bus -> Sensor [label="BUS_DONE"];Sensor -> Controller [label="publish SAMPLE"];Controller -> Logger [label="SAVE / VERIFY / CANCEL"];Logger -> Controller [label="SAVE_DONE"];Controller -> Console [label="TEXT"];Logger -> Console [label="TEXT SAVED"];
+}

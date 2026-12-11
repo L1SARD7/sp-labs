@@ -1,0 +1,90 @@
+{
+  "result": "PASS",
+  "normal_forbidden_api": [],
+  "states": {
+    "logger.c": [
+      "Logger_active",
+      "Logger_erasing",
+      "Logger_identifying",
+      "Logger_idle",
+      "Logger_polling",
+      "Logger_programming",
+      "Logger_reading"
+    ],
+    "bus.c": [
+      "Bus_fault",
+      "Bus_idle",
+      "Bus_ready",
+      "Bus_transfer"
+    ],
+    "controller.c": [
+      "Controller_root",
+      "Controller_s1",
+      "Controller_s2",
+      "Controller_s3",
+      "Controller_starting"
+    ],
+    "console.c": [
+      "Console_active",
+      "Console_idle",
+      "Console_transmitting"
+    ],
+    "sensor.c": [
+      "Sensor_active",
+      "Sensor_fault",
+      "Sensor_idle",
+      "Sensor_waiting"
+    ]
+  },
+  "state_count_including_superstates": 23,
+  "qpc_upstream_hashes": 121,
+  "unchanged_freertos_files": 44,
+  "variant_count": 18,
+  "rtc_vtable_wrapper": true,
+  "bootstrap_task_adapter": {
+    "normal": true,
+    "tick200": true,
+    "trace": true,
+    "power-cut": true,
+    "owner": true,
+    "mutex": true,
+    "logger-block": true,
+    "bus-block": true,
+    "chunks": true,
+    "long-rtc": true,
+    "controller-chunks": true,
+    "controller-rtc": true,
+    "queue-strict": true,
+    "queue-margin": true,
+    "pool-strict": true,
+    "pool-margin": true,
+    "starve": true,
+    "stack": true
+  },
+  "wokwi_runs": {
+    "normal": "MEASURED_S1_S2_AND_HOURLY_S2_ZERO_MISSED_S3_TIMING_LIMITS_FREQ10_FATAL",
+    "tick200": "MEASURED_FULL_S3_POSTCHECKS_TIMING_LIMITS_REMAIN",
+    "trace": "MEASURED_AO_TRACE_AND_S3_TIMING_LIMITS_REMAIN",
+    "power-cut": "MEASURED_SOFTWARE_RESTART_RECOVERY_ONLY",
+    "owner": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "mutex": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "logger-block": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "bus-block": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "chunks": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "long-rtc": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "controller-chunks": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_CLEAN_TRIAL",
+    "controller-rtc": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_CLEAN_TRIAL",
+    "queue-strict": "MEASURED_EXPECTED_FATAL_NEGATIVE_CONTROL",
+    "queue-margin": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "pool-strict": "MEASURED_EXPECTED_FATAL_NEGATIVE_CONTROL",
+    "pool-margin": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "starve": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "stack": "MEASURED_EXPECTED_FATAL_NEGATIVE_CONTROL"
+  },
+  "prior_powercut_failures": [
+    "wokwi-power-cut-reset-failure/evidence.json",
+    "wokwi-power-cut-fixed-failure/evidence.json"
+  ],
+  "current_powercut_reset_local_validation": "powercut-reset-arm-validation.json",
+  "prior_wokwi_trace_attempt": "S3_COMPLETED_AO_ID_LEVELS_NOT_DECODABLE"
+}

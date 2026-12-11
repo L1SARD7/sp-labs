@@ -1,0 +1,11 @@
+{
+  "source_sha256": "602a5a86fd524b4361530a13642cc41c19ec7f88aa52a64bd38a60bde4ed98e8",
+  "raw_high_pulse_counts": {
+    "AO_ID0": 22503,
+    "AO_ID1": 16271,
+    "AO_ID2": 18736
+  },
+  "all_high_pulse_widths_ns": 0,
+  "closed_task_intervals": 0,
+  "interpretation": "Every observed HIGH returns LOW at the same VCD timestamp; no nonzero-width AO-ID levels."
+}

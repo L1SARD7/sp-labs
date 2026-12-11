@@ -1,0 +1,12 @@
+{
+  "lab3": {
+    "result": "PASS",
+    "bin_sha256": "9d839fd616e20f8e561f8fb1d49f937308e88187056efd4ebc11cca1ffbbcb91",
+    "byte_identical": true
+  },
+  "lab4": {
+    "result": "PASS",
+    "bin_sha256": "e4d9327e09612e0100eea928ca5debe169d4e27fa7fb477820764b61c597d220",
+    "byte_identical": true
+  }
+}

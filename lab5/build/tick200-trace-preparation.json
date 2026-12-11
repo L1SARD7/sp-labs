@@ -1,0 +1,24 @@
+{
+  "result": "TICK200_AND_TRACE_MEASURED",
+  "variants": {
+    "tick200": {
+      "build_id": "src-e472e4dcab16",
+      "elf_sha256": "71dc51f9053a8c64cd0a0869e66b0ee626889a8ac282a3d7eb792b758414d6ee",
+      "wokwi_run": "MEASURED_FULL_S3_POSTCHECKS_TIMING_LIMITS_REMAIN"
+    },
+    "trace": {
+      "build_id": "src-57f91baa1109",
+      "elf_sha256": "487ac37e1004cf5521a47e4539a542ad0b50732001423018ddef51c54312d3a5",
+      "wokwi_run": "MEASURED_AO_TRACE_AND_S3_TIMING_LIMITS_REMAIN"
+    }
+  },
+  "fixture_sha256": {
+    "tests/diagrams/tick200-s3.json": "4da4b2f6a8d6dd332ff0ca33832fceffe5ac5815c317e47722bec0dac392893b",
+    "tests/diagrams/qp-trace.json": "25da28e86772c8193b97ace6f55caad2ad460b1930cab48f7dabbbccf9f1cbe3"
+  },
+  "tick200_probe": "D4=PA15 kernel body; stimulus/UART and other S3 wires retained",
+  "trace_probe": "AO_ID bits are logical registry IDs, not native priority; interrupts may execute within a scheduled-task interval.",
+  "tick200_evidence": "wokwi-tick200-s3-vcd/evidence.json",
+  "trace_repair_receipt": "trace-repair-preparation.json",
+  "trace_evidence": "wokwi-trace-vcd/evidence.json"
+}

@@ -1,0 +1,56 @@
+tests/host/qp_product.c: In function ‘bsp_i2c_step’:
+tests/host/qp_product.c:111:1: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  111 | if(t->status!=IO_OK)return BSP_DONE;if(++t->index<3)return BSP_MORE;if(t->op[0]==BUS_INIT){t->used=1;t->data[0]=0x68;}else{int16_t z=8192;if(flash_on&&!impact_once){z=18022;impact_once=true;}t->used=6;t->data[4]=(uint16_t)z>>8;t->data[5]=(uint16_t)z;
+      | ^~
+tests/host/qp_product.c:111:37: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  111 | if(t->status!=IO_OK)return BSP_DONE;if(++t->index<3)return BSP_MORE;if(t->op[0]==BUS_INIT){t->used=1;t->data[0]=0x68;}else{int16_t z=8192;if(flash_on&&!impact_once){z=18022;impact_once=true;}t->used=6;t->data[4]=(uint16_t)z>>8;t->data[5]=(uint16_t)z;
+      |                                     ^~
+tests/host/qp_product.c: In function ‘vApplicationTickHook’:
+tests/host/qp_product.c:203:1: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  203 | if(ms>14000U+tail_shift_ms)bsp_fatal("host_timeout",1);portYIELD_FROM_ISR(wake);}
+      | ^~
+In file included from firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from firmware/Middlewares/qpc/ports/freertos/qp_port.h:70,
+                 from firmware/Middlewares/qpc/include/qpc.h:32,
+                 from firmware/App/app.h:5,
+                 from tests/host/qp_product.c:3:
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/portmacro.h:87:5: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   87 |     do                                           \
+      |     ^~
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/portmacro.h:99:36: note: in expansion of macro ‘portEND_SWITCHING_ISR’
+   99 | #define portYIELD_FROM_ISR( x )    portEND_SWITCHING_ISR( x )
+      |                                    ^~~~~~~~~~~~~~~~~~~~~
+tests/host/qp_product.c:203:56: note: in expansion of macro ‘portYIELD_FROM_ISR’
+  203 | if(ms>14000U+tail_shift_ms)bsp_fatal("host_timeout",1);portYIELD_FROM_ISR(wake);}
+      |                                                        ^~~~~~~~~~~~~~~~~~
+tests/host/qp_product.c: At top level:
+tests/host/qp_product.c:37:49: warning: ‘alarm_seen’ defined but not used [-Wunused-variable]
+   37 | static uint64_t probe_due,diag_done;static bool alarm_seen;
+      |                                                 ^~~~~~~~~~
+tests/host/qp_product.c:37:27: warning: ‘diag_done’ defined but not used [-Wunused-variable]
+   37 | static uint64_t probe_due,diag_done;static bool alarm_seen;
+      |                           ^~~~~~~~~
+tests/host/qp_product.c:37:17: warning: ‘probe_due’ defined but not used [-Wunused-variable]
+   37 | static uint64_t probe_due,diag_done;static bool alarm_seen;
+      |                 ^~~~~~~~~
+tests/host/qp_product.c:20:81: warning: ‘tail_ready’ defined but not used [-Wunused-variable]
+   20 | static unsigned log_ends,tail_shift_ms;static uint64_t log_ended_at;static bool tail_ready;
+      |                                                                                 ^~~~~~~~~~
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:55:13: warning: "__USE_GNU" redefined
+   55 |     #define __USE_GNU
+      |             ^~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/bits/libc-header-start.h:33,
+                 from /usr/include/limits.h:26,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/limits.h:210,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/syslimits.h:7,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/limits.h:34,
+                 from firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/portmacro.h:39,
+                 from firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:52:
+/usr/include/features.h:430:10: note: this is the location of the previous definition
+  430 | # define __USE_GNU      1
+      |          ^~~~~~~~~
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c: In function ‘pxPortInitialiseStack’:
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:185:32: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long int’ [-Wsign-compare]
+  185 |     ulStackSize = (ulStackSize < PTHREAD_STACK_MIN) ? PTHREAD_STACK_MIN : ulStackSize;
+      |                                ^

@@ -1,0 +1,53 @@
+{
+  "source_name": "lr5-frequency(1).vcd",
+  "source_sha256": "d31f4627a2d5bc0a241c48ae97c9e141c8daa071e4f78b70c91b87d0f1ffa3bc",
+  "duration_s": 798.087133,
+  "run_announcement": {
+    "first_bit_s": 11.71197175,
+    "last_stop_bit_s": 11.718205305555555
+  },
+  "report_header_prefix": {
+    "first_bit_s": 71.7137335,
+    "last_stop_bit_s": 71.71521695555556
+  },
+  "done_announcement": {
+    "first_bit_s": 72.426776,
+    "last_stop_bit_s": 72.43413530555556
+  },
+  "uart_bounded_window_s": 59.99552819444444,
+  "physical": {
+    "IMU_TASK": {
+      "start_edges": 5944,
+      "closed_pulses": 5944,
+      "gap_min_median_max_us": [
+        8729.5,
+        10155.25,
+        18884.5
+      ],
+      "width_min_median_max_us": [
+        7489.75,
+        7759.0,
+        9348.5
+      ],
+      "last_signal_edge_s": 798.08491375,
+      "closed_pulses_after_done": 72031
+    },
+    "KERNEL_TICK_BODY": {
+      "start_edges": 45810,
+      "closed_pulses": 45810,
+      "gap_min_median_max_us": [
+        882.975,
+        1000.0,
+        4002.525
+      ],
+      "width_min_median_max_us": [
+        69.775,
+        79.25,
+        500.0
+      ],
+      "last_signal_edge_s": 798.0861665,
+      "closed_pulses_after_done": 549404
+    }
+  },
+  "scope": "GPIO window spans end of complete UART RUN announcement to first UART REPORT bit; it includes announcement/report delay and is not the exact frozen MCU REPORT window. Physical counts do not replace MCU counters. The post-DONE portion is idle-S1 monitoring at the retained10ms period, not a timed S2 soak."
+}

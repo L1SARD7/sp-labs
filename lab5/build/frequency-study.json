@@ -1,0 +1,30 @@
+{
+  "result": "100HZ_TIMING_VIOLATION_RECORDED_PRIOR_NORMAL_FATAL_UNATTRIBUTED",
+  "reference_20ms": "wokwi-9824-baseline-vcd/evidence.json",
+  "failed_10ms": "wokwi-frequency-10-failure-vcd/evidence.json",
+  "highest_tested_completed_s1_zero_missed_hz": 50,
+  "failed_requested_hz": 100,
+  "exact_supported_frequency_limit_hz": null,
+  "higher_grid_points_not_run_ms": [
+    5,
+    2,
+    1
+  ],
+  "manual_grid_paused": true,
+  "methodic_scope": {
+    "lr3_file_id": "libfile_77dc3d497e90819180d54f3fae119013",
+    "lr3_section": "6.2 point5: increase load until requirements are violated and identify the task responsible",
+    "lr5_file_id": "libfile_eb177ccb3eb08191abfe48051c3a6ca9",
+    "lr5_section": "9.1: repeat the boundary scenarios under the same conditions"
+  },
+  "next_step": "Normal3600s S2 and post-DONE VERIFY/log/status/tasks/qstat are now measured. Retain frequency failures separately; remaining work is matched LR3/LR4/LR5 comparisons and PRD timing assessment, not repeating the confirmed hourly run.",
+  "diagnostic_image": "build/frequency-probe",
+  "diagnostic_build_id": "src-6104ccd6c160",
+  "diagnostic_local_validation": "PASS_LOCAL_ARM_ALLOC_FAILURE_CONTEXT",
+  "diagnostic_target_run": "MEASURED_100HZ_S1_COMPLETE_56_MISSED_NO_FATAL",
+  "diagnostic_actual_evidence": "wokwi-frequency-probe-10-vcd/evidence.json",
+  "diagnostic_100hz_reported_missed": 56,
+  "diagnostic_100hz_reported_load_permille": 969,
+  "task_with_observed_periodicity_violation": "IMU sampling pipeline; causal AO/pool not identified",
+  "prior_normal_allocation_failure_attribution": "UNKNOWN_NOT_REPRODUCED_IN_DIFFERENT_HELPER_ELF"
+}

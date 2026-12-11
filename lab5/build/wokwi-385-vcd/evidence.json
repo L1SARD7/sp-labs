@@ -1,0 +1,55 @@
+{
+  "domain": "ACTUAL_WOKWI_NOT_CURRENT_BUILD",
+  "source_library_file_id": "libfile_03feb8bd72408191a0877f21a64ad5fa",
+  "source_name": "lr5-metrics(6).vcd",
+  "source_sha256": "746e2070345c6b842cd7e8b5a8a573cb9bb07bea13c6e3b98facb0656f247588",
+  "actual": {
+    "build_id": "src-385d1e314571",
+    "evidence": "wokwi-385-vcd/wire.json",
+    "result": "FAIL_IMU_TIMING_REQUIREMENTS",
+    "fatal": false,
+    "window_us": 60004997,
+    "wire_packets": 34,
+    "wire_status_requests": 1360,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1360,
+    "status_receipts_and_responses_including_manual": 1361,
+    "imu_n": 1950,
+    "imu_missed": 1009,
+    "load_permille": 992,
+    "rx_bytes": 9542,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "successful_saves_in_report": 33,
+    "successful_s3_saves_including_after_DONE": 35,
+    "last_verify_generation": 36,
+    "last_verify_records": 0,
+    "physical_stress_windows": [
+      {
+        "start_ns": 22636470750,
+        "end_ns": 82642447250,
+        "duration_s": 60.0059765,
+        "imu_start_edges": 1951,
+        "imu_start_gap_us_min_median_max": [
+          15714.45,
+          21018.25,
+          82127.5
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 100,
+      "Sensor": 180,
+      "Controller": 224,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 4,
+    "native_sensor_priority": 3,
+    "clock_backsteps": 3306,
+    "tick_defer_count": 18543
+  },
+  "tx_decoder_note": "One framing candidate at0ns is the initial low level before UART initialization; no other TX framing errors. Flood has zero framing errors.",
+  "interpretation": "All34x40 status commands have receipts/responses. All35 S3 saves eventually finish;33 complete in the report window. Remaining issue:1950 IMU samples/1009 missed. Different SAVE-triggered flood counts prevent equal-workload comparisons."
+}

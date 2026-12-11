@@ -1,0 +1,13 @@
+BOOT lab=5 build=src-9824e92b48cf clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=399409 domain=Wokwi
+CONSOLE_READY input_echo=ON backspace=ON
+> aito off       uto off
+CMD received="auto off"
+> period 10
+CMD received="period 10"
+> s1
+CMD received="s1"
+> RUN scenario=S1 seconds=60 t_us=21017372 domain=Wokwi
+w FATAL qp module=qf_dyn id=630
+END_FATAL

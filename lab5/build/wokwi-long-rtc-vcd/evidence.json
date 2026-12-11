@@ -1,0 +1,39 @@
+{
+  "domain": "ACTUAL_WOKWI_DIAGNOSTIC_RTC_CANCEL",
+  "elf_sha256": "cd8d9ee89bb2332947ff2be38f9e891de1a9b2c2ba4fa2a8f1fa5cb233f7fe4d",
+  "actual": {
+    "build_id": "src-c82f692f7c90",
+    "case": "long-rtc",
+    "result": "DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "source_library_file_id": "libfile_e4c76ff505e48191a26cf561ef3bee0a",
+    "source_name": "long-rts.vcd",
+    "source_sha256": "ce09361d2430f48f0ad63fea9243a38413e6152e8e9e042929af1dac330b4fa5",
+    "capture_duration_s": 12.54071785,
+    "run_receipts": 1,
+    "diag_done": true,
+    "fatal": false,
+    "configured_workload_us": 40000,
+    "configured_step_us": 40000,
+    "configured_cancel_delay_ms": 5,
+    "active_cancel_handler_latency_us": null,
+    "stop_notification_timestamp_latency_us": 36757,
+    "idle_cancel_handler_latency_us": 41160,
+    "cancel_handled_while_busy": false,
+    "cancel_handled_after_work_completion": true,
+    "physical_logger_busy": {
+      "start_ns": 8353097850,
+      "end_ns": 8393764500,
+      "duration_us": 40666.65
+    },
+    "stop_timestamp_definition": "Producer timestamp in CAPTURE_DONE minus Controller CANCEL-post timestamp; includes preceding Logger text work in chunks, and excludes later Controller dispatch wait.",
+    "fixture": "tests/diagrams/qp-diagnostic.json",
+    "limits": [
+      "One scalar from each controlled run; no distribution or repeated-trial confidence interval.",
+      "GPIO measures the full Logger work pulse. CANCEL posting has no dedicated physical trace; cancellation metrics are firmware SysTick64.",
+      "CANCEL_LATENCY and STOP_LATENCY have different endpoints. Missing active latency in long-rtc is unmeasured/not applicable, not zero.",
+      "Long-rtc STOP comes from normal work completion; CANCEL is processed later in idle.",
+      "Unused UART_FLOOD has an initial low false start at0ns and no input bytes; this is not a flood-loss test.",
+      "Corrections of typed run are preserved in raw UART; exactly one run receipt in each."
+    ]
+  }
+}

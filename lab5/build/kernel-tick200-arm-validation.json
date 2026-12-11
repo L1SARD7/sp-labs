@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "domain": "ACTUAL_ARM_BSP_WITH_MODELED_EXCEPTION_DELIVERY_NOT_WOKWI",
+  "tick_hz": 200,
+  "cases": [
+    "held_bsp_mask",
+    "kernel_critical_frame",
+    "nested_uart_frame",
+    "bounded_catch_up_without_double_count",
+    "nested_lock_preserves_outer_gate",
+    "outer_mask_with_empty_nvic_is_not_nested_token",
+    "millisecond_wrap"
+  ],
+  "kernel_tick_body": "sink",
+  "exception_primask_enforcement": false,
+  "build_id": [
+    "src-e472e4dcab16"
+  ],
+  "elf_sha256": "71dc51f9053a8c64cd0a0869e66b0ee626889a8ac282a3d7eb792b758414d6ee"
+}

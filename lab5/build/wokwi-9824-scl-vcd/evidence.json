@@ -1,0 +1,382 @@
+{
+  "domain": "ACTUAL_WOKWI_CURRENT_NORMAL_BUILD_MANUAL_FAULT_TEST",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "actual": {
+    "build_id": "src-9824e92b48cf",
+    "result": "MANUAL_SCL_TIMEOUT_RECOVERY_AND_JOURNAL_CONFIRMED",
+    "domain": "ACTUAL_WOKWI_MANUAL_SCL_CLAMP_WITH_DIRECT_SCL_TRACE",
+    "source_name": "lr5-metrics(20261204-202153).vcd",
+    "source_library_file_id": "libfile_c421aadb1d4081918289a83f1d97ab70",
+    "source_sha256": "2199079a5cda766d1b3e27a803baf73828b548c09f4d9f5d4e5216346bbe6fad",
+    "capture_duration_s": 61.52588625,
+    "events": [
+      {
+        "seq": "1",
+        "t_ms": "16363",
+        "type": "MPU_FAULT",
+        "value": "2",
+        "crc": "OK"
+      },
+      {
+        "seq": "2",
+        "t_ms": "31777",
+        "type": "MPU_RECOVERED",
+        "value": "0",
+        "crc": "OK"
+      }
+    ],
+    "statuses": [
+      "> STATUS t_us=12969744 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0",
+      "> STATUS t_us=21730752 mpu=TIMEOUT norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1",
+      "> STATUS t_us=37067842 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2"
+    ],
+    "fatal": false,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "lost_lines_logs_probes_echo": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "save_verify_captured": false,
+    "physical_edges": {
+      "domain": "ACTUAL_WOKWI_VCD_PHYSICAL_EDGE_MEASUREMENT",
+      "source_name": "lr5-metrics(20261204-202153).vcd",
+      "source_sha256": "2199079a5cda766d1b3e27a803baf73828b548c09f4d9f5d4e5216346bbe6fad",
+      "line": "SCL",
+      "low_start_ns": 16440565050,
+      "release_rise_ns": 31803420250,
+      "continuous_low_s": 15.3628552,
+      "next_imu_start_ns": 31880626750,
+      "first_imu_completion_after_release_ns": 31896981250,
+      "release_to_next_imu_start_us": 77206.5,
+      "release_to_first_imu_completion_us": 93561.0,
+      "line_rises_release_through_first_imu_completion": 215,
+      "imu_requests_ending_during_hold": 150,
+      "imu_intervals_fully_inside_low": 149,
+      "imu_request_wall_us_fully_inside_low": {
+        "min": 4217.5,
+        "median": 4451.25,
+        "max": 6371.175
+      },
+      "uart_event_wire_times": [
+        {
+          "text": "EVENT seq=1 t_ms=16363 type=MPU_FAULT value=2 crc=OK",
+          "first_bit_ns": 16486876500,
+          "last_stop_ns": 16493075456
+        },
+        {
+          "text": "EVENT seq=2 t_ms=31777 type=MPU_RECOVERED value=0 crc=OK",
+          "first_bit_ns": 31910366250,
+          "last_stop_ns": 31916904306
+        }
+      ],
+      "caveats": [
+        "The first completion after release is a Sensor request interval, not an independently decoded successful I2C payload. Correlate with UART MPU_RECOVERED.",
+        "If the clamp was applied while the line was already low, its exact action occurs after the last observable falling edge; no exact manual-action timestamp is claimed.",
+        "Request durations include queueing, stretch deadline, tick rounding and dispatch; they do not isolate raw electrical timeout.",
+        "UART first output bit is after event generation and text scheduling; its delay is not the internal recovery timestamp."
+      ]
+    },
+    "reports": [
+      {
+        "REPORT": {
+          "build": "src-9824e92b48cf",
+          "scenario": "S1",
+          "window_us": 25274420,
+          "imu_period_us": 20000
+        },
+        "STAT": {
+          "imu": {
+            "name": "imu",
+            "n": 892,
+            "min_us": 4029,
+            "avg_us": 7295,
+            "max_us": 11592
+          },
+          "ntc": {
+            "name": "ntc",
+            "n": 25,
+            "min_us": 1775,
+            "avg_us": 2701,
+            "max_us": 4754
+          },
+          "lid": {
+            "name": "lid",
+            "n": 2847,
+            "min_us": 73,
+            "avg_us": 81,
+            "max_us": 2481
+          },
+          "command": {
+            "name": "command",
+            "n": 4,
+            "min_us": 49,
+            "avg_us": 2768,
+            "max_us": 10821
+          },
+          "storage": {
+            "name": "storage",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "event": {
+            "name": "event",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "uart_tx": {
+            "name": "uart_tx",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_work": {
+            "name": "loop_work",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "name": "loop_period",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "name": "probe_latency",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "command_latency": {
+            "name": "command_latency",
+            "n": 5,
+            "min_us": 1992157,
+            "avg_us": 2479477,
+            "max_us": 3223584
+          }
+        },
+        "JITTER": {
+          "imu": {
+            "name": "imu",
+            "n": 384,
+            "min_us": -156,
+            "max_us": 85083,
+            "avg_abs_us": 19251,
+            "missed": 369
+          },
+          "ntc": {
+            "name": "ntc",
+            "n": 24,
+            "min_us": -5739,
+            "max_us": 1032,
+            "avg_abs_us": 589,
+            "missed": 0
+          }
+        },
+        "HIST": {
+          "imu": {
+            "name": "imu"
+          },
+          "ntc": {
+            "name": "ntc"
+          }
+        },
+        "LOAD": {
+          "busy_us": 13206071,
+          "window_us": 25274420,
+          "permille": 522
+        },
+        "MEM": {
+          "stack_used": 456,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 1024,
+          "rx_bytes": 39,
+          "journal_bytes": 776,
+          "snapshot_bytes": 792
+        },
+        "COUNTS": {
+          "commands": 5,
+          "rx_dropped": 0,
+          "rx_ore": 0,
+          "probes": 0,
+          "event_dropped": 0,
+          "sensor_errors": 91,
+          "oversized_commands": 0,
+          "saves": 0
+        },
+        "STARTUP": {
+          "first_imu_us": 142584,
+          "first_ntc_us": 141892
+        },
+        "END_REPORT": {}
+      },
+      {
+        "REPORT": {
+          "build": "src-9824e92b48cf",
+          "scenario": "S1",
+          "window_us": 44150584,
+          "imu_period_us": 20000
+        },
+        "STAT": {
+          "imu": {
+            "name": "imu",
+            "n": 1585,
+            "min_us": 4029,
+            "avg_us": 7289,
+            "max_us": 11592
+          },
+          "ntc": {
+            "name": "ntc",
+            "n": 44,
+            "min_us": 1774,
+            "avg_us": 2307,
+            "max_us": 4754
+          },
+          "lid": {
+            "name": "lid",
+            "n": 5378,
+            "min_us": 73,
+            "avg_us": 80,
+            "max_us": 2481
+          },
+          "command": {
+            "name": "command",
+            "n": 7,
+            "min_us": 49,
+            "avg_us": 2860,
+            "max_us": 10821
+          },
+          "storage": {
+            "name": "storage",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "event": {
+            "name": "event",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "uart_tx": {
+            "name": "uart_tx",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_work": {
+            "name": "loop_work",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "name": "loop_period",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "name": "probe_latency",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "command_latency": {
+            "name": "command_latency",
+            "n": 8,
+            "min_us": 947711,
+            "avg_us": 2213037,
+            "max_us": 3223584
+          }
+        },
+        "JITTER": {
+          "imu": {
+            "name": "imu",
+            "n": 1077,
+            "min_us": -9698,
+            "max_us": 92742,
+            "avg_abs_us": 11574,
+            "missed": 622
+          },
+          "ntc": {
+            "name": "ntc",
+            "n": 43,
+            "min_us": -5739,
+            "max_us": 3108,
+            "avg_abs_us": 403,
+            "missed": 0
+          }
+        },
+        "HIST": {
+          "imu": {
+            "name": "imu"
+          },
+          "ntc": {
+            "name": "ntc"
+          }
+        },
+        "LOAD": {
+          "busy_us": 23995026,
+          "window_us": 44150584,
+          "permille": 543
+        },
+        "MEM": {
+          "stack_used": 456,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 1024,
+          "rx_bytes": 59,
+          "journal_bytes": 776,
+          "snapshot_bytes": 792
+        },
+        "COUNTS": {
+          "commands": 8,
+          "rx_dropped": 0,
+          "rx_ore": 0,
+          "probes": 0,
+          "event_dropped": 0,
+          "sensor_errors": 150,
+          "oversized_commands": 0,
+          "saves": 0
+        },
+        "STARTUP": {
+          "first_imu_us": 142584,
+          "first_ntc_us": 141892
+        },
+        "END_REPORT": {}
+      }
+    ],
+    "fixture_changes": {
+      "fault:2": "imu:SCL",
+      "logic:D0": "imu:SCL",
+      "channelNames_first": "SCL"
+    },
+    "firmware_unchanged": true,
+    "limits": [
+      "This test does not include a new SAVE or VERIFY.",
+      "No SDA trace, so successful payload is corroborated by MPU_RECOVERED and STATUS, not a full I2C payload decode.",
+      "149 full failed-request intervals are 4.2175 to 6.371175 ms, median 4.45125 ms. They include dispatch/waiting; the 2-ms driver stretch deadline is not isolated electrically.",
+      "An echoed t prefixes one LOAD row, and the typed ttasks receives the expected unknown-command response; corrected tasks is received once. No UART framing or drop errors occurred.",
+      "Missed includes deliberate fault/retry; not a healthy cadence benchmark."
+    ]
+  }
+}

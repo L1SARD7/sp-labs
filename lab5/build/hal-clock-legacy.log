@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/b468c4ec11a2/LR5_Final/tools/test_hal_clock_arm.py", line 21, in <module>
+    assert t.call('bsp_ms')==ms,('sampled wrap not reflected in HAL',ms,t.call('bsp_ms'))
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('sampled wrap not reflected in HAL', 1, 0)

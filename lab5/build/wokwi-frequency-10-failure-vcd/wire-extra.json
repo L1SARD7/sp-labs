@@ -1,0 +1,55 @@
+{
+  "source_sha256": "b7682d2ab9b55c0cd4a02753efd83a1eef2246baace8238465012264bc308ea7",
+  "capture_duration_s": 211.83932025,
+  "run_announcement_first_bit_ns": 21061427250,
+  "run_announcement_last_stop_bit_ns": 21067878405.555557,
+  "fatal_first_bit_ns": 81078912500,
+  "fatal_message_last_stop_bit_ns": 81082713355.55556,
+  "announcement_first_bit_to_fatal_first_bit_s": 60.01748525,
+  "uart_bounded_window_s": 60.01103409444444,
+  "last_any_signal_edge_ns": 81082704750,
+  "recorded_flat_tail_s": 130.7566155,
+  "physical": {
+    "IMU_TASK": {
+      "rises_in_uart_bounded_window": 5969,
+      "closed_pulses_in_uart_bounded_window": 5968,
+      "open_at_fatal_since_ns": 81071568750,
+      "start_gap_us": {
+        "n": 5968,
+        "min": 8329.25,
+        "median": 10098.75,
+        "max": 19886.5,
+        "mean": 10051.728929289544
+      },
+      "pulse_width_us": {
+        "n": 5968,
+        "min": 7458.25,
+        "median": 7836.25,
+        "max": 9431.75,
+        "mean": 7819.354683310992
+      },
+      "last_closed_pulse_end_ns": 81069495250
+    },
+    "KERNEL_TICK_BODY": {
+      "rises_in_uart_bounded_window": 46056,
+      "closed_pulses_in_uart_bounded_window": 46056,
+      "open_at_fatal_since_ns": null,
+      "start_gap_us": {
+        "n": 46055,
+        "min": 882.75,
+        "median": 1000.0,
+        "max": 5002.25,
+        "mean": 1302.9801232222344
+      },
+      "pulse_width_us": {
+        "n": 46056,
+        "min": 65.025,
+        "median": 79.25,
+        "max": 591.5,
+        "mean": 117.48718136616293
+      },
+      "last_closed_pulse_end_ns": 81077104500
+    }
+  },
+  "scope": "Window is from end of UART RUN announcement to first UART FATAL bit, not an exact Controller phase GPIO boundary. No full REPORT exists; do not infer firmware sample/missed/LOAD counters from these GPIO counts."
+}

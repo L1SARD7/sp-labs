@@ -1,0 +1,42 @@
+_us=1343
+STAT name=lid n=244 min_us=0 avg_us=1 max_us=91
+STAT name=command n=6 min_us=0 avg_us=8 max_us=47
+STAT name=storage n=1 min_us=307709 avg_us=307709 max_us=307709
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=85 min_us=23 avg_us=67 max_us=2306
+JITTER name=imu n=117 min_us=-7010 max_us=5707 avg_abs_us=793 missed=0
+HIST name=imu 1 95 19 2 0 0
+JITTER name=ntc n=1 min_us=-12922 max_us=-12922 avg_abs_us=12922 missed=0
+HIST name=ntc 0 0 0 1 0 0
+LOAD busy_us=2446034 window_us=2446034 permille=1000
+EVENT seq=10 t_ms=2603 type=LID_OPEN value=1 crc=OK
+MEM stack_used=0 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=5 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=85 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=1991 first_ntc_us=3765
+END_REPORT
+EVENT seq=11 t_ms=2691 type=LID_OPEN value=1 crc=OK
+EVENT seq=12 t_ms=2800 type=LID_OPEN value=1 crc=OK
+EVENT seq=13 t_ms=2891 type=LID_OPEN value=1 crc=OK
+EVENT seq=14 t_ms=2991 type=LID_OPEN value=1 crc=OK
+EVENT seq=15 t_ms=3091 type=LID_OPEN value=1 crc=OK
+EVENT seq=16 t_ms=3181 type=LID_OPEN value=1 crc=OK
+EVENT seq=17 t_ms=3271 type=LID_OPEN value=1 crc=OK
+EVENT seq=18 t_ms=3361 type=LID_OPEN value=1 crc=OK
+EVENT seq=19 t_ms=3461 type=LID_OPEN value=1 crc=OK
+CMD received="qstat"
+> POOL id=1 min_free=5
+POOL id=2 min_free=1
+POOL id=3 min_free=1
+POOL id=4 min_free=0
+END_QSTAT
+HOST_CRC parts=25 max_part=32 slow_samples=0
+HOST_STATUS_BURST PASS accepted=80 receipts=80 responses=80 pending=0 verify=1 report_commands=85
+
+HOST snapshot PASS: 793 interrupted prefixes, 6336 corrupted images; previous bank valid.
+
+HOST deadlines PASS: early/late, anchored cadence, wrap, no stale replay.
+

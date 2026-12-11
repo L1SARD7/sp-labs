@@ -1,0 +1,38 @@
+{
+  "domain": "ACTUAL_WOKWI_DIAGNOSTIC",
+  "elf_sha256": "38dc0b211190ac177843792d3316f3e0311ccceb9de7595b5032bc59846c4278",
+  "actual": {
+    "build_id": "src-e43d6009427c",
+    "result": "DIAGNOSTIC_COMPLETED_SINGLE_RUN",
+    "case": "owner",
+    "source_library_file_id": "libfile_06d47cfdb76c8191abb7aba90b17764a",
+    "source_name": "owner.vcd",
+    "source_sha256": "43002f0e506ba6f65710d47835582d18b4e4dff4269a3243462dc11a831a60be",
+    "capture_duration_s": 13.79357775,
+    "run_receipts": 1,
+    "diag_done": true,
+    "fatal": false,
+    "max_request_round_trip_us": 3916,
+    "max_resource_wait_us": 630,
+    "reported_missed": 0,
+    "logger_wall_us": 128142,
+    "alarm_latency_us": 45095,
+    "mutex_pi": null,
+    "physical_logger_busy": {
+      "start_ns": 7192498275,
+      "end_ns": 7320609600,
+      "duration_us": 128111.325
+    },
+    "completion_target_in_source": 20,
+    "completion_count_basis": "DIAG_DONE emitted only when Actor Sensor count reaches20; request pulses are not separately recorded.",
+    "fixture": "tests/diagrams/qp-diagnostic.json",
+    "resource": "diagnostic shared SPI NOR JEDEC client, not product MPU I2C",
+    "limits": [
+      "One paired run, not repeated-sample statistics.",
+      "Firmware SysTick64 timing; independent GPIO measures Logger busy duration only.",
+      "Max queue wait and max round trip may belong to different requests.",
+      "UART_FLOOD is unused and stays low in this fixture; its initial false start at0ns is not an active stimulus or runtime framing failure. No flood-loss measurement is claimed.",
+      "This diagnostic is not a product S3 throughput result or proof of real NOR support for every command while busy."
+    ]
+  }
+}

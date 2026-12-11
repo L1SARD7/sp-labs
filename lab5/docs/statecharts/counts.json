@@ -1,0 +1,32 @@
+{
+  "bus": {
+    "states_including_superstates": 4,
+    "drawn_transition_edges": 4,
+    "inheritance_edges": 3,
+    "initial_edges": 1
+  },
+  "sensor": {
+    "states_including_superstates": 4,
+    "drawn_transition_edges": 4,
+    "inheritance_edges": 3,
+    "initial_edges": 1
+  },
+  "logger": {
+    "states_including_superstates": 7,
+    "drawn_transition_edges": 14,
+    "inheritance_edges": 6,
+    "initial_edges": 1
+  },
+  "console": {
+    "states_including_superstates": 3,
+    "drawn_transition_edges": 2,
+    "inheritance_edges": 2,
+    "initial_edges": 1
+  },
+  "controller": {
+    "states_including_superstates": 5,
+    "drawn_transition_edges": 4,
+    "inheritance_edges": 4,
+    "initial_edges": 1
+  }
+}

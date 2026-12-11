@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "domain": "ACTUAL_ARM_BATCH_AND_LOCKS_WITH_PYTHON_MIN_MAX_SUM_REFERENCE_NOT_WOKWI",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "permutation_and_boundary_vectors": 128,
+  "latency_extrema_and_sum_exact": true,
+  "offset_sum_bits": 64,
+  "unrepresentable_forward_and_reverse_span_rejected": true,
+  "capacity": 128,
+  "one_rejected_request_bytes": 7,
+  "static_batch_bytes": 24
+}

@@ -1,0 +1,31 @@
+{
+  "result": "S3_COMPLETED_AO_ID_LEVELS_NOT_DECODABLE",
+  "build_id": "src-058489a2126d",
+  "elf_sha256": "971f2a4e09d779dbb0da04d23bf83b55ce5463db631572415be47f10e2d0280d",
+  "source_library_file_id": "libfile_f582308e91cc81918193451b3f41ea62",
+  "source_sha256": "602a5a86fd524b4361530a13642cc41c19ec7f88aa52a64bd38a60bde4ed98e8",
+  "capture_duration_s": 114.3368,
+  "completed_s3": true,
+  "successful_saves": 36,
+  "accepted_status_requests": 1440,
+  "status_response_count": 1440,
+  "fatal": false,
+  "kernel_tick_hz": 1000,
+  "tasks_complete": true,
+  "qstat_complete": true,
+  "verify_captured": false,
+  "gpio_encoded_task_id_intervals": 0,
+  "zero_width_set_then_reset_observed": true,
+  "normalized_high_edges_by_bit": [
+    0,
+    0,
+    0
+  ],
+  "issue": "The trace BSRR word sets a selected bit and resets all ID bits in the same write. At each timestamp the final observed ID level is000; rising edges are zero-width. No AO execution times can be inferred from these levels.",
+  "report": "REPORT build=src-058489a2126d scenario=S3 window_us=60012082 imu_period_us=20000\r\nSTAT name=imu n=2964 min_us=7212 avg_us=8603 max_us=11817\r\nSTAT name=ntc n=60 min_us=2017 avg_us=2901 max_us=9753\r\nSTAT name=lid n=4892 min_us=0 avg_us=140 max_us=4403\r\nSTAT name=command n=36 min_us=49 avg_us=52 max_us=84\r\nSTAT name=storage n=36 min_us=1440520 avg_us=1500783 max_us=1597597\r\nSTAT name=event n=36 min_us=1206 avg_us=3131 max_us=15881\r\nSTAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=probe_latency n=36 min_us=400 avg_us=10339 max_us=27614\r\nSTAT name=command_latency n=1440 min_us=9921 avg_us=23856 max_us=49641\r\nJITTER name=imu n=2963 min_us=-6071 max_us=25917 avg_abs_us=726 missed=36\r\nHIST name=imu 788 1505 633 17 20 0\r\nJITTER name=ntc n=59 min_us=-15130 max_us=15750 avg_abs_us=1915 missed=0\r\nHIST name=ntc 5 17 35 2 0 0\r\nLOAD busy_us=58221578 window_us=60012082 permille=970\r\nMEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=10144 journal_bytes=776 snapshot_bytes=792\r\nCOUNTS commands=1440 rx_dropped=0 rx_ore=0 probes=36 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=36\r\nSTARTUP first_imu_us=143299 first_ntc_us=142477\r\nEND_REPORT",
+  "manual_input_errors_before_s3": 2,
+  "limits": [
+    "UART records an actual completed60s S3, but this does not validate AO trace signal encoding.",
+    "No post-run VERIFY was requested for this trace case and none is captured."
+  ]
+}

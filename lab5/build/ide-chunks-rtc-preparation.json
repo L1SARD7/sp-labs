@@ -1,0 +1,20 @@
+{
+  "result": "STATIC_PREPARATION_CHECKS_PASS",
+  "variants": [
+    {
+      "variant": "chunks",
+      "build_id": "src-c9f0d2b23d4b",
+      "elf_hex_paths_and_hashes_match": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-chunks-vcd/evidence.json"
+    },
+    {
+      "variant": "long-rtc",
+      "build_id": "src-c82f692f7c90",
+      "elf_hex_paths_and_hashes_match": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-long-rtc-vcd/evidence.json"
+    }
+  ],
+  "scope": "Path selection, TOML parse and ready-image hashes; no new Wokwi PASS."
+}

@@ -1,0 +1,6 @@
+BOOT lab=5 build=src-cbd68fdffd7d clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+DIAG_READY a=13 b=0 c=0
+run
+CMD received="run"
+> STARVATION a=100215 b=100215 c=0
+DIAG_DONE

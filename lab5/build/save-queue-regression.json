@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "build_id": "src-0f18b2dd04f0",
+  "domain": "REAL_QPC_FREERTOS_POSIX_NOT_WOKWI",
+  "injected_preparation_delay_ms": 100,
+  "before": {
+    "result": "FAIL_EXPECTED",
+    "assert": "qf_port 630",
+    "ao": 4,
+    "used": 12,
+    "capacity": 12,
+    "raw_log": "host-slow-save/before-fix.log",
+    "log_sha256": "22bfdce388c978420c1cc1dcd43faad487fda359d0e7f15d3d11101728fb1c5f"
+  },
+  "after": {
+    "result": "PASS",
+    "receipt": "host-slow-save/validation.json",
+    "product_log": "host-slow-save/product.log",
+    "deadline_log": "host-slow-save/deadline.log",
+    "continuous_sampling_after_recovery": true
+  },
+  "target_wokwi_verification": "NOT_RUN",
+  "original_fix_build_id": "src-415dfdca13d9",
+  "fixture_order": "LOG_END+ACK allowance before VERIFY/qp late; one active and one deferred CANCEL checked"
+}

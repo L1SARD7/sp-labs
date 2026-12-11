@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "domain": "ARM_INSTRUCTION_EMULATION_NOT_MCU_TIMING",
+  "uart_sink": "intercepted",
+  "cases": [
+    {
+      "case": "psp",
+      "result": "PASS",
+      "report": "FATAL hardfault pc=0x08001234 lr=0x08005679 frame=0x20001000 exc_return=0xfffffffd\r\nEND_FATAL\r\n"
+    },
+    {
+      "case": "msp",
+      "result": "PASS",
+      "report": "FATAL hardfault pc=0x08001234 lr=0x08005679 frame=0x20002f00 exc_return=0xfffffff9\r\nEND_FATAL\r\n"
+    },
+    {
+      "case": "invalid-frame",
+      "result": "PASS",
+      "report": "FATAL hardfault pc=0x00000000 lr=0x00000000 frame=0x00012340 exc_return=0xfffffffd\r\nEND_FATAL\r\n"
+    }
+  ]
+}

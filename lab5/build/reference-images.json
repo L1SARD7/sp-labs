@@ -1,0 +1,38 @@
+{
+  "lab3": {
+    "directory": "baseline/lab3-control/build",
+    "build_id": "src-d7e9e9ef0d87",
+    "flash_bytes": 23056,
+    "data_bss_bytes": 4364,
+    "alignment_bytes": 4,
+    "msp_bytes": 3072,
+    "ram_with_msp_bytes": 7440,
+    "bin_sha256": "9d839fd616e20f8e561f8fb1d49f937308e88187056efd4ebc11cca1ffbbcb91",
+    "elf_sha256": "e19e2036a879831cd4dbbfefe967615c60015ba83bcace0b580762177c783063",
+    "hex_sha256": "53dd1988d0b3fefe6dfae6a0d2711c671f4944dddda13bfe0ffe0a9cf2749089"
+  },
+  "lab4": {
+    "directory": "baseline/lab4-reference/build",
+    "build_id": "src-09884a344112",
+    "flash_bytes": 32032,
+    "data_bss_bytes": 11432,
+    "alignment_bytes": 0,
+    "msp_bytes": 768,
+    "ram_with_msp_bytes": 12200,
+    "bin_sha256": "e4d9327e09612e0100eea928ca5debe169d4e27fa7fb477820764b61c597d220",
+    "elf_sha256": "0c408af572a9d7edfa5874c59b5a48afed8d0a4f9787979613a9ef17ccaac7ce",
+    "hex_sha256": "b19146ce09ccab9be55c334e8d5c025cb01c8307a625d9d47f51e23a465497ed"
+  },
+  "qp": {
+    "directory": "build",
+    "build_id": "src-9824e92b48cf",
+    "flash_bytes": 32712,
+    "data_bss_bytes": 11244,
+    "alignment_bytes": 4,
+    "msp_bytes": 1024,
+    "ram_with_msp_bytes": 12272,
+    "bin_sha256": "6bb35c936c69b2dab4728807eb0ec125a8173518b61df4c2e312fadac8cd53fa",
+    "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+    "hex_sha256": "2f02fd605563797f7028e1289bc072fd773d614f4ae1df0a00784317e448034f"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "result": "TIMED_S3_COMPLETE_POSTCHECKS_ABSENT",
+  "build_id": "src-e472e4dcab16",
+  "source_library_file_id": "libfile_46497edbd5a081919fcb1a92b48ce931",
+  "source_sha256": "ed12d98cf0ece444f7878bd1976c36a8b6ff3b60043d55ddabf48048b1dfc32d",
+  "capture_duration_s": 95.51359325,
+  "verify_captured": false,
+  "tasks_captured": false,
+  "qstat_captured": false,
+  "superseded_by_complete_capture": "wokwi-tick200-s3-vcd/evidence.json"
+}

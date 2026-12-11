@@ -1,0 +1,153 @@
+{
+  "source_library_file_id": "libfile_e3787d8aebf48191b12ccf4cbb146e1f",
+  "source_name": "lr5-metrics(20261204-200851).vcd",
+  "source_sha256": "0ee6726f1f9d1011dc82a13794da591c6b238569dce215047050968489d10ce0",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "actual": {
+    "build_id": "src-9824e92b48cf",
+    "result": "PROGRAMMATIC_NACK_TIMEOUT_RECOVERY_AND_JOURNAL_SAVE_VERIFY_PASS",
+    "domain": "ACTUAL_WOKWI_SOFTWARE_INJECTION_NOT_PHYSICAL_LINE_CLAMP",
+    "capture_duration_s": 92.0040195,
+    "hourly_soak": false,
+    "fatal": false,
+    "injections": [
+      {
+        "status": "NACK",
+        "configured_duration_ms": 3000,
+        "fault_event_seq": 1,
+        "recovery_event_seq": 2,
+        "fault_to_recovered_event_interval_ms": 2971
+      },
+      {
+        "status": "TIMEOUT",
+        "configured_duration_ms": 3000,
+        "fault_event_seq": 3,
+        "recovery_event_seq": 4,
+        "fault_to_recovered_event_interval_ms": 3071
+      }
+    ],
+    "events": [
+      {
+        "seq": 1,
+        "t_ms": 39202,
+        "type": "MPU_FAULT",
+        "value": 1,
+        "crc": "OK"
+      },
+      {
+        "seq": 2,
+        "t_ms": 42173,
+        "type": "MPU_RECOVERED",
+        "value": 0,
+        "crc": "OK"
+      },
+      {
+        "seq": 3,
+        "t_ms": 55902,
+        "type": "MPU_FAULT",
+        "value": 2,
+        "crc": "OK"
+      },
+      {
+        "seq": 4,
+        "t_ms": 58973,
+        "type": "MPU_RECOVERED",
+        "value": 0,
+        "crc": "OK"
+      }
+    ],
+    "journal_records": [
+      {
+        "seq": 1,
+        "t_ms": 39202,
+        "type": "MPU_FAULT",
+        "value": 1,
+        "crc": "OK"
+      },
+      {
+        "seq": 2,
+        "t_ms": 42173,
+        "type": "MPU_RECOVERED",
+        "value": 0,
+        "crc": "OK"
+      },
+      {
+        "seq": 3,
+        "t_ms": 55902,
+        "type": "MPU_FAULT",
+        "value": 2,
+        "crc": "OK"
+      },
+      {
+        "seq": 4,
+        "t_ms": 58973,
+        "type": "MPU_RECOVERED",
+        "value": 0,
+        "crc": "OK"
+      }
+    ],
+    "journal_crc_all_ok": true,
+    "save_generation": 1,
+    "save_duration_us": 873769,
+    "verify_generation": 1,
+    "verify_records": 4,
+    "post_injection_mpu": "OK",
+    "post_injection_records": 4,
+    "post_injection_seq": 4,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "event_dropped": 0,
+    "sensor_errors_during_injection": 63,
+    "imu_samples_in_mixed_window": 3731,
+    "imu_missed_in_mixed_window": 240,
+    "ntc_samples_in_mixed_window": 79,
+    "ntc_missed": 0,
+    "load_permille": 635,
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 244,
+      "Sensor": 196,
+      "Controller": 180,
+      "Bus": 232,
+      "IDLE": 236
+    },
+    "msp_used_bytes": 456,
+    "msp_reserved_bytes": 1024,
+    "queue_peak_by_qp_id": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 4,
+      "5": 1
+    },
+    "pool_min_free": {
+      "1": 4,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    },
+    "pool_final_free": {
+      "1": 8,
+      "2": 2,
+      "3": 3,
+      "4": 1
+    },
+    "lost_lines_logs_probes_echo": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "tx_dropped": 0,
+    "clock_backsteps": 169,
+    "tick_defer_count": 8257,
+    "input_notes": "One rejected non-English entry and one typed unknown command fault neck are preserved; the corrected fault nack and fault timeout are each received once. Backspace corrections are visible. These are not UART loss.",
+    "measurement_limits": [
+      "The 2971/3071 ms intervals span the fault and injected hold; they are not recovery latency measured from a physical wire release.",
+      "IMU missed=240 and sensor_errors=63 cover intentional failures and 100-ms retries; this is not an ordinary S1/S2 timing window.",
+      "No physical SDA/SCL clamp or electrical stretch-timeout duration is measured.",
+      "The final STATUS shows normal MPU; no STATUS was taken inside either three-second injection.",
+      "TASKS/QSTAT are cumulative over the capture. RTC is wall duration including preemption, not pure AO CPU."
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "domain": "HOST_LOGIC_NOT_MCU",
+  "kernel": "FreeRTOS V11.1.0 POSIX",
+  "framework": "QP/C 8.1.6 FreeRTOS port",
+  "mcu_timings_or_stacks": false,
+  "bootstrap_model": "tick gated until BSP task entry; queue wait requires release",
+  "entry_adapter_enabled": true,
+  "test": "experiment-7"
+}

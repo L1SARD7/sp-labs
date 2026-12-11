@@ -1,0 +1,126 @@
+{
+  "result": "FOUR_EXPECTED_OVERFLOW_CONTRACTS_CONFIRMED",
+  "cases": {
+    "queue-strict": {
+      "case": "queue-strict",
+      "build_id": "src-2e674d7ba908",
+      "result": "EXPECTED_GUARD_ASSERTION_OBSERVED",
+      "source_library_file_id": "libfile_48f7b671832c81919319fb5de6c2fe0b",
+      "source_name": "queue-strict.vcd",
+      "source_sha256": "670693f771f51104e4bcd82ffce63c413ca072d05e94e6cd1f44a5a0bd878a79",
+      "capture_duration_s": 13.466070325,
+      "run_receipts": 1,
+      "expected_fatal": true,
+      "observed_fatal": {
+        "module": "qf_port",
+        "id": 630
+      },
+      "unexpected_fatal": false,
+      "terminal_marker": "END_FATAL",
+      "counters": null,
+      "configured_queue_length": 4,
+      "configured_data_pool_blocks": 16,
+      "planned_operations": 50,
+      "operation": "ISR queue posts",
+      "tx_framing_errors_after_initialization": 0,
+      "limits": [
+        "One controlled run; fault code/terminal marker or count contract is the test result, not product S3 timing.",
+        "Strict execution stops at the assertion; no completed50-operation count is claimed.",
+        "The unused UART_FLOOD input has an initial low false start at0ns, no stimulus bytes.",
+        "pool_free is captured before the query reply allocation; it is not an atomic snapshot of every pool and queue."
+      ]
+    },
+    "queue-margin": {
+      "case": "queue-margin",
+      "build_id": "src-253c18e596f9",
+      "result": "BOUNDED_REJECTION_PROGRESS_AND_COUNTS_CONFIRMED",
+      "source_library_file_id": "libfile_06d9c6f472208191bd9004a3351d3b4e",
+      "source_name": "queue-margin.vcd",
+      "source_sha256": "a49b32f728fce669d5aa9f9fb7153f939e56bf1d3543365ea5ca833fdd27752a",
+      "capture_duration_s": 8.924611675,
+      "run_receipts": 1,
+      "expected_fatal": false,
+      "observed_fatal": null,
+      "unexpected_fatal": false,
+      "terminal_marker": "DIAG_DONE",
+      "counters": {
+        "accepted": 3,
+        "rejected": 47,
+        "handled": 3,
+        "pool_free_at_query": 16
+      },
+      "configured_queue_length": 4,
+      "configured_data_pool_blocks": 16,
+      "planned_operations": 50,
+      "operation": "ISR queue posts",
+      "tx_framing_errors_after_initialization": 0,
+      "limits": [
+        "One controlled run; fault code/terminal marker or count contract is the test result, not product S3 timing.",
+        "Strict execution stops at the assertion; no completed50-operation count is claimed.",
+        "The unused UART_FLOOD input has an initial low false start at0ns, no stimulus bytes.",
+        "pool_free is captured before the query reply allocation; it is not an atomic snapshot of every pool and queue."
+      ]
+    },
+    "pool-strict": {
+      "case": "pool-strict",
+      "build_id": "src-f2a427251cb3",
+      "result": "EXPECTED_GUARD_ASSERTION_OBSERVED",
+      "source_library_file_id": "libfile_de9283bf40d4819180dbf388fb0bc498",
+      "source_name": "pool-strict.vcd",
+      "source_sha256": "18928637fa38a254fcb01e27a2f565350edf6dfd7de4d1b0c71f83294699b135",
+      "capture_duration_s": 13.39296885,
+      "run_receipts": 1,
+      "expected_fatal": true,
+      "observed_fatal": {
+        "module": "qf_dyn",
+        "id": 630
+      },
+      "unexpected_fatal": false,
+      "terminal_marker": "END_FATAL",
+      "counters": null,
+      "configured_queue_length": 4,
+      "configured_data_pool_blocks": 1,
+      "planned_operations": 2,
+      "operation": "mandatory Q_NEW allocations",
+      "tx_framing_errors_after_initialization": 0,
+      "limits": [
+        "One controlled run; fault code/terminal marker or count contract is the test result, not product S3 timing.",
+        "Strict execution stops at the assertion; no completed50-operation count is claimed.",
+        "The unused UART_FLOOD input has an initial low false start at0ns, no stimulus bytes.",
+        "pool_free is captured before the query reply allocation; it is not an atomic snapshot of every pool and queue."
+      ]
+    },
+    "pool-margin": {
+      "case": "pool-margin",
+      "build_id": "src-f10bd7d99cfc",
+      "result": "BOUNDED_REJECTION_PROGRESS_AND_COUNTS_CONFIRMED",
+      "source_library_file_id": "libfile_2e79dd48ad98819193c620a8b4134535",
+      "source_name": "pool-margin.vcd",
+      "source_sha256": "bdb3d804fc04a95ab0854963f223310c64b392bc30ca0a7c473e174696ff9ba6",
+      "capture_duration_s": 4.459054725,
+      "run_receipts": 1,
+      "expected_fatal": false,
+      "observed_fatal": null,
+      "unexpected_fatal": false,
+      "terminal_marker": "DIAG_DONE",
+      "counters": {
+        "accepted": 1,
+        "rejected": 49,
+        "handled": 1,
+        "pool_free_at_query": 1
+      },
+      "configured_queue_length": 4,
+      "configured_data_pool_blocks": 1,
+      "planned_operations": 50,
+      "operation": "optional ISR pool allocations",
+      "tx_framing_errors_after_initialization": 0,
+      "limits": [
+        "One controlled run; fault code/terminal marker or count contract is the test result, not product S3 timing.",
+        "Strict execution stops at the assertion; no completed50-operation count is claimed.",
+        "The unused UART_FLOOD input has an initial low false start at0ns, no stimulus bytes.",
+        "pool_free is captured before the query reply allocation; it is not an atomic snapshot of every pool and queue."
+      ]
+    }
+  },
+  "interpretation": "Mandatory queue/pool operations assert at resource exhaustion. Optional/margin operations count rejections and continue; the one dynamically allocated pool-margin event is handled and its block is free again at the later query."
+}

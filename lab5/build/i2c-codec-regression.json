@@ -1,0 +1,100 @@
+{
+  "result": "PASS_LOCAL_REGRESSIONS_ONLY",
+  "build_id": "src-0f18b2dd04f0",
+  "elf_sha256": "1974c92ffa21cddbee5be8c55b7f0330bf177735716b5ae7e85521cc10ef0114",
+  "previous_actual_wokwi": {
+    "build_id": "src-d3668abaae6b",
+    "evidence": "wokwi-d366-vcd/wire.json",
+    "console": "wokwi-d366-vcd/console.log",
+    "result": "FAIL_LOAD_REQUIREMENTS",
+    "fatal": false,
+    "window_us": 60001743,
+    "wire_packets": 14,
+    "wire_status_requests": 560,
+    "wire_framing_errors": 0,
+    "imu_n": 2411,
+    "imu_missed": 573,
+    "load_permille": 997,
+    "rx_bytes": 3880,
+    "rx_dropped": 114,
+    "rx_ore": 0,
+    "successful_saves_in_report": 9,
+    "storage_completions_in_report": 13,
+    "last_verify_generation": 11,
+    "last_verify_records": 0
+  },
+  "normal_changes": [
+    "At most4 I2C operations per bsp_i2c_step, same START/ACK/NACK/STOP and6us holds. MPU request uses3 calls instead of12.",
+    "USART1 FIFOEN requested; bounded RX drain still works without a FIFO. Wokwi FIFO implementation is unverified.",
+    "Same CRC32 polynomial/image layout,4-entry2-bit table.",
+    "Shared bounded decimal formatter,32-bit fast path with full64-bit fallback.",
+    "Compact full-range unsigned division runtime; ABI and numeric reference tests in division-arm-validation.json."
+  ],
+  "io_reference": "i2c-driver-legacy-358.json",
+  "io_current": "i2c-driver-arm-validation.json",
+  "codec_reference": "codec-legacy-358.json",
+  "codec_current": "codec-arm-validation.json",
+  "instruction_counts": {
+    "previous": {
+      "crc_784_bytes": 54889,
+      "decimal_123456789": 3114
+    },
+    "new": {
+      "crc_784_bytes": 29801,
+      "decimal_123456789": 721
+    }
+  },
+  "limits": [
+    "I2C probe executes ARM compiled from the production IO source, with modeled GPIO/slave/time. It is not a whole-device Wokwi emulator.",
+    "Codec ARM execution uses linked product functions; native CRC is independently compared with zlib.",
+    "Instruction counts are not Wokwi microseconds, application throughput, or a performance PASS."
+  ],
+  "current_wokwi": "NOT_RUN",
+  "latest_actual_wokwi": {
+    "build_id": "src-385d1e314571",
+    "evidence": "wokwi-385-vcd/wire.json",
+    "result": "FAIL_IMU_TIMING_REQUIREMENTS",
+    "fatal": false,
+    "window_us": 60004997,
+    "wire_packets": 34,
+    "wire_status_requests": 1360,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1360,
+    "status_receipts_and_responses_including_manual": 1361,
+    "imu_n": 1950,
+    "imu_missed": 1009,
+    "load_permille": 992,
+    "rx_bytes": 9542,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "successful_saves_in_report": 33,
+    "successful_s3_saves_including_after_DONE": 35,
+    "last_verify_generation": 36,
+    "last_verify_records": 0,
+    "physical_stress_windows": [
+      {
+        "start_ns": 22636470750,
+        "end_ns": 82642447250,
+        "duration_s": 60.0059765,
+        "imu_start_edges": 1951,
+        "imu_start_gap_us_min_median_max": [
+          15714.45,
+          21018.25,
+          82127.5
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 100,
+      "Sensor": 180,
+      "Controller": 224,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 4,
+    "native_sensor_priority": 3,
+    "clock_backsteps": 3306,
+    "tick_defer_count": 18543
+  }
+}

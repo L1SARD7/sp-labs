@@ -1,0 +1,13 @@
+[wokwi]
+version = 1
+firmware = "build/firmware.hex"
+elf = "build/firmware.elf"
+vcdFile = "lr4-metrics.vcd"
+
+[[chip]]
+name = "w25q64"
+binary = "chips/w25q64.chip.wasm"
+
+[[chip]]
+name = "lab3-source-v5"
+binary = "chips/lab3-source-v5.chip.wasm"

@@ -1,0 +1,13 @@
+BOOT lab=5 build=HOST_LOGIC release=rebuilt domain=HOST_LOGIC framework=QP/C-8.1.6 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=56160 domain=HOST_LOGIC
+CONSOLE_READY input_echo=ON backspace=ON
+> CMD received="auto off"
+> CMD received="period 20"
+> CMD received="save"
+> EVENT seq=1 t_ms=214 type=IMPACT value=2200 crc=OK
+CMD received="status"
+> STATUS t_us=381461 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+HOST_STATUS_PREEMPT native_priority=2 delay_us=30000 sensor_starts=2
+qp-product: tests/host/qp_product.c:149: bsp_drop_rx: Assertion `!"RX loss"' failed.
+

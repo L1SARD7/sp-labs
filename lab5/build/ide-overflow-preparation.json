@@ -1,0 +1,34 @@
+{
+  "result": "STATIC_PREPARATION_CHECKS_PASS",
+  "variants": [
+    {
+      "variant": "queue-strict",
+      "build_id": "src-2e674d7ba908",
+      "ready_image_hashes_match": true,
+      "wokwi_run": "MEASURED_EXPECTED_FATAL_NEGATIVE_CONTROL",
+      "subsequent_wokwi_evidence": "wokwi-queue-strict-vcd/evidence.json"
+    },
+    {
+      "variant": "queue-margin",
+      "build_id": "src-253c18e596f9",
+      "ready_image_hashes_match": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-queue-margin-vcd/evidence.json"
+    },
+    {
+      "variant": "pool-strict",
+      "build_id": "src-f2a427251cb3",
+      "ready_image_hashes_match": true,
+      "wokwi_run": "MEASURED_EXPECTED_FATAL_NEGATIVE_CONTROL",
+      "subsequent_wokwi_evidence": "wokwi-pool-strict-vcd/evidence.json"
+    },
+    {
+      "variant": "pool-margin",
+      "build_id": "src-f10bd7d99cfc",
+      "ready_image_hashes_match": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-pool-margin-vcd/evidence.json"
+    }
+  ],
+  "scope": "Ready paths, TOML parse, image hashes; no runtime PASS for these four cases."
+}

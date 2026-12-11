@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "domain": "LINKED_ARM_DIVISION_ABI_AND_INDEPENDENT_NATIVE_REFERENCE_NOT_WOKWI",
+  "elf_sha256": "042ec347cd5395c6ffdf0672a6c722b7a2c06716d27a327c4b45f28f90640b1f",
+  "unsigned32_pairs": 8272,
+  "unsigned64_pairs": 8507,
+  "quotient_only_aliases": [
+    "__aeabi_uidiv"
+  ],
+  "preserved_registers": "r4-r11 and sp",
+  "c_remainder_pointer_and_null": true,
+  "c_api": "LINKED_AND_CHECKED",
+  "native_pairs": 0,
+  "nonzero_divisors_only": false,
+  "zero_divisor_default_callback_cases": 4
+}

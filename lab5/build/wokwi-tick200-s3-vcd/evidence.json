@@ -1,0 +1,336 @@
+{
+  "domain": "ACTUAL_WOKWI_KERNEL_TICK200_S3_WITH_POSTCHECKS",
+  "result": "FULL_S3_UART_FLASH_VERIFIED_TIMING_LIMITS_REMAIN",
+  "build_id": "src-e472e4dcab16",
+  "elf_sha256": "71dc51f9053a8c64cd0a0869e66b0ee626889a8ac282a3d7eb792b758414d6ee",
+  "source_library_file_id": "libfile_4235082bd5708191b05e2bf109382482",
+  "source_name": "tick200-s3(1).vcd",
+  "source_sha256": "7ba3cd9be5ffb9c442e316324dbe395bc7e72c1231d546ca215736b1dc1a9306",
+  "capture_duration_s": 121.298031,
+  "configured_kernel_tick_hz": 200,
+  "window_us": 60012509,
+  "physical_stress_windows": [
+    {
+      "start_ns": 30565440750,
+      "end_ns": 90578878250,
+      "duration_s": 60.0134375,
+      "imu_start_edges": 2966,
+      "imu_start_gap_us_min_median_max": [
+        15844.175,
+        19999.5,
+        43359.25
+      ]
+    }
+  ],
+  "accepted_status_requests": 1400,
+  "full_status_responses": 1400,
+  "rx_dropped": 0,
+  "rx_ore": 0,
+  "tx_dropped": 0,
+  "successful_automatic_saves": 35,
+  "last_verify_generation": 35,
+  "last_verify_records": 0,
+  "manual_save_after_done": false,
+  "fatal": false,
+  "timed_s3_input_errors": 0,
+  "manual_input_errors_outside_s3": [
+    "ERROR: use English.",
+    "ERROR: use English."
+  ],
+  "auto_off_command_accepted": false,
+  "setup_note": "The manual auto off line was rejected before S3. Initial RUN was untimed S1; explicit period 20 and s3 were accepted. Rejected VERIFY after DONE was corrected and accepted. This GUI capture is not an actual CLI runner invocation.",
+  "report": {
+    "header": "REPORT build=src-e472e4dcab16 scenario=S3 window_us=60012509 imu_period_us=20000",
+    "stats": {
+      "imu": {
+        "n": 2965,
+        "min_us": 6867,
+        "avg_us": 8510,
+        "max_us": 12046
+      },
+      "ntc": {
+        "n": 60,
+        "min_us": 7853,
+        "avg_us": 9168,
+        "max_us": 11810
+      },
+      "lid": {
+        "n": 5590,
+        "min_us": 0,
+        "avg_us": 93,
+        "max_us": 2244
+      },
+      "command": {
+        "n": 35,
+        "min_us": 49,
+        "avg_us": 52,
+        "max_us": 142
+      },
+      "storage": {
+        "n": 35,
+        "min_us": 1344421,
+        "avg_us": 1440183,
+        "max_us": 1486420
+      },
+      "event": {
+        "n": 35,
+        "min_us": 1204,
+        "avg_us": 1995,
+        "max_us": 14456
+      },
+      "uart_tx": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "loop_work": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "loop_period": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "probe_latency": {
+        "n": 35,
+        "min_us": 415,
+        "avg_us": 9301,
+        "max_us": 26448
+      },
+      "command_latency": {
+        "n": 1400,
+        "min_us": 9011,
+        "avg_us": 21359,
+        "max_us": 34367
+      }
+    },
+    "jitter": {
+      "imu": {
+        "n": 2964,
+        "min_us": -4089,
+        "max_us": 23140,
+        "avg_abs_us": 560,
+        "missed": 35
+      },
+      "ntc": {
+        "n": 59,
+        "min_us": -1123,
+        "max_us": 1122,
+        "avg_abs_us": 177,
+        "missed": 0
+      }
+    },
+    "hist": {
+      "imu": [
+        1746,
+        793,
+        390,
+        17,
+        18,
+        0
+      ],
+      "ntc": [
+        32,
+        22,
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "lines": [
+      "REPORT build=src-e472e4dcab16 scenario=S3 window_us=60012509 imu_period_us=20000",
+      "STAT name=imu n=2965 min_us=6867 avg_us=8510 max_us=12046",
+      "STAT name=ntc n=60 min_us=7853 avg_us=9168 max_us=11810",
+      "STAT name=lid n=5590 min_us=0 avg_us=93 max_us=2244",
+      "STAT name=command n=35 min_us=49 avg_us=52 max_us=142",
+      "STAT name=storage n=35 min_us=1344421 avg_us=1440183 max_us=1486420",
+      "STAT name=event n=35 min_us=1204 avg_us=1995 max_us=14456",
+      "STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=probe_latency n=35 min_us=415 avg_us=9301 max_us=26448",
+      "STAT name=command_latency n=1400 min_us=9011 avg_us=21359 max_us=34367",
+      "JITTER name=imu n=2964 min_us=-4089 max_us=23140 avg_abs_us=560 missed=35",
+      "HIST name=imu 1746 793 390 17 18 0",
+      "JITTER name=ntc n=59 min_us=-1123 max_us=1122 avg_abs_us=177 missed=0",
+      "HIST name=ntc 32 22 5 0 0 0",
+      "LOAD busy_us=54508034 window_us=60012509 permille=908",
+      "MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=9829 journal_bytes=776 snapshot_bytes=792",
+      "COUNTS commands=1400 rx_dropped=0 rx_ore=0 probes=35 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=35",
+      "STARTUP first_imu_us=145653 first_ntc_us=144960",
+      "END_REPORT"
+    ],
+    "load": {
+      "busy_us": 54508034,
+      "window_us": 60012509,
+      "permille": 908
+    },
+    "mem": {
+      "stack_used": 456,
+      "heap_attempts": 0,
+      "heap_used": 0,
+      "stack_reserved": 1024,
+      "rx_bytes": 9829,
+      "journal_bytes": 776,
+      "snapshot_bytes": 792
+    },
+    "counts": {
+      "commands": 1400,
+      "rx_dropped": 0,
+      "rx_ore": 0,
+      "probes": 35,
+      "event_dropped": 0,
+      "sensor_errors": 0,
+      "oversized_commands": 0,
+      "saves": 35
+    },
+    "startup": {
+      "first_imu_us": 145653,
+      "first_ntc_us": 144960
+    },
+    "build": "src-e472e4dcab16",
+    "scenario": "S3",
+    "window_us": "60012509",
+    "imu_period_us": "20000"
+  },
+  "imu_missed": 35,
+  "imu_samples": 2965,
+  "load_permille": 908,
+  "probe_firmware_max_us": 26448,
+  "probe_physical_us": {
+    "n": 35,
+    "min": 525.5,
+    "median": 8719.25,
+    "avg": 9657.63357142857,
+    "p95": 24983.75,
+    "max": 26836.5
+  },
+  "wire_response_completion_from_input_line_stop_us": {
+    "n": 1400,
+    "min": 48658.85,
+    "median": 542625.2,
+    "avg": 550816.4664107143,
+    "p95": 1017866.95,
+    "max": 1434068.175
+  },
+  "wire_backlog_peak": 40,
+  "kernel_body_gpio": {
+    "scope": "PA15 bracket around kernel service body; includes preemption inside the bracket, excludes clock/read prefix and IRQ prologue/epilogue",
+    "s3_pulses": 11919,
+    "physical_pulse_rate_hz": 198.60552063860698,
+    "start_intervals_us": {
+      "n": 11918,
+      "min": 910.675,
+      "median": 4999.9,
+      "avg": 5035.1359057727805,
+      "p95": 6002.375,
+      "max": 18905.9
+    },
+    "pulse_width_us": {
+      "n": 11919,
+      "min": 74.1,
+      "median": 165.0,
+      "avg": 185.73362278714657,
+      "p95": 360.25,
+      "max": 5071.85
+    },
+    "high_time_s3_us": 2213759.05,
+    "high_time_share_permille": 36.88772285373589
+  },
+  "imu_long_gaps_over_30ms": 35,
+  "imu_long_gaps_crossing_go": 35,
+  "imu_long_gap_us": {
+    "n": 35,
+    "min": 36450.0,
+    "median": 40427.425,
+    "avg": 39761.817142857144,
+    "p95": 43139.5,
+    "max": 43359.25
+  },
+  "tasks": [
+    {
+      "name": "Logger",
+      "priority": 1,
+      "state": 2,
+      "runtime_us": 13521936,
+      "permille": 118,
+      "stack_reserved_bytes": 704,
+      "stack_free_min_bytes": 92
+    },
+    {
+      "name": "Console",
+      "priority": 2,
+      "state": 0,
+      "runtime_us": 3127730,
+      "permille": 27,
+      "stack_reserved_bytes": 632,
+      "stack_free_min_bytes": 236
+    },
+    {
+      "name": "Sensor",
+      "priority": 3,
+      "state": 2,
+      "runtime_us": 12942350,
+      "permille": 113,
+      "stack_reserved_bytes": 576,
+      "stack_free_min_bytes": 196
+    },
+    {
+      "name": "Controller",
+      "priority": 2,
+      "state": 2,
+      "runtime_us": 13730551,
+      "permille": 119,
+      "stack_reserved_bytes": 896,
+      "stack_free_min_bytes": 216
+    },
+    {
+      "name": "Bus",
+      "priority": 4,
+      "state": 2,
+      "runtime_us": 39386533,
+      "permille": 343,
+      "stack_reserved_bytes": 576,
+      "stack_free_min_bytes": 232
+    },
+    {
+      "name": "IDLE",
+      "priority": 0,
+      "state": 1,
+      "runtime_us": 31898459,
+      "permille": 278,
+      "stack_reserved_bytes": 320,
+      "stack_free_min_bytes": 236
+    }
+  ],
+  "os_counts": {
+    "at_us": 114657247,
+    "native_total_us": 114520455,
+    "kernel_tick_hz": 200,
+    "irq_us": 14131736,
+    "tx_dropped": 0,
+    "clock_backsteps": 4472,
+    "defer": 15466
+  },
+  "lost_lines_logs_probes_echo": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "tasks_qstat_scope": "Global uptime after S3 and subsequent S1 monitoring; not a S3-only CPU attribution.",
+  "hourly_soak": false,
+  "limits": [
+    "35 missed IMU samples remain; timed S3 is not a zero-missed timing PASS.",
+    "The normal reference has36 SAVE/1440 requests, whereas this capture has35 SAVE/1400 requests; observed differences cannot all be attributed to tick frequency.",
+    "One PA15 pulse brackets a kernel service body, which may catch up multiple ticks; widths include preemption and exclude IRQ prefix/suffix. Not total kernel/IRQ CPU time.",
+    "Raw uptime counters retain4472 clock_backsteps and15466 deferrals; timestamp clamping is not zero measurement error.",
+    "Only one complete S3 with postchecks. No physical power-loss or hourly stability claim."
+  ]
+}

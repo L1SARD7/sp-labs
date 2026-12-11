@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "domain": "ACTUAL_ARM_CODEC_AND_NATIVE_C_ZLIB_REFERENCE_NOT_WOKWI",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "arm_crc_cases": 16,
+  "arm_streaming_crc_cases": 36,
+  "crc_api": "crc32_update",
+  "arm_decimal_and_truncation_cases": 700,
+  "instruction_counts": {
+    "crc_784_bytes": 30583,
+    "decimal_123456789": 721
+  },
+  "host_crc": {
+    "prefixes_including_empty": 4097,
+    "unaligned_ranges": 256
+  }
+}

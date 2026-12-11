@@ -1,0 +1,34 @@
+BOOT lab=5 build=src-6104ccd6c160 domain=Wokwi kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=393694 domain=Wokwi
+CONSOLE_READY
+> aito   uto off
+CMD received="auto off"
+> period 10
+CMD received="period 10"
+> s1
+CMD received="s1"
+> RUN scenario=S1 seconds=60 t_us=11685349 domain=Wokwi
+REPORT build=src-6104ccd6c160 scenario=S1 window_us=60011189 imu_period_us=10000
+STAT name=imu n=5944 min_us=6681 avg_us=7560 max_us=9115
+STAT name=ntc n=60 min_us=1549 avg_us=3946 max_us=11490
+STAT name=lid n=3806 min_us=73 avg_us=104 max_us=18059
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0
+STAT name=storage n=0 min_us=0 avg_us=0 max_us=0
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0
+JITTER name=imu n=5943 min_us=-1270 max_us=8885 avg_abs_us=784 missed=56
+HIST name=imu 244 3074 2569 56 0 0
+JITTER name=ntc n=59 min_us=-7228 max_us=7499 avg_abs_us=1770 missed=0
+HIST name=ntc 16 18 13 12 0 0
+LOAD busy_us=58186274 window_us=60011189 permille=969
+MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=28 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=0
+STARTUP first_imu_us=139871 first_ntc_us=139223
+END_REPORT
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+RUN scenario=S1 seconds=0 t_us=72424616 domain=Wokwi

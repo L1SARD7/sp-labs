@@ -1,0 +1,49 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "power-cut.vcd",
+  "sha256": "2a68bb9441736bc9da94c2a5dc5b152ab1ff36bd77cf4900e6ce79bd7c0c1bdf",
+  "duration_s": 57.900703,
+  "baud": 115200,
+  "signals": {
+    "FLASH_CS": 539,
+    "FLASH_SCK": 89585,
+    "KERNEL_TICK_BODY": 95695,
+    "FLASH_MOSI": 2079,
+    "FLASH_MISO": 611,
+    "UART_RX": 267,
+    "LONG_TASK": 5,
+    "UART_TX": 5664
+  },
+  "flood_channel_captured": false,
+  "flood_decoded_bytes": 0,
+  "flood_framing_errors": [],
+  "rx_channel_captured": true,
+  "rx_decoded_bytes": 43,
+  "rx_framing_errors": [],
+  "batches": [],
+  "tx_decoded_bytes": 906,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-25674315d29d"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {
+    "auto off": 1,
+    "period 20": 1,
+    "save": 2,
+    "status": 1,
+    "verify": 1
+  },
+  "verify_lines": [
+    "> SAVED status=OK generation=1 records=1\r"
+  ],
+  "fatal_lines": [
+    "> \u0000\u0000BOOT lab=5 build=src-25674315d29d clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1\u0010FATAL qp mo"
+  ],
+  "report_blocks": []
+}

@@ -1,0 +1,61 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "lr5-metrics(20261204-204602).vcd",
+  "sha256": "1348e5b37cab574c00635a736c6f4f726c718f0e31d489083ca83a4d79983140",
+  "duration_s": 196.31417725,
+  "baud": 115200,
+  "signals": {
+    "SDA": 630886,
+    "REACT": 1,
+    "IMU_TASK": 17370,
+    "LONG_TASK": 3,
+    "DISPATCH_TOGGLE": 71936,
+    "UART_TX": 66778,
+    "STRESS_EN": 1,
+    "UART_FLOOD": 116
+  },
+  "flood_decoded_bytes": 16,
+  "flood_framing_errors": [],
+  "batches": [
+    {
+      "first_ns": 0,
+      "last_ns": 1302000,
+      "count": 16,
+      "status_commands": 0,
+      "is_exact_280_status_bytes": false,
+      "prefix": "SOURCE_V5_READY\n"
+    }
+  ],
+  "tx_decoded_bytes": 10840,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-9824e92b48cf"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {
+    "auto off": 1,
+    "log": 2,
+    "period 20": 1,
+    "qstat": 1,
+    "save": 1,
+    "stats": 3,
+    "status": 3,
+    "task": 1,
+    "tasks": 1,
+    "verify": 1
+  },
+  "verify_lines": [
+    "> SAVED status=OK generation=1 records=32\r"
+  ],
+  "fatal_lines": [],
+  "report_blocks": [
+    "REPORT build=src-9824e92b48cf scenario=S1 window_us=19996965 imu_period_us=20000\r\nSTAT name=imu n=198 min_us=2298 avg_us=2369 max_us=2701\r\nSTAT name=ntc n=20 min_us=1271 avg_us=1787 max_us=2884\r\nSTAT name=lid n=2006 min_us=73 avg_us=81 max_us=114\r\nSTAT name=command n=3 min_us=50 avg_us=1334 max_us=3845\r\nSTAT name=storage n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=event n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=command_latency n=4 min_us=1688357 avg_us=3260321 max_us=5359805\r\nJITTER name=imu n=92 min_us=80999 max_us=83071 avg_abs_us=81390 missed=377\r\nHIST name=imu 0 0 0 0 92 0\r\nJITTER name=ntc n=19 min_us=-1227 max_us=1227 avg_abs_us=259 missed=0\r\nHIST name=ntc 13 2 4 0 0 0\r\nLOAD busy_us=5671924 window_us=19996965 permille=283\r\nMEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=41 journal_bytes=776 snapshot_bytes=792\r\nCOUNTS commands=4 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=198 oversized_commands=0 saves=0\r\nSTARTUP first_imu_us=0 first_ntc_us=131584\r\nEND_REPORT",
+    "REPORT build=src-9824e92b48cf scenario=S1 window_us=37673876 imu_period_us=20000\r\nSTAT name=imu n=771 min_us=2288 avg_us=5847 max_us=9473\r\nSTAT name=ntc n=37 min_us=1271 avg_us=2038 max_us=8687\r\nSTAT name=lid n=3992 min_us=73 avg_us=80 max_us=436\r\nSTAT name=command n=5 min_us=50 avg_us=3502 max_us=9304\r\nSTAT name=storage n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=event n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=command_latency n=6 min_us=1688357 avg_us=2940070 max_us=5359805\r\nJITTER name=imu n=665 min_us=-111 max_us=92326 avg_abs_us=20718 missed=692\r\nHIST name=imu 493 2 1 0 169 0\r\nJITTER name=ntc n=36 min_us=-4042 max_us=3952 avg_abs_us=431 missed=0\r\nHIST name=ntc 25 3 8 0 0 0\r\nLOAD busy_us=14367358 window_us=37673876 permille=381\r\nMEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=54 journal_bytes=776 snapshot_bytes=792\r\nCOUNTS commands=6 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=274 oversized_commands=0 saves=0\r\nSTARTUP first_imu_us=28134938 first_ntc_us=131584\r\nEND_REPORT",
+    "REPORT build=src-9824e92b48cf scenario=S1 window_us=180057588 imu_period_us=20000\r\nSTAT name=imu n=7890 min_us=2288 avg_us=7577 max_us=10749\r\nSTAT name=ntc n=180 min_us=1271 avg_us=1912 max_us=8687\r\nSTAT name=lid n=21337 min_us=72 avg_us=84 max_us=3140\r\nSTAT name=command n=11 min_us=50 avg_us=3900 max_us=12955\r\nSTAT name=storage n=1 min_us=895050 avg_us=895050 max_us=895050\r\nSTAT name=event n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=command_latency n=13 min_us=833196 avg_us=2549156 max_us=5359805\r\nJITTER name=imu n=7784 min_us=-3253 max_us=92326 avg_abs_us=1779 missed=692\r\nHIST name=imu 7534 43 38 0 169 0\r\nJITTER name=ntc n=179 min_us=-4042 max_us=3952 avg_abs_us=143 missed=0\r\nHIST name=ntc 162 8 9 0 0 0\r\nLOAD busy_us=107017068 window_us=180057588 permille=594\r\nMEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=102 journal_bytes=776 snapshot_bytes=792\r\nCOUNTS commands=13 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=274 oversized_commands=0 saves=1\r\nSTARTUP first_imu_us=28134938 first_ntc_us=131584\r\nEND_REPORT"
+  ]
+}

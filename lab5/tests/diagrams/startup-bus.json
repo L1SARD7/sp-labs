@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu",
+      "top": 40,
+      "left": 330,
+      "attrs": {
+        "accelZ": "1"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "scl_pullup",
+      "top": 2,
+      "left": 230,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "sda_pullup",
+      "top": -19,
+      "left": 230,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-ntc-temperature-sensor",
+      "id": "ntc",
+      "top": 180,
+      "left": -176,
+      "attrs": {
+        "temperature": "25",
+        "beta": "3977"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "lid",
+      "top": 290,
+      "left": -145,
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "type": "chip-w25q64",
+      "id": "flash",
+      "top": 190,
+      "left": 327,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": -127,
+      "left": -160,
+      "attrs": {
+        "channelNames": "SDA,REACT,IMU_TASK,LONG_TASK,DISPATCH_TOGGLE,UART_TX,STRESS_EN,UART_FLOOD",
+        "bufferSize": "2000000",
+        "triggerMode": "off"
+      }
+    },
+    {
+      "type": "chip-lab3-source-v5",
+      "id": "stimulus",
+      "top": 355,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "fault",
+      "top": -75,
+      "left": 340,
+      "attrs": {
+        "value": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "sda_clamp",
+      "top": -175,
+      "left": 340,
+      "attrs": {
+        "bounce": "0",
+        "color": "red"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "nucleo:PA2",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "imu:SCL",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "imu:SDA",
+      "green",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "imu:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "imu:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "imu:AD0",
+      "black",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "scl_pullup:1",
+      "red",
+      []
+    ],
+    [
+      "scl_pullup:2",
+      "imu:SCL",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "sda_pullup:1",
+      "red",
+      []
+    ],
+    [
+      "sda_pullup:2",
+      "imu:SDA",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA0",
+      "ntc:OUT",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "ntc:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "ntc:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PA1",
+      "lid:2",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "lid:1",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB0.1",
+      "flash:CS",
+      "brown",
+      []
+    ],
+    [
+      "nucleo:PB3",
+      "flash:SCK",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "flash:DO",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:PB5",
+      "flash:DI",
+      "green",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "flash:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "flash:WP",
+      "red",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "flash:HOLD",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "flash:GND",
+      "black",
+      []
+    ],
+    [
+      "logic:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "logic:D1",
+      "nucleo:PA8",
+      "gray",
+      []
+    ],
+    [
+      "logic:D2",
+      "nucleo:PA4",
+      "gray",
+      []
+    ],
+    [
+      "logic:D3",
+      "nucleo:PA6",
+      "gray",
+      []
+    ],
+    [
+      "logic:D4",
+      "nucleo:PB1",
+      "gray",
+      []
+    ],
+    [
+      "logic:D5",
+      "nucleo:PA2",
+      "gray",
+      []
+    ],
+    [
+      "logic:D6",
+      "nucleo:PA7",
+      "gray",
+      []
+    ],
+    [
+      "logic:D7",
+      "nucleo:PA10",
+      "gray",
+      []
+    ],
+    [
+      "stimulus:GO",
+      "nucleo:PA6",
+      "orange",
+      []
+    ],
+    [
+      "stimulus:EN",
+      "nucleo:PA7",
+      "green",
+      []
+    ],
+    [
+      "stimulus:EVENT",
+      "nucleo:PA9",
+      "purple",
+      []
+    ],
+    [
+      "stimulus:TX",
+      "nucleo:PA10",
+      "blue",
+      []
+    ],
+    [
+      "stimulus:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "fault:2",
+      "imu:SDA",
+      "green",
+      []
+    ],
+    [
+      "fault:1",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sda_clamp:1.l",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sda_clamp:2.l",
+      "nucleo:PB9",
+      "green",
+      []
+    ],
+    [
+      "logic:D0",
+      "nucleo:PB9",
+      "green",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

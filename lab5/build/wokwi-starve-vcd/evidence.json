@@ -1,0 +1,34 @@
+{
+  "domain": "ACTUAL_WOKWI_BLOCK_STARVE_STACK_DIAGNOSTIC",
+  "elf_sha256": "b15b2568bab9145ccfd21e17e13c38589f0e7d3595b8837740fc53a48752a96f",
+  "actual": {
+    "case": "starve",
+    "build_id": "src-cbd68fdffd7d",
+    "result": "SELF_POST_STARVATION_WINDOW_OBSERVED",
+    "source_library_file_id": "libfile_afc5caf1774c8191b4fb250b83aba7fe",
+    "source_name": "starve.vcd",
+    "source_sha256": "1daa0820d38c885cb45d901f4bf6ce467beb2babe5d4da8ad53644fabbe00448",
+    "capture_duration_s": 5.696880425,
+    "run_receipts": 1,
+    "expected_fatal": false,
+    "observed_fatal": null,
+    "unexpected_fatal": false,
+    "terminal_marker": "DIAG_DONE",
+    "metrics": {
+      "observation_window_us": 100215,
+      "non_idle_accounted_us": 100215,
+      "reserved_c": 0,
+      "accounted_idle_us": 0
+    },
+    "tx_framing_errors_after_initialization": 0,
+    "limits": [
+      "One controlled diagnostic run, not normal product S3 or an hourly soak.",
+      "UART_FLOOD is unused; the only decoder false starts are at initial time 0 ns.",
+      "STARVATION busy is window minus tracked IDLE; it includes IRQ/kernel activity, not pure Sensor CPU.",
+      "No claim that every lower-priority AO was runnable; IDLE availability is sufficient for this observation.",
+      "ALARM latency ends at handler entry before formatting; it is distinct from the physical GPIO reaction endpoint.",
+      "Logger-block ALARM is emitted after DIAG_DONE and is included in this capture.",
+      "RESOURCE_OWNER in bus-block is the generic client result prefix; the selected build and DIAG_READY identify bus-block."
+    ]
+  }
+}

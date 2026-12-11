@@ -1,0 +1,98 @@
+name: LR3 LR4 scl-fault
+version: 1
+steps:
+- set-control:
+    part-id: scl_clamp
+    name: pressed
+    value: 0
+- wait-serial: CONSOLE_READY
+- write-serial:
+  - 97
+  - 117
+  - 116
+  - 111
+  - 32
+  - 111
+  - 102
+  - 102
+  - 13
+- wait-serial: CMD received="auto off"
+- write-serial:
+  - 112
+  - 101
+  - 114
+  - 105
+  - 111
+  - 100
+  - 32
+  - 50
+  - 48
+  - 13
+- wait-serial: CMD received="period 20"
+- write-serial:
+  - 115
+  - 116
+  - 97
+  - 116
+  - 117
+  - 115
+  - 13
+- wait-serial: CMD received="status"
+- wait-serial: mpu=OK
+- set-control:
+    part-id: scl_clamp
+    name: pressed
+    value: 1
+- wait-serial: type=MPU_FAULT value=2 crc=OK
+- delay: 2000ms
+- write-serial:
+  - 115
+  - 116
+  - 97
+  - 116
+  - 117
+  - 115
+  - 13
+- wait-serial: CMD received="status"
+- wait-serial: mpu=TIMEOUT
+- write-serial:
+  - 115
+  - 116
+  - 97
+  - 116
+  - 115
+  - 13
+- wait-serial: CMD received="stats"
+- wait-serial: END_REPORT
+- set-control:
+    part-id: scl_clamp
+    name: pressed
+    value: 0
+- wait-serial: type=MPU_RECOVERED value=0 crc=OK
+- delay: 1000ms
+- write-serial:
+  - 115
+  - 116
+  - 97
+  - 116
+  - 117
+  - 115
+  - 13
+- wait-serial: CMD received="status"
+- wait-serial: mpu=OK
+- write-serial:
+  - 108
+  - 111
+  - 103
+  - 13
+- wait-serial: CMD received="log"
+- wait-serial: LOG_END
+- write-serial:
+  - 115
+  - 116
+  - 97
+  - 116
+  - 115
+  - 13
+- wait-serial: CMD received="stats"
+- wait-serial: END_REPORT

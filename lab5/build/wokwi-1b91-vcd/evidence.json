@@ -1,0 +1,74 @@
+{
+  "domain": "ACTUAL_WOKWI_NOT_CURRENT_BUILD",
+  "source_library_file_id": "libfile_7a3f779b4f9c8191a9c6f2ea053a281f",
+  "source_name": "lr5-metrics(9).vcd",
+  "source_sha256": "0f612a4bf20816c013b746d6db395566a350cd3ccc7b192dcabb2984eb99c5b7",
+  "actual": {
+    "build_id": "src-1b91b8768750",
+    "evidence": "wokwi-1b91-vcd/wire.json",
+    "result": "FAIL_UART_LOSS_AND_IMU_TIMING_REQUIREMENTS",
+    "completed_timed_s3": true,
+    "functional_s3_completed_losslessly": false,
+    "fatal": false,
+    "capture_duration_s": 334.58245475,
+    "hourly_soak": false,
+    "window_us": 60004155,
+    "wire_packets": 34,
+    "wire_status_requests": 1360,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1359,
+    "status_receipts_and_responses": 1359,
+    "unanswered_status_requests": 1,
+    "imu_n": 2957,
+    "imu_missed": 43,
+    "imu_count_deficit_vs_3000": 43,
+    "imu_max_report_jitter_us": 27102,
+    "load_permille": 992,
+    "rx_bytes": 9523,
+    "rx_dropped": 7,
+    "rx_ore": 0,
+    "successful_saves_in_report": 33,
+    "successful_s3_saves_including_after_DONE": 34,
+    "successful_saves_after_DONE": 1,
+    "last_verify_generation": 34,
+    "last_verify_records": 0,
+    "storage_max_us_in_report": 1800820,
+    "probe_latency_max_us_in_report": 20848,
+    "command_latency_max_us_in_report": 25906,
+    "physical_stress_windows": [
+      {
+        "start_ns": 5404262525,
+        "end_ns": 65411031500,
+        "duration_s": 60.006768975,
+        "imu_start_edges": 2957,
+        "imu_start_gap_us_min_median_max": [
+          12791.0,
+          19998.0,
+          47035.725
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 100,
+      "Sensor": 180,
+      "Controller": 216,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 2,
+    "native_sensor_priority": 3,
+    "native_controller_priority": 4,
+    "clock_backsteps": 1810,
+    "tick_defer_count": 55202,
+    "lost_lines_logs_probes_echo": [
+      7,
+      0,
+      0,
+      0
+    ],
+    "wire_backlog_peak": 41
+  },
+  "tx_decoder_note": "One framing candidate at0ns is initial low before UART initialization; no later TX framing errors. All34flood packets decode exactly.",
+  "interpretation": "Input1360commands,1359receipts/responses,7RX bytes rejected,ORE0.34successfulS3SAVE,33in REPORT; VERIFY34OK. Physical2957IMUstarts/60.006768975s,maxgap47.035725ms. The capture includes subsequent S1 monitoring, not an hourly S2soak. Wire backlog peaks41; this is not an atomic read of pending. Prior ELF independently rejects a valid origin400us earlier. That mechanism can explain one7byte rejection, but VCD alone does not identify its exact internal cause."
+}

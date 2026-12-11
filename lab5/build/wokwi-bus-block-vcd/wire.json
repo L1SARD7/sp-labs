@@ -1,0 +1,42 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "bus-block.vcd",
+  "sha256": "ccf32d36a4fd15b6446aae50507543b7b68f8d95c323fd7af77dea8eded1b972",
+  "duration_s": 5.0021994,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 1,
+    "REACT": 1,
+    "IMU_TASK": 1,
+    "LONG_TASK": 3,
+    "DISPATCH_TOGGLE": 211,
+    "UART_TX": 1812,
+    "STRESS_EN": 2,
+    "UART_FLOOD": 1
+  },
+  "flood_decoded_bytes": 0,
+  "flood_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "batches": [],
+  "tx_decoded_bytes": 291,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-386f8d1e91e7"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {
+    "run": 1
+  },
+  "verify_lines": [],
+  "fatal_lines": [],
+  "report_blocks": []
+}

@@ -1,0 +1,23 @@
+{
+  "result": "STATIC_PREPARATION_CHECKS_PASS",
+  "variants": [
+    {
+      "variant": "owner",
+      "build_id": "src-e43d6009427c",
+      "elf_and_hex_hashes_match": true,
+      "selected_paths_parse": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-owner-vcd/evidence.json"
+    },
+    {
+      "variant": "mutex",
+      "build_id": "src-ba57d5bcdfde",
+      "elf_and_hex_hashes_match": true,
+      "selected_paths_parse": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-mutex-vcd/evidence.json"
+    }
+  ],
+  "original_config_and_diagram_restoration_byte_exact": true,
+  "scope": "Local files and Python-equivalent copy/path changes only; PowerShell not executed here; no new Wokwi diagnostic PASS."
+}

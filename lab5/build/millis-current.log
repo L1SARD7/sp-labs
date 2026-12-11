@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "domain": "ACTUAL_ARM_WITH_MODELED_HAL_TICK_NOT_MCU_TIMING",
+  "systick_registers_mapped": false,
+  "cases": [
+    {
+      "ms": 0,
+      "arm_instructions": 3
+    },
+    {
+      "ms": 1,
+      "arm_instructions": 3
+    },
+    {
+      "ms": 123456789,
+      "arm_instructions": 3
+    },
+    {
+      "ms": 4294967294,
+      "arm_instructions": 3
+    },
+    {
+      "ms": 4294967295,
+      "arm_instructions": 3
+    },
+    {
+      "ms": 0,
+      "arm_instructions": 3
+    }
+  ]
+}

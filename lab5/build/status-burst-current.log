@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "domain": "ARM_RX_AND_INBOX_WITH_MODELED_UART_CLOCK_POSTING",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "cases": [
+    "forty_requests_preserved_without_line_pool_allocation",
+    "capacity_128_reports_rejected_bytes",
+    "notification_rejection_restores_empty_batch",
+    "unrepresentable_timestamp_gap_is_reported",
+    "input_timestamp_crosses_32bit_microsecond_wrap"
+  ],
+  "wire_timing": "NOT_MEASURED",
+  "responses": "checked separately by host product test"
+}

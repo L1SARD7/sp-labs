@@ -1,0 +1,6 @@
+BOOT lab=5 build=src-f10bd7d99cfc clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+DIAG_READY a=12 b=0 c=0
+run
+CMD received="run"
+> OVERFLOW accepted=1 lost=49 handled=1 pool_free=1
+DIAG_DONE

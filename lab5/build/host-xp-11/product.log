@@ -1,0 +1,4 @@
+BOOT lab=5 build=HOST_LOGIC release=rebuilt domain=HOST_LOGIC framework=QP/C-8.1.6 kernel=FreeRTOS-V11.1.0
+DIAG_READY a=11 b=0 c=0
+CMD received="run"
+> FATAL qf_dyn 630

@@ -1,0 +1,42 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "long-rts.vcd",
+  "sha256": "ce09361d2430f48f0ad63fea9243a38413e6152e8e9e042929af1dac330b4fa5",
+  "duration_s": 12.54071785,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 1,
+    "REACT": 1,
+    "IMU_TASK": 1,
+    "LONG_TASK": 3,
+    "DISPATCH_TOGGLE": 27,
+    "UART_TX": 1594,
+    "STRESS_EN": 2,
+    "UART_FLOOD": 1
+  },
+  "flood_decoded_bytes": 0,
+  "flood_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "batches": [],
+  "tx_decoded_bytes": 258,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-c82f692f7c90"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {
+    "run": 1
+  },
+  "verify_lines": [],
+  "fatal_lines": [],
+  "report_blocks": []
+}

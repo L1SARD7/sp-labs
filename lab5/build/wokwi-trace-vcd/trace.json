@@ -1,0 +1,9 @@
+{
+  "result": "MEASURED_AO_WALL_INTERVALS",
+  "source": "upload/qp-trace(1).vcd",
+  "source_sha256": "b76e8fec7a0b021c7c1362bd56c75ca0c21b9dbcdf85f918249c6423c14481bf",
+  "resolution_us": 0.001,
+  "closed_intervals": 47928,
+  "timing_scope": "selected AO wall intervals, includes IRQ and switch tails",
+  "open_final_interval_excluded": true
+}

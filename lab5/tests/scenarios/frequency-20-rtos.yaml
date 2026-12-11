@@ -1,0 +1,54 @@
+name: LR3 LR4 frequency-20 FreeRTOS task metrics after run
+version: 1
+steps:
+- wait-serial: CONSOLE_READY
+- write-serial:
+  - 97
+  - 117
+  - 116
+  - 111
+  - 32
+  - 111
+  - 102
+  - 102
+  - 13
+- wait-serial: CMD received="auto off"
+- write-serial:
+  - 112
+  - 101
+  - 114
+  - 105
+  - 111
+  - 100
+  - 32
+  - 50
+  - 48
+  - 13
+- wait-serial: CMD received="period 20"
+- write-serial:
+  - 112
+  - 101
+  - 114
+  - 105
+  - 111
+  - 100
+  - 32
+  - 50
+  - 48
+  - 13
+- wait-serial: CMD received="period 20"
+- write-serial:
+  - 115
+  - 49
+  - 13
+- wait-serial: CMD received="s1"
+- wait-serial: DONE suite_finished=1
+- write-serial:
+  - 116
+  - 97
+  - 115
+  - 107
+  - 115
+  - 13
+- wait-serial: CMD received="tasks"
+- wait-serial: END_TASKS

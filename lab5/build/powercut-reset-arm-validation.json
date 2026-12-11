@@ -1,0 +1,109 @@
+{
+  "result": "PASS_LOCAL_ARM_SOFTWARE_RESTART_ONLY",
+  "domain": "ACTUAL_ARM_LOGGER_TO_STARTUP_WITH_MODELED_CORE_AND_COMPLETED_SPI",
+  "build_id": "src-c6cbc023fde8",
+  "elf_sha256": "db16c6248bdc2872cfcb560be14154363a270cb6b4dd672818e8c07fed3e77a5",
+  "restart_mechanism": "SOFTWARE_VECTOR_REENTRY_NOT_SYSRESETREQ",
+  "modeled_preserved_control_examples": [
+    {
+      "modeled_initial_control": 0,
+      "at_hal_tick_setup": {
+        "control": 0,
+        "msp": 536882864,
+        "psp": 536879680,
+        "sp": 536882864,
+        "primask": 0
+      },
+      "modeled_irq_frame_overlaps_thread_stack": false
+    },
+    {
+      "modeled_initial_control": 2,
+      "at_hal_tick_setup": {
+        "control": 2,
+        "msp": 536883072,
+        "psp": 536882864,
+        "sp": 536882864,
+        "primask": 0
+      },
+      "modeled_irq_frame_overlaps_thread_stack": true
+    }
+  ],
+  "cases": [
+    {
+      "old_generation": 1,
+      "completed_program_offset": 0,
+      "software_restart": true,
+      "adapter_core_writes": [
+        [
+          3758153744,
+          0
+        ],
+        [
+          3758154112,
+          4294967295
+        ],
+        [
+          3758154368,
+          4294967295
+        ],
+        [
+          3758157060,
+          167772160
+        ]
+      ],
+      "reset_entry": {
+        "control": 0,
+        "msp": 536883200,
+        "psp": 0,
+        "sp": 536883200,
+        "primask": 0
+      },
+      "hal_tick_setup": {
+        "control": 0,
+        "msp": 536882864,
+        "psp": 0,
+        "sp": 536882864,
+        "primask": 0
+      }
+    },
+    {
+      "old_generation": 0,
+      "completed_program_offset": 0,
+      "software_restart": false,
+      "adapter_core_writes": [],
+      "reset_entry": {},
+      "hal_tick_setup": {}
+    },
+    {
+      "old_generation": 1,
+      "completed_program_offset": 32,
+      "software_restart": false,
+      "adapter_core_writes": [],
+      "reset_entry": {},
+      "hal_tick_setup": {}
+    },
+    {
+      "old_generation": 2,
+      "completed_program_offset": 0,
+      "software_restart": false,
+      "adapter_core_writes": [],
+      "reset_entry": {},
+      "hal_tick_setup": {}
+    },
+    {
+      "old_generation": 4294967295,
+      "completed_program_offset": 0,
+      "software_restart": false,
+      "adapter_core_writes": [],
+      "reset_entry": {},
+      "hal_tick_setup": {}
+    }
+  ],
+  "external_nor_write_or_erase_from_adapter": false,
+  "aircr_access": false,
+  "wokwi_recovery": "NOT_RUN",
+  "limits": [
+    "Preserved CONTROL is an explicit local regression scenario, not observed Wokwi register data.",
+    "Peripheral readiness, retained NOR and post-reboot verify require a real Wokwi capture."
+  ]
+}

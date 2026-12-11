@@ -1,0 +1,2913 @@
+BOOT lab=5 build=src-1b91b8768750 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=399699 domain=Wokwi
+CONSOLE_READY input_echo=ON backspace=ON
+> s3
+CMD received="s3"
+> RUN scenario=S3 seconds=60 t_us=5399619 domain=Wokwi
+EVT t_us=5939945 event_us=5924426 latency_us=15519 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=5942522 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6001237 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6021842 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6060906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6080764 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6100817 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6140722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6161783 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6200722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6261820 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6300924 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6340734 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6361782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6400722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6402133 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6442251 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6481782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6520974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6560907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6600836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6640974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6664983 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6700720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6731367 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6760723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6800722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6820666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6860722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6880799 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6921781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=6961934 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7000722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7021924 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7060787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7100723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7120759 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7140722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7162840 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7200736 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7220858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=7400654 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5914951 duration_us=1784013 status=OK generation=1
+CMD received="status"
+> STATUS t_us=7742711 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7781339 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=7782945 event_us=7780554 latency_us=2391 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=7823499 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7860785 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7900788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7940789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=7980789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8020723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8041886 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8081866 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8120789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8151764 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8181848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8220723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8251620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8280723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8301895 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8340874 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8380836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8400829 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8420852 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8460722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8480860 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8502924 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8540736 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8580722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8600659 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8640720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8671232 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8700789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8720722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8780790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8820722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8840660 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8861849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8900722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8920741 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8951620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=8981781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9020906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9400667 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=7717360 duration_us=1784670 status=OK generation=2
+CMD received="status"
+> STATUS t_us=9561836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=9593411 event_us=9591983 latency_us=1428 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=9601874 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9661967 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9700906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9740925 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9780836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9820836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9860837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9900836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9940836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=9980720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10020722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10040791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10080722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10100821 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10140722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10160791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10200721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10220791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10261782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10300722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10320791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10360722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10380722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10401894 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=10403554 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10440993 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10481779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10502389 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10541896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10582330 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10621896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10660720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10703214 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10740789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10771620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10801781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10841779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10861850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10901779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=10931620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=9536361 duration_us=1783385 status=OK generation=3
+CMD received="status"
+> STATUS t_us=11363896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11400830 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11402411 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=11406438 event_us=11405830 latency_us=608 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=11440722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11500906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11540722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11560822 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11600722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11620791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11660751 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11681915 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11720787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11741779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11780803 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11811231 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11840722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11862281 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11900803 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11940723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=11960791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12000720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12020735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12040851 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12081781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12100954 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12140723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12163241 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12200722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12220791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12260856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12300721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12320858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12360789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12392312 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12399869 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12424301 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12460832 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12500722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12520723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12541782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12580907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=12620836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=11338520 duration_us=1800127 status=OK generation=4
+CMD received="status"
+> STATUS t_us=13182798 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=13198357 event_us=13197470 latency_us=887 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=13220721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13280906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13320837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13351620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13380722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13400781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=13402212 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13441377 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13481781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13501916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13540922 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13561829 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13601896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13640722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13661781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13700722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13720736 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13740843 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13780723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13800722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13821320 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13860802 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13900722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13920822 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13960721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=13980907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14020722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14060721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14080910 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14120722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14140974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14181896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14220722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14260722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14280751 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14300723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14320797 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14360750 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14381916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14400963 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=14420880 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=13157631 duration_us=1778611 status=OK generation=5
+CMD received="status"
+> STATUS t_us=14983776 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15021896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=15044515 event_us=15043787 latency_us=728 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=15060841 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15111917 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15140789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15172274 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15201848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15240940 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15280836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15321848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15360788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15380633 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15400830 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15420856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15460722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15480911 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15520720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15540722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15560722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15580798 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15620722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15640789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15680790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15720722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15740723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15761916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15800722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15820976 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15860722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15880980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15920789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15941849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=15980721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16000856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16040801 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16080789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16120722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16141782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16160923 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16200857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=16400720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=14958433 duration_us=1778180 status=OK generation=6
+CMD received="status"
+> STATUS t_us=16783649 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=16785765 event_us=16770787 latency_us=14978 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=16821331 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16861897 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16900720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16920791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16960896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=16981788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17020836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17060896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17091620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17121896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17160787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17181848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17220722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17241781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17260892 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17300722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17320722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17340858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17361814 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17401849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17403499 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17440939 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17500975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17541781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17580736 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17600701 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17621783 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17641782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17661781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17681783 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17721848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17760735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17781915 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17811213 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17839913 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17881866 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17920722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17940909 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=17980722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18400721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=16758433 duration_us=1740312 status=OK generation=7
+CMD received="status"
+> STATUS t_us=18544910 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18582955 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=18589411 event_us=18588271 latency_us=1140 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=18621315 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18661896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18700721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18720858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18760923 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18781850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18820723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18860722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18880870 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18920722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18940883 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=18980722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19000667 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19042999 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19080722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19101848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19140722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19160751 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19180791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19220723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19241914 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19280723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19300755 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19340856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19360789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19381849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=19399885 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19421866 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19480902 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19520837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19551677 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19580722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19600909 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19640722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19663292 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19701848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19740751 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19761780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=19784357 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=18519667 duration_us=1755881 status=OK generation=8
+CMD received="status"
+> STATUS t_us=20322957 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=20325402 event_us=20307521 latency_us=17881 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=20362353 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20401344 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20402582 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20441421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20480797 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20501783 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20521649 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20551231 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20580790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20621896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20660722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20683375 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20720817 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20751620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20780779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20800858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20840722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20862924 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20900722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20920907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20942916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=20980723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21000722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21020974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21060722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21080722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21101917 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21141206 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21180836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21220836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21260836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21281854 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21320722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21341848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21381779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21400987 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21402695 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21441352 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21481782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21520789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=21560790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=20297736 duration_us=1776784 status=OK generation=9
+CMD received="status"
+> STATUS t_us=22122896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=22142318 event_us=22141382 latency_us=936 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=22160722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22201896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22280721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22300856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22340943 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22380906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=22400839 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22423489 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22460722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22480974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22520735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22540908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22561916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22601781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22640721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22680749 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22721781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22780822 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22820787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22840887 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22880722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22900823 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22940906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=22980906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23020906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23060836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23081855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23120722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23143223 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23180722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23200791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23240723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23260722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23281782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23320722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23340722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23361903 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23400722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23402154 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=22097340 duration_us=1799901 status=OK generation=10
+CMD received="status"
+> STATUS t_us=23943801 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=23980832 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=23994384 event_us=23993653 latency_us=731 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=24020790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24060797 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24100722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24120974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24160721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24180976 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24220723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24240974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24280723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24300908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24340789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24361862 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24401848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24403572 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24441382 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24480787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24501848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24540722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24563375 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24600819 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24631620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24660778 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24680858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24721848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24780980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24800661 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24840836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24871620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24903223 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24940721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=24960855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25000722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25020980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25041781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25081781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25111230 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25140722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25160796 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=25400654 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=23918685 duration_us=1797061 status=OK generation=11
+CMD received="status"
+> STATUS t_us=25763666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=25790521 event_us=25789363 latency_us=1158 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=25811402 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25860837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25891763 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25921782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25942908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=25980722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26000927 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26040720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26080789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26120723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26141781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26181782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26211620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26261896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26300722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26321780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26343331 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26380723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26401850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26403548 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26441631 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26500791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26541848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26581782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26621848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26660722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26680691 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26700819 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26740789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26760890 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26780696 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26811369 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26840720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26880836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26911620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26940749 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=26960791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27000789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27400654 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=25737924 duration_us=1778598 status=OK generation=12
+CMD received="status"
+> STATUS t_us=27563662 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=27588522 event_us=27587664 latency_us=858 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=27612911 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27660837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27700720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27720722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27740791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27780797 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27820906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27860906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27900906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27940906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=27980836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28011759 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28040722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28060924 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28100811 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28140722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28161848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28200720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28221782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28242908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28281780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28302388 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28341780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28380722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28400722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=28402136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28440930 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28481779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28501850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28541912 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28580721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28600723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28620770 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28660722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28680976 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28720722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28740722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28761781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28791620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=28820722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=27538504 duration_us=1756784 status=OK generation=13
+CMD received="status"
+> STATUS t_us=29342940 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=29344692 event_us=29327382 latency_us=17310 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=29383482 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29401217 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29431763 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29500722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29520759 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29560974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29600836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29641861 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29680721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29700953 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29722286 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29780796 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29823223 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29860722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29880909 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29920722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29940907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=29980721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30020789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30051620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30081864 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30120721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30140736 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30160836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30180754 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30220974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30260854 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30300837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30331231 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30360723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30401896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30403547 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30441431 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30501848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30542841 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30580722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30600974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30640722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=29317800 duration_us=1780749 status=OK generation=14
+CMD received="status"
+> STATUS t_us=31145299 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=31168828 event_us=31168215 latency_us=613 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=31191763 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31240974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31280720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31300882 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31340787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31360722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31391620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=31400831 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31421898 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31481896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31521781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31543365 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31580722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31600821 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31640722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31661848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31701781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31723908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31780791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31820722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31840858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31880855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31921219 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31940883 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=31980856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32021781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32040872 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32062955 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32100720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32120735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32140819 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32180735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32200907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32221916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32260748 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32301781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32331231 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32362924 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32401782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32403212 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=31119914 duration_us=1776976 status=OK generation=15
+CMD received="status"
+> STATUS t_us=32943836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32982210 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=33007762 event_us=33007075 latency_us=687 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=33022299 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33060728 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33083223 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33122364 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33160722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33181782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33200960 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33260722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33281896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33320788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33340722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33371416 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33400789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33402367 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33440930 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33480922 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33501788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33541915 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33580788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33601848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33640790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33680722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33700722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33721930 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33780975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33820922 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33840702 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33861783 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33891979 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33920836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33961046 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=33981943 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34020722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34041781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34080722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34120789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34160722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=34400652 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=32918793 duration_us=1778081 status=OK generation=16
+CMD received="status"
+> STATUS t_us=34743950 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=34745985 event_us=34739769 latency_us=6216 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=34781325 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34820946 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34860837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34891775 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34920802 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34960838 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35000837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35021854 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35061781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35083299 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35120722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35140856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35180722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35200858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35240721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35260858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35300789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35340818 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35371620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35401782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35403496 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35440922 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35500720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35521782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35542388 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35580660 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35620838 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35661861 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35700722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35720791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35763299 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35800722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35820980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35860868 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35900722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35920906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35940665 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=35980789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36000791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36040722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36400652 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=34718793 duration_us=1798114 status=OK generation=17
+CMD received="status"
+> STATUS t_us=36563989 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36600720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=36610585 event_us=36609672 latency_us=913 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=36622992 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36680906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36720974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36760720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36781782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36802952 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36841896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36880722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36900722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36920791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=36961857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37000722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37020791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37060723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37080781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37100891 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37120786 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37160722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37180925 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37220721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37240886 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37280922 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37320723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37360721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37380858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=37400898 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37431803 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37460789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37480784 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37520735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37541779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37562388 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37600906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37640906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37680845 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37700602 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37740836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37780836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=37820836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=36538657 duration_us=1765037 status=OK generation=18
+CMD received="status"
+> STATUS t_us=38361824 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=38364421 event_us=38363389 latency_us=1032 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=38401552 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38403799 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38441850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38500838 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38531921 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38561782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38601781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38620871 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38640720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38660722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38681172 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38720722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38740722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38760858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38781781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38820720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38841779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38862394 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38900856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38940722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38960910 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39000735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39022983 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39061849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39101848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39140790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39181849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39221781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39260789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39281877 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39320734 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39352275 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39380787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39400855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39402433 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39441349 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39480750 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39501228 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39540722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39560905 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=39600853 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=38336424 duration_us=1763681 status=OK generation=19
+CMD received="status"
+> STATUS t_us=40144503 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=40146606 event_us=40142460 latency_us=4146 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=40180858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40240933 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40280906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40320722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40341878 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40381849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=40400831 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40420878 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40460858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40501782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40540720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40560634 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40601896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40640722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40660723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40680791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40720723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40740976 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40780722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40800722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40821780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40860721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40880791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40920790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40960720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40983376 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41020722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41040822 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41080722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41103285 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41140722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41160736 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41180836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41201369 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41241782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41260873 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41300722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41320722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41342978 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41380720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41400723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=40118654 duration_us=1778799 status=OK generation=20
+CMD received="status"
+> STATUS t_us=41944667 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=41980989 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=41982956 event_us=41981353 latency_us=1603 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=42020935 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42061896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42100721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42120630 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42160962 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42200722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42221896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42260722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42280980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42321781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42360751 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42380770 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42400776 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42421294 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42460789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42511231 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42540720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42560722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42580784 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42601924 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42640907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42680837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42701856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42740787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42763204 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42800722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42821780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42842388 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42880723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42900907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42941779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=42980789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43002906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43040722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43080790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43120922 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43160722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=43400654 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=41919205 duration_us=1779392 status=OK generation=21
+EVT t_us=43744975 event_us=43742447 latency_us=2528 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=43747683 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43820723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43860720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43883297 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43921915 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43960723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=43980975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44021782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44060787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44081848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44120722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44140734 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44160842 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44200722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44221782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44260720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44280909 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44320722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44340911 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44380722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44400723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44402137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44441258 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44520856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44560722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44580722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44600723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44621841 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44660752 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44700797 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44731261 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44780857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44820722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44841781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44860892 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44900722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44923388 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44960722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44980722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45400654 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=43719673 duration_us=1796082 status=OK generation=22
+CMD received="status"
+> STATUS t_us=45563852 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=45565970 event_us=45545122 latency_us=20848 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=45621555 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45660906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45700975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45740721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45760979 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45800722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45820791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45862955 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45900722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45920791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45960722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=45981781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46002388 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46040723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46060820 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46100723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46120735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46140779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46161864 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46201849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46240721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46280786 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46301848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46340789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46360723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46383204 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=46400823 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46431368 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46500791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46541982 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46580722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46602286 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46640722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46663236 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46701779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46731231 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46781781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46820722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=45538426 duration_us=1759363 status=OK generation=23
+CMD received="status"
+> STATUS t_us=47344850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47381221 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=47382767 event_us=47380538 latency_us=2229 name=probe_reaction source=PA9
+STATUS t_us=47401278 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47421214 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47500722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47520753 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47560836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47601848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47640720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47660722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47684424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47721779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47742390 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47780750 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47801917 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47841780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47862387 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47900788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47931287 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=47960722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48000905 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48040836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48071620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48100722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48120722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48141320 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48180789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48211620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48260980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48280755 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48321781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48340926 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48380722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48400907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48402568 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48440929 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48480856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48521782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48560856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48600923 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48630722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=47319505 duration_us=1782350 status=OK generation=24
+CMD received="status"
+> STATUS t_us=49160832 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=49162895 event_us=49156802 latency_us=6093 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=49200932 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49241896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49280720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49300858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49340963 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49380837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=49400829 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49421850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49500858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49540788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49561849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49601781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49625415 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49660789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49700975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49740907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49780874 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49820837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49841855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49881781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49900892 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49940856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=49961896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50003299 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50043284 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50080722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50100791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50140721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50160822 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50200722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50220722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50240908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50280721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50300791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50340721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50360821 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50400789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50402368 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50440905 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=49135280 duration_us=1763690 status=OK generation=25
+CMD received="status"
+> STATUS t_us=50942649 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=50961653 event_us=50961238 latency_us=415 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=50980722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51040836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51071565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51101896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51140788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51180721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51202838 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51240788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51261848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51300818 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51321937 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51360722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51380791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51400832 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51420753 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51460722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51480975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51520907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51560907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51600837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51631620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51660750 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51684283 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51721782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51781809 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51820722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51840668 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51880722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51900975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51940722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=51960908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52000720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52020858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52060721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52080975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52120722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52140858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52180720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52200796 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=52400654 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=50917457 duration_us=1799961 status=OK generation=26
+CMD received="status"
+> STATUS t_us=52764589 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=52766339 event_us=52760307 latency_us=6032 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=52802334 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52842225 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52880837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52911620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52941198 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52980877 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53021781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53042908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53081980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53120723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53140791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53180722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53201896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53260744 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53280804 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53301779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53340722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53360792 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53400789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53402367 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53441247 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53480751 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53501849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53540722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53560722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53581897 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53620856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53662841 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53700789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53731232 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53760837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53781856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53820720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53840722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53860791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53903299 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53940787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=53980720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54000871 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=54400721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=52739047 duration_us=1800820 status=OK generation=27
+CMD received="status"
+> STATUS t_us=54584548 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54620722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54640975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=54654450 event_us=54653856 latency_us=594 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=54681312 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54720975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54761896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54800855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54840789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54871369 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54901781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54931231 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54960819 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54991620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55020722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55040722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55061848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55100836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55131620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55160722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55180722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55200722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55224490 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55260788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55280889 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55301786 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55340788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55380906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=55400838 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55420903 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55461782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55500720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55521781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55543298 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55581865 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55620856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55661782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55682304 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55720790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55760789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55781848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=55820735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=54558972 duration_us=1783459 status=OK generation=28
+CMD received="status"
+> STATUS t_us=56388697 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=56400756 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=56427529 event_us=56424234 latency_us=3295 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=56441046 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56500789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56540723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56561781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56583906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56620722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56640974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56681848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56721896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56760722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56780974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56820722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56840979 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56881849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56921780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56960722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56980822 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57020722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57041780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57080789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57121848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57161981 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57182842 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57220721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57240906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57280722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57300722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57320858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57340942 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57380722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=57400841 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57421782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57500822 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57540789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57580788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57601848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57641848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57680797 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=57711232 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=56362776 duration_us=1778787 status=OK generation=29
+CMD received="status"
+> STATUS t_us=58187174 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=58213872 event_us=58213322 latency_us=550 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=58220657 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58262227 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58300837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58321856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58360722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58381910 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=58400896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58422248 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58460722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58480857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58520722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58541916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58581848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58620721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58640905 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58680789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58720722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58740909 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58780817 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58820721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58860722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58880857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58920722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58940735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58960779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58980913 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59020750 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59040819 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59081781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59101795 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59140722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59160791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59201781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59260723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59280909 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59302915 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59341848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59381781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=59400874 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=59402516 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=58161848 duration_us=1754900 status=OK generation=30
+CMD received="status"
+> STATUS t_us=59963818 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=59965937 event_us=59948953 latency_us=16984 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=60002353 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60041896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60080720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60101896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60140721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60171368 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60201865 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60260791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60300722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60320798 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60360722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60381849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=60400862 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60420734 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60480722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60500791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60540722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60560975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60600788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60621787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60660722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60680858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60720789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60761781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60780927 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60820719 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60840723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60860908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60881916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60920722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60941781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60962908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61000789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61040723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61060791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61100721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61120735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61140842 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61180818 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=61400655 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=59938468 duration_us=1779284 status=OK generation=31
+CMD received="status"
+> STATUS t_us=61764918 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=61771866 event_us=61771465 latency_us=401 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=61801047 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61860891 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61891763 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61920722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61940751 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=61980837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62020944 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62060836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62101862 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62141919 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62180722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62200660 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62240722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62260750 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62280791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62320722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62340722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62360802 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62400789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=62402368 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62441337 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62481782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62511232 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62540855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62580817 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62620721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62640722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62660806 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62680788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62720722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62740723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62761849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62801782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62821794 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62860720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62881782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62903982 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62941896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62980722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63000795 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=63400721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=61739515 duration_us=1780316 status=OK generation=32
+CMD received="status"
+> STATUS t_us=63564713 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63602289 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=63607411 event_us=63606300 latency_us=1111 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=63642637 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63681200 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63700791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63741897 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63780722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63801782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63820928 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63860722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63880722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63900722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63920787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63960722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=63982201 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64020721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64042030 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64080757 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64111620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64141782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64160887 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64202956 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64241848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64280722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64300980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64321370 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64360722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64380723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64401315 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=64402782 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64440930 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64481896 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64523376 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64561849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64601781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64640722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64671368 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64700722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64720735 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64741850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64780722 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=63538983 duration_us=1759509 status=OK generation=33
+CMD received="status"
+> STATUS t_us=65346386 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=65348785 event_us=65347931 latency_us=854 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=65401453 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+REPORT build=src-1b91b8768750 scenario=S3 window_us=60004155 imu_period_us=20000
+CMD received="status"
+> STATUS t_us=65441840 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=imu n=2957 min_us=7267 avg_us=9844 max_us=15192
+CMD received="status"
+> STATUS t_us=65500929 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=ntc n=60 min_us=2596 avg_us=5041 max_us=12592
+CMD received="status"
+> STATUS t_us=65543372 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=lid n=6124 min_us=0 avg_us=97 max_us=12342
+CMD received="status"
+> STATUS t_us=65583346 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=command n=43 min_us=49 avg_us=398 max_us=7275
+CMD received="status"
+> STATUS t_us=65621257 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=storage n=33 min_us=1740312 avg_us=1777989 max_us=1800820
+CMD received="status"
+> STATUS t_us=65661320 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=event n=34 min_us=1333 avg_us=2247 max_us=5790
+CMD received="status"
+> STATUS t_us=65701344 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+CMD received="status"
+> STATUS t_us=65740963 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+CMD received="status"
+> STATUS t_us=65782246 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+CMD received="status"
+> STATUS t_us=65820883 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=probe_latency n=34 min_us=401 avg_us=4520 max_us=20848
+CMD received="status"
+> STATUS t_us=65860987 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STAT name=command_latency n=1359 min_us=807 avg_us=12857 max_us=25906
+CMD received="status"
+> STATUS t_us=65900990 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+JITTER name=imu n=2956 min_us=-7208 max_us=27102 avg_abs_us=1132 missed=43
+CMD received="status"
+> STATUS t_us=65940989 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HIST name=imu 618 1191 1097 14 36 0
+CMD received="status"
+> STATUS t_us=65981959 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+JITTER name=ntc n=59 min_us=-11520 max_us=11082 avg_abs_us=5189 missed=0
+CMD received="status"
+> STATUS t_us=66020689 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HIST name=ntc 1 6 24 28 0 0
+CMD received="status"
+> STATUS t_us=66063522 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+LOAD busy_us=59556930 window_us=60004155 permille=992
+CMD received="status"
+> STATUS t_us=66101252 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=9523 journal_bytes=776 snapshot_bytes=792
+CMD received="status"
+> STATUS t_us=66141405 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+COUNTS commands=1359 rx_dropped=7 rx_ore=0 probes=34 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=33
+CMD received="status"
+> STATUS t_us=66180786 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STARTUP first_imu_us=146226 first_ntc_us=144443
+CMD received="status"
+> STATUS t_us=66240935 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+END_REPORT
+CMD received="status"
+> STATUS t_us=66280913 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+RUN scenario=S1 seconds=0 t_us=66285402 domain=Wokwi
+CMD received="status"
+> STATUS t_us=66321829 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66372203 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66401760 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66441620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66471781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66501620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66530739 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66561620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66601621 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66641620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66681759 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66722670 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66751780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66781620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66811916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66842670 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66871916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=65319622 duration_us=2154202 status=OK generation=34
+verify
+CMD received="verify"
+> SAVED status=OK generation=34 records=0
+os bench
+CMD received="os bench"
+> OS_STAT name=notify_dispatch n=50 min_us=322 avg_us=1195 max_us=12481
+tasks
+CMD received="tasks"
+> TASK name=Logger priority=1 state=2 runtime_us=14454890 permille=44 stack_reserved_bytes=704 stack_free_min_bytes=92
+TASK name=Console priority=2 state=0 runtime_us=3647664 permille=11 stack_reserved_bytes=632 stack_free_min_bytes=100
+TASK name=Sensor priority=3 state=2 runtime_us=42124366 permille=128 stack_reserved_bytes=576 stack_free_min_bytes=180
+TASK name=Controller priority=4 state=2 runtime_us=36343470 permille=111 stack_reserved_bytes=896 stack_free_min_bytes=216
+TASK name=Bus priority=4 state=2 runtime_us=117357584 permille=359 stack_reserved_bytes=576 stack_free_min_bytes=196
+TASK name=IDLE priority=0 state=1 runtime_us=112869353 permille=345 stack_reserved_bytes=320 stack_free_min_bytes=236
+HEAP total=0
+OS_COUNTS at_us=326854149 native_total_us=326711629 kernel_tick_hz=1000 irq_us=54968564 tx_dropped=0 clock_backsteps=1810 defer=55202
+OS_STAT name=tick_body n=270827 min_us=67 avg_us=124 max_us=5934
+OS_STARTUP scheduler_begin_us=122903 first_task_us=123615 bootstrap_us=712
+END_TASKS
+qstat
+CMD received="qstat"
+> QUEUE prio=1 max_used=1 capacity=6 used=1
+QUEUE prio=2 max_used=3 capacity=12 used=0
+QUEUE prio=3 max_used=2 capacity=6 used=0
+QUEUE prio=4 max_used=3 capacity=12 used=0
+QUEUE prio=5 max_used=1 capacity=6 used=0
+POOL id=1 min_free=5 free=8 used=0
+POOL id=2 min_free=1 free=2 used=0
+POOL id=3 min_free=1 free=3 used=1
+POOL id=4 min_free=0 free=1 used=0
+OS_STAT name=rtc n=8830 min_us=0 avg_us=5659 max_us=160345 ao=1
+OS_STAT name=rtc n=3298 min_us=0 avg_us=2067 max_us=20110 ao=2
+OS_STAT name=rtc n=44771 min_us=0 avg_us=3720 max_us=14868 ao=3
+OS_STAT name=rtc n=51448 min_us=0 avg_us=202 max_us=16262 ao=4
+OS_STAT name=rtc n=65842 min_us=137 avg_us=1716 max_us=7233 ao=5
+LOST lines=7 logs=0 probes=0 echo=0
+END_QSTAT
+DEFER Logger min_free=3 capacity=3

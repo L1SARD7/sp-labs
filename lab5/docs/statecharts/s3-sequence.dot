@@ -1,0 +1,6 @@
+digraph G {
+graph [fontname="DejaVu Sans",rankdir=TB,pad="0.2",bgcolor="white"]; node [fontname="DejaVu Sans",shape=box,style="rounded,filled",fillcolor="#eef4fa",color="#35546e",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=9,color="#35546e"];
+label="S3 code sequence; validate actual chronology with Wokwi VCD";
+a [label="Controller: HOUSE reaches next_save"];b [label="Logger: immutable SAVE, GO high, ERASE"];c [label="Logger: QTimeEvt polling, no handler wait"];d [label="source-v5: UART burst + delayed PA9 EVENT",fillcolor="#fceccf"];e [label="EXTI ISR: post immutable PROBE",fillcolor="#fceccf"];f [label="Controller: REACT GPIO + EVT timestamp"];g [label="Sensor / Bus: I2C sampling continues"];h [label="Logger: program chunks, commit, verify"];i [label="SAVE_DONE -> Controller -> Console TEXT"];
+a -> b [label="SAVE(image,token)"];b -> c;b -> d [label="physical GO & EN"];d -> e [label="PA9 rising edge"];e -> f [label="FromISR"];c -> g [style=dashed,label="independent progress"];c -> h [label="WIP=0"];g -> h [style=dashed];f -> h [style=dashed];h -> i;
+}

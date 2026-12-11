@@ -1,0 +1,50 @@
+ seq=25 t_ms=4630 type=LID_OPEN value=1 crc=OK
+RECORD seq=26 t_ms=4789 type=LID_OPEN value=1 crc=OK
+RECORD seq=27 t_ms=4906 type=LID_OPEN value=1 crc=OK
+RECORD seq=28 t_ms=5024 type=LID_OPEN value=1 crc=OK
+RECORD seq=29 t_ms=5148 type=LID_OPEN value=1 crc=OK
+RECORD seq=30 t_ms=5265 type=LID_OPEN value=1 crc=OK
+RECORD seq=31 t_ms=5384 type=LID_OPEN value=1 crc=OK
+RECORD seq=32 t_ms=5512 type=LID_OPEN value=1 crc=OK
+RECORD seq=33 t_ms=5664 type=LID_OPEN value=1 crc=OK
+RECORD seq=34 t_ms=5784 type=LID_OPEN value=1 crc=OK
+RECORD seq=35 t_ms=5904 type=LID_OPEN value=1 crc=OK
+RECORD seq=36 t_ms=6028 type=LID_OPEN value=1 crc=OK
+RECORD seq=37 t_ms=6047 type=MPU_FAULT value=1 crc=OK
+RECORD seq=38 t_ms=6111 type=LID_OPEN value=1 crc=OK
+RECORD seq=39 t_ms=6211 type=LID_OPEN value=1 crc=OK
+RECORD seq=40 t_ms=6301 type=LID_OPEN value=1 crc=OK
+RECORD seq=41 t_ms=6410 type=LID_OPEN value=1 crc=OK
+RECORD seq=42 t_ms=6519 type=LID_OPEN value=1 crc=OK
+RECORD seq=43 t_ms=9067 type=MPU_RECOVERED value=0 crc=OK
+LOG_END
+CMD received="verify"
+> CMD received="qp late"
+> OP_TIMEOUT cancelled=1
+SAVED status=OK generation=3 records=32
+LATE_IGNORED
+CMD received="qp late"
+> OP_TIMEOUT cancelled=1
+LATE_IGNORED
+CMD received="verify"
+> SAVED status=OK generation=3 records=32
+CMD received="save"
+> SAVE t_us=10846015 duration_us=553333 status=OK generation=4
+CMD received="verify"
+> SAVED status=OK generation=4 records=32
+CMD received="qstat"
+> POOL id=1 min_free=4
+POOL id=2 min_free=0
+POOL id=3 min_free=1
+POOL id=4 min_free=0
+HOST_CADENCE samples=120 max_gap_us=54045
+END_QSTAT
+HOST_CRC parts=100 max_part=32 slow_samples=0
+HOST_CANCEL active=1 deferred=1 tail_shift_ms=135
+HOST_QPC_PRODUCT PASS; immutable save, 40 lid/ring32, deferred VERIFY/SAVE, fault/recovery, both cancellation paths. NO MCU timings.
+COUNTS 1 40 1 1 4 3 1 2
+
+HOST snapshot PASS: 793 interrupted prefixes, 6336 corrupted images; previous bank valid.
+
+HOST deadlines PASS: early/late, anchored cadence, wrap, no stale replay.
+

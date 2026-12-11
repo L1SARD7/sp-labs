@@ -1,0 +1,68 @@
+{
+  "domain": "ACTUAL_WOKWI_NOT_CURRENT_BUILD",
+  "source_library_file_id": "libfile_86505eff78508191b4f45925ccda31b2",
+  "source_name": "lr5-metrics(8).vcd",
+  "source_sha256": "98f53166238b1eaf0dbc3b50abaad960eb3726b728074585c36f0539a0d8397a",
+  "actual": {
+    "build_id": "src-2fdb85c6457e",
+    "evidence": "wokwi-2fdb-vcd/wire.json",
+    "result": "FAIL_IMU_TIMING_REQUIREMENTS",
+    "functional_s3_completed": true,
+    "fatal": false,
+    "window_us": 60008213,
+    "wire_packets": 33,
+    "wire_status_requests": 1320,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1320,
+    "status_receipts_and_responses": 1320,
+    "imu_n": 2962,
+    "imu_missed": 38,
+    "imu_count_deficit_vs_3000": 38,
+    "imu_max_report_jitter_us": 29156,
+    "load_permille": 992,
+    "rx_bytes": 9243,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "successful_saves_in_report": 32,
+    "successful_s3_saves_including_after_DONE": 33,
+    "successful_saves_after_DONE": 1,
+    "last_verify_generation": 33,
+    "last_verify_records": 0,
+    "storage_max_us_in_report": 1857105,
+    "probe_latency_max_us_in_report": 19193,
+    "command_latency_max_us_in_report": 25791,
+    "physical_stress_windows": [
+      {
+        "start_ns": 7748182150,
+        "end_ns": 67762791750,
+        "duration_s": 60.0146096,
+        "imu_start_edges": 2963,
+        "imu_start_gap_us_min_median_max": [
+          11918.975,
+          20000.0,
+          49155.25
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 120,
+      "Sensor": 180,
+      "Controller": 228,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 2,
+    "native_sensor_priority": 3,
+    "clock_backsteps": 1884,
+    "tick_defer_count": 17429,
+    "lost_lines_logs_probes_echo": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "tx_decoder_note": "One framing candidate at0ns is the initial low before UART initialization; no later TX framing errors. All33flood packets decode exactly.",
+  "interpretation": "All1320status requests have receipts and responses.33S3SAVE complete,32before REPORT and1after DONE. Independent VERIFY33OK. Physical2963IMUstarts in60.0146096s, maxgap49.15525ms; REPORT2962samples/missed38. The first long gap around each of33SAVE starts spans the accompanying UART burst;5more gaps follow those. This correlation alone is not proof of an internal cause. Current shortcut has local instruction/grammar evidence only."
+}

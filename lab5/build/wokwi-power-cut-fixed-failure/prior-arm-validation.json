@@ -1,0 +1,62 @@
+{
+  "result": "PASS_LOCAL_ARM_RESET_ORDER_ONLY",
+  "domain": "ACTUAL_ARM_LOGGER_INSTRUCTIONS_MODELED_CORE_MMIO_AND_COMPLETED_SPI",
+  "build_id": "src-b1fe22a10450",
+  "elf_sha256": "03019ac53b82e65db01c2360ed14b5a1268f8931506da070b3925258c5a009dc",
+  "cases": [
+    {
+      "old_generation": 1,
+      "completed_program_offset": 0,
+      "reset_requested": true,
+      "core_writes": [
+        [
+          3758153744,
+          0
+        ],
+        [
+          3758154112,
+          4294967295
+        ],
+        [
+          3758154368,
+          4294967295
+        ],
+        [
+          3758157060,
+          167772160
+        ],
+        [
+          3758157068,
+          100270084
+        ]
+      ]
+    },
+    {
+      "old_generation": 0,
+      "completed_program_offset": 0,
+      "reset_requested": false,
+      "core_writes": []
+    },
+    {
+      "old_generation": 1,
+      "completed_program_offset": 32,
+      "reset_requested": false,
+      "core_writes": []
+    },
+    {
+      "old_generation": 2,
+      "completed_program_offset": 0,
+      "reset_requested": false,
+      "core_writes": []
+    },
+    {
+      "old_generation": 4294967295,
+      "completed_program_offset": 0,
+      "reset_requested": false,
+      "core_writes": []
+    }
+  ],
+  "external_nor_write_or_erase_from_reset_adapter": false,
+  "ready_line_abbreviated_only_in_test_image": true,
+  "wokwi_recovery": "NOT_RUN"
+}

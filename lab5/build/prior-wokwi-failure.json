@@ -1,0 +1,17 @@
+{
+  "source_attachment": "lr5-metrics(1).vcd",
+  "sha256": "7a8c2da15274f1a954f579c35e130570d1e17f0f6275e8ea09c821d64542829f",
+  "domain": "Wokwi VCD actual capture",
+  "firmware_build_id": "src-24cb98677f24",
+  "decoded_uart": "BOOT/SELFTEST/RUN/CONSOLE_READY/status/s/FATAL qp module=Ready id=25/END_FATAL",
+  "last_dispatch_edge_us": 5351832.75,
+  "last_uart_edge_us": 5355822.05,
+  "completed_save_in_capture": false,
+  "earlier_guard_regression": {
+    "domain": "actual ARM instructions with supplied exception-return context",
+    "test_input": "UART Handler EXC_RETURN=0xFFFFFFF1, PRIMASK=0, nesting=0",
+    "observed_old_behavior": "entered original PendSV context switch",
+    "status": "UNSAFE_ENTRY_REPRODUCED",
+    "relationship_to_wokwi_crash": "hypothesis; VCD does not expose EXC_RETURN"
+  }
+}

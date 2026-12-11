@@ -1,0 +1,55 @@
+name: LR3 LR4 soak
+version: 1
+steps:
+- wait-serial: CONSOLE_READY
+- write-serial:
+  - 97
+  - 117
+  - 116
+  - 111
+  - 32
+  - 111
+  - 102
+  - 102
+  - 13
+- wait-serial: CMD received="auto off"
+- write-serial:
+  - 112
+  - 101
+  - 114
+  - 105
+  - 111
+  - 100
+  - 32
+  - 50
+  - 48
+  - 13
+- wait-serial: CMD received="period 20"
+- write-serial:
+  - 115
+  - 111
+  - 97
+  - 107
+  - 13
+- wait-serial: CMD received="soak"
+- wait-serial: DONE suite_finished=1
+- write-serial:
+  - 118
+  - 101
+  - 114
+  - 105
+  - 102
+  - 121
+  - 13
+- wait-serial: CMD received="verify"
+- wait-serial: SAVED status=OK
+- write-serial:
+  - 115
+  - 116
+  - 97
+  - 116
+  - 117
+  - 115
+  - 13
+- wait-serial: CMD received="status"
+- wait-serial: mpu=OK

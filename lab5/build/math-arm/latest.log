@@ -1,0 +1,1 @@
+{'result': 'PASS', 'domain': 'ARM_INSTRUCTION_EMULATION_NOT_MCU_TIMING', 'adc_codes': 4096, 'adc_mismatches': 0, 'norm_cases': 14892, 'norm_mismatches': 0}

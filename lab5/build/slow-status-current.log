@@ -1,0 +1,42 @@
+us"
+> STATUS t_us=2591663 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+CMD received="status"
+> STATUS t_us=2611250 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+CMD received="status"
+> STATUS t_us=2630814 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STAT name=command_latency n=125 min_us=48 avg_us=104 max_us=2204
+EVENT seq=10 t_ms=2641 type=LID_OPEN value=1 crc=OK
+JITTER name=imu n=117 min_us=-4779 max_us=4958 avg_abs_us=983 missed=0
+HIST name=imu 0 93 24 0 0 0
+JITTER name=ntc n=1 min_us=-5367 max_us=-5367 avg_abs_us=5367 missed=0
+HIST name=ntc 0 0 0 1 0 0
+LOAD busy_us=2446588 window_us=2446588 permille=1000
+MEM stack_used=0 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=5 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=125 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=1628 first_ntc_us=3734
+END_REPORT
+EVENT seq=11 t_ms=2741 type=LID_OPEN value=1 crc=OK
+EVENT seq=12 t_ms=2851 type=LID_OPEN value=1 crc=OK
+EVENT seq=13 t_ms=2951 type=LID_OPEN value=1 crc=OK
+EVENT seq=14 t_ms=3051 type=LID_OPEN value=1 crc=OK
+EVENT seq=15 t_ms=3151 type=LID_OPEN value=1 crc=OK
+EVENT seq=16 t_ms=3241 type=LID_OPEN value=1 crc=OK
+EVENT seq=17 t_ms=3342 type=LID_OPEN value=1 crc=OK
+EVENT seq=18 t_ms=3441 type=LID_OPEN value=1 crc=OK
+CMD received="qstat"
+> POOL id=1 min_free=5
+POOL id=2 min_free=1
+POOL id=3 min_free=1
+POOL id=4 min_free=0
+END_QSTAT
+HOST_CRC parts=25 max_part=32 slow_samples=0
+HOST_STATUS_BURST PASS accepted=120 receipts=120 responses=120 pending=0 verify=1 report_commands=125
+HOST_STATUS_PREEMPT native_priority=2 delay_us=30000 sensor_starts=2
+
+HOST snapshot PASS: 793 interrupted prefixes, 6336 corrupted images; previous bank valid.
+
+HOST deadlines PASS: early/late, anchored cadence, wrap, no stale replay.
+

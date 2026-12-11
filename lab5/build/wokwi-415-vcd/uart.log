@@ -1,0 +1,550 @@
+BOOT lab=5 build=src-415dfdca13d9 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=617712 domain=Wokwi
+CONSOLE_READY input_echo=ON backspace=ON
+> status
+CMD received="status"
+> STATUS t_us=9198821 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+save
+CMD received="save"
+> SAVE t_us=15495913 duration_us=1683472 status=OK generation=1
+verify
+CMD received="verify"
+> SAVED status=OK generation=1 records=0
+s3
+CMD received="s3"
+> RUN scenario=S3 seconds=60 t_us=27933552 domain=Wokwi
+CMD received="tatus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=28526994 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=28535609 event_us=28506381 latency_us=29228 name=probe_reaction source=PA9
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=28567888 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=28934808 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29935565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=28497794 duration_us=1829650 status=OK generation=2
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=30417710 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=30448433 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=30457793 event_us=30450561 latency_us=7232 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=30475285 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30510872 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=30542908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30935806 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=31935756 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=30387430 duration_us=1995453 status=OK generation=3
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=32471514 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+EVT t_us=32504779 event_us=32498161 latency_us=6618 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=32513560 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32547820 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=32577783 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32934772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33934825 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=32442563 duration_us=1916974 status=OK generation=4
+CMD received="statu"
+> CMD received="atus"
+> CMD received="status"
+> STATUS t_us=34473959 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=34499844 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=34513671 event_us=34508651 latency_us=5020 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=34533893 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34564775 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=34588820 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=34934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35935759 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=34441372 duration_us=2009516 status=OK generation=5
+CMD received="satus"
+> CMD received="atu"
+> ERROR: see README
+CMD received="status"
+> STATUS t_us=36536517 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+EVT t_us=36553561 event_us=36544537 latency_us=9024 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=36570934 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36934704 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=37935757 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=36504687 duration_us=1866088 status=OK generation=6
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=38451973 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=38483849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=38516745 event_us=38511784 latency_us=4961 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=38533813 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38566825 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=38589868 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38935748 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=38426280 duration_us=1822304 status=OK generation=7
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=40331913 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=40344172 event_us=40318724 latency_us=25448 name=probe_reaction source=PA9
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=40372630 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=40407854 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=40933779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=40306306 duration_us=1868301 status=OK generation=8
+CMD received="staus"
+> CMD received="atus"
+> ERROR: see README
+CMD received="status"
+> STATUS t_us=42268470 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+EVT t_us=42302546 event_us=42301541 latency_us=1005 name=probe_reaction source=PA9
+STATUS t_us=42933767 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=43935758 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=42232895 duration_us=1859557 status=OK generation=9
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=44184712 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=44191862 event_us=44163724 latency_us=28138 name=probe_reaction source=PA9
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=44226881 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44255297 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=44277842 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44934667 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45935706 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=44154691 duration_us=1878714 status=OK generation=10
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=46120805 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+EVT t_us=46142646 event_us=46135780 latency_us=6866 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=46162774 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46194888 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46219911 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=46249638 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=46934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=46091721 duration_us=1899102 status=OK generation=11
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=48082627 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=48111757 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=48124579 event_us=48123620 latency_us=959 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=48139858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=48168923 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48935791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=49934613 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=48048563 duration_us=1955287 status=OK generation=12
+CMD received="statu"
+> CMD received="atus"
+> ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=50104496 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=50118487 event_us=50115439 latency_us=3048 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=50135532 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50166820 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=50197881 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50933767 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51935666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=50063894 duration_us=1946495 status=OK generation=13
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=52098623 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+EVT t_us=52123436 event_us=52117918 latency_us=5518 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=52142854 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52169855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52192606 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52216880 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=52245624 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=52935704 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53934667 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=52068723 duration_us=1985065 status=OK generation=14
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=54138721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=54145990 event_us=54117590 latency_us=28400 name=probe_reaction source=PA9
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=54176832 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=54213872 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=54935613 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=55934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=54108597 duration_us=1924187 status=OK generation=15
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=56119366 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+EVT t_us=56148865 event_us=56138808 latency_us=10057 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=56162605 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56190807 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56215876 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56247832 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=56271321 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=56935565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=57935565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=56090562 duration_us=2023115 status=OK generation=16
+CMD received="satus"
+> CMD received="atusstatu"
+> ERROR: see README
+CMD received="status"
+> STATUS t_us=58209441 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+CMD received="status"
+> STATUS t_us=58239234 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=58263281 event_us=58261674 latency_us=1607 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=58266751 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=58303801 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=58934666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=59933791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=58173322 duration_us=1916284 status=OK generation=17
+CMD received="statsstatus"
+> CMD received="au"
+> EVT t_us=60196692 event_us=60186451 latency_us=10241 name=probe_reaction source=PA9
+ERROR: see README
+CMD received="status"
+> STATUS t_us=60205981 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+CMD received="status"
+> STATUS t_us=60247469 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=60271898 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=60935565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=61936613 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=60165948 duration_us=1907531 status=OK generation=18
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=62158968 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=62196856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=62206792 event_us=62204294 latency_us=2498 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=62225936 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62258868 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=62293633 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=62935565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=63935565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=62133281 duration_us=1980323 status=OK generation=19
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=64203786 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+EVT t_us=64213741 event_us=64200302 latency_us=13439 name=probe_reaction source=PA9
+ERROR: see README
+CMD received="status"
+> STATUS t_us=64245754 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64278875 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64310877 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=64334909 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=64935666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=65935666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=64173427 duration_us=1927425 status=OK generation=20
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=66192741 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=66195342 event_us=66182232 latency_us=13110 name=probe_reaction source=PA9
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=66232499 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66259820 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=66291374 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=66934666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=67934665 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=66158723 duration_us=1974914 status=OK generation=21
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=68221768 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=68255522 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=68258166 event_us=68253576 latency_us=4590 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=68281978 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=68310815 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=68934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=69934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=68191510 duration_us=1861337 status=OK generation=22
+CMD received="sttus"
+> CMD received="atus"
+> EVT t_us=70154111 event_us=70151031 latency_us=3080 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=70167701 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=70205330 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=70935565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=71934666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=70128667 duration_us=1932926 status=OK generation=23
+CMD received="sttus"
+> CMD received="atus"
+> CMD received="status"
+> STATUS t_us=72151521 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=72155779 event_us=72124246 latency_us=31533 name=probe_reaction source=PA9
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=72185621 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=72217953 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=72933765 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=73934566 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=72117511 duration_us=1923019 status=OK generation=24
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=74130552 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=74158954 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=74170603 event_us=74161717 latency_us=8886 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=74193589 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=74934732 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=75934666 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=74100736 duration_us=1918678 status=OK generation=25
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=76104922 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=76112615 event_us=76096784 latency_us=15831 name=probe_reaction source=PA9
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=76143971 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=76175669 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=76202357 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=76936800 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=76075561 duration_us=1841142 status=OK generation=26
+STATUS t_us=77948252 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="atus"
+> CMD received="aus"
+> CMD received="status"
+> STATUS t_us=78048498 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+EVT t_us=78063748 event_us=78058156 latency_us=5592 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=78085992 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=78117772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=78148683 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=78174845 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=78198711 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=78935706 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=79934560 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=78014462 duration_us=2024881 status=OK generation=27
+CMD received="statu"
+> CMD received="atus"
+> CMD received="status"
+> STATUS t_us=80126823 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=80135577 event_us=80118102 latency_us=17475 name=probe_reaction source=PA9
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=80162682 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=80201818 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=80232884 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="status"
+> STATUS t_us=80255793 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=80934729 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=81934565 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=80097721 duration_us=1867250 status=OK generation=28
+CMD received="stats"
+> CMD received="atus"
+> CMD received="status"
+> STATUS t_us=82057895 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR busy
+ERROR: see README
+EVT t_us=82118135 event_us=82117397 latency_us=738 name=probe_reaction source=PA9
+STATUS t_us=82936613 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=82022507 duration_us=1856965 status=OK generation=29
+STATUS t_us=83935791 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="stats"
+> CMD received="atus"
+> ERROR busy
+CMD received="status"
+> STATUS t_us=84017439 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+EVT t_us=84040863 event_us=84038758 latency_us=2105 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=84049464 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=84933930 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=83977407 duration_us=1824165 status=OK generation=30
+CMD received="statu"
+> CMD received="atus"
+> ERROR: see README
+CMD received="status"
+> STATUS t_us=85896555 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+EVT t_us=85911750 event_us=85909317 latency_us=2433 name=probe_reaction source=PA9
+STATUS t_us=85935737 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=86934848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=85857928 duration_us=1811552 status=OK generation=31
+CMD received="statu"
+> CMD received="atus"
+> EVT t_us=87750551 event_us=87734930 latency_us=15621 name=probe_reaction source=PA9
+CMD received="status"
+> STATUS t_us=87766728 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ERROR: see README
+ERROR: see README
+CMD received="status"
+> STATUS t_us=87799753 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+REPORT build=src-415dfdca13d9 scenario=S3 window_us=60002309 imu_period_us=20000
+STAT name=imu n=1401 min_us=15406 avg_us=20553 max_us=115617
+STAT name=ntc n=60 min_us=2058 avg_us=7444 max_us=22444
+STAT name=lid n=26234 min_us=0 avg_us=90 max_us=5778
+STAT name=command n=93 min_us=47 avg_us=2673 max_us=8085
+STAT name=storage n=30 min_us=1811552 avg_us=1911606 max_us=2024881
+STAT name=event n=31 min_us=3023 avg_us=11276 max_us=18180
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=31 min_us=738 avg_us=10332 max_us=31533
+STAT name=command_latency n=175 min_us=2253 avg_us=25970 max_us=63828
+JITTER name=imu n=1400 min_us=-945 max_us=148770 avg_abs_us=22830 missed=1566
+HIST name=imu 7 5 15 604 748 21
+JITTER name=ntc n=59 min_us=-112896 max_us=135353 avg_abs_us=21262 missed=0
+HIST name=ntc 3 2 13 17 22 2
+LOAD busy_us=59569801 window_us=60002309 permille=992
+MEM stack_used=464 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=7181 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=175 rx_dropped=6054 rx_ore=0 probes=31 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=30
+STARTUP first_imu_us=165650 first_ntc_us=163665
+END_REPORT
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+RUN scenario=S1 seconds=0 t_us=88256435 domain=Wokwi
+SAVE t_us=87725281 duration_us=2100989 status=OK generation=32
+verify
+ERROR: use English.
+> bv  verify
+CMD received="verify"
+> SAVED status=OK generation=32 records=0
+ra  task
+CMD received="task"
+> ERROR: see README
+tasks
+CMD received="tasks"
+> TASK name=Logger priority=1 state=2 runtime_us=15903075 permille=39 stack_reserved_bytes=704 stack_free_min_bytes=92
+TASK name=Console priority=4 state=0 runtime_us=1519765 permille=3 stack_reserved_bytes=704 stack_free_min_bytes=268
+TASK name=Sensor priority=3 state=1 runtime_us=30216845 permille=74 stack_reserved_bytes=576 stack_free_min_bytes=180
+TASK name=Controller priority=4 state=1 runtime_us=126295658 permille=312 stack_reserved_bytes=896 stack_free_min_bytes=184
+TASK name=Bus priority=4 state=2 runtime_us=124338065 permille=308 stack_reserved_bytes=576 stack_free_min_bytes=196
+TASK name=IDLE priority=0 state=1 runtime_us=105359578 permille=261 stack_reserved_bytes=320 stack_free_min_bytes=236
+HEAP total=0
+OS_COUNTS at_us=403718614 native_total_us=403558952 kernel_tick_hz=1000 irq_us=77583360 tx_dropped=0 clock_backsteps=1724 defer=49930
+OS_STAT name=tick_body n=353050 min_us=59 avg_us=142 max_us=1640
+OS_STARTUP scheduler_begin_us=123008 first_task_us=123688 bootstrap_us=680
+END_TASKS
+qstat
+CMD received="qstat"
+> QUEUE prio=1 max_used=1 capacity=6 used=1
+QUEUE prio=2 max_used=3 capacity=12 used=0
+QUEUE prio=3 max_used=2 capacity=6 used=1
+QUEUE prio=4 max_used=4 capacity=12 used=0
+QUEUE prio=5 max_used=1 capacity=6 used=0
+POOL id=1 min_free=5 free=7 used=1
+POOL id=2 min_free=0 free=2 used=0
+POOL id=3 min_free=0 free=4 used=0
+POOL id=4 min_free=0 free=1 used=0
+OS_STAT name=rtc n=8750 min_us=0 avg_us=6244 max_us=244697 ao=1
+OS_STAT name=rtc n=931 min_us=72 avg_us=845 max_us=12959 ao=2
+OS_STAT name=rtc n=28458 min_us=84 avg_us=7396 max_us=157971 ao=3
+OS_STAT name=rtc n=201513 min_us=0 avg_us=183 max_us=29773 ao=4
+OS_STAT name=rtc n=131149 min_us=0 avg_us=1051 max_us=13037 ao=5
+LOST lines=6054 logs=0 probes=0 echo=0
+END_QSTAT
+DEFER Logger min_free=3 capacity=3

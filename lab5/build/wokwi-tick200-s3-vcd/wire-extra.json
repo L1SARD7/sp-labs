@@ -1,0 +1,546 @@
+{
+  "source_sha256": "7ba3cd9be5ffb9c442e316324dbe395bc7e72c1231d546ca215736b1dc1a9306",
+  "report": {
+    "header": "REPORT build=src-e472e4dcab16 scenario=S3 window_us=60012509 imu_period_us=20000",
+    "stats": {
+      "imu": {
+        "n": 2965,
+        "min_us": 6867,
+        "avg_us": 8510,
+        "max_us": 12046
+      },
+      "ntc": {
+        "n": 60,
+        "min_us": 7853,
+        "avg_us": 9168,
+        "max_us": 11810
+      },
+      "lid": {
+        "n": 5590,
+        "min_us": 0,
+        "avg_us": 93,
+        "max_us": 2244
+      },
+      "command": {
+        "n": 35,
+        "min_us": 49,
+        "avg_us": 52,
+        "max_us": 142
+      },
+      "storage": {
+        "n": 35,
+        "min_us": 1344421,
+        "avg_us": 1440183,
+        "max_us": 1486420
+      },
+      "event": {
+        "n": 35,
+        "min_us": 1204,
+        "avg_us": 1995,
+        "max_us": 14456
+      },
+      "uart_tx": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "loop_work": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "loop_period": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "probe_latency": {
+        "n": 35,
+        "min_us": 415,
+        "avg_us": 9301,
+        "max_us": 26448
+      },
+      "command_latency": {
+        "n": 1400,
+        "min_us": 9011,
+        "avg_us": 21359,
+        "max_us": 34367
+      }
+    },
+    "jitter": {
+      "imu": {
+        "n": 2964,
+        "min_us": -4089,
+        "max_us": 23140,
+        "avg_abs_us": 560,
+        "missed": 35
+      },
+      "ntc": {
+        "n": 59,
+        "min_us": -1123,
+        "max_us": 1122,
+        "avg_abs_us": 177,
+        "missed": 0
+      }
+    },
+    "hist": {
+      "imu": [
+        1746,
+        793,
+        390,
+        17,
+        18,
+        0
+      ],
+      "ntc": [
+        32,
+        22,
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "lines": [
+      "REPORT build=src-e472e4dcab16 scenario=S3 window_us=60012509 imu_period_us=20000",
+      "STAT name=imu n=2965 min_us=6867 avg_us=8510 max_us=12046",
+      "STAT name=ntc n=60 min_us=7853 avg_us=9168 max_us=11810",
+      "STAT name=lid n=5590 min_us=0 avg_us=93 max_us=2244",
+      "STAT name=command n=35 min_us=49 avg_us=52 max_us=142",
+      "STAT name=storage n=35 min_us=1344421 avg_us=1440183 max_us=1486420",
+      "STAT name=event n=35 min_us=1204 avg_us=1995 max_us=14456",
+      "STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=probe_latency n=35 min_us=415 avg_us=9301 max_us=26448",
+      "STAT name=command_latency n=1400 min_us=9011 avg_us=21359 max_us=34367",
+      "JITTER name=imu n=2964 min_us=-4089 max_us=23140 avg_abs_us=560 missed=35",
+      "HIST name=imu 1746 793 390 17 18 0",
+      "JITTER name=ntc n=59 min_us=-1123 max_us=1122 avg_abs_us=177 missed=0",
+      "HIST name=ntc 32 22 5 0 0 0",
+      "LOAD busy_us=54508034 window_us=60012509 permille=908",
+      "MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=9829 journal_bytes=776 snapshot_bytes=792",
+      "COUNTS commands=1400 rx_dropped=0 rx_ore=0 probes=35 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=35",
+      "STARTUP first_imu_us=145653 first_ntc_us=144960",
+      "END_REPORT"
+    ],
+    "load": {
+      "busy_us": 54508034,
+      "window_us": 60012509,
+      "permille": 908
+    },
+    "mem": {
+      "stack_used": 456,
+      "heap_attempts": 0,
+      "heap_used": 0,
+      "stack_reserved": 1024,
+      "rx_bytes": 9829,
+      "journal_bytes": 776,
+      "snapshot_bytes": 792
+    },
+    "counts": {
+      "commands": 1400,
+      "rx_dropped": 0,
+      "rx_ore": 0,
+      "probes": 35,
+      "event_dropped": 0,
+      "sensor_errors": 0,
+      "oversized_commands": 0,
+      "saves": 35
+    },
+    "startup": {
+      "first_imu_us": 145653,
+      "first_ntc_us": 144960
+    },
+    "build": "src-e472e4dcab16",
+    "scenario": "S3",
+    "window_us": "60012509",
+    "imu_period_us": "20000"
+  },
+  "status_inputs": 1400,
+  "full_status_responses": 1400,
+  "unanswered_at_end": 0,
+  "wire_backlog_peak": 40,
+  "response_latency_from_input_line_stop_us": {
+    "n": 1400,
+    "min": 48658.85,
+    "median": 542625.2,
+    "avg": 550816.4664107143,
+    "p95": 1017866.95,
+    "max": 1434068.175
+  },
+  "response_latency_from_first_input_byte_us": {
+    "n": 1400,
+    "min": 49265.65555555725,
+    "median": 543233.0055555573,
+    "avg": 551424.0967877001,
+    "p95": 1018473.7555555572,
+    "max": 1434676.0055555573
+  },
+  "physical_tick_body": {
+    "scope": "PA15 bracket around kernel service body; includes preemption inside the bracket, excludes clock/read prefix and IRQ prologue/epilogue",
+    "s3_pulses": 11919,
+    "physical_pulse_rate_hz": 198.60552063860698,
+    "start_intervals_us": {
+      "n": 11918,
+      "min": 910.675,
+      "median": 4999.9,
+      "avg": 5035.1359057727805,
+      "p95": 6002.375,
+      "max": 18905.9
+    },
+    "pulse_width_us": {
+      "n": 11919,
+      "min": 74.1,
+      "median": 165.0,
+      "avg": 185.73362278714657,
+      "p95": 360.25,
+      "max": 5071.85
+    },
+    "high_time_s3_us": 2213759.05,
+    "high_time_share_permille": 36.88772285373589
+  },
+  "physical_probe_to_reaction_us": {
+    "n": 35,
+    "min": 525.5,
+    "median": 8719.25,
+    "avg": 9657.63357142857,
+    "p95": 24983.75,
+    "max": 26836.5
+  },
+  "imu_gaps_over_30ms": 35,
+  "gaps_crossing_go": 35,
+  "imu_long_gap_us": {
+    "n": 35,
+    "min": 36450.0,
+    "median": 40427.425,
+    "avg": 39761.817142857144,
+    "p95": 43139.5,
+    "max": 43359.25
+  },
+  "successful_saves": [
+    {
+      "t_us": 31075359,
+      "duration_us": 1385481,
+      "status": "OK",
+      "generation": 1
+    },
+    {
+      "t_us": 32581745,
+      "duration_us": 1454940,
+      "status": "OK",
+      "generation": 2
+    },
+    {
+      "t_us": 34075361,
+      "duration_us": 1421196,
+      "status": "OK",
+      "generation": 3
+    },
+    {
+      "t_us": 35581749,
+      "duration_us": 1460450,
+      "status": "OK",
+      "generation": 4
+    },
+    {
+      "t_us": 37075359,
+      "duration_us": 1486420,
+      "status": "OK",
+      "generation": 5
+    },
+    {
+      "t_us": 38582731,
+      "duration_us": 1478827,
+      "status": "OK",
+      "generation": 6
+    },
+    {
+      "t_us": 40080873,
+      "duration_us": 1461000,
+      "status": "OK",
+      "generation": 7
+    },
+    {
+      "t_us": 41581743,
+      "duration_us": 1475051,
+      "status": "OK",
+      "generation": 8
+    },
+    {
+      "t_us": 43077700,
+      "duration_us": 1423990,
+      "status": "OK",
+      "generation": 9
+    },
+    {
+      "t_us": 44581749,
+      "duration_us": 1480023,
+      "status": "OK",
+      "generation": 10
+    },
+    {
+      "t_us": 46079863,
+      "duration_us": 1393745,
+      "status": "OK",
+      "generation": 11
+    },
+    {
+      "t_us": 47581751,
+      "duration_us": 1417559,
+      "status": "OK",
+      "generation": 12
+    },
+    {
+      "t_us": 49075359,
+      "duration_us": 1421072,
+      "status": "OK",
+      "generation": 13
+    },
+    {
+      "t_us": 50581750,
+      "duration_us": 1455358,
+      "status": "OK",
+      "generation": 14
+    },
+    {
+      "t_us": 52075361,
+      "duration_us": 1440335,
+      "status": "OK",
+      "generation": 15
+    },
+    {
+      "t_us": 53581750,
+      "duration_us": 1460605,
+      "status": "OK",
+      "generation": 16
+    },
+    {
+      "t_us": 55075360,
+      "duration_us": 1481072,
+      "status": "OK",
+      "generation": 17
+    },
+    {
+      "t_us": 56596502,
+      "duration_us": 1440319,
+      "status": "OK",
+      "generation": 18
+    },
+    {
+      "t_us": 58075367,
+      "duration_us": 1441219,
+      "status": "OK",
+      "generation": 19
+    },
+    {
+      "t_us": 59581750,
+      "duration_us": 1433085,
+      "status": "OK",
+      "generation": 20
+    },
+    {
+      "t_us": 61075360,
+      "duration_us": 1421748,
+      "status": "OK",
+      "generation": 21
+    },
+    {
+      "t_us": 62581744,
+      "duration_us": 1435114,
+      "status": "OK",
+      "generation": 22
+    },
+    {
+      "t_us": 64075360,
+      "duration_us": 1466487,
+      "status": "OK",
+      "generation": 23
+    },
+    {
+      "t_us": 65581744,
+      "duration_us": 1454569,
+      "status": "OK",
+      "generation": 24
+    },
+    {
+      "t_us": 67075361,
+      "duration_us": 1440125,
+      "status": "OK",
+      "generation": 25
+    },
+    {
+      "t_us": 68581751,
+      "duration_us": 1454779,
+      "status": "OK",
+      "generation": 26
+    },
+    {
+      "t_us": 70075360,
+      "duration_us": 1386842,
+      "status": "OK",
+      "generation": 27
+    },
+    {
+      "t_us": 71581745,
+      "duration_us": 1460093,
+      "status": "OK",
+      "generation": 28
+    },
+    {
+      "t_us": 73075358,
+      "duration_us": 1406750,
+      "status": "OK",
+      "generation": 29
+    },
+    {
+      "t_us": 74581752,
+      "duration_us": 1459942,
+      "status": "OK",
+      "generation": 30
+    },
+    {
+      "t_us": 76075365,
+      "duration_us": 1446620,
+      "status": "OK",
+      "generation": 31
+    },
+    {
+      "t_us": 77581744,
+      "duration_us": 1455183,
+      "status": "OK",
+      "generation": 32
+    },
+    {
+      "t_us": 79075360,
+      "duration_us": 1421966,
+      "status": "OK",
+      "generation": 33
+    },
+    {
+      "t_us": 80581746,
+      "duration_us": 1440026,
+      "status": "OK",
+      "generation": 34
+    },
+    {
+      "t_us": 82075360,
+      "duration_us": 1344421,
+      "status": "OK",
+      "generation": 35
+    }
+  ],
+  "physical_save_pulse_us": {
+    "n": 35,
+    "min": 1344292.25,
+    "median": 1441088.0,
+    "avg": 1440041.7257142856,
+    "p95": 1480940.0,
+    "max": 1486287.75
+  },
+  "os_counts": {
+    "at_us": 114657247,
+    "native_total_us": 114520455,
+    "kernel_tick_hz": 200,
+    "irq_us": 14131736,
+    "tx_dropped": 0,
+    "clock_backsteps": 4472,
+    "defer": 15466
+  },
+  "tasks": [
+    {
+      "name": "Logger",
+      "priority": 1,
+      "state": 2,
+      "runtime_us": 13521936,
+      "permille": 118,
+      "stack_reserved_bytes": 704,
+      "stack_free_min_bytes": 92
+    },
+    {
+      "name": "Console",
+      "priority": 2,
+      "state": 0,
+      "runtime_us": 3127730,
+      "permille": 27,
+      "stack_reserved_bytes": 632,
+      "stack_free_min_bytes": 236
+    },
+    {
+      "name": "Sensor",
+      "priority": 3,
+      "state": 2,
+      "runtime_us": 12942350,
+      "permille": 113,
+      "stack_reserved_bytes": 576,
+      "stack_free_min_bytes": 196
+    },
+    {
+      "name": "Controller",
+      "priority": 2,
+      "state": 2,
+      "runtime_us": 13730551,
+      "permille": 119,
+      "stack_reserved_bytes": 896,
+      "stack_free_min_bytes": 216
+    },
+    {
+      "name": "Bus",
+      "priority": 4,
+      "state": 2,
+      "runtime_us": 39386533,
+      "permille": 343,
+      "stack_reserved_bytes": 576,
+      "stack_free_min_bytes": 232
+    },
+    {
+      "name": "IDLE",
+      "priority": 0,
+      "state": 1,
+      "runtime_us": 31898459,
+      "permille": 278,
+      "stack_reserved_bytes": 320,
+      "stack_free_min_bytes": 236
+    }
+  ],
+  "tick_body_firmware_lines": [
+    "OS_STAT name=tick_body n=22826 min_us=70 avg_us=182 max_us=4773"
+  ],
+  "queue_lines": [
+    "QUEUE prio=1 max_used=1 capacity=6 used=1",
+    "QUEUE prio=2 max_used=3 capacity=12 used=0",
+    "QUEUE prio=3 max_used=2 capacity=6 used=0",
+    "QUEUE prio=4 max_used=4 capacity=12 used=0",
+    "QUEUE prio=5 max_used=1 capacity=6 used=0"
+  ],
+  "pool_lines": [
+    "POOL id=1 min_free=4 free=8 used=0",
+    "POOL id=2 min_free=1 free=2 used=0",
+    "POOL id=3 min_free=1 free=3 used=1",
+    "POOL id=4 min_free=0 free=1 used=0"
+  ],
+  "rtc_lines": [
+    "OS_STAT name=rtc n=9094 min_us=0 avg_us=4013 max_us=63077 ao=1",
+    "OS_STAT name=rtc n=3201 min_us=0 avg_us=412 max_us=14054 ao=2",
+    "OS_STAT name=rtc n=14486 min_us=98 avg_us=3328 max_us=10266 ao=3",
+    "OS_STAT name=rtc n=20315 min_us=0 avg_us=287 max_us=14538 ao=4",
+    "OS_STAT name=rtc n=23362 min_us=0 avg_us=1436 max_us=3160 ao=5"
+  ],
+  "lost_lines": [
+    "LOST lines=0 logs=0 probes=0 echo=0"
+  ],
+  "input_error_lines": [
+    "ERROR: use English.",
+    "ERROR: use English."
+  ],
+  "input_error_scope": "Two rejected manual inputs: auto off before S3, VERIFY after DONE. Initial RUN was untimed S1; period 20 and s3 accepted. VERIFY was corrected and accepted. No ERROR occurred during the timed S3.",
+  "end_tasks": true,
+  "end_qstat": true,
+  "defer_logger_line": [
+    "DEFER Logger min_free=3 capacity=3"
+  ],
+  "no_save_after_done": true
+}

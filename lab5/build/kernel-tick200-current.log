@@ -1,0 +1,7 @@
+held_bsp_mask PASS
+kernel_critical_frame PASS
+nested_uart_frame PASS
+bounded_catch_up_without_double_count PASS
+nested_lock_preserves_outer_gate PASS
+outer_mask_with_empty_nvic_is_not_nested_token PASS
+millisecond_wrap PASS

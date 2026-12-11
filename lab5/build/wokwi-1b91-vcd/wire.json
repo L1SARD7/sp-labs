@@ -1,0 +1,339 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "lr5-metrics(9).vcd",
+  "sha256": "0f612a4bf20816c013b746d6db395566a350cd3ccc7b192dcabb2984eb99c5b7",
+  "duration_s": 334.58245475,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 70,
+    "REACT": 69,
+    "IMU_TASK": 33332,
+    "LONG_TASK": 69,
+    "DISPATCH_TOGGLE": 194175,
+    "UART_TX": 1030400,
+    "STRESS_EN": 3,
+    "UART_FLOOD": 59956
+  },
+  "flood_decoded_bytes": 9536,
+  "flood_framing_errors": [],
+  "batches": [
+    {
+      "first_ns": 0,
+      "last_ns": 1302000,
+      "count": 16,
+      "status_commands": 0,
+      "is_exact_280_status_bytes": false,
+      "prefix": "SOURCE_V5_READY\n"
+    },
+    {
+      "first_ns": 5919600000,
+      "last_ns": 5943818000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 7722000000,
+      "last_ns": 7746218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 9540900000,
+      "last_ns": 9565118000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 11343000000,
+      "last_ns": 11367218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 13162100000,
+      "last_ns": 13186318000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 14962800000,
+      "last_ns": 14987018000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 16762800000,
+      "last_ns": 16787018000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 18524000000,
+      "last_ns": 18548218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 20302000000,
+      "last_ns": 20326218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 22101600000,
+      "last_ns": 22125818000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 23922900000,
+      "last_ns": 23947118000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 25742100000,
+      "last_ns": 25766318000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 27542700000,
+      "last_ns": 27566918000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 29321900000,
+      "last_ns": 29346118000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 31124000000,
+      "last_ns": 31148218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 32922800000,
+      "last_ns": 32947018000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 34722800000,
+      "last_ns": 34747018000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 36542600000,
+      "last_ns": 36566818000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 38340400000,
+      "last_ns": 38364618000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 40122500000,
+      "last_ns": 40146718000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 41923100000,
+      "last_ns": 41947318000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 43723500000,
+      "last_ns": 43747718000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 45542200000,
+      "last_ns": 45566418000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 47323200000,
+      "last_ns": 47347418000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 49139000000,
+      "last_ns": 49163218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 50921200000,
+      "last_ns": 50945418000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 52742700000,
+      "last_ns": 52766918000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 54562600000,
+      "last_ns": 54586818000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 56366400000,
+      "last_ns": 56390618000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 58165400000,
+      "last_ns": 58189618000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 59941900000,
+      "last_ns": 59966118000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 61743000000,
+      "last_ns": 61767218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 63542600000,
+      "last_ns": 63566818000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 65323000000,
+      "last_ns": 65347218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    }
+  ],
+  "tx_decoded_bytes": 168903,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-1b91b8768750"
+  ],
+  "physical_stress_windows": [
+    {
+      "start_ns": 5404262525,
+      "end_ns": 65411031500,
+      "duration_s": 60.006768975,
+      "imu_start_edges": 2957,
+      "imu_start_gap_us_min_median_max": [
+        12791.0,
+        19998.0,
+        47035.725
+      ]
+    }
+  ],
+  "command_receipts": {
+    "os bench": 1,
+    "qstat": 1,
+    "s3": 1,
+    "status": 1359,
+    "tasks": 1,
+    "verify": 1
+  },
+  "verify_lines": [
+    "> SAVED status=OK generation=34 records=0\r"
+  ],
+  "fatal_lines": [],
+  "report_blocks": [
+    "REPORT build=src-1b91b8768750 scenario=S3 window_us=60004155 imu_period_us=20000\r\nCMD received=\"status\"\r\n> STATUS t_us=65441840 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=imu n=2957 min_us=7267 avg_us=9844 max_us=15192\r\nCMD received=\"status\"\r\n> STATUS t_us=65500929 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=ntc n=60 min_us=2596 avg_us=5041 max_us=12592\r\nCMD received=\"status\"\r\n> STATUS t_us=65543372 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=lid n=6124 min_us=0 avg_us=97 max_us=12342\r\nCMD received=\"status\"\r\n> STATUS t_us=65583346 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=command n=43 min_us=49 avg_us=398 max_us=7275\r\nCMD received=\"status\"\r\n> STATUS t_us=65621257 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=storage n=33 min_us=1740312 avg_us=1777989 max_us=1800820\r\nCMD received=\"status\"\r\n> STATUS t_us=65661320 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=event n=34 min_us=1333 avg_us=2247 max_us=5790\r\nCMD received=\"status\"\r\n> STATUS t_us=65701344 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0\r\nCMD received=\"status\"\r\n> STATUS t_us=65740963 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0\r\nCMD received=\"status\"\r\n> STATUS t_us=65782246 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0\r\nCMD received=\"status\"\r\n> STATUS t_us=65820883 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=probe_latency n=34 min_us=401 avg_us=4520 max_us=20848\r\nCMD received=\"status\"\r\n> STATUS t_us=65860987 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTAT name=command_latency n=1359 min_us=807 avg_us=12857 max_us=25906\r\nCMD received=\"status\"\r\n> STATUS t_us=65900990 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nJITTER name=imu n=2956 min_us=-7208 max_us=27102 avg_abs_us=1132 missed=43\r\nCMD received=\"status\"\r\n> STATUS t_us=65940989 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nHIST name=imu 618 1191 1097 14 36 0\r\nCMD received=\"status\"\r\n> STATUS t_us=65981959 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nJITTER name=ntc n=59 min_us=-11520 max_us=11082 avg_abs_us=5189 missed=0\r\nCMD received=\"status\"\r\n> STATUS t_us=66020689 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nHIST name=ntc 1 6 24 28 0 0\r\nCMD received=\"status\"\r\n> STATUS t_us=66063522 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nLOAD busy_us=59556930 window_us=60004155 permille=992\r\nCMD received=\"status\"\r\n> STATUS t_us=66101252 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nMEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=9523 journal_bytes=776 snapshot_bytes=792\r\nCMD received=\"status\"\r\n> STATUS t_us=66141405 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nCOUNTS commands=1359 rx_dropped=7 rx_ore=0 probes=34 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=33\r\nCMD received=\"status\"\r\n> STATUS t_us=66180786 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nSTARTUP first_imu_us=146226 first_ntc_us=144443\r\nCMD received=\"status\"\r\n> STATUS t_us=66240935 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0\r\nEND_REPORT"
+  ]
+}

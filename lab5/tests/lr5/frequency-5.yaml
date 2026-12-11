@@ -1,0 +1,68 @@
+name: LR5 frequency-5
+version: 1
+steps:
+- wait-serial: CONSOLE_READY
+- delay: 200ms
+- write-serial:
+  - 97
+- delay: 20ms
+- write-serial:
+  - 117
+- delay: 20ms
+- write-serial:
+  - 116
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 32
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="auto off"
+- write-serial:
+  - 112
+- delay: 20ms
+- write-serial:
+  - 101
+- delay: 20ms
+- write-serial:
+  - 114
+- delay: 20ms
+- write-serial:
+  - 105
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 100
+- delay: 20ms
+- write-serial:
+  - 32
+- delay: 20ms
+- write-serial:
+  - 53
+- delay: 20ms
+- write-serial:
+  - 13
+- write-serial:
+  - 115
+- delay: 20ms
+- write-serial:
+  - 49
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: DONE suite_finished=1
+- delay: 150ms

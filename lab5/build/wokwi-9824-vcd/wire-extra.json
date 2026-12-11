@@ -1,0 +1,28 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_EDGE_MEASUREMENT",
+  "status_inputs": 1440,
+  "full_status_responses": 1440,
+  "pairing": "Single source1 FIFO, all requests answered exactly once; no manual status input.",
+  "response_latency_from_first_input_byte_us": {
+    "min": 50179.606,
+    "median": 770599.3935,
+    "max": 1555196.831,
+    "mean": 773524.6176145833
+  },
+  "response_latency_from_input_line_stop_us": {
+    "min": 49572.8,
+    "median": 769992.1,
+    "max": 1554589.025,
+    "mean": 772916.9865451389
+  },
+  "note": "Full wire response completion, distinct from firmware command_latency admission metric.",
+  "wire_backlog_peak": 40,
+  "unanswered_at_end": 0,
+  "go_rises_in_stress": 36,
+  "imu_gaps_over_30ms": 36,
+  "gaps_crossing_go": 36,
+  "imu_long_gap_ms_min_max": [
+    37.736,
+    42.01625
+  ]
+}

@@ -1,0 +1,12 @@
+BOOT lab=5 build=HOST_LOGIC release=rebuilt domain=HOST_LOGIC framework=QP/C-8.1.6 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=57635 domain=HOST_LOGIC
+CONSOLE_READY input_echo=ON backspace=ON
+> CMD received="auto off"
+> CMD received="period 20"
+> CMD received="status"
+> STATUS t_us=200675 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="save"
+> HOST_QUEUE_FULL ao=4 used=12 cap=12
+FATAL qf_port 630
+

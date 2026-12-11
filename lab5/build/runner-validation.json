@@ -1,0 +1,37 @@
+{
+  "result": "PASS",
+  "domain": "HOST_MOCK_NOT_WOKWI",
+  "powershell": "7.4.6 parser/process harness; Windows PS5.1-compatible syntax",
+  "checks": [
+    {
+      "case": "smoke",
+      "negative": "",
+      "exit_code": 0,
+      "expected_result": true
+    },
+    {
+      "case": "smoke",
+      "negative": "BAD_CMD",
+      "exit_code": 1,
+      "expected_result": true
+    },
+    {
+      "case": "baseline-s3",
+      "negative": "",
+      "exit_code": 0,
+      "expected_result": true
+    },
+    {
+      "case": "baseline-s3",
+      "negative": "PARTIAL",
+      "exit_code": 1,
+      "expected_result": true
+    },
+    {
+      "case": "baseline-s3",
+      "negative": "BAD_VERIFY",
+      "exit_code": 1,
+      "expected_result": true
+    }
+  ]
+}

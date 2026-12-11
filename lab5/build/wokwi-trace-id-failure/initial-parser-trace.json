@@ -1,0 +1,7 @@
+{
+  "source": "upload/qp-trace.vcd",
+  "resolution_us": 0.001,
+  "closed_intervals": 0,
+  "timing_scope": "selected AO wall intervals, includes IRQ and switch tails",
+  "open_final_interval_excluded": true
+}

@@ -1,0 +1,35 @@
+{
+  "domain": "ACTUAL_WOKWI_DIAGNOSTIC_OVERFLOW_CONTRACT",
+  "elf_sha256": "1a34e76ee3e0997d2580f76bc98cd9b0c4cddbcb7c471d22e46831a5ebe816f4",
+  "actual": {
+    "case": "queue-margin",
+    "build_id": "src-253c18e596f9",
+    "result": "BOUNDED_REJECTION_PROGRESS_AND_COUNTS_CONFIRMED",
+    "source_library_file_id": "libfile_06d9c6f472208191bd9004a3351d3b4e",
+    "source_name": "queue-margin.vcd",
+    "source_sha256": "a49b32f728fce669d5aa9f9fb7153f939e56bf1d3543365ea5ca833fdd27752a",
+    "capture_duration_s": 8.924611675,
+    "run_receipts": 1,
+    "expected_fatal": false,
+    "observed_fatal": null,
+    "unexpected_fatal": false,
+    "terminal_marker": "DIAG_DONE",
+    "counters": {
+      "accepted": 3,
+      "rejected": 47,
+      "handled": 3,
+      "pool_free_at_query": 16
+    },
+    "configured_queue_length": 4,
+    "configured_data_pool_blocks": 16,
+    "planned_operations": 50,
+    "operation": "ISR queue posts",
+    "tx_framing_errors_after_initialization": 0,
+    "limits": [
+      "One controlled run; fault code/terminal marker or count contract is the test result, not product S3 timing.",
+      "Strict execution stops at the assertion; no completed50-operation count is claimed.",
+      "The unused UART_FLOOD input has an initial low false start at0ns, no stimulus bytes.",
+      "pool_free is captured before the query reply allocation; it is not an atomic snapshot of every pool and queue."
+    ]
+  }
+}

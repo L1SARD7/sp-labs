@@ -1,0 +1,9 @@
+BOOT lab=5 build=src-ba57d5bcdfde clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+DIAG_READY a=2 b=0 c=0
+run
+CMD received="run"
+> MUTEX_PI base=1 inherited_max=3 after_release=1
+LOGGER_DONE a=130707 b=0 c=0
+ALARM_LATENCY a=126436 b=1 c=0
+RESOURCE_MUTEX a=118901 b=118263 c=4
+DIAG_DONE

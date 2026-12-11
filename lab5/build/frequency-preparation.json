@@ -1,0 +1,40 @@
+{
+  "result": "FIRST_BREAK_AND_DIAGNOSTIC_100HZ_TIMING_VIOLATION_RECORDED",
+  "build_id": "src-9824e92b48cf",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "fixture": "tests/diagrams/frequency.json",
+  "fixture_sha256": "adb3f592ebbf98751cd898b6b304fabd7c2f8b76e308280b75ced157b8634164",
+  "fixture_buffer_transitions": 8000000,
+  "passive_probe_change_only": true,
+  "all18_firmware_images_unchanged": true,
+  "same_session_gui_period_order_ms": [
+    10,
+    5,
+    2,
+    1
+  ],
+  "scenario": "S1",
+  "window_seconds_each": 60,
+  "expected_report_period_us": [
+    10000,
+    5000,
+    2000,
+    1000
+  ],
+  "stop_between_runs": false,
+  "wait_each_run": "Historical four-point plan paused after first break; do not continue5/2/1ms automatically.",
+  "after_final_done": [
+    "period 20",
+    "tasks",
+    "qstat"
+  ],
+  "post_tasks_qstat_scope": "Global counters/high-water marks for the entire mixed-frequency uptime after restoring20ms; per-frequency verdicts come from the four full S1 REPORT blocks.",
+  "vcd_file": "lr5-frequency.vcd",
+  "prior_20ms_reference": "wokwi-9824-baseline-vcd/evidence.json",
+  "clock_scope": "Kernel and hardware SysTick remain1000Hz. Only the requested IMU sampling period changes. PA15 measures kernel service brackets, not total IRQ CPU.",
+  "measurement_scope": "Normal20ms S1 completed withzero missed; normal10ms S1 fatal before REPORT. Separate10ms helper S1 completed with56 missed.5/2/1ms remain unrun; no exact limit inferred.",
+  "actual_evidence": "wokwi-frequency-10-failure-vcd/evidence.json",
+  "four_run_gui_plan_paused": true,
+  "diagnostic_helper": "frequency-probe/image.json",
+  "latest_diagnostic_evidence": "wokwi-frequency-probe-10-vcd/evidence.json"
+}

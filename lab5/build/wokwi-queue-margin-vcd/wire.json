@@ -1,0 +1,42 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "queue-margin.vcd",
+  "sha256": "a49b32f728fce669d5aa9f9fb7153f939e56bf1d3543365ea5ca833fdd27752a",
+  "duration_s": 8.924611675,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 1,
+    "REACT": 1,
+    "IMU_TASK": 1,
+    "LONG_TASK": 1,
+    "DISPATCH_TOGGLE": 24,
+    "UART_TX": 1554,
+    "STRESS_EN": 2,
+    "UART_FLOOD": 1
+  },
+  "flood_decoded_bytes": 0,
+  "flood_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "batches": [],
+  "tx_decoded_bytes": 248,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-253c18e596f9"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {
+    "run": 1
+  },
+  "verify_lines": [],
+  "fatal_lines": [],
+  "report_blocks": []
+}

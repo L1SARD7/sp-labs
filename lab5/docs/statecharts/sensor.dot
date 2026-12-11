@@ -1,0 +1,17 @@
+digraph G {
+graph [fontname="DejaVu Sans",rankdir=TB,pad="0.2",bgcolor="white"]; node [fontname="DejaVu Sans",shape=box,style="rounded,filled",fillcolor="#eef4fa",color="#35546e",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=9,color="#35546e"];
+label="Sensor: solid = transition; dashed = superstate";
+init [shape=point];
+Sensor_active [label="Sensor_active",fillcolor="#c8dceb"];
+Sensor_idle [label="Sensor_idle"];
+Sensor_waiting [label="Sensor_waiting"];
+Sensor_fault [label="Sensor_fault"];
+init -> Sensor_idle [label="initial"];
+Sensor_fault -> Sensor_waiting [label="Q_TRAN"];
+Sensor_idle -> Sensor_waiting [label="Q_TRAN"];
+Sensor_waiting -> Sensor_fault [label="Q_TRAN"];
+Sensor_waiting -> Sensor_idle [label="Q_TRAN"];
+Sensor_idle -> Sensor_active [style=dashed,label="super",color="#8999a8",constraint=false];
+Sensor_waiting -> Sensor_active [style=dashed,label="super",color="#8999a8",constraint=false];
+Sensor_fault -> Sensor_active [style=dashed,label="super",color="#8999a8",constraint=false];
+}

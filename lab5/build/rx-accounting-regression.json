@@ -1,0 +1,76 @@
+{
+  "result": "PASS_LOCAL_REGRESSIONS_ONLY",
+  "build_id": "src-0f18b2dd04f0",
+  "elf_sha256": "1974c92ffa21cddbee5be8c55b7f0330bf177735716b5ae7e85521cc10ef0114",
+  "prior_wokwi_build": "src-415dfdca13d9",
+  "prior_wire": "wokwi-415-vcd/wire.json",
+  "prior_uart": "wokwi-415-vcd/uart.log",
+  "wire_flood_packets": 31,
+  "wire_status_requests": 1240,
+  "wire_framing_errors": 0,
+  "prior_s3": {
+    "imu_n": 1401,
+    "imu_missed": 1566,
+    "rx_dropped": 6054,
+    "rx_ore": 0,
+    "saves_in_report": 30,
+    "final_verify_generation": 32,
+    "fatal": false,
+    "result": "FAIL_LOAD_REQUIREMENTS"
+  },
+  "receiver_change": "Raw RX wakes full parser on a control character or8 queued bytes, then bounded8 drains. TXE-only IRQ uses tracked depth/read-only short clock without QP/kernel locks; RX/errors/TC and parser keep full FromISR path. Console native priority2, Sensor3, Controller/Bus4. HOUSE10ms, debounce30ms, MPU20ms, NTC1Hz unchanged.",
+  "local_race_model": "Actual ARM handlers/locks, modeled UART/clock/post sinks;15 RX and6 TX cases. No Wokwi timing claim.",
+  "race_receipt": "rx-irq-arm-validation.json",
+  "legacy_race_log": "rx-irq-legacy.log",
+  "accounting_receipt": "irq-accounting-arm-validation.json",
+  "legacy_accounting_receipt": "irq-accounting-legacy.json",
+  "current_wokwi": "NOT_RUN",
+  "latest_actual_wokwi": {
+    "build_id": "src-385d1e314571",
+    "evidence": "wokwi-385-vcd/wire.json",
+    "result": "FAIL_IMU_TIMING_REQUIREMENTS",
+    "fatal": false,
+    "window_us": 60004997,
+    "wire_packets": 34,
+    "wire_status_requests": 1360,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1360,
+    "status_receipts_and_responses_including_manual": 1361,
+    "imu_n": 1950,
+    "imu_missed": 1009,
+    "load_permille": 992,
+    "rx_bytes": 9542,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "successful_saves_in_report": 33,
+    "successful_s3_saves_including_after_DONE": 35,
+    "last_verify_generation": 36,
+    "last_verify_records": 0,
+    "physical_stress_windows": [
+      {
+        "start_ns": 22636470750,
+        "end_ns": 82642447250,
+        "duration_s": 60.0059765,
+        "imu_start_edges": 1951,
+        "imu_start_gap_us_min_median_max": [
+          15714.45,
+          21018.25,
+          82127.5
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 100,
+      "Sensor": 180,
+      "Controller": 224,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 4,
+    "native_sensor_priority": 3,
+    "clock_backsteps": 3306,
+    "tick_defer_count": 18543
+  },
+  "tx_receipt": "tx-irq-arm-validation.json"
+}

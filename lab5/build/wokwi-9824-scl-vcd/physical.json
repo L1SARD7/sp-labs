@@ -1,0 +1,39 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_PHYSICAL_EDGE_MEASUREMENT",
+  "source_name": "lr5-metrics(20261204-202153).vcd",
+  "source_sha256": "2199079a5cda766d1b3e27a803baf73828b548c09f4d9f5d4e5216346bbe6fad",
+  "line": "SCL",
+  "low_start_ns": 16440565050,
+  "release_rise_ns": 31803420250,
+  "continuous_low_s": 15.3628552,
+  "next_imu_start_ns": 31880626750,
+  "first_imu_completion_after_release_ns": 31896981250,
+  "release_to_next_imu_start_us": 77206.5,
+  "release_to_first_imu_completion_us": 93561.0,
+  "line_rises_release_through_first_imu_completion": 215,
+  "imu_requests_ending_during_hold": 150,
+  "imu_intervals_fully_inside_low": 149,
+  "imu_request_wall_us_fully_inside_low": {
+    "min": 4217.5,
+    "median": 4451.25,
+    "max": 6371.175
+  },
+  "uart_event_wire_times": [
+    {
+      "text": "EVENT seq=1 t_ms=16363 type=MPU_FAULT value=2 crc=OK",
+      "first_bit_ns": 16486876500,
+      "last_stop_ns": 16493075456
+    },
+    {
+      "text": "EVENT seq=2 t_ms=31777 type=MPU_RECOVERED value=0 crc=OK",
+      "first_bit_ns": 31910366250,
+      "last_stop_ns": 31916904306
+    }
+  ],
+  "caveats": [
+    "The first completion after release is a Sensor request interval, not an independently decoded successful I2C payload. Correlate with UART MPU_RECOVERED.",
+    "If the clamp was applied while the line was already low, its exact action occurs after the last observable falling edge; no exact manual-action timestamp is claimed.",
+    "Request durations include queueing, stretch deadline, tick rounding and dispatch; they do not isolate raw electrical timeout.",
+    "UART first output bit is after event generation and text scheduling; its delay is not the internal recovery timestamp."
+  ]
+}

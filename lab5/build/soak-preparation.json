@@ -1,0 +1,30 @@
+{
+  "result": "NORMAL_3600S_S2_AND_SAME_INSTANCE_POSTCHECKS_MEASURED",
+  "build_id": "src-9824e92b48cf",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "firmware": "build/firmware.hex",
+  "elf": "build/firmware.elf",
+  "fixture": "tests/diagrams/soak.json",
+  "fixture_sha256": "379bc87dd5bc2b4728a01ed5e4d8cb1a0e0c12029bb9a9c442a61dfc5a562d96",
+  "capture": "lr5-soak.vcd",
+  "kernel_tick_hz": 1000,
+  "imu_period_ms": 20,
+  "commands": [
+    "auto off",
+    "period 20",
+    "status",
+    "soak"
+  ],
+  "after_done_same_instance": [
+    "verify",
+    "log",
+    "status",
+    "tasks",
+    "qstat"
+  ],
+  "duration_simulated_seconds": 3600,
+  "scope": "Preserve default healthy closed lid and released fault. Wait for full REPORT/DONE; verify last completed generation without a new manualSAVE. Stop only after all postchecks and one second of UART tail.",
+  "logic_capture": "8M transitions; D2=IMU_TASK, D3=LONG_TASK, D5=UART_TX; no high-rate dispatch/tick channels. Original label-free fixture unchanged.",
+  "target_run": "PASS_HOURLY_S2_FUNCTIONAL_AND_ZERO_MISSED_SAMPLING",
+  "actual_evidence": "wokwi-9824-soak-vcd/evidence.json"
+}

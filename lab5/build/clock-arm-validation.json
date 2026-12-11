@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "domain": "ARM_INSTRUCTIONS_WITH_MODELED_SYSTICK_NOT_WOKWI_TIMING",
+  "values_us": [
+    1,
+    1000,
+    1002,
+    1002,
+    2000,
+    2000,
+    2001
+  ],
+  "backward_candidates_detected": 1
+}

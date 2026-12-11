@@ -1,0 +1,229 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_PHYSICAL_EDGE_MEASUREMENT",
+  "source_name": "lr5-metrics(20261204-204602).vcd",
+  "source_sha256": "1348e5b37cab574c00635a736c6f4f726c718f0e31d489083ca83a4d79983140",
+  "line": "SDA",
+  "low_start_ns": 0,
+  "release_rise_ns": 28114661275,
+  "continuous_low_s": 28.114661275,
+  "next_imu_start_ns": 28120704750,
+  "first_imu_completion_after_release_ns": 28139320500,
+  "release_to_next_imu_start_us": 6043.475,
+  "release_to_first_imu_completion_us": 24659.225,
+  "line_rises_release_through_first_imu_completion": 96,
+  "imu_requests_ending_during_hold": 275,
+  "imu_intervals_fully_inside_low": 275,
+  "imu_request_wall_us_fully_inside_low": {
+    "min": 2487.25,
+    "median": 2566.5,
+    "max": 4117.675
+  },
+  "uart_event_wire_times": [
+    {
+      "text": "EVENT seq=1 t_ms=317 type=MPU_FAULT value=3 crc=OK",
+      "first_bit_ns": 440896500,
+      "last_stop_ns": 446776056
+    },
+    {
+      "text": "EVENT seq=2 t_ms=28019 type=MPU_RECOVERED value=0 crc=OK",
+      "first_bit_ns": 28143425250,
+      "last_stop_ns": 28149757406
+    },
+    {
+      "text": "EVENT seq=3 t_ms=59300 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 59423408750,
+      "last_stop_ns": 59429317356
+    },
+    {
+      "text": "EVENT seq=4 t_ms=59700 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 59823808750,
+      "last_stop_ns": 59829512431
+    },
+    {
+      "text": "EVENT seq=5 t_ms=60100 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 60222981250,
+      "last_stop_ns": 60228866056
+    },
+    {
+      "text": "EVENT seq=6 t_ms=60520 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 60643202250,
+      "last_stop_ns": 60648963906
+    },
+    {
+      "text": "EVENT seq=7 t_ms=60980 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 61103366000,
+      "last_stop_ns": 61109283206
+    },
+    {
+      "text": "EVENT seq=8 t_ms=61380 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 61503776250,
+      "last_stop_ns": 61509477431
+    },
+    {
+      "text": "EVENT seq=9 t_ms=64340 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 64463303500,
+      "last_stop_ns": 64469212456
+    },
+    {
+      "text": "EVENT seq=10 t_ms=64720 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 64843134250,
+      "last_stop_ns": 64849195331
+    },
+    {
+      "text": "EVENT seq=11 t_ms=65060 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 65182928250,
+      "last_stop_ns": 65188762906
+    },
+    {
+      "text": "EVENT seq=12 t_ms=65420 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 65542919750,
+      "last_stop_ns": 65548755506
+    },
+    {
+      "text": "EVENT seq=13 t_ms=66040 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 66163696750,
+      "last_stop_ns": 66169529731
+    },
+    {
+      "text": "EVENT seq=14 t_ms=66480 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 66603685750,
+      "last_stop_ns": 66609520306
+    },
+    {
+      "text": "EVENT seq=15 t_ms=66980 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 67102875750,
+      "last_stop_ns": 67108732606
+    },
+    {
+      "text": "EVENT seq=16 t_ms=67360 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 67482802750,
+      "last_stop_ns": 67488821506
+    },
+    {
+      "text": "EVENT seq=17 t_ms=67780 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 67902794500,
+      "last_stop_ns": 67908812481
+    },
+    {
+      "text": "EVENT seq=18 t_ms=68180 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 68302850000,
+      "last_stop_ns": 68308707706
+    },
+    {
+      "text": "EVENT seq=19 t_ms=68560 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 68682842000,
+      "last_stop_ns": 68688805556
+    },
+    {
+      "text": "EVENT seq=20 t_ms=68960 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 69082833750,
+      "last_stop_ns": 69088691556
+    },
+    {
+      "text": "EVENT seq=21 t_ms=69320 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 69442827000,
+      "last_stop_ns": 69448684056
+    },
+    {
+      "text": "EVENT seq=22 t_ms=69700 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 69822818250,
+      "last_stop_ns": 69828675756
+    },
+    {
+      "text": "EVENT seq=23 t_ms=70080 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 70203611750,
+      "last_stop_ns": 70209445456
+    },
+    {
+      "text": "EVENT seq=24 t_ms=70460 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 70582814750,
+      "last_stop_ns": 70588650506
+    },
+    {
+      "text": "EVENT seq=25 t_ms=70840 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 70962794500,
+      "last_stop_ns": 70968758006
+    },
+    {
+      "text": "EVENT seq=26 t_ms=71240 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 71362786250,
+      "last_stop_ns": 71368644106
+    },
+    {
+      "text": "EVENT seq=27 t_ms=71660 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 71782790000,
+      "last_stop_ns": 71788625381
+    },
+    {
+      "text": "EVENT seq=28 t_ms=72060 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 72183573500,
+      "last_stop_ns": 72189404056
+    },
+    {
+      "text": "EVENT seq=29 t_ms=72440 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 72562761750,
+      "last_stop_ns": 72568609206
+    },
+    {
+      "text": "EVENT seq=30 t_ms=72820 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 72943556250,
+      "last_stop_ns": 72949388056
+    },
+    {
+      "text": "EVENT seq=31 t_ms=73200 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 73322757750,
+      "last_stop_ns": 73328593056
+    },
+    {
+      "text": "EVENT seq=32 t_ms=73600 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 73722948500,
+      "last_stop_ns": 73729010481
+    },
+    {
+      "text": "EVENT seq=33 t_ms=73960 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 74082729500,
+      "last_stop_ns": 74088587556
+    },
+    {
+      "text": "EVENT seq=34 t_ms=74340 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 74463521750,
+      "last_stop_ns": 74469366606
+    },
+    {
+      "text": "EVENT seq=35 t_ms=74720 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 74842714250,
+      "last_stop_ns": 74848571506
+    },
+    {
+      "text": "EVENT seq=36 t_ms=75120 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 75243506500,
+      "last_stop_ns": 75249340206
+    },
+    {
+      "text": "EVENT seq=37 t_ms=75500 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 75622697500,
+      "last_stop_ns": 75628661531
+    },
+    {
+      "text": "EVENT seq=38 t_ms=75860 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 75982690000,
+      "last_stop_ns": 75988653781
+    },
+    {
+      "text": "EVENT seq=39 t_ms=76240 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 76362631000,
+      "last_stop_ns": 76368636256
+    },
+    {
+      "text": "EVENT seq=40 t_ms=76660 type=LID_OPEN value=1 crc=OK",
+      "first_bit_ns": 76782673250,
+      "last_stop_ns": 76788521106
+    }
+  ],
+  "caveats": [
+    "The first completion after release is a Sensor request interval, not an independently decoded successful I2C payload. Correlate with UART MPU_RECOVERED.",
+    "If the clamp was applied while the line was already low, its exact action occurs after the last observable falling edge; no exact manual-action timestamp is claimed.",
+    "Request durations include queueing, stretch deadline, tick rounding and dispatch; they do not isolate raw electrical timeout.",
+    "UART first output bit is after event generation and text scheduling; its delay is not the internal recovery timestamp."
+  ]
+}

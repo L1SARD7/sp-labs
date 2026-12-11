@@ -1,0 +1,5 @@
+BOOT lab=5 build=HOST_LOGIC release=rebuilt domain=HOST_LOGIC framework=QP/C-8.1.6 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=305026 domain=HOST_LOGIC
+CONSOLE_READY input_echo=ON backspace=ON
+> HOST_BOOTSTRAP PASS: paused polling until READY; slow I2C and delayed Flash; first AO releases boot before first queue wait; five original QP tasks entered.

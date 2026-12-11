@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "domain": "ACTUAL_ARM_RX_GATE_WITH_MODELED_CLOCK_UART_AND_QP_SINKS",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "cases": [
+    "raw_capture_under_real_lock_has_no_kernel_calls_and_preserves_queue_wait",
+    "kernel_nesting_defers_parser_until_poll_after_release",
+    "raw_timestamp_survives_microsecond_wrap",
+    "raw_timestamp_survives_hal_millisecond_wrap",
+    "pending_hal_tick_wrap_preserves_pre_wrap_origin",
+    "stale_hal_tick_timestamp_is_conservative_by_at_most_one_tick",
+    "forty_frames_with_masked_prefixes_count_bytes_once_without_line_pool",
+    "partial_prefix_does_not_wake_parser_before_line_or_eight_bytes",
+    "stale_ready_hint_causes_only_one_empty_irq_then_clears",
+    "nested_raw_rx_leaves_cost_to_tracked_outer_irq",
+    "bounded_ring_reports_overflow_and_consumer_re_pends_after_eight_bytes",
+    "raw_drain_budget_eight_never_prefetches_past_budget",
+    "error_only_irq_clears_flags_without_empty_rdr_read",
+    "pre_running_input_is_counted_as_drop_without_kernel_call",
+    "raw_irq_body_is_in_irq_total_and_debited_from_idle_load"
+  ],
+  "raw_ring_slots": 16,
+  "raw_ring_payload_capacity": 15,
+  "consumer_irqs_for_280_byte_40_line_batch": 40,
+  "drain_cumulative_counts": [
+    8,
+    16,
+    20
+  ],
+  "wokwi_wire_throughput": "NOT_MEASURED"
+}

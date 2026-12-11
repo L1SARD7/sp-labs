@@ -1,0 +1,194 @@
+BOOT lab=5 build=src-9824e92b48cf clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=399409 domain=Wokwi
+CONSOLE_READY input_echo=ON backspace=ON
+> ai uto off
+CMD received="auto off"
+> period 20
+CMD received="period 20"
+> s1
+CMD received="s1"
+> RUN scenario=S1 seconds=60 t_us=14005719 domain=Wokwi
+s1 2  
+
+
+REPORT build=src-9824e92b48cf scenario=S1 window_us=60012946 imu_period_us=20000
+STAT name=imu n=3000 min_us=7394 avg_us=7791 max_us=8157
+STAT name=ntc n=60 min_us=2067 avg_us=2204 max_us=2208
+STAT name=lid n=6003 min_us=73 avg_us=81 max_us=125
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0
+STAT name=storage n=0 min_us=0 avg_us=0 max_us=0
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0
+JITTER name=imu n=2999 min_us=-1001 max_us=1001 avg_abs_us=13 missed=0
+HIST name=imu 2873 123 3 0 0 0
+JITTER name=ntc n=59 min_us=-4 max_us=528 avg_abs_us=10 missed=0
+HIST name=ntc 58 1 0 0 0 0
+LOAD busy_us=37561432 window_us=60012946 permille=625
+MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=35 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=0
+STARTUP first_imu_us=142584 first_ntc_us=141892
+END_REPORT
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+RUN scenario=S1 seconds=0 t_us=74396397 domain=Wokwi
+tasks
+CMD received="tasks"
+> TASK name=Logger priority=1 state=2 runtime_us=235234 permille=2 stack_reserved_bytes=704 stack_free_min_bytes=332
+TASK name=Console priority=2 state=0 runtime_us=69764 permille=0 stack_reserved_bytes=632 stack_free_min_bytes=244
+TASK name=Sensor priority=3 state=2 runtime_us=8948240 permille=99 stack_reserved_bytes=576 stack_free_min_bytes=196
+TASK name=Controller priority=2 state=1 runtime_us=8008789 permille=89 stack_reserved_bytes=896 stack_free_min_bytes=232
+TASK name=Bus priority=4 state=2 runtime_us=30408622 permille=339 stack_reserved_bytes=576 stack_free_min_bytes=232
+TASK name=IDLE priority=0 state=1 runtime_us=41986019 permille=468 stack_reserved_bytes=320 stack_free_min_bytes=236
+HEAP total=0
+OS_COUNTS at_us=89712900 native_total_us=89571989 kernel_tick_hz=1000 irq_us=14001985 tx_dropped=0 clock_backsteps=32 defer=8755
+OS_STAT name=tick_body n=80849 min_us=62 avg_us=108 max_us=480
+OS_STARTUP scheduler_begin_us=122901 first_task_us=123613 bootstrap_us=712
+END_TASKS
+qstat
+CMD received="qstat"
+> QUEUE prio=1 max_used=1 capacity=6 used=1
+QUEUE prio=2 max_used=2 capacity=12 used=0
+QUEUE prio=3 max_used=2 capacity=6 used=0
+QUEUE prio=4 max_used=4 capacity=12 used=0
+QUEUE prio=5 max_used=1 capacity=6 used=0
+POOL id=1 min_free=4 free=8 used=0
+POOL id=2 min_free=1 free=2 used=0
+POOL id=3 min_free=1 free=3 used=1
+POOL id=4 min_free=0 free=1 used=0
+OS_STAT name=rtc n=151 min_us=425 avg_us=1603 max_us=12240 ao=1
+OS_STAT name=rtc n=87 min_us=79 avg_us=1615 max_us=12031 ao=2
+OS_STAT name=rtc n=9608 min_us=90 avg_us=3922 max_us=10870 ao=3
+OS_STAT name=rtc n=14163 min_us=43 avg_us=155 max_us=28092 ao=4
+OS_STAT name=rtc n=18626 min_us=344 avg_us=1471 max_us=3174 ao=5
+LOST lines=0 logs=0 probes=0 echo=0
+END_QSTAT
+DEFER Logger min_free=3 capacity=3
+s2
+CMD received="s2"
+> RUN scenario=S2 seconds=60 t_us=96591916 domain=Wokwi
+STATUS t_us=97602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=98602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=99602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=100602774 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=101602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=102602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=103602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=104602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=105602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=106602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=106626989 duration_us=905935 status=OK generation=1
+STATUS t_us=107604524 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=108602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=109602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=110602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=111602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=112602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=113604524 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=114602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=115602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=116604525 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=116626318 duration_us=886645 status=OK generation=2
+STATUS t_us=117602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=118602774 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=119602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=120602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=121602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=122602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=123602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=124602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=125604525 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=126602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=126626715 duration_us=898587 status=OK generation=3
+STATUS t_us=127602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=128604525 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=129602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=130602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=131602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=132602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=133602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=134602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=135602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=136602775 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=136626988 duration_us=898460 status=OK generation=4
+STATUS t_us=137602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=138602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=139602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=140602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=141602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=142602774 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=143602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=144602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=145602774 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=146602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=146626716 duration_us=906171 status=OK generation=5
+STATUS t_us=147602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=148602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=149602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=150602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=151602773 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=152602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=153602772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=154602775 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=155602559 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+REPORT build=src-9824e92b48cf scenario=S2 window_us=60010695 imu_period_us=20000
+STAT name=imu n=3000 min_us=7268 avg_us=7505 max_us=9378
+STAT name=ntc n=60 min_us=2165 avg_us=3183 max_us=3597
+STAT name=lid n=6218 min_us=73 avg_us=81 max_us=351
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0
+STAT name=storage n=5 min_us=886645 avg_us=899159 max_us=906171
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0
+JITTER name=imu n=2999 min_us=-2226 max_us=3177 avg_abs_us=37 missed=0
+HIST name=imu 2866 70 63 0 0 0
+JITTER name=ntc n=59 min_us=-259 max_us=2 avg_abs_us=5 missed=0
+HIST name=ntc 58 1 0 0 0 0
+LOAD busy_us=39675702 window_us=60010695 permille=661
+MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=50 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=5
+STARTUP first_imu_us=142584 first_ntc_us=141892
+END_REPORT
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+RUN scenario=S1 seconds=0 t_us=157005754 domain=Wokwi
+veru ift y
+CMD received="verify"
+> SAVED status=OK generation=5 records=0
+tasks
+CMD received="tasks"
+> TASK name=Logger priority=1 state=2 runtime_us=2408721 permille=9 stack_reserved_bytes=704 stack_free_min_bytes=92
+TASK name=Console priority=2 state=0 runtime_us=313489 permille=1 stack_reserved_bytes=632 stack_free_min_bytes=228
+TASK name=Sensor priority=3 state=2 runtime_us=25651768 permille=101 stack_reserved_bytes=576 stack_free_min_bytes=196
+TASK name=Controller priority=2 state=1 runtime_us=22947058 permille=90 stack_reserved_bytes=896 stack_free_min_bytes=232
+TASK name=Bus priority=4 state=2 runtime_us=85723746 permille=338 stack_reserved_bytes=576 stack_free_min_bytes=232
+TASK name=IDLE priority=0 state=1 runtime_us=116324253 permille=459 stack_reserved_bytes=320 stack_free_min_bytes=236
+HEAP total=0
+OS_COUNTS at_us=253423682 native_total_us=253296901 kernel_tick_hz=1000 irq_us=39730434 tx_dropped=0 clock_backsteps=233 defer=26591
+OS_STAT name=tick_body n=226725 min_us=62 avg_us=110 max_us=480
+OS_STARTUP scheduler_begin_us=122901 first_task_us=123613 bootstrap_us=712
+END_TASKS
+qstat
+CMD received="qstat"
+> QUEUE prio=1 max_used=1 capacity=6 used=1
+QUEUE prio=2 max_used=2 capacity=12 used=0
+QUEUE prio=3 max_used=2 capacity=6 used=0
+QUEUE prio=4 max_used=4 capacity=12 used=0
+QUEUE prio=5 max_used=1 capacity=6 used=0
+POOL id=1 min_free=4 free=7 used=1
+POOL id=2 min_free=1 free=2 used=0
+POOL id=3 min_free=1 free=3 used=1
+POOL id=4 min_free=0 free=1 used=0
+OS_STAT name=rtc n=1723 min_us=0 avg_us=2674 max_us=38574 ao=1
+OS_STAT name=rtc n=303 min_us=79 avg_us=1068 max_us=12388 ao=2
+OS_STAT name=rtc n=26406 min_us=90 avg_us=3928 max_us=10939 ao=3
+OS_STAT name=rtc n=39047 min_us=0 avg_us=161 max_us=29424 ao=4
+OS_STAT name=rtc n=51234 min_us=344 avg_us=1466 max_us=3292 ao=5
+LOST lines=0 logs=0 probes=0 echo=0
+END_QSTAT
+DEFER Logger min_free=3 capacity=3

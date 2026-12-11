@@ -1,0 +1,40 @@
+{
+  "result": "GUARDED_REBOOT_ATTEMPT_INCOMPLETE_RECOVERY_NOT_PROVEN",
+  "domain": "ACTUAL_WOKWI_POWER_CUT_ATTEMPT",
+  "build_id": "src-b1fe22a10450",
+  "elf_sha256": "03019ac53b82e65db01c2360ed14b5a1268f8931506da070b3925258c5a009dc",
+  "source_library_file_id": "libfile_8be6f85086048191b22792a06902aca6",
+  "source_sha256": "084c851a87f469ba45ec7aad858869f75cba709da177138ec0d5d8d4e545f1da",
+  "capture_duration_s": 60.4415055,
+  "boot_count": 2,
+  "console_ready_count": 1,
+  "first_saved_generation": 1,
+  "first_verify_generation": 1,
+  "first_verify_records": 1,
+  "first_saved_crc": 3604945721,
+  "first_saved_commit": 2772222810,
+  "readback_mismatches_before_reset": 0,
+  "incomplete_new_generation": 2,
+  "incomplete_new_records": 2,
+  "new_bank_programmed_payload_bytes": 32,
+  "new_bank_commit": 4294967295,
+  "second_boot_partial_fatal": true,
+  "fatal_module_and_id": null,
+  "post_reset_flash_read_captured": false,
+  "post_reset_verify_captured": false,
+  "separately_supplied_console_verify": {
+    "generation": 0,
+    "records": 0,
+    "in_this_vcd": false,
+    "manual_restart_reported": true,
+    "fresh_nor_instance_directly_captured": false
+  },
+  "interpretation": "Committed generation1/record1 is valid before the cut; only32 new payload bytes reached bank1. The attached VCD ends after a partial second BOOT/FATAL. The operator reports manual simulator restart; the separate0/0 verify is not an in-session recovery measurement.",
+  "working_hypothesis": "Exception gating alone did not complete recovery. A software vector re-entry with explicit core stack state is prepared separately.",
+  "limits": [
+    "SPI bank state is reconstructed from observed command bytes and corroborated by reads before reset, not observed after reset.",
+    "Fatal text is truncated; no module/id is invented.",
+    "A fresh simulator creates a fresh custom NOR instance; whether the separate console fragment came from that is unconfirmed."
+  ],
+  "manual_simulator_restart_reported": true
+}

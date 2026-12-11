@@ -1,0 +1,39 @@
+{
+  "domain": "ACTUAL_WOKWI_DIAGNOSTIC_RTC_CANCEL",
+  "elf_sha256": "b9e3f29505ca76f06e158f94436cade63a058b3191e6563f10c984534f42b6ff",
+  "actual": {
+    "build_id": "src-c9f0d2b23d4b",
+    "case": "chunks",
+    "result": "DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+    "source_library_file_id": "libfile_8b79848991b481919bacc22d9a0b9279",
+    "source_name": "chunks.vcd",
+    "source_sha256": "5afbe104d8af8ae9c493174a3d4db496b4cc437c107f358f385bb8ed4ce8019b",
+    "capture_duration_s": 15.4831783,
+    "run_receipts": 1,
+    "diag_done": true,
+    "fatal": false,
+    "configured_workload_us": 40000,
+    "configured_step_us": 500,
+    "configured_cancel_delay_ms": 5,
+    "active_cancel_handler_latency_us": 1147,
+    "stop_notification_timestamp_latency_us": 3124,
+    "idle_cancel_handler_latency_us": null,
+    "cancel_handled_while_busy": true,
+    "cancel_handled_after_work_completion": false,
+    "physical_logger_busy": {
+      "start_ns": 9196367025,
+      "end_ns": 9200124750,
+      "duration_us": 3757.725
+    },
+    "stop_timestamp_definition": "Producer timestamp in CAPTURE_DONE minus Controller CANCEL-post timestamp; includes preceding Logger text work in chunks, and excludes later Controller dispatch wait.",
+    "fixture": "tests/diagrams/qp-diagnostic.json",
+    "limits": [
+      "One scalar from each controlled run; no distribution or repeated-trial confidence interval.",
+      "GPIO measures the full Logger work pulse. CANCEL posting has no dedicated physical trace; cancellation metrics are firmware SysTick64.",
+      "CANCEL_LATENCY and STOP_LATENCY have different endpoints. Missing active latency in long-rtc is unmeasured/not applicable, not zero.",
+      "Long-rtc STOP comes from normal work completion; CANCEL is processed later in idle.",
+      "Unused UART_FLOOD has an initial low false start at0ns and no input bytes; this is not a flood-loss test.",
+      "Corrections of typed run are preserved in raw UART; exactly one run receipt in each."
+    ]
+  }
+}

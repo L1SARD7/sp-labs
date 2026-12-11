@@ -1,0 +1,17 @@
+digraph G {
+graph [fontname="DejaVu Sans",rankdir=TB,pad="0.2",bgcolor="white"]; node [fontname="DejaVu Sans",shape=box,style="rounded,filled",fillcolor="#eef4fa",color="#35546e",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=9,color="#35546e"];
+label="Bus: solid = transition; dashed = superstate";
+init [shape=point];
+Bus_ready [label="Bus_ready",fillcolor="#c8dceb"];
+Bus_idle [label="Bus_idle"];
+Bus_transfer [label="Bus_transfer"];
+Bus_fault [label="Bus_fault"];
+init -> Bus_idle [label="initial"];
+Bus_fault -> Bus_idle [label="Q_TRAN"];
+Bus_idle -> Bus_transfer [label="Q_TRAN"];
+Bus_transfer -> Bus_fault [label="Q_TRAN"];
+Bus_transfer -> Bus_idle [label="Q_TRAN"];
+Bus_idle -> Bus_ready [style=dashed,label="super",color="#8999a8",constraint=false];
+Bus_transfer -> Bus_ready [style=dashed,label="super",color="#8999a8",constraint=false];
+Bus_fault -> Bus_ready [style=dashed,label="super",color="#8999a8",constraint=false];
+}

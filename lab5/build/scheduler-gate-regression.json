@@ -1,0 +1,88 @@
+{
+  "result": "PASS",
+  "build_id": "src-0f18b2dd04f0",
+  "domain": "ARM_BSP_REGRESSION_WITH_MODELED_EXCEPTION_CONTEXT_NOT_WOKWI",
+  "actual_prior_wokwi": {
+    "source": "user-provided UART in conversation",
+    "build_id": "src-19371acf1b3e",
+    "scenario": "S1",
+    "window_us": 60000900,
+    "imu_period_us": 20000,
+    "imu": {
+      "n": 60,
+      "min_us": 22299,
+      "avg_us": 23100,
+      "max_us": 23638
+    },
+    "imu_jitter": {
+      "n": 59,
+      "min_us": 979993,
+      "max_us": 980049,
+      "avg_abs_us": 980001,
+      "missed": 2891
+    },
+    "ntc_n": 60,
+    "fatal_after_DONE": {
+      "module": "Ready",
+      "id": 25
+    },
+    "qstat_after_separate_restart": {
+      "sensor_used": 0,
+      "sensor_max_used": 2,
+      "sensor_capacity": 6,
+      "lost_lines": 0,
+      "lost_logs": 0,
+      "lost_probes": 0,
+      "lost_echo": 0
+    },
+    "qstat_is_crash_snapshot": false
+  },
+  "negative_published_image": {
+    "build_id": "src-19371acf1b3e",
+    "elf_sha256": "f16b45635f44bfbfa4bbe7c046b2f5e5d087f43b3178bbeb570726eb27de585d",
+    "kernel_tick": {
+      "result": "FAIL_EXPECTED",
+      "log": "kernel-tick-legacy.log",
+      "injected_exception_while_bsp_mask_held": true,
+      "native_tick_sink_called_with_primask": 1
+    },
+    "uart_yield": {
+      "result": "FAIL_EXPECTED",
+      "log": "uart-yield-legacy.log",
+      "tracked_irq_depth_at_pendsv_request": 0
+    }
+  },
+  "positive_current_image": {
+    "kernel_tick_1000_hz": {
+      "receipt": "kernel-tick-arm-validation.json",
+      "cases": 7
+    },
+    "kernel_tick_200_hz": {
+      "receipt": "kernel-tick200-arm-validation.json",
+      "cases": 7
+    },
+    "switch_guard": {
+      "receipt": "switch-guard-arm-validation.json",
+      "cases": 18
+    },
+    "uart": {
+      "receipt": "uart-arm-validation.json",
+      "cases": 12
+    },
+    "raw_rx": {
+      "receipt": "rx-irq-arm-validation.json",
+      "cases": 15,
+      "raw_irq_calls_kernel": false
+    },
+    "txe": {
+      "receipt": "tx-irq-arm-validation.json",
+      "cases": 6
+    }
+  },
+  "limits": [
+    "Exception delivery, NVIC and native tick body are modeled; BSP instructions are real linked ARM code.",
+    "The two negative tests demonstrate missing guards, not exact recreation of the user Ready id25 failure.",
+    "No assertion or upstream QP/FreeRTOS source was disabled or modified."
+  ],
+  "target_wokwi_verification": "NOT_RUN"
+}

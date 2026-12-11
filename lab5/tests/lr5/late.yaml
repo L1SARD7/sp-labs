@@ -1,0 +1,133 @@
+name: LR5 late
+version: 1
+steps:
+- wait-serial: CONSOLE_READY
+- delay: 200ms
+- write-serial:
+  - 97
+- delay: 20ms
+- write-serial:
+  - 117
+- delay: 20ms
+- write-serial:
+  - 116
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 32
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="auto off"
+- write-serial:
+  - 115
+- delay: 20ms
+- write-serial:
+  - 97
+- delay: 20ms
+- write-serial:
+  - 118
+- delay: 20ms
+- write-serial:
+  - 101
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: status=OK generation=1
+- delay: 200ms
+- write-serial:
+  - 113
+- delay: 20ms
+- write-serial:
+  - 112
+- delay: 20ms
+- write-serial:
+  - 32
+- delay: 20ms
+- write-serial:
+  - 108
+- delay: 20ms
+- write-serial:
+  - 97
+- delay: 20ms
+- write-serial:
+  - 116
+- delay: 20ms
+- write-serial:
+  - 101
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: OP_TIMEOUT cancelled=1
+- wait-serial: LATE_IGNORED
+- delay: 1000ms
+- write-serial:
+  - 118
+- delay: 20ms
+- write-serial:
+  - 101
+- delay: 20ms
+- write-serial:
+  - 114
+- delay: 20ms
+- write-serial:
+  - 105
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 121
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: SAVED status=OK generation=1
+- delay: 150ms
+- write-serial:
+  - 115
+- delay: 20ms
+- write-serial:
+  - 97
+- delay: 20ms
+- write-serial:
+  - 118
+- delay: 20ms
+- write-serial:
+  - 101
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: status=OK generation=2
+- write-serial:
+  - 118
+- delay: 20ms
+- write-serial:
+  - 101
+- delay: 20ms
+- write-serial:
+  - 114
+- delay: 20ms
+- write-serial:
+  - 105
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 121
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: SAVED status=OK generation=2
+- delay: 100ms

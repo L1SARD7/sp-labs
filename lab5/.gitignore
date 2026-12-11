@@ -1,0 +1,8 @@
+results/
+**/__pycache__/
+**/*.o
+**/*.d
+**/*.su
+build/host-*/qp-product
+build/host-*/snapshot-atomic
+*.exe

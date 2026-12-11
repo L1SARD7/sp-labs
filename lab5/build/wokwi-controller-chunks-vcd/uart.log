@@ -1,0 +1,6 @@
+BOOT lab=5 build=src-b5287c9949a9 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+DIAG_READY a=7 b=0 c=0
+rin  un
+CMD received="run"
+> PROBE_LATENCY a=419 b=4 c=0
+DIAG_DONE

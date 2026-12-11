@@ -1,0 +1,6 @@
+{
+  "result": "PASS",
+  "domain": "ARM_COMPILED_PRODUCTION_STARTUP_WITH_RECORDING_HAL_SINKS_NOT_WOKWI",
+  "gpio_calls": 11,
+  "equivalent_direct_mmio_writes": true
+}

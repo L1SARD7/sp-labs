@@ -1,0 +1,34 @@
+{
+  "result": "STATIC_PREPARATION_CHECKS_PASS",
+  "variants": [
+    {
+      "variant": "logger-block",
+      "build_id": "src-8a6fadb029a5",
+      "selected_paths_and_ready_hashes_match": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-logger-block-vcd/evidence.json"
+    },
+    {
+      "variant": "bus-block",
+      "build_id": "src-386f8d1e91e7",
+      "selected_paths_and_ready_hashes_match": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-bus-block-vcd/evidence.json"
+    },
+    {
+      "variant": "starve",
+      "build_id": "src-cbd68fdffd7d",
+      "selected_paths_and_ready_hashes_match": true,
+      "wokwi_run": "MEASURED_DIAGNOSTIC_COMPLETE_SINGLE_RUN",
+      "subsequent_wokwi_evidence": "wokwi-starve-vcd/evidence.json"
+    },
+    {
+      "variant": "stack",
+      "build_id": "src-1bae92eccdd5",
+      "selected_paths_and_ready_hashes_match": true,
+      "wokwi_run": "MEASURED_EXPECTED_FATAL_NEGATIVE_CONTROL",
+      "subsequent_wokwi_evidence": "wokwi-stack-vcd/evidence.json"
+    }
+  ],
+  "scope": "Original ready-image/path checks; subsequent actual captures are now linked per case."
+}

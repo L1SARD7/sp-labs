@@ -1,0 +1,186 @@
+BOOT lab=5 build=HOST_LOGIC release=rebuilt domain=HOST_LOGIC framework=QP/C-8.1.6 kernel=FreeRTOS-V11.1.0
+CMD received="auto off"
+> SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=116848 domain=HOST_LOGIC
+CONSOLE_READY input_echo=ON backspace=ON
+> CMD received="period 20"
+> CMD received="status"
+> STATUS t_us=224512 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+CMD received="save"
+> EVENT seq=1 t_ms=347 type=IMPACT value=2200 crc=OK
+SAVE t_us=303385 duration_us=448504 status=OK generation=1
+CMD received="verify"
+> CMD received="verify"
+> CMD received="save"
+> CMD received="verify"
+> CMD received="verify"
+> CMD received="verify"
+> SAVED status=OK generation=1 records=0
+SAVED status=OK generation=1 records=0
+CMD received="verify"
+> SAVE t_us=1185321 duration_us=449066 status=OK generation=2
+SAVED status=OK generation=2 records=1
+EVENT seq=2 t_ms=1864 type=LID_OPEN value=1 crc=OK
+EVENT seq=3 t_ms=1984 type=LID_OPEN value=1 crc=OK
+EVENT seq=4 t_ms=2104 type=LID_OPEN value=1 crc=OK
+EVENT seq=5 t_ms=2223 type=LID_OPEN value=1 crc=OK
+EVENT seq=6 t_ms=2343 type=LID_OPEN value=1 crc=OK
+EVENT seq=7 t_ms=2464 type=LID_OPEN value=1 crc=OK
+EVENT seq=8 t_ms=2584 type=LID_OPEN value=1 crc=OK
+EVENT seq=9 t_ms=2705 type=LID_OPEN value=1 crc=OK
+EVENT seq=10 t_ms=2825 type=LID_OPEN value=1 crc=OK
+EVENT seq=11 t_ms=2944 type=LID_OPEN value=1 crc=OK
+EVENT seq=12 t_ms=3064 type=LID_OPEN value=1 crc=OK
+EVENT seq=13 t_ms=3156 type=LID_OPEN value=1 crc=OK
+EVENT seq=14 t_ms=3304 type=LID_OPEN value=1 crc=OK
+EVENT seq=15 t_ms=3424 type=LID_OPEN value=1 crc=OK
+EVENT seq=16 t_ms=3544 type=LID_OPEN value=1 crc=OK
+EVENT seq=17 t_ms=3664 type=LID_OPEN value=1 crc=OK
+EVENT seq=18 t_ms=3784 type=LID_OPEN value=1 crc=OK
+EVENT seq=19 t_ms=3904 type=LID_OPEN value=1 crc=OK
+EVENT seq=20 t_ms=4024 type=LID_OPEN value=1 crc=OK
+EVENT seq=21 t_ms=4147 type=LID_OPEN value=1 crc=OK
+EVENT seq=22 t_ms=4264 type=LID_OPEN value=1 crc=OK
+EVENT seq=23 t_ms=4384 type=LID_OPEN value=1 crc=OK
+EVENT seq=24 t_ms=4511 type=LID_OPEN value=1 crc=OK
+EVENT seq=25 t_ms=4630 type=LID_OPEN value=1 crc=OK
+EVENT seq=26 t_ms=4789 type=LID_OPEN value=1 crc=OK
+EVENT seq=27 t_ms=4906 type=LID_OPEN value=1 crc=OK
+EVENT seq=28 t_ms=5024 type=LID_OPEN value=1 crc=OK
+EVENT seq=29 t_ms=5148 type=LID_OPEN value=1 crc=OK
+CMD received="log"
+> LOG_BEGIN count=29
+RECORD seq=1 t_ms=347 type=IMPACT value=2200 crc=OK
+RECORD seq=2 t_ms=1864 type=LID_OPEN value=1 crc=OK
+RECORD seq=3 t_ms=1984 type=LID_OPEN value=1 crc=OK
+EVENT seq=30 t_ms=5265 type=LID_OPEN value=1 crc=OK
+RECORD seq=4 t_ms=2104 type=LID_OPEN value=1 crc=OK
+RECORD seq=5 t_ms=2223 type=LID_OPEN value=1 crc=OK
+CMD received="save"
+> RECORD seq=6 t_ms=2343 type=LID_OPEN value=1 crc=OK
+RECORD seq=7 t_ms=2464 type=LID_OPEN value=1 crc=OK
+RECORD seq=8 t_ms=2584 type=LID_OPEN value=1 crc=OK
+RECORD seq=9 t_ms=2705 type=LID_OPEN value=1 crc=OK
+RECORD seq=10 t_ms=2825 type=LID_OPEN value=1 crc=OK
+RECORD seq=11 t_ms=2944 type=LID_OPEN value=1 crc=OK
+EVENT seq=31 t_ms=5384 type=LID_OPEN value=1 crc=OK
+RECORD seq=12 t_ms=3064 type=LID_OPEN value=1 crc=OK
+RECORD seq=13 t_ms=3156 type=LID_OPEN value=1 crc=OK
+RECORD seq=14 t_ms=3304 type=LID_OPEN value=1 crc=OK
+RECORD seq=15 t_ms=3424 type=LID_OPEN value=1 crc=OK
+RECORD seq=16 t_ms=3544 type=LID_OPEN value=1 crc=OK
+RECORD seq=17 t_ms=3664 type=LID_OPEN value=1 crc=OK
+RECORD seq=18 t_ms=3784 type=LID_OPEN value=1 crc=OK
+RECORD seq=19 t_ms=3904 type=LID_OPEN value=1 crc=OK
+EVENT seq=32 t_ms=5512 type=LID_OPEN value=1 crc=OK
+RECORD seq=20 t_ms=4024 type=LID_OPEN value=1 crc=OK
+RECORD seq=21 t_ms=4147 type=LID_OPEN value=1 crc=OK
+RECORD seq=22 t_ms=4264 type=LID_OPEN value=1 crc=OK
+RECORD seq=23 t_ms=4384 type=LID_OPEN value=1 crc=OK
+RECORD seq=24 t_ms=4511 type=LID_OPEN value=1 crc=OK
+RECORD seq=25 t_ms=4630 type=LID_OPEN value=1 crc=OK
+RECORD seq=26 t_ms=4789 type=LID_OPEN value=1 crc=OK
+RECORD seq=27 t_ms=4906 type=LID_OPEN value=1 crc=OK
+RECORD seq=28 t_ms=5024 type=LID_OPEN value=1 crc=OK
+RECORD seq=29 t_ms=5148 type=LID_OPEN value=1 crc=OK
+EVENT seq=33 t_ms=5664 type=LID_OPEN value=1 crc=OK
+LOG_END
+EVENT seq=34 t_ms=5784 type=LID_OPEN value=1 crc=OK
+CMD received="verify"
+> EVENT seq=35 t_ms=5904 type=LID_OPEN value=1 crc=OK
+CMD received="fault nack"
+> INJECTION duration_ms=3000 status=NACK
+EVENT seq=36 t_ms=6028 type=LID_OPEN value=1 crc=OK
+EVENT seq=37 t_ms=6047 type=MPU_FAULT value=1 crc=OK
+SAVE t_us=5718103 duration_us=364585 status=OK generation=3
+EVENT seq=38 t_ms=6111 type=LID_OPEN value=1 crc=OK
+SAVED status=OK generation=3 records=32
+EVENT seq=39 t_ms=6211 type=LID_OPEN value=1 crc=OK
+EVENT seq=40 t_ms=6301 type=LID_OPEN value=1 crc=OK
+EVENT seq=41 t_ms=6410 type=LID_OPEN value=1 crc=OK
+CMD received="status"
+> STATUS t_us=6500867 mpu=NACK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=32 seq=41
+EVENT seq=42 t_ms=6519 type=LID_OPEN value=1 crc=OK
+CMD received="stats"
+> REPORT build=HOST_LOGIC scenario=S1 window_us=6892025 imu_period_us=20000
+STAT name=imu n=158 min_us=8023 avg_us=23098 max_us=31686
+STAT name=ntc n=6 min_us=7382 avg_us=7888 max_us=8219
+STAT name=lid n=409 min_us=0 avg_us=1 max_us=12
+STAT name=command n=15 min_us=0 avg_us=9 max_us=57
+STAT name=storage n=3 min_us=364585 avg_us=420718 max_us=449066
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=16 min_us=40 avg_us=9468 max_us=24227
+JITTER name=imu n=156 min_us=-1613 max_us=108252 avg_abs_us=23864 missed=186
+HIST name=imu 0 1 1 60 90 4
+JITTER name=ntc n=5 min_us=-77333 max_us=87291 avg_abs_us=58717 missed=0
+HIST name=ntc 0 0 0 0 5 0
+LOAD busy_us=6892025 window_us=6892025 permille=1000
+MEM stack_used=0 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=17 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=16 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=11 oversized_commands=0 saves=3
+STARTUP first_imu_us=56578 first_ntc_us=56575
+END_REPORT
+EVENT seq=43 t_ms=9067 type=MPU_RECOVERED value=0 crc=OK
+CMD received="log"
+> LOG_BEGIN count=32
+RECORD seq=12 t_ms=3064 type=LID_OPEN value=1 crc=OK
+RECORD seq=13 t_ms=3156 type=LID_OPEN value=1 crc=OK
+RECORD seq=14 t_ms=3304 type=LID_OPEN value=1 crc=OK
+RECORD seq=15 t_ms=3424 type=LID_OPEN value=1 crc=OK
+RECORD seq=16 t_ms=3544 type=LID_OPEN value=1 crc=OK
+RECORD seq=17 t_ms=3664 type=LID_OPEN value=1 crc=OK
+RECORD seq=18 t_ms=3784 type=LID_OPEN value=1 crc=OK
+RECORD seq=19 t_ms=3904 type=LID_OPEN value=1 crc=OK
+RECORD seq=20 t_ms=4024 type=LID_OPEN value=1 crc=OK
+RECORD seq=21 t_ms=4147 type=LID_OPEN value=1 crc=OK
+RECORD seq=22 t_ms=4264 type=LID_OPEN value=1 crc=OK
+RECORD seq=23 t_ms=4384 type=LID_OPEN value=1 crc=OK
+RECORD seq=24 t_ms=4511 type=LID_OPEN value=1 crc=OK
+RECORD seq=25 t_ms=4630 type=LID_OPEN value=1 crc=OK
+RECORD seq=26 t_ms=4789 type=LID_OPEN value=1 crc=OK
+RECORD seq=27 t_ms=4906 type=LID_OPEN value=1 crc=OK
+RECORD seq=28 t_ms=5024 type=LID_OPEN value=1 crc=OK
+RECORD seq=29 t_ms=5148 type=LID_OPEN value=1 crc=OK
+RECORD seq=30 t_ms=5265 type=LID_OPEN value=1 crc=OK
+RECORD seq=31 t_ms=5384 type=LID_OPEN value=1 crc=OK
+RECORD seq=32 t_ms=5512 type=LID_OPEN value=1 crc=OK
+RECORD seq=33 t_ms=5664 type=LID_OPEN value=1 crc=OK
+RECORD seq=34 t_ms=5784 type=LID_OPEN value=1 crc=OK
+RECORD seq=35 t_ms=5904 type=LID_OPEN value=1 crc=OK
+RECORD seq=36 t_ms=6028 type=LID_OPEN value=1 crc=OK
+RECORD seq=37 t_ms=6047 type=MPU_FAULT value=1 crc=OK
+RECORD seq=38 t_ms=6111 type=LID_OPEN value=1 crc=OK
+RECORD seq=39 t_ms=6211 type=LID_OPEN value=1 crc=OK
+RECORD seq=40 t_ms=6301 type=LID_OPEN value=1 crc=OK
+RECORD seq=41 t_ms=6410 type=LID_OPEN value=1 crc=OK
+RECORD seq=42 t_ms=6519 type=LID_OPEN value=1 crc=OK
+RECORD seq=43 t_ms=9067 type=MPU_RECOVERED value=0 crc=OK
+LOG_END
+CMD received="verify"
+> CMD received="qp late"
+> OP_TIMEOUT cancelled=1
+SAVED status=OK generation=3 records=32
+LATE_IGNORED
+CMD received="qp late"
+> OP_TIMEOUT cancelled=1
+LATE_IGNORED
+CMD received="verify"
+> SAVED status=OK generation=3 records=32
+CMD received="save"
+> SAVE t_us=10846015 duration_us=553333 status=OK generation=4
+CMD received="verify"
+> SAVED status=OK generation=4 records=32
+CMD received="qstat"
+> POOL id=1 min_free=4
+POOL id=2 min_free=0
+POOL id=3 min_free=1
+POOL id=4 min_free=0
+HOST_CADENCE samples=120 max_gap_us=54045
+END_QSTAT
+HOST_CRC parts=100 max_part=32 slow_samples=0
+HOST_CANCEL active=1 deferred=1 tail_shift_ms=135
+HOST_QPC_PRODUCT PASS; immutable save, 40 lid/ring32, deferred VERIFY/SAVE, fault/recovery, both cancellation paths. NO MCU timings.
+COUNTS 1 40 1 1 4 3 1 2

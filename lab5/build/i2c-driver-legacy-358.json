@@ -1,0 +1,58 @@
+{
+  "result": "PASS",
+  "domain": "ARM_COMPILED_PRODUCTION_IO_SOURCE_MODELED_GPIO_NOT_WOKWI",
+  "source_sha256": "28a1d445ea528e56fd4ab7c3e655d9a277d68d07673eca0dff03c25a3f0d4ef4",
+  "cases": [
+    "init_wire",
+    "accel_wire",
+    "nack_stops_and_releases_lines",
+    "sda_bus_fault",
+    "clock_stretch_resumes_mid_byte",
+    "clock_stretch_timeout"
+  ],
+  "transactions": [
+    {
+      "request": "init",
+      "operations_per_step": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "wire_sha256": "a1b059041dd2b29ad093900a2a99939a984a9d255d9ad6f9702152a3f70eecdb"
+    },
+    {
+      "request": "accel",
+      "operations_per_step": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "wire_sha256": "68c4bc4430f7103612ed49ddff13241e9366a0d5e41b66cf409cdfda6ecf7ec5"
+    }
+  ],
+  "slave_ack_and_data": "modeled",
+  "wokwi_timing": "NOT_MEASURED"
+}

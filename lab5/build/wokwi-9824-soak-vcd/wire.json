@@ -1,0 +1,2380 @@
+{
+  "source_name": "lr5-soak.vcd",
+  "source_library_file_id": "libfile_34e212c12be88191881e578c6bd513ef",
+  "source_sha256": "b5137f96a0c99c2a2867f991c4c78b7bf0b4ccc1bd01f98bbee65c434ea6be1f",
+  "duration_s": 4609.94156475,
+  "build_ids": [
+    "src-9824e92b48cf"
+  ],
+  "raw_channel_map": {
+    "D2": "IMU_TASK",
+    "D3": "LONG_TASK",
+    "D5": "UART_TX"
+  },
+  "raw_channel_transition_counts": {
+    "D2": 460967,
+    "D3": 719,
+    "D5": 2135847
+  },
+  "tx_decoded_bytes": 354058,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    },
+    {
+      "at_ns": 4609941564750,
+      "byte_candidate": 0
+    }
+  ],
+  "first_uart_bit_s": 0.10851775,
+  "last_uart_frame_stop_s": 4605.005765455556,
+  "command_receipts": {
+    "auto off": 1,
+    "log": 1,
+    "period 20": 1,
+    "qstat": 1,
+    "soak": 1,
+    "status": 2,
+    "tasks": 1,
+    "verify": 1
+  },
+  "boot_count": 1,
+  "ready_count": 1,
+  "done_count": 1,
+  "save_count": 359,
+  "saves": [
+    {
+      "t_us": 36043759,
+      "duration_us": 843982,
+      "status": "OK",
+      "generation": 1
+    },
+    {
+      "t_us": 46044349,
+      "duration_us": 845317,
+      "status": "OK",
+      "generation": 2
+    },
+    {
+      "t_us": 56045578,
+      "duration_us": 841086,
+      "status": "OK",
+      "generation": 3
+    },
+    {
+      "t_us": 66044349,
+      "duration_us": 842273,
+      "status": "OK",
+      "generation": 4
+    },
+    {
+      "t_us": 76044459,
+      "duration_us": 842102,
+      "status": "OK",
+      "generation": 5
+    },
+    {
+      "t_us": 86045578,
+      "duration_us": 840750,
+      "status": "OK",
+      "generation": 6
+    },
+    {
+      "t_us": 96045505,
+      "duration_us": 840822,
+      "status": "OK",
+      "generation": 7
+    },
+    {
+      "t_us": 106044800,
+      "duration_us": 844065,
+      "status": "OK",
+      "generation": 8
+    },
+    {
+      "t_us": 116044797,
+      "duration_us": 843187,
+      "status": "OK",
+      "generation": 9
+    },
+    {
+      "t_us": 126044796,
+      "duration_us": 843203,
+      "status": "OK",
+      "generation": 10
+    },
+    {
+      "t_us": 136044914,
+      "duration_us": 838159,
+      "status": "OK",
+      "generation": 11
+    },
+    {
+      "t_us": 146044797,
+      "duration_us": 857791,
+      "status": "OK",
+      "generation": 12
+    },
+    {
+      "t_us": 156044796,
+      "duration_us": 858959,
+      "status": "OK",
+      "generation": 13
+    },
+    {
+      "t_us": 166044470,
+      "duration_us": 823946,
+      "status": "OK",
+      "generation": 14
+    },
+    {
+      "t_us": 176044819,
+      "duration_us": 880963,
+      "status": "OK",
+      "generation": 15
+    },
+    {
+      "t_us": 186044723,
+      "duration_us": 860796,
+      "status": "OK",
+      "generation": 16
+    },
+    {
+      "t_us": 196044555,
+      "duration_us": 857333,
+      "status": "OK",
+      "generation": 17
+    },
+    {
+      "t_us": 206044799,
+      "duration_us": 844652,
+      "status": "OK",
+      "generation": 18
+    },
+    {
+      "t_us": 216044567,
+      "duration_us": 843292,
+      "status": "OK",
+      "generation": 19
+    },
+    {
+      "t_us": 226044761,
+      "duration_us": 859902,
+      "status": "OK",
+      "generation": 20
+    },
+    {
+      "t_us": 236046350,
+      "duration_us": 840643,
+      "status": "OK",
+      "generation": 21
+    },
+    {
+      "t_us": 246044620,
+      "duration_us": 864034,
+      "status": "OK",
+      "generation": 22
+    },
+    {
+      "t_us": 256044627,
+      "duration_us": 860962,
+      "status": "OK",
+      "generation": 23
+    },
+    {
+      "t_us": 266045254,
+      "duration_us": 843341,
+      "status": "OK",
+      "generation": 24
+    },
+    {
+      "t_us": 276044799,
+      "duration_us": 840952,
+      "status": "OK",
+      "generation": 25
+    },
+    {
+      "t_us": 286044911,
+      "duration_us": 876765,
+      "status": "OK",
+      "generation": 26
+    },
+    {
+      "t_us": 296044916,
+      "duration_us": 843809,
+      "status": "OK",
+      "generation": 27
+    },
+    {
+      "t_us": 306045306,
+      "duration_us": 857448,
+      "status": "OK",
+      "generation": 28
+    },
+    {
+      "t_us": 316044945,
+      "duration_us": 862849,
+      "status": "OK",
+      "generation": 29
+    },
+    {
+      "t_us": 326044836,
+      "duration_us": 858996,
+      "status": "OK",
+      "generation": 30
+    },
+    {
+      "t_us": 336044608,
+      "duration_us": 857221,
+      "status": "OK",
+      "generation": 31
+    },
+    {
+      "t_us": 346044687,
+      "duration_us": 845121,
+      "status": "OK",
+      "generation": 32
+    },
+    {
+      "t_us": 356044796,
+      "duration_us": 856976,
+      "status": "OK",
+      "generation": 33
+    },
+    {
+      "t_us": 366044759,
+      "duration_us": 857702,
+      "status": "OK",
+      "generation": 34
+    },
+    {
+      "t_us": 376044858,
+      "duration_us": 857903,
+      "status": "OK",
+      "generation": 35
+    },
+    {
+      "t_us": 386044797,
+      "duration_us": 860774,
+      "status": "OK",
+      "generation": 36
+    },
+    {
+      "t_us": 396044800,
+      "duration_us": 844042,
+      "status": "OK",
+      "generation": 37
+    },
+    {
+      "t_us": 406044800,
+      "duration_us": 856967,
+      "status": "OK",
+      "generation": 38
+    },
+    {
+      "t_us": 416044797,
+      "duration_us": 839790,
+      "status": "OK",
+      "generation": 39
+    },
+    {
+      "t_us": 426044797,
+      "duration_us": 844510,
+      "status": "OK",
+      "generation": 40
+    },
+    {
+      "t_us": 436044800,
+      "duration_us": 843547,
+      "status": "OK",
+      "generation": 41
+    },
+    {
+      "t_us": 446044798,
+      "duration_us": 842928,
+      "status": "OK",
+      "generation": 42
+    },
+    {
+      "t_us": 456044796,
+      "duration_us": 859713,
+      "status": "OK",
+      "generation": 43
+    },
+    {
+      "t_us": 466044687,
+      "duration_us": 844961,
+      "status": "OK",
+      "generation": 44
+    },
+    {
+      "t_us": 476044797,
+      "duration_us": 821713,
+      "status": "OK",
+      "generation": 45
+    },
+    {
+      "t_us": 486044797,
+      "duration_us": 843816,
+      "status": "OK",
+      "generation": 46
+    },
+    {
+      "t_us": 496044914,
+      "duration_us": 857882,
+      "status": "OK",
+      "generation": 47
+    },
+    {
+      "t_us": 506044799,
+      "duration_us": 841859,
+      "status": "OK",
+      "generation": 48
+    },
+    {
+      "t_us": 516044798,
+      "duration_us": 842550,
+      "status": "OK",
+      "generation": 49
+    },
+    {
+      "t_us": 526044859,
+      "duration_us": 844095,
+      "status": "OK",
+      "generation": 50
+    },
+    {
+      "t_us": 536044915,
+      "duration_us": 842644,
+      "status": "OK",
+      "generation": 51
+    },
+    {
+      "t_us": 546046249,
+      "duration_us": 841322,
+      "status": "OK",
+      "generation": 52
+    },
+    {
+      "t_us": 556044800,
+      "duration_us": 858162,
+      "status": "OK",
+      "generation": 53
+    },
+    {
+      "t_us": 566044798,
+      "duration_us": 842268,
+      "status": "OK",
+      "generation": 54
+    },
+    {
+      "t_us": 576044797,
+      "duration_us": 841749,
+      "status": "OK",
+      "generation": 55
+    },
+    {
+      "t_us": 586044607,
+      "duration_us": 859010,
+      "status": "OK",
+      "generation": 56
+    },
+    {
+      "t_us": 596044797,
+      "duration_us": 842703,
+      "status": "OK",
+      "generation": 57
+    },
+    {
+      "t_us": 606044761,
+      "duration_us": 860153,
+      "status": "OK",
+      "generation": 58
+    },
+    {
+      "t_us": 616044797,
+      "duration_us": 857532,
+      "status": "OK",
+      "generation": 59
+    },
+    {
+      "t_us": 626044796,
+      "duration_us": 857889,
+      "status": "OK",
+      "generation": 60
+    },
+    {
+      "t_us": 636044801,
+      "duration_us": 842998,
+      "status": "OK",
+      "generation": 61
+    },
+    {
+      "t_us": 646044853,
+      "duration_us": 858255,
+      "status": "OK",
+      "generation": 62
+    },
+    {
+      "t_us": 656044575,
+      "duration_us": 842339,
+      "status": "OK",
+      "generation": 63
+    },
+    {
+      "t_us": 666045458,
+      "duration_us": 858742,
+      "status": "OK",
+      "generation": 64
+    },
+    {
+      "t_us": 676044945,
+      "duration_us": 844342,
+      "status": "OK",
+      "generation": 65
+    },
+    {
+      "t_us": 686045312,
+      "duration_us": 840499,
+      "status": "OK",
+      "generation": 66
+    },
+    {
+      "t_us": 696044946,
+      "duration_us": 843014,
+      "status": "OK",
+      "generation": 67
+    },
+    {
+      "t_us": 706044753,
+      "duration_us": 841069,
+      "status": "OK",
+      "generation": 68
+    },
+    {
+      "t_us": 716044798,
+      "duration_us": 861614,
+      "status": "OK",
+      "generation": 69
+    },
+    {
+      "t_us": 726044566,
+      "duration_us": 863349,
+      "status": "OK",
+      "generation": 70
+    },
+    {
+      "t_us": 736044798,
+      "duration_us": 857929,
+      "status": "OK",
+      "generation": 71
+    },
+    {
+      "t_us": 746044592,
+      "duration_us": 858677,
+      "status": "OK",
+      "generation": 72
+    },
+    {
+      "t_us": 756044796,
+      "duration_us": 863154,
+      "status": "OK",
+      "generation": 73
+    },
+    {
+      "t_us": 766044917,
+      "duration_us": 859881,
+      "status": "OK",
+      "generation": 74
+    },
+    {
+      "t_us": 776044743,
+      "duration_us": 844125,
+      "status": "OK",
+      "generation": 75
+    },
+    {
+      "t_us": 786044667,
+      "duration_us": 864069,
+      "status": "OK",
+      "generation": 76
+    },
+    {
+      "t_us": 796044799,
+      "duration_us": 862702,
+      "status": "OK",
+      "generation": 77
+    },
+    {
+      "t_us": 806044612,
+      "duration_us": 840958,
+      "status": "OK",
+      "generation": 78
+    },
+    {
+      "t_us": 816045631,
+      "duration_us": 841689,
+      "status": "OK",
+      "generation": 79
+    },
+    {
+      "t_us": 826044567,
+      "duration_us": 843345,
+      "status": "OK",
+      "generation": 80
+    },
+    {
+      "t_us": 836044593,
+      "duration_us": 861018,
+      "status": "OK",
+      "generation": 81
+    },
+    {
+      "t_us": 846045626,
+      "duration_us": 860702,
+      "status": "OK",
+      "generation": 82
+    },
+    {
+      "t_us": 856044916,
+      "duration_us": 841810,
+      "status": "OK",
+      "generation": 83
+    },
+    {
+      "t_us": 866044509,
+      "duration_us": 843234,
+      "status": "OK",
+      "generation": 84
+    },
+    {
+      "t_us": 876045626,
+      "duration_us": 843942,
+      "status": "OK",
+      "generation": 85
+    },
+    {
+      "t_us": 886044795,
+      "duration_us": 861856,
+      "status": "OK",
+      "generation": 86
+    },
+    {
+      "t_us": 896044915,
+      "duration_us": 840967,
+      "status": "OK",
+      "generation": 87
+    },
+    {
+      "t_us": 906044451,
+      "duration_us": 841479,
+      "status": "OK",
+      "generation": 88
+    },
+    {
+      "t_us": 916044804,
+      "duration_us": 860517,
+      "status": "OK",
+      "generation": 89
+    },
+    {
+      "t_us": 926045253,
+      "duration_us": 842697,
+      "status": "OK",
+      "generation": 90
+    },
+    {
+      "t_us": 936045468,
+      "duration_us": 843099,
+      "status": "OK",
+      "generation": 91
+    },
+    {
+      "t_us": 946045458,
+      "duration_us": 857906,
+      "status": "OK",
+      "generation": 92
+    },
+    {
+      "t_us": 956044759,
+      "duration_us": 842163,
+      "status": "OK",
+      "generation": 93
+    },
+    {
+      "t_us": 966045460,
+      "duration_us": 843431,
+      "status": "OK",
+      "generation": 94
+    },
+    {
+      "t_us": 976045457,
+      "duration_us": 856232,
+      "status": "OK",
+      "generation": 95
+    },
+    {
+      "t_us": 986044797,
+      "duration_us": 859791,
+      "status": "OK",
+      "generation": 96
+    },
+    {
+      "t_us": 996044698,
+      "duration_us": 843938,
+      "status": "OK",
+      "generation": 97
+    },
+    {
+      "t_us": 1006044828,
+      "duration_us": 860558,
+      "status": "OK",
+      "generation": 98
+    },
+    {
+      "t_us": 1016044663,
+      "duration_us": 845072,
+      "status": "OK",
+      "generation": 99
+    },
+    {
+      "t_us": 1026045290,
+      "duration_us": 844623,
+      "status": "OK",
+      "generation": 100
+    },
+    {
+      "t_us": 1036046319,
+      "duration_us": 839960,
+      "status": "OK",
+      "generation": 101
+    },
+    {
+      "t_us": 1046044493,
+      "duration_us": 841897,
+      "status": "OK",
+      "generation": 102
+    },
+    {
+      "t_us": 1056044633,
+      "duration_us": 844869,
+      "status": "OK",
+      "generation": 103
+    },
+    {
+      "t_us": 1066044491,
+      "duration_us": 858915,
+      "status": "OK",
+      "generation": 104
+    },
+    {
+      "t_us": 1076046317,
+      "duration_us": 839980,
+      "status": "OK",
+      "generation": 105
+    },
+    {
+      "t_us": 1086045238,
+      "duration_us": 842706,
+      "status": "OK",
+      "generation": 106
+    },
+    {
+      "t_us": 1096044636,
+      "duration_us": 843871,
+      "status": "OK",
+      "generation": 107
+    },
+    {
+      "t_us": 1106044664,
+      "duration_us": 860327,
+      "status": "OK",
+      "generation": 108
+    },
+    {
+      "t_us": 1116046319,
+      "duration_us": 856549,
+      "status": "OK",
+      "generation": 109
+    },
+    {
+      "t_us": 1126044664,
+      "duration_us": 860223,
+      "status": "OK",
+      "generation": 110
+    },
+    {
+      "t_us": 1136043762,
+      "duration_us": 846145,
+      "status": "OK",
+      "generation": 111
+    },
+    {
+      "t_us": 1146045289,
+      "duration_us": 861528,
+      "status": "OK",
+      "generation": 112
+    },
+    {
+      "t_us": 1156044638,
+      "duration_us": 858923,
+      "status": "OK",
+      "generation": 113
+    },
+    {
+      "t_us": 1166044664,
+      "duration_us": 857720,
+      "status": "OK",
+      "generation": 114
+    },
+    {
+      "t_us": 1176044662,
+      "duration_us": 858976,
+      "status": "OK",
+      "generation": 115
+    },
+    {
+      "t_us": 1186045331,
+      "duration_us": 837713,
+      "status": "OK",
+      "generation": 116
+    },
+    {
+      "t_us": 1196044637,
+      "duration_us": 843104,
+      "status": "OK",
+      "generation": 117
+    },
+    {
+      "t_us": 1206045237,
+      "duration_us": 841272,
+      "status": "OK",
+      "generation": 118
+    },
+    {
+      "t_us": 1216044971,
+      "duration_us": 855907,
+      "status": "OK",
+      "generation": 119
+    },
+    {
+      "t_us": 1226046314,
+      "duration_us": 841260,
+      "status": "OK",
+      "generation": 120
+    },
+    {
+      "t_us": 1236045287,
+      "duration_us": 839156,
+      "status": "OK",
+      "generation": 121
+    },
+    {
+      "t_us": 1246044959,
+      "duration_us": 843842,
+      "status": "OK",
+      "generation": 122
+    },
+    {
+      "t_us": 1256043757,
+      "duration_us": 857781,
+      "status": "OK",
+      "generation": 123
+    },
+    {
+      "t_us": 1266045288,
+      "duration_us": 863312,
+      "status": "OK",
+      "generation": 124
+    },
+    {
+      "t_us": 1276044493,
+      "duration_us": 857231,
+      "status": "OK",
+      "generation": 125
+    },
+    {
+      "t_us": 1286044664,
+      "duration_us": 859973,
+      "status": "OK",
+      "generation": 126
+    },
+    {
+      "t_us": 1296045238,
+      "duration_us": 858685,
+      "status": "OK",
+      "generation": 127
+    },
+    {
+      "t_us": 1306044492,
+      "duration_us": 844244,
+      "status": "OK",
+      "generation": 128
+    },
+    {
+      "t_us": 1316044961,
+      "duration_us": 841338,
+      "status": "OK",
+      "generation": 129
+    },
+    {
+      "t_us": 1326044492,
+      "duration_us": 843120,
+      "status": "OK",
+      "generation": 130
+    },
+    {
+      "t_us": 1336045285,
+      "duration_us": 858504,
+      "status": "OK",
+      "generation": 131
+    },
+    {
+      "t_us": 1346044663,
+      "duration_us": 860683,
+      "status": "OK",
+      "generation": 132
+    },
+    {
+      "t_us": 1356045287,
+      "duration_us": 859912,
+      "status": "OK",
+      "generation": 133
+    },
+    {
+      "t_us": 1366044492,
+      "duration_us": 843476,
+      "status": "OK",
+      "generation": 134
+    },
+    {
+      "t_us": 1376044662,
+      "duration_us": 856851,
+      "status": "OK",
+      "generation": 135
+    },
+    {
+      "t_us": 1386044664,
+      "duration_us": 858211,
+      "status": "OK",
+      "generation": 136
+    },
+    {
+      "t_us": 1396044491,
+      "duration_us": 843251,
+      "status": "OK",
+      "generation": 137
+    },
+    {
+      "t_us": 1406045238,
+      "duration_us": 843440,
+      "status": "OK",
+      "generation": 138
+    },
+    {
+      "t_us": 1416045290,
+      "duration_us": 844097,
+      "status": "OK",
+      "generation": 139
+    },
+    {
+      "t_us": 1426044491,
+      "duration_us": 858495,
+      "status": "OK",
+      "generation": 140
+    },
+    {
+      "t_us": 1436045287,
+      "duration_us": 842627,
+      "status": "OK",
+      "generation": 141
+    },
+    {
+      "t_us": 1446045287,
+      "duration_us": 844171,
+      "status": "OK",
+      "generation": 142
+    },
+    {
+      "t_us": 1456044825,
+      "duration_us": 858967,
+      "status": "OK",
+      "generation": 143
+    },
+    {
+      "t_us": 1466043758,
+      "duration_us": 859544,
+      "status": "OK",
+      "generation": 144
+    },
+    {
+      "t_us": 1476044664,
+      "duration_us": 856979,
+      "status": "OK",
+      "generation": 145
+    },
+    {
+      "t_us": 1486044960,
+      "duration_us": 858415,
+      "status": "OK",
+      "generation": 146
+    },
+    {
+      "t_us": 1496043760,
+      "duration_us": 861033,
+      "status": "OK",
+      "generation": 147
+    },
+    {
+      "t_us": 1506044663,
+      "duration_us": 841063,
+      "status": "OK",
+      "generation": 148
+    },
+    {
+      "t_us": 1516044495,
+      "duration_us": 844437,
+      "status": "OK",
+      "generation": 149
+    },
+    {
+      "t_us": 1526044638,
+      "duration_us": 842232,
+      "status": "OK",
+      "generation": 150
+    },
+    {
+      "t_us": 1536045239,
+      "duration_us": 862472,
+      "status": "OK",
+      "generation": 151
+    },
+    {
+      "t_us": 1546045290,
+      "duration_us": 839484,
+      "status": "OK",
+      "generation": 152
+    },
+    {
+      "t_us": 1556045288,
+      "duration_us": 864635,
+      "status": "OK",
+      "generation": 153
+    },
+    {
+      "t_us": 1566044663,
+      "duration_us": 862896,
+      "status": "OK",
+      "generation": 154
+    },
+    {
+      "t_us": 1576044492,
+      "duration_us": 857064,
+      "status": "OK",
+      "generation": 155
+    },
+    {
+      "t_us": 1586044634,
+      "duration_us": 842182,
+      "status": "OK",
+      "generation": 156
+    },
+    {
+      "t_us": 1596044829,
+      "duration_us": 861091,
+      "status": "OK",
+      "generation": 157
+    },
+    {
+      "t_us": 1606044493,
+      "duration_us": 844220,
+      "status": "OK",
+      "generation": 158
+    },
+    {
+      "t_us": 1616043761,
+      "duration_us": 858321,
+      "status": "OK",
+      "generation": 159
+    },
+    {
+      "t_us": 1626045290,
+      "duration_us": 856702,
+      "status": "OK",
+      "generation": 160
+    },
+    {
+      "t_us": 1636044492,
+      "duration_us": 859940,
+      "status": "OK",
+      "generation": 161
+    },
+    {
+      "t_us": 1646043758,
+      "duration_us": 840183,
+      "status": "OK",
+      "generation": 162
+    },
+    {
+      "t_us": 1656045240,
+      "duration_us": 844525,
+      "status": "OK",
+      "generation": 163
+    },
+    {
+      "t_us": 1666044492,
+      "duration_us": 842965,
+      "status": "OK",
+      "generation": 164
+    },
+    {
+      "t_us": 1676044664,
+      "duration_us": 843286,
+      "status": "OK",
+      "generation": 165
+    },
+    {
+      "t_us": 1686045238,
+      "duration_us": 858681,
+      "status": "OK",
+      "generation": 166
+    },
+    {
+      "t_us": 1696044662,
+      "duration_us": 857027,
+      "status": "OK",
+      "generation": 167
+    },
+    {
+      "t_us": 1706043759,
+      "duration_us": 845874,
+      "status": "OK",
+      "generation": 168
+    },
+    {
+      "t_us": 1716044830,
+      "duration_us": 858512,
+      "status": "OK",
+      "generation": 169
+    },
+    {
+      "t_us": 1726044493,
+      "duration_us": 839879,
+      "status": "OK",
+      "generation": 170
+    },
+    {
+      "t_us": 1736043757,
+      "duration_us": 864906,
+      "status": "OK",
+      "generation": 171
+    },
+    {
+      "t_us": 1746045288,
+      "duration_us": 838503,
+      "status": "OK",
+      "generation": 172
+    },
+    {
+      "t_us": 1756044491,
+      "duration_us": 843835,
+      "status": "OK",
+      "generation": 173
+    },
+    {
+      "t_us": 1766044636,
+      "duration_us": 843285,
+      "status": "OK",
+      "generation": 174
+    },
+    {
+      "t_us": 1776045239,
+      "duration_us": 859671,
+      "status": "OK",
+      "generation": 175
+    },
+    {
+      "t_us": 1786044971,
+      "duration_us": 856471,
+      "status": "OK",
+      "generation": 176
+    },
+    {
+      "t_us": 1796043760,
+      "duration_us": 841040,
+      "status": "OK",
+      "generation": 177
+    },
+    {
+      "t_us": 1806045240,
+      "duration_us": 858242,
+      "status": "OK",
+      "generation": 178
+    },
+    {
+      "t_us": 1816044665,
+      "duration_us": 862971,
+      "status": "OK",
+      "generation": 179
+    },
+    {
+      "t_us": 1826045287,
+      "duration_us": 844787,
+      "status": "OK",
+      "generation": 180
+    },
+    {
+      "t_us": 1836044636,
+      "duration_us": 842670,
+      "status": "OK",
+      "generation": 181
+    },
+    {
+      "t_us": 1846044637,
+      "duration_us": 860828,
+      "status": "OK",
+      "generation": 182
+    },
+    {
+      "t_us": 1856044633,
+      "duration_us": 844234,
+      "status": "OK",
+      "generation": 183
+    },
+    {
+      "t_us": 1866044662,
+      "duration_us": 859127,
+      "status": "OK",
+      "generation": 184
+    },
+    {
+      "t_us": 1876044490,
+      "duration_us": 843172,
+      "status": "OK",
+      "generation": 185
+    },
+    {
+      "t_us": 1886044665,
+      "duration_us": 860055,
+      "status": "OK",
+      "generation": 186
+    },
+    {
+      "t_us": 1896045238,
+      "duration_us": 860299,
+      "status": "OK",
+      "generation": 187
+    },
+    {
+      "t_us": 1906044493,
+      "duration_us": 858116,
+      "status": "OK",
+      "generation": 188
+    },
+    {
+      "t_us": 1916044663,
+      "duration_us": 845101,
+      "status": "OK",
+      "generation": 189
+    },
+    {
+      "t_us": 1926044632,
+      "duration_us": 857754,
+      "status": "OK",
+      "generation": 190
+    },
+    {
+      "t_us": 1936045633,
+      "duration_us": 859479,
+      "status": "OK",
+      "generation": 191
+    },
+    {
+      "t_us": 1946045286,
+      "duration_us": 844061,
+      "status": "OK",
+      "generation": 192
+    },
+    {
+      "t_us": 1956044661,
+      "duration_us": 843754,
+      "status": "OK",
+      "generation": 193
+    },
+    {
+      "t_us": 1966044662,
+      "duration_us": 840877,
+      "status": "OK",
+      "generation": 194
+    },
+    {
+      "t_us": 1976043759,
+      "duration_us": 858271,
+      "status": "OK",
+      "generation": 195
+    },
+    {
+      "t_us": 1986044664,
+      "duration_us": 879575,
+      "status": "OK",
+      "generation": 196
+    },
+    {
+      "t_us": 1996044491,
+      "duration_us": 843097,
+      "status": "OK",
+      "generation": 197
+    },
+    {
+      "t_us": 2006045239,
+      "duration_us": 842494,
+      "status": "OK",
+      "generation": 198
+    },
+    {
+      "t_us": 2016045240,
+      "duration_us": 858228,
+      "status": "OK",
+      "generation": 199
+    },
+    {
+      "t_us": 2026043760,
+      "duration_us": 864585,
+      "status": "OK",
+      "generation": 200
+    },
+    {
+      "t_us": 2036044493,
+      "duration_us": 858136,
+      "status": "OK",
+      "generation": 201
+    },
+    {
+      "t_us": 2046045240,
+      "duration_us": 842288,
+      "status": "OK",
+      "generation": 202
+    },
+    {
+      "t_us": 2056044973,
+      "duration_us": 858821,
+      "status": "OK",
+      "generation": 203
+    },
+    {
+      "t_us": 2066043760,
+      "duration_us": 844066,
+      "status": "OK",
+      "generation": 204
+    },
+    {
+      "t_us": 2076044493,
+      "duration_us": 844364,
+      "status": "OK",
+      "generation": 205
+    },
+    {
+      "t_us": 2086044663,
+      "duration_us": 841645,
+      "status": "OK",
+      "generation": 206
+    },
+    {
+      "t_us": 2096044491,
+      "duration_us": 841257,
+      "status": "OK",
+      "generation": 207
+    },
+    {
+      "t_us": 2106045765,
+      "duration_us": 857115,
+      "status": "OK",
+      "generation": 208
+    },
+    {
+      "t_us": 2116045239,
+      "duration_us": 844703,
+      "status": "OK",
+      "generation": 209
+    },
+    {
+      "t_us": 2126044664,
+      "duration_us": 856940,
+      "status": "OK",
+      "generation": 210
+    },
+    {
+      "t_us": 2136044662,
+      "duration_us": 859407,
+      "status": "OK",
+      "generation": 211
+    },
+    {
+      "t_us": 2146045286,
+      "duration_us": 860431,
+      "status": "OK",
+      "generation": 212
+    },
+    {
+      "t_us": 2156044663,
+      "duration_us": 857700,
+      "status": "OK",
+      "generation": 213
+    },
+    {
+      "t_us": 2166044663,
+      "duration_us": 864953,
+      "status": "OK",
+      "generation": 214
+    },
+    {
+      "t_us": 2176044971,
+      "duration_us": 856719,
+      "status": "OK",
+      "generation": 215
+    },
+    {
+      "t_us": 2186044491,
+      "duration_us": 842619,
+      "status": "OK",
+      "generation": 216
+    },
+    {
+      "t_us": 2196044492,
+      "duration_us": 843481,
+      "status": "OK",
+      "generation": 217
+    },
+    {
+      "t_us": 2206045238,
+      "duration_us": 840573,
+      "status": "OK",
+      "generation": 218
+    },
+    {
+      "t_us": 2216044491,
+      "duration_us": 862063,
+      "status": "OK",
+      "generation": 219
+    },
+    {
+      "t_us": 2226044662,
+      "duration_us": 858992,
+      "status": "OK",
+      "generation": 220
+    },
+    {
+      "t_us": 2236044491,
+      "duration_us": 844814,
+      "status": "OK",
+      "generation": 221
+    },
+    {
+      "t_us": 2246044663,
+      "duration_us": 837751,
+      "status": "OK",
+      "generation": 222
+    },
+    {
+      "t_us": 2256045239,
+      "duration_us": 857191,
+      "status": "OK",
+      "generation": 223
+    },
+    {
+      "t_us": 2266044971,
+      "duration_us": 857011,
+      "status": "OK",
+      "generation": 224
+    },
+    {
+      "t_us": 2276044491,
+      "duration_us": 843082,
+      "status": "OK",
+      "generation": 225
+    },
+    {
+      "t_us": 2286044633,
+      "duration_us": 857713,
+      "status": "OK",
+      "generation": 226
+    },
+    {
+      "t_us": 2296045633,
+      "duration_us": 857876,
+      "status": "OK",
+      "generation": 227
+    },
+    {
+      "t_us": 2306044491,
+      "duration_us": 858999,
+      "status": "OK",
+      "generation": 228
+    },
+    {
+      "t_us": 2316044666,
+      "duration_us": 843304,
+      "status": "OK",
+      "generation": 229
+    },
+    {
+      "t_us": 2326044663,
+      "duration_us": 839770,
+      "status": "OK",
+      "generation": 230
+    },
+    {
+      "t_us": 2336044825,
+      "duration_us": 858931,
+      "status": "OK",
+      "generation": 231
+    },
+    {
+      "t_us": 2346045291,
+      "duration_us": 842545,
+      "status": "OK",
+      "generation": 232
+    },
+    {
+      "t_us": 2356043760,
+      "duration_us": 840030,
+      "status": "OK",
+      "generation": 233
+    },
+    {
+      "t_us": 2366044663,
+      "duration_us": 842993,
+      "status": "OK",
+      "generation": 234
+    },
+    {
+      "t_us": 2376044493,
+      "duration_us": 843954,
+      "status": "OK",
+      "generation": 235
+    },
+    {
+      "t_us": 2386044973,
+      "duration_us": 857382,
+      "status": "OK",
+      "generation": 236
+    },
+    {
+      "t_us": 2396043761,
+      "duration_us": 846021,
+      "status": "OK",
+      "generation": 237
+    },
+    {
+      "t_us": 2406045240,
+      "duration_us": 864124,
+      "status": "OK",
+      "generation": 238
+    },
+    {
+      "t_us": 2416044971,
+      "duration_us": 841554,
+      "status": "OK",
+      "generation": 239
+    },
+    {
+      "t_us": 2426043758,
+      "duration_us": 843990,
+      "status": "OK",
+      "generation": 240
+    },
+    {
+      "t_us": 2436044828,
+      "duration_us": 863614,
+      "status": "OK",
+      "generation": 241
+    },
+    {
+      "t_us": 2446044493,
+      "duration_us": 845214,
+      "status": "OK",
+      "generation": 242
+    },
+    {
+      "t_us": 2456043757,
+      "duration_us": 843935,
+      "status": "OK",
+      "generation": 243
+    },
+    {
+      "t_us": 2466045291,
+      "duration_us": 857262,
+      "status": "OK",
+      "generation": 244
+    },
+    {
+      "t_us": 2476044492,
+      "duration_us": 840468,
+      "status": "OK",
+      "generation": 245
+    },
+    {
+      "t_us": 2486044492,
+      "duration_us": 857830,
+      "status": "OK",
+      "generation": 246
+    },
+    {
+      "t_us": 2496045240,
+      "duration_us": 842841,
+      "status": "OK",
+      "generation": 247
+    },
+    {
+      "t_us": 2506044664,
+      "duration_us": 844003,
+      "status": "OK",
+      "generation": 248
+    },
+    {
+      "t_us": 2516043759,
+      "duration_us": 863890,
+      "status": "OK",
+      "generation": 249
+    },
+    {
+      "t_us": 2526045239,
+      "duration_us": 858609,
+      "status": "OK",
+      "generation": 250
+    },
+    {
+      "t_us": 2536044491,
+      "duration_us": 842031,
+      "status": "OK",
+      "generation": 251
+    },
+    {
+      "t_us": 2546044634,
+      "duration_us": 859796,
+      "status": "OK",
+      "generation": 252
+    },
+    {
+      "t_us": 2556045287,
+      "duration_us": 857300,
+      "status": "OK",
+      "generation": 253
+    },
+    {
+      "t_us": 2566044664,
+      "duration_us": 858900,
+      "status": "OK",
+      "generation": 254
+    },
+    {
+      "t_us": 2576045286,
+      "duration_us": 839401,
+      "status": "OK",
+      "generation": 255
+    },
+    {
+      "t_us": 2586045284,
+      "duration_us": 859051,
+      "status": "OK",
+      "generation": 256
+    },
+    {
+      "t_us": 2596044492,
+      "duration_us": 858096,
+      "status": "OK",
+      "generation": 257
+    },
+    {
+      "t_us": 2606044636,
+      "duration_us": 841303,
+      "status": "OK",
+      "generation": 258
+    },
+    {
+      "t_us": 2616044664,
+      "duration_us": 860767,
+      "status": "OK",
+      "generation": 259
+    },
+    {
+      "t_us": 2626044491,
+      "duration_us": 838312,
+      "status": "OK",
+      "generation": 260
+    },
+    {
+      "t_us": 2636043758,
+      "duration_us": 844868,
+      "status": "OK",
+      "generation": 261
+    },
+    {
+      "t_us": 2646044662,
+      "duration_us": 857069,
+      "status": "OK",
+      "generation": 262
+    },
+    {
+      "t_us": 2656044492,
+      "duration_us": 843098,
+      "status": "OK",
+      "generation": 263
+    },
+    {
+      "t_us": 2666044491,
+      "duration_us": 839612,
+      "status": "OK",
+      "generation": 264
+    },
+    {
+      "t_us": 2676044664,
+      "duration_us": 843284,
+      "status": "OK",
+      "generation": 265
+    },
+    {
+      "t_us": 2686044972,
+      "duration_us": 856408,
+      "status": "OK",
+      "generation": 266
+    },
+    {
+      "t_us": 2696045286,
+      "duration_us": 861602,
+      "status": "OK",
+      "generation": 267
+    },
+    {
+      "t_us": 2706044827,
+      "duration_us": 842441,
+      "status": "OK",
+      "generation": 268
+    },
+    {
+      "t_us": 2716044665,
+      "duration_us": 843943,
+      "status": "OK",
+      "generation": 269
+    },
+    {
+      "t_us": 2726045235,
+      "duration_us": 841316,
+      "status": "OK",
+      "generation": 270
+    },
+    {
+      "t_us": 2736045238,
+      "duration_us": 857096,
+      "status": "OK",
+      "generation": 271
+    },
+    {
+      "t_us": 2746044664,
+      "duration_us": 857292,
+      "status": "OK",
+      "generation": 272
+    },
+    {
+      "t_us": 2756044635,
+      "duration_us": 845126,
+      "status": "OK",
+      "generation": 273
+    },
+    {
+      "t_us": 2766044662,
+      "duration_us": 845411,
+      "status": "OK",
+      "generation": 274
+    },
+    {
+      "t_us": 2776044973,
+      "duration_us": 844529,
+      "status": "OK",
+      "generation": 275
+    },
+    {
+      "t_us": 2786044663,
+      "duration_us": 877110,
+      "status": "OK",
+      "generation": 276
+    },
+    {
+      "t_us": 2796044634,
+      "duration_us": 858447,
+      "status": "OK",
+      "generation": 277
+    },
+    {
+      "t_us": 2806044638,
+      "duration_us": 844933,
+      "status": "OK",
+      "generation": 278
+    },
+    {
+      "t_us": 2816044662,
+      "duration_us": 857818,
+      "status": "OK",
+      "generation": 279
+    },
+    {
+      "t_us": 2826043756,
+      "duration_us": 858521,
+      "status": "OK",
+      "generation": 280
+    },
+    {
+      "t_us": 2836044493,
+      "duration_us": 858416,
+      "status": "OK",
+      "generation": 281
+    },
+    {
+      "t_us": 2846044664,
+      "duration_us": 840071,
+      "status": "OK",
+      "generation": 282
+    },
+    {
+      "t_us": 2856044662,
+      "duration_us": 842925,
+      "status": "OK",
+      "generation": 283
+    },
+    {
+      "t_us": 2866044964,
+      "duration_us": 840009,
+      "status": "OK",
+      "generation": 284
+    },
+    {
+      "t_us": 2876044828,
+      "duration_us": 858961,
+      "status": "OK",
+      "generation": 285
+    },
+    {
+      "t_us": 2886043758,
+      "duration_us": 840030,
+      "status": "OK",
+      "generation": 286
+    },
+    {
+      "t_us": 2896045282,
+      "duration_us": 861689,
+      "status": "OK",
+      "generation": 287
+    },
+    {
+      "t_us": 2906043759,
+      "duration_us": 843166,
+      "status": "OK",
+      "generation": 288
+    },
+    {
+      "t_us": 2916044664,
+      "duration_us": 844626,
+      "status": "OK",
+      "generation": 289
+    },
+    {
+      "t_us": 2926044664,
+      "duration_us": 856878,
+      "status": "OK",
+      "generation": 290
+    },
+    {
+      "t_us": 2936044492,
+      "duration_us": 857779,
+      "status": "OK",
+      "generation": 291
+    },
+    {
+      "t_us": 2946045284,
+      "duration_us": 843422,
+      "status": "OK",
+      "generation": 292
+    },
+    {
+      "t_us": 2956044662,
+      "duration_us": 859939,
+      "status": "OK",
+      "generation": 293
+    },
+    {
+      "t_us": 2966044663,
+      "duration_us": 858725,
+      "status": "OK",
+      "generation": 294
+    },
+    {
+      "t_us": 2976044664,
+      "duration_us": 844862,
+      "status": "OK",
+      "generation": 295
+    },
+    {
+      "t_us": 2986044663,
+      "duration_us": 861095,
+      "status": "OK",
+      "generation": 296
+    },
+    {
+      "t_us": 2996044607,
+      "duration_us": 840669,
+      "status": "OK",
+      "generation": 297
+    },
+    {
+      "t_us": 3006045413,
+      "duration_us": 858148,
+      "status": "OK",
+      "generation": 298
+    },
+    {
+      "t_us": 3016045239,
+      "duration_us": 856436,
+      "status": "OK",
+      "generation": 299
+    },
+    {
+      "t_us": 3026044663,
+      "duration_us": 858238,
+      "status": "OK",
+      "generation": 300
+    },
+    {
+      "t_us": 3036044494,
+      "duration_us": 860218,
+      "status": "OK",
+      "generation": 301
+    },
+    {
+      "t_us": 3046044665,
+      "duration_us": 843061,
+      "status": "OK",
+      "generation": 302
+    },
+    {
+      "t_us": 3056044663,
+      "duration_us": 859538,
+      "status": "OK",
+      "generation": 303
+    },
+    {
+      "t_us": 3066044665,
+      "duration_us": 877768,
+      "status": "OK",
+      "generation": 304
+    },
+    {
+      "t_us": 3076045240,
+      "duration_us": 856132,
+      "status": "OK",
+      "generation": 305
+    },
+    {
+      "t_us": 3086044973,
+      "duration_us": 840623,
+      "status": "OK",
+      "generation": 306
+    },
+    {
+      "t_us": 3096044664,
+      "duration_us": 858616,
+      "status": "OK",
+      "generation": 307
+    },
+    {
+      "t_us": 3106044663,
+      "duration_us": 859937,
+      "status": "OK",
+      "generation": 308
+    },
+    {
+      "t_us": 3116044663,
+      "duration_us": 842665,
+      "status": "OK",
+      "generation": 309
+    },
+    {
+      "t_us": 3126044663,
+      "duration_us": 839710,
+      "status": "OK",
+      "generation": 310
+    },
+    {
+      "t_us": 3136044635,
+      "duration_us": 844338,
+      "status": "OK",
+      "generation": 311
+    },
+    {
+      "t_us": 3146044663,
+      "duration_us": 860446,
+      "status": "OK",
+      "generation": 312
+    },
+    {
+      "t_us": 3156044961,
+      "duration_us": 844413,
+      "status": "OK",
+      "generation": 313
+    },
+    {
+      "t_us": 3166044974,
+      "duration_us": 841855,
+      "status": "OK",
+      "generation": 314
+    },
+    {
+      "t_us": 3176044663,
+      "duration_us": 857259,
+      "status": "OK",
+      "generation": 315
+    },
+    {
+      "t_us": 3186044665,
+      "duration_us": 861748,
+      "status": "OK",
+      "generation": 316
+    },
+    {
+      "t_us": 3196044493,
+      "duration_us": 845124,
+      "status": "OK",
+      "generation": 317
+    },
+    {
+      "t_us": 3206044664,
+      "duration_us": 841286,
+      "status": "OK",
+      "generation": 318
+    },
+    {
+      "t_us": 3216044491,
+      "duration_us": 845416,
+      "status": "OK",
+      "generation": 319
+    },
+    {
+      "t_us": 3226044828,
+      "duration_us": 838888,
+      "status": "OK",
+      "generation": 320
+    },
+    {
+      "t_us": 3236044493,
+      "duration_us": 858252,
+      "status": "OK",
+      "generation": 321
+    },
+    {
+      "t_us": 3246044791,
+      "duration_us": 876870,
+      "status": "OK",
+      "generation": 322
+    },
+    {
+      "t_us": 3256044972,
+      "duration_us": 864685,
+      "status": "OK",
+      "generation": 323
+    },
+    {
+      "t_us": 3266044663,
+      "duration_us": 840296,
+      "status": "OK",
+      "generation": 324
+    },
+    {
+      "t_us": 3276045238,
+      "duration_us": 860240,
+      "status": "OK",
+      "generation": 325
+    },
+    {
+      "t_us": 3286044498,
+      "duration_us": 842216,
+      "status": "OK",
+      "generation": 326
+    },
+    {
+      "t_us": 3296044662,
+      "duration_us": 861010,
+      "status": "OK",
+      "generation": 327
+    },
+    {
+      "t_us": 3306043758,
+      "duration_us": 860199,
+      "status": "OK",
+      "generation": 328
+    },
+    {
+      "t_us": 3316044830,
+      "duration_us": 863486,
+      "status": "OK",
+      "generation": 329
+    },
+    {
+      "t_us": 3326044636,
+      "duration_us": 862230,
+      "status": "OK",
+      "generation": 330
+    },
+    {
+      "t_us": 3336044634,
+      "duration_us": 845332,
+      "status": "OK",
+      "generation": 331
+    },
+    {
+      "t_us": 3346045284,
+      "duration_us": 884311,
+      "status": "OK",
+      "generation": 332
+    },
+    {
+      "t_us": 3356044637,
+      "duration_us": 860191,
+      "status": "OK",
+      "generation": 333
+    },
+    {
+      "t_us": 3366044636,
+      "duration_us": 844098,
+      "status": "OK",
+      "generation": 334
+    },
+    {
+      "t_us": 3376045286,
+      "duration_us": 857033,
+      "status": "OK",
+      "generation": 335
+    },
+    {
+      "t_us": 3386044662,
+      "duration_us": 844615,
+      "status": "OK",
+      "generation": 336
+    },
+    {
+      "t_us": 3396044635,
+      "duration_us": 844995,
+      "status": "OK",
+      "generation": 337
+    },
+    {
+      "t_us": 3406044493,
+      "duration_us": 858326,
+      "status": "OK",
+      "generation": 338
+    },
+    {
+      "t_us": 3416044663,
+      "duration_us": 858730,
+      "status": "OK",
+      "generation": 339
+    },
+    {
+      "t_us": 3426044664,
+      "duration_us": 856304,
+      "status": "OK",
+      "generation": 340
+    },
+    {
+      "t_us": 3436045239,
+      "duration_us": 860033,
+      "status": "OK",
+      "generation": 341
+    },
+    {
+      "t_us": 3446044664,
+      "duration_us": 863695,
+      "status": "OK",
+      "generation": 342
+    },
+    {
+      "t_us": 3456044635,
+      "duration_us": 857860,
+      "status": "OK",
+      "generation": 343
+    },
+    {
+      "t_us": 3466045285,
+      "duration_us": 862011,
+      "status": "OK",
+      "generation": 344
+    },
+    {
+      "t_us": 3476044490,
+      "duration_us": 858494,
+      "status": "OK",
+      "generation": 345
+    },
+    {
+      "t_us": 3486043759,
+      "duration_us": 860779,
+      "status": "OK",
+      "generation": 346
+    },
+    {
+      "t_us": 3496044663,
+      "duration_us": 864811,
+      "status": "OK",
+      "generation": 347
+    },
+    {
+      "t_us": 3506044664,
+      "duration_us": 842304,
+      "status": "OK",
+      "generation": 348
+    },
+    {
+      "t_us": 3516044636,
+      "duration_us": 859185,
+      "status": "OK",
+      "generation": 349
+    },
+    {
+      "t_us": 3526045287,
+      "duration_us": 857232,
+      "status": "OK",
+      "generation": 350
+    },
+    {
+      "t_us": 3536044492,
+      "duration_us": 862778,
+      "status": "OK",
+      "generation": 351
+    },
+    {
+      "t_us": 3546044662,
+      "duration_us": 859912,
+      "status": "OK",
+      "generation": 352
+    },
+    {
+      "t_us": 3556045237,
+      "duration_us": 859490,
+      "status": "OK",
+      "generation": 353
+    },
+    {
+      "t_us": 3566044664,
+      "duration_us": 839315,
+      "status": "OK",
+      "generation": 354
+    },
+    {
+      "t_us": 3576044633,
+      "duration_us": 844840,
+      "status": "OK",
+      "generation": 355
+    },
+    {
+      "t_us": 3586044491,
+      "duration_us": 859155,
+      "status": "OK",
+      "generation": 356
+    },
+    {
+      "t_us": 3596044663,
+      "duration_us": 844812,
+      "status": "OK",
+      "generation": 357
+    },
+    {
+      "t_us": 3606044664,
+      "duration_us": 877847,
+      "status": "OK",
+      "generation": 358
+    },
+    {
+      "t_us": 3616044972,
+      "duration_us": 863733,
+      "status": "OK",
+      "generation": 359
+    }
+  ],
+  "verifies": [
+    {
+      "status": "OK",
+      "generation": 359,
+      "records": 0
+    }
+  ],
+  "reports": [
+    {
+      "header": "REPORT build=src-9824e92b48cf scenario=S2 window_us=3600000998 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 180000,
+          "min_us": 7210,
+          "avg_us": 7436,
+          "max_us": 10308
+        },
+        "ntc": {
+          "n": 3600,
+          "min_us": 2084,
+          "avg_us": 2474,
+          "max_us": 3712
+        },
+        "lid": {
+          "n": 356413,
+          "min_us": 0,
+          "avg_us": 81,
+          "max_us": 12420
+        },
+        "command": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "storage": {
+          "n": 359,
+          "min_us": 821713,
+          "avg_us": 851556,
+          "max_us": 884311
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 179999,
+          "min_us": -4124,
+          "max_us": 4058,
+          "avg_abs_us": 54,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 3599,
+          "min_us": -590,
+          "max_us": 589,
+          "avg_abs_us": 256,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          165527,
+          11568,
+          2904,
+          0,
+          0,
+          0
+        ],
+        "ntc": [
+          1413,
+          2186,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        "REPORT build=src-9824e92b48cf scenario=S2 window_us=3600000998 imu_period_us=20000",
+        "STAT name=imu n=180000 min_us=7210 avg_us=7436 max_us=10308",
+        "STAT name=ntc n=3600 min_us=2084 avg_us=2474 max_us=3712",
+        "STAT name=lid n=356413 min_us=0 avg_us=81 max_us=12420",
+        "STAT name=command n=0 min_us=0 avg_us=0 max_us=0",
+        "STAT name=storage n=359 min_us=821713 avg_us=851556 max_us=884311",
+        "STAT name=event n=0 min_us=0 avg_us=0 max_us=0",
+        "STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0",
+        "STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0",
+        "STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0",
+        "STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0",
+        "STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0",
+        "JITTER name=imu n=179999 min_us=-4124 max_us=4058 avg_abs_us=54 missed=0",
+        "HIST name=imu 165527 11568 2904 0 0 0",
+        "JITTER name=ntc n=3599 min_us=-590 max_us=589 avg_abs_us=256 missed=0",
+        "HIST name=ntc 1413 2186 0 0 0 0",
+        "LOAD busy_us=2388975655 window_us=3600000998 permille=663",
+        "MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=48 journal_bytes=776 snapshot_bytes=792",
+        "COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=359",
+        "STARTUP first_imu_us=142584 first_ntc_us=141892",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 2388975655,
+        "window_us": 3600000998,
+        "permille": 663
+      },
+      "mem": {
+        "stack_used": 456,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 1024,
+        "rx_bytes": 48,
+        "journal_bytes": 776,
+        "snapshot_bytes": 792
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 359
+      },
+      "startup": {
+        "first_imu_us": 142584,
+        "first_ntc_us": 141892
+      },
+      "build": "src-9824e92b48cf",
+      "scenario": "S2",
+      "window_us": "3600000998",
+      "imu_period_us": "20000"
+    }
+  ],
+  "fatal_lines": [],
+  "input_error_lines": [
+    "ERROR: use English.\r"
+  ],
+  "end_tasks_count": 1,
+  "end_qstat_count": 1,
+  "defer_logger_lines": [
+    "DEFER Logger min_free=3 capacity=3"
+  ]
+}

@@ -1,0 +1,28 @@
+BOOT lab=5 build=src-c6cbc023fde8 clock=SysTick64 units=us domain=Wokwi kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=399406 domain=Wokwi
+CONSOLE_READY
+> ait  utp   o off
+CMD received="auto off"
+> period 20
+CMD received="period 20"
+> statis  us
+CMD received="status"
+> STATUS t_us=18088752 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVENT seq=1 t_ms=22170 type=LID_OPEN value=1 crc=OK
+save
+CMD received="save"
+> vSAVE t_us=28573779 duration_us=853740 status=OK generation=1
+e  verify
+CMD received="verify"
+> SAVED status=OK generation=1 records=1
+EVENT seq=2 t_ms=43910 type=LID_OPEN value=1 crc=OK
+save
+CMD received="save"
+> BOOT lab=5 build=src-c6cbc023fde8 clock=SysTick64 units=us domain=Wokwi kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=407982 domain=Wokwi
+CONSOLE_READY
+> veruf  ifyt 
+CMD received="verify"
+> SAVED status=OK generation=1 records=1

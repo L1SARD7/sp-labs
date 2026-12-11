@@ -1,0 +1,7 @@
+BOOT lab=5 build=src-8a6fadb029a5 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+DIAG_READY a=3 b=0 c=0
+run
+CMD received="run"
+> LOGGER_DONE a=122341 b=0 c=0
+DIAG_DONE
+ALARM_LATENCY a=123224 b=1 c=0

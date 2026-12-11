@@ -1,0 +1,30 @@
+{
+  "domain": "ACTUAL_WOKWI_CONTROLLER_PROBE",
+  "elf_sha256": "44baef41712b2ce0fcc28ef2b160e016aa2669d983b036024aac0058b6f24bd3",
+  "actual": {
+    "case": "controller-chunks",
+    "build_id": "src-b5287c9949a9",
+    "result": "INCOMPLETE_BOOT_READY_ONLY_NO_RUN_OR_WORKLOAD",
+    "source_library_file_id": "libfile_46c1f34072508191b7b72589954be5d5",
+    "source_name": "controller-chunks.vcd",
+    "source_sha256": "addefc39764317ac8dcc1d04272b83d505117b3375d568a6f57f60288986fb51",
+    "capture_duration_s": 14.063548875,
+    "complete_diagnostic": false,
+    "fatal": false,
+    "run_receipts": 0,
+    "workload_pulse_count": 0,
+    "diag_done_count": 0,
+    "all_trials": [],
+    "selected_clean_trial": null,
+    "fixture": "tests/diagrams/qp-auto-probe.json",
+    "limits": [
+      "Controller-chunks capture is startup only; it provides no reaction measurement and must not be marked complete.",
+      "RTC contains two workload pulses but only one clean CMD receipt. The first prints ERROR: use English and is excluded from clean comparison.",
+      "The diagnostic Actor accepts the retained run text even when Console marks the first line invalid; no clean-input claim for the first pulse.",
+      "No UART_RX wire is captured, so the exact invalid input bytes cannot be reconstructed here.",
+      "Physical latency is PA9 rising to PA8 rising; firmware latency is ISR timestamp to handler entry before text formatting. The endpoints differ.",
+      "RTC uses 30 ms STEP until a 40 ms threshold checked between STEP; the full physical workload is about 62 ms, not one 30 ms RTC.",
+      "One clean trial gives no latency distribution or worst-case guarantee."
+    ]
+  }
+}

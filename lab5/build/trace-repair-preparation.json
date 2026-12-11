@@ -1,0 +1,87 @@
+{
+  "result": "LOCAL_ARM_AND_ACTUAL_WOKWI_TRACE_CONFIRMED",
+  "current_build_id": "src-57f91baa1109",
+  "current_elf_sha256": "487ac37e1004cf5521a47e4539a542ad0b50732001423018ddef51c54312d3a5",
+  "prior_failed_trace_build": "src-058489a2126d",
+  "prior_actual_evidence": "wokwi-trace-id-failure/evidence.json",
+  "local_arm_receipt": "trace-gpio-arm-validation.json",
+  "adapter_sources": {
+    "tests/trace/prepare_bsp.py": "c7f1862d328fe44575f53a5cbc38cb9a85720c9b0b0bdc5b1957f7b0d798f9b6",
+    "tests/trace/trace.mk": "624432874fc780c40946fc2e109169aa6097bffd015162d4244692d410c83757"
+  },
+  "frozen_bsp_source_sha256": "9aaf984effea1f50c8824c46ac3b8fc6c5391dfb5eb8808bdb6c3ba58bdc73d4",
+  "unchanged_other_images": {
+    "normal": {
+      "build_id": "src-9824e92b48cf",
+      "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2"
+    },
+    "tick200": {
+      "build_id": "src-e472e4dcab16",
+      "elf_sha256": "71dc51f9053a8c64cd0a0869e66b0ee626889a8ac282a3d7eb792b758414d6ee"
+    },
+    "power-cut": {
+      "build_id": "src-c6cbc023fde8",
+      "elf_sha256": "db16c6248bdc2872cfcb560be14154363a270cb6b4dd672818e8c07fed3e77a5"
+    },
+    "owner": {
+      "build_id": "src-e43d6009427c",
+      "elf_sha256": "38dc0b211190ac177843792d3316f3e0311ccceb9de7595b5032bc59846c4278"
+    },
+    "mutex": {
+      "build_id": "src-ba57d5bcdfde",
+      "elf_sha256": "35410e9ebc5332803934106a21a63b5811ef99949e134e079fc235f077828a98"
+    },
+    "logger-block": {
+      "build_id": "src-8a6fadb029a5",
+      "elf_sha256": "852766f9e9971e06d163478092595bffa443099701d005bcb6bfd8fb5337a9bd"
+    },
+    "bus-block": {
+      "build_id": "src-386f8d1e91e7",
+      "elf_sha256": "a375a534c913202ba1aeaa091d7080825f6fdf6d78aa59da053810d5e763d650"
+    },
+    "chunks": {
+      "build_id": "src-c9f0d2b23d4b",
+      "elf_sha256": "b9e3f29505ca76f06e158f94436cade63a058b3191e6563f10c984534f42b6ff"
+    },
+    "long-rtc": {
+      "build_id": "src-c82f692f7c90",
+      "elf_sha256": "cd8d9ee89bb2332947ff2be38f9e891de1a9b2c2ba4fa2a8f1fa5cb233f7fe4d"
+    },
+    "controller-chunks": {
+      "build_id": "src-b5287c9949a9",
+      "elf_sha256": "44baef41712b2ce0fcc28ef2b160e016aa2669d983b036024aac0058b6f24bd3"
+    },
+    "controller-rtc": {
+      "build_id": "src-203d4484158a",
+      "elf_sha256": "91425065575350c95ce031220927269cdf928c1b6cfc4f405055019d35b6b04c"
+    },
+    "queue-strict": {
+      "build_id": "src-2e674d7ba908",
+      "elf_sha256": "916a4db2d486351597f5795b405b005022eea2bea651d43b11eaec135a41b2e3"
+    },
+    "queue-margin": {
+      "build_id": "src-253c18e596f9",
+      "elf_sha256": "1a34e76ee3e0997d2580f76bc98cd9b0c4cddbcb7c471d22e46831a5ebe816f4"
+    },
+    "pool-strict": {
+      "build_id": "src-f2a427251cb3",
+      "elf_sha256": "d5e4a68cddfcab333f2dedb6121d97b65683e03f60434d85878390c380b45890"
+    },
+    "pool-margin": {
+      "build_id": "src-f10bd7d99cfc",
+      "elf_sha256": "95957136ae75b336bf3e8f2312f0e487292530959a028c9908002646876c9ae8"
+    },
+    "starve": {
+      "build_id": "src-cbd68fdffd7d",
+      "elf_sha256": "b15b2568bab9145ccfd21e17e13c38589f0e7d3595b8837740fc53a48752a96f"
+    },
+    "stack": {
+      "build_id": "src-1bae92eccdd5",
+      "elf_sha256": "a3648b62325da3c1496a5cc40c82dcac25ef5d7d397af4e4fb6053823ba6ad7c"
+    }
+  },
+  "new_trace_wokwi": "MEASURED_AO_TRACE_AND_S3_TIMING_LIMITS_REMAIN",
+  "fix": "Only the trace build substitutes a BSP translation unit with disjoint GPIO BSRR set/reset masks. Normal product source and the other17 image identities stay unchanged.",
+  "limits": "Local ARM verification remains a modeled encoding regression. Actual Wokwi capture now confirms observable AO IDs; decoded wall spans include IRQ/preemption and do not establish pure task CPU, S3 timing compliance or hourly stability.",
+  "actual_evidence": "wokwi-trace-vcd/evidence.json"
+}

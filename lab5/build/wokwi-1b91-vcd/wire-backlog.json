@@ -1,0 +1,9 @@
+{
+  "domain": "ACTUAL_WOKWI_WIRE_BACKLOG_NOT_INTERNAL_INBOX_STATE",
+  "input_status_lines": 1360,
+  "completed_response_frames": 1359,
+  "max_input_minus_completed_responses": 41,
+  "max_backlog_at_ns": 43747804806,
+  "unanswered_at_end": 1,
+  "note": "Input edges precede parsing; response completion precedes Controller ACK. This is an end-to-end lower-level observation, not an atomic read of inbox.pending."
+}

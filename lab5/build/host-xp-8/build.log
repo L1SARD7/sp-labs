@@ -1,0 +1,36 @@
+tests/host/qp_product.c: In function ‘vApplicationTickHook’:
+tests/host/qp_product.c:82:1: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   82 | if(ms>14000)bsp_fatal("host_timeout",1);portYIELD_FROM_ISR(wake);}
+      | ^~
+In file included from firmware/Middlewares/FreeRTOS/include/portable.h:53,
+                 from firmware/Middlewares/FreeRTOS/include/FreeRTOS.h:107,
+                 from firmware/Middlewares/qpc/ports/freertos/qp_port.h:70,
+                 from firmware/Middlewares/qpc/include/qpc.h:32,
+                 from firmware/App/app.h:5,
+                 from tests/host/qp_product.c:3:
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/portmacro.h:87:5: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   87 |     do                                           \
+      |     ^~
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/portmacro.h:99:36: note: in expansion of macro ‘portEND_SWITCHING_ISR’
+   99 | #define portYIELD_FROM_ISR( x )    portEND_SWITCHING_ISR( x )
+      |                                    ^~~~~~~~~~~~~~~~~~~~~
+tests/host/qp_product.c:82:41: note: in expansion of macro ‘portYIELD_FROM_ISR’
+   82 | if(ms>14000)bsp_fatal("host_timeout",1);portYIELD_FROM_ISR(wake);}
+      |                                         ^~~~~~~~~~~~~~~~~~
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:55:13: warning: "__USE_GNU" redefined
+   55 |     #define __USE_GNU
+      |             ^~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/bits/libc-header-start.h:33,
+                 from /usr/include/limits.h:26,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/limits.h:210,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/syslimits.h:7,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/limits.h:34,
+                 from firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/portmacro.h:39,
+                 from firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:52:
+/usr/include/features.h:430:10: note: this is the location of the previous definition
+  430 | # define __USE_GNU      1
+      |          ^~~~~~~~~
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c: In function ‘pxPortInitialiseStack’:
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:185:32: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long int’ [-Wsign-compare]
+  185 |     ulStackSize = (ulStackSize < PTHREAD_STACK_MIN) ? PTHREAD_STACK_MIN : ulStackSize;
+      |                                ^

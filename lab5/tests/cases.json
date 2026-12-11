@@ -1,0 +1,200 @@
+{
+  "smoke": {
+    "scenario": "tests/scenarios/smoke.yaml",
+    "diagram": "tests/diagrams/smoke.json",
+    "variant": "normal",
+    "timeout_ms": 20000,
+    "kind": "diagnostic"
+  },
+  "baseline-s1": {
+    "scenario": "tests/scenarios/baseline-s1.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "baseline-60s",
+    "rtos_scenario": "tests/scenarios/baseline-s1-rtos.yaml"
+  },
+  "baseline-s2": {
+    "scenario": "tests/scenarios/baseline-s2.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "baseline-60s",
+    "rtos_scenario": "tests/scenarios/baseline-s2-rtos.yaml"
+  },
+  "baseline-s3": {
+    "scenario": "tests/scenarios/baseline-s3.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "baseline-60s",
+    "rtos_scenario": "tests/scenarios/baseline-s3-rtos.yaml"
+  },
+  "frequency-20": {
+    "scenario": "tests/scenarios/frequency-20.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "frequency-60s",
+    "rtos_scenario": "tests/scenarios/frequency-20-rtos.yaml"
+  },
+  "frequency-10": {
+    "scenario": "tests/scenarios/frequency-10.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "frequency-60s",
+    "rtos_scenario": "tests/scenarios/frequency-10-rtos.yaml"
+  },
+  "frequency-5": {
+    "scenario": "tests/scenarios/frequency-5.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "frequency-60s",
+    "rtos_scenario": "tests/scenarios/frequency-5-rtos.yaml"
+  },
+  "frequency-2": {
+    "scenario": "tests/scenarios/frequency-2.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "frequency-60s",
+    "rtos_scenario": "tests/scenarios/frequency-2-rtos.yaml"
+  },
+  "frequency-1": {
+    "scenario": "tests/scenarios/frequency-1.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "frequency-60s",
+    "rtos_scenario": "tests/scenarios/frequency-1-rtos.yaml"
+  },
+  "soak": {
+    "scenario": "tests/scenarios/soak.yaml",
+    "diagram": "tests/diagrams/hour.json",
+    "variant": "normal",
+    "timeout_ms": 3660000,
+    "kind": "hour",
+    "rtos_scenario": "tests/scenarios/soak-rtos.yaml"
+  },
+  "soak-rtos": {
+    "scenario": "tests/scenarios/soak-rtos.yaml",
+    "diagram": "tests/diagrams/hour.json",
+    "variant": "normal",
+    "timeout_ms": 3660000,
+    "kind": "hour"
+  },
+  "trace": {
+    "scenario": "tests/scenarios/trace.yaml",
+    "diagram": "tests/diagrams/trace.json",
+    "variant": "normal",
+    "timeout_ms": 15000,
+    "kind": "task-trace-fragment"
+  },
+  "sda-fault": {
+    "scenario": "tests/scenarios/sda-fault.yaml",
+    "diagram": "tests/diagrams/sda.json",
+    "variant": "normal",
+    "timeout_ms": 20000,
+    "kind": "diagnostic",
+    "rtos_scenario": "tests/scenarios/sda-fault-rtos.yaml"
+  },
+  "scl-fault": {
+    "scenario": "tests/scenarios/scl-fault.yaml",
+    "diagram": "tests/diagrams/scl.json",
+    "variant": "normal",
+    "timeout_ms": 20000,
+    "kind": "diagnostic",
+    "rtos_scenario": "tests/scenarios/scl-fault-rtos.yaml"
+  },
+  "startup-bus": {
+    "scenario": "tests/scenarios/startup-bus.yaml",
+    "diagram": "tests/diagrams/startup-bus.json",
+    "variant": "normal",
+    "timeout_ms": 15000,
+    "kind": "diagnostic",
+    "rtos_scenario": "tests/scenarios/startup-bus-rtos.yaml"
+  },
+  "ring": {
+    "scenario": "tests/scenarios/ring.yaml",
+    "diagram": "diagram.json",
+    "variant": "normal",
+    "timeout_ms": 25000,
+    "kind": "diagnostic",
+    "rtos_scenario": "tests/scenarios/ring-rtos.yaml"
+  },
+  "impact-s1": {
+    "scenario": "tests/scenarios/impact-s1-30.yaml",
+    "diagram": "tests/diagrams/impact.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "30-external-40ms-impacts",
+    "rtos_scenario": "tests/scenarios/impact-s1-30-rtos.yaml"
+  },
+  "impact-s3": {
+    "scenario": "tests/scenarios/impact-s3-30.yaml",
+    "diagram": "tests/diagrams/impact.json",
+    "variant": "normal",
+    "timeout_ms": 90000,
+    "kind": "30-external-40ms-impacts",
+    "rtos_scenario": "tests/scenarios/impact-s3-30-rtos.yaml"
+  },
+  "tick100-s3": {
+    "scenario": "tests/scenarios/baseline-s3.yaml",
+    "diagram": "diagram.json",
+    "variant": "tick100",
+    "timeout_ms": 90000,
+    "kind": "tick-rate-60s",
+    "rtos_scenario": "tests/scenarios/tick100-s3-paced.yaml"
+  },
+  "os-tests": {
+    "scenario": "tests/scenarios/os-tests.yaml",
+    "diagram": "diagram.json",
+    "variant": "os-tests",
+    "timeout_ms": 20000,
+    "kind": "diagnostic"
+  },
+  "stack-fault": {
+    "scenario": "tests/scenarios/stack-fault.yaml",
+    "diagram": "diagram.json",
+    "variant": "stack-fault",
+    "timeout_ms": 20000,
+    "kind": "diagnostic"
+  },
+  "stack-unchecked": {
+    "scenario": "tests/scenarios/stack-unchecked.yaml",
+    "diagram": "diagram.json",
+    "variant": "stack-unchecked",
+    "timeout_ms": 20000,
+    "kind": "diagnostic"
+  },
+  "heap-fault": {
+    "scenario": "tests/scenarios/heap-fault.yaml",
+    "diagram": "diagram.json",
+    "variant": "heap-fault",
+    "timeout_ms": 20000,
+    "kind": "diagnostic"
+  },
+  "mask-probe": {
+    "scenario": "tests/scenarios/mask-probe.yaml",
+    "diagram": "diagram.json",
+    "variant": "mask-probe",
+    "timeout_ms": 15000,
+    "kind": "architecture-diagnostic-not-baseline"
+  },
+  "mask-paths": {
+    "scenario": "tests/scenarios/mask-paths.yaml",
+    "diagram": "diagram.json",
+    "variant": "mask-paths",
+    "timeout_ms": 20000,
+    "kind": "architecture-capability-capture-not-baseline"
+  },
+  "s3-spi": {
+    "scenario": "tests/scenarios/s3-spi.yaml",
+    "diagram": "tests/diagrams/s3-spi.json",
+    "variant": "normal",
+    "timeout_ms": 20000,
+    "kind": "diagnostic"
+  }
+}

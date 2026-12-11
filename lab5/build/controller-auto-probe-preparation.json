@@ -1,0 +1,32 @@
+{
+  "result": "PASS_LOCAL_FIXTURE_ABI_ONLY",
+  "fixture_sha256": "2577d3a70a06f507280a9aa333262971dd5638315a38ef7863dc48458600c2d1",
+  "pulse_delay_us": 5000,
+  "active_edge": "RISING",
+  "checks": [
+    "WASM instantiation and callbacks",
+    "idle LOW",
+    "5 ms delay",
+    "duplicate-edge deadline",
+    "cancel before deadline",
+    "stale callback after cancel",
+    "next-run rearm"
+  ],
+  "actual_wokwi_controller_run": "PAIRED_CONTROLLER_PROBE_MEASURED",
+  "input_sha256": {
+    "tests/chips/lr5-auto-probe.chip.c": "54c2215eaa97c971171070e4234b2961b3c50222ebdac2a9ca8decf9c3cf4b79",
+    "tests/chips/lr5-auto-probe.chip.json": "45c677ddd9a8abec877ef48c60e77cc265d3df0c394781ce9fd9416b3d9d7576",
+    "tests/chips/lr5-auto-probe.chip.wasm": "2577d3a70a06f507280a9aa333262971dd5638315a38ef7863dc48458600c2d1",
+    "tests/diagrams/qp-auto-probe.json": "eedb969552794e16236a4c398caa204191219b304809a0ef11614891d044ac82",
+    "tools/test_auto_probe_wasm.js": "17f4d0ae4168a920b7f55efbf87ab453ee4f6be204041b0d0ab4f5a67d5f3837"
+  },
+  "compiler": "Zig 0.13.0 cc, wasm32-wasi, tests/chips/Makefile flags",
+  "mcu_images_unchanged": true,
+  "scope": "Original local ABI checks followed by actual target captures. Both controller profiles now have a clean workload and physical 5000 us probe delay; prior incomplete chunks capture preserved.",
+  "subsequent_actual_wokwi": "wokwi-controller-probe-comparison.json",
+  "subsequent_capture_status": {
+    "controller-chunks": "CHUNKED_CONTROLLER_PROBE_COMPLETE_SINGLE_CLEAN_TRIAL",
+    "controller-rtc": "RTC_PROBE_COMPLETED_CLEAN_SECOND_TRIAL_FIRST_INPUT_ERROR_EXCLUDED"
+  },
+  "wokwi_run_at_original_local_preparation": "NOT_RUN"
+}

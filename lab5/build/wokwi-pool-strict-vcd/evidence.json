@@ -1,0 +1,33 @@
+{
+  "domain": "ACTUAL_WOKWI_DIAGNOSTIC_OVERFLOW_CONTRACT",
+  "elf_sha256": "d5e4a68cddfcab333f2dedb6121d97b65683e03f60434d85878390c380b45890",
+  "actual": {
+    "case": "pool-strict",
+    "build_id": "src-f2a427251cb3",
+    "result": "EXPECTED_GUARD_ASSERTION_OBSERVED",
+    "source_library_file_id": "libfile_de9283bf40d4819180dbf388fb0bc498",
+    "source_name": "pool-strict.vcd",
+    "source_sha256": "18928637fa38a254fcb01e27a2f565350edf6dfd7de4d1b0c71f83294699b135",
+    "capture_duration_s": 13.39296885,
+    "run_receipts": 1,
+    "expected_fatal": true,
+    "observed_fatal": {
+      "module": "qf_dyn",
+      "id": 630
+    },
+    "unexpected_fatal": false,
+    "terminal_marker": "END_FATAL",
+    "counters": null,
+    "configured_queue_length": 4,
+    "configured_data_pool_blocks": 1,
+    "planned_operations": 2,
+    "operation": "mandatory Q_NEW allocations",
+    "tx_framing_errors_after_initialization": 0,
+    "limits": [
+      "One controlled run; fault code/terminal marker or count contract is the test result, not product S3 timing.",
+      "Strict execution stops at the assertion; no completed50-operation count is claimed.",
+      "The unused UART_FLOOD input has an initial low false start at0ns, no stimulus bytes.",
+      "pool_free is captured before the query reply allocation; it is not an atomic snapshot of every pool and queue."
+    ]
+  }
+}

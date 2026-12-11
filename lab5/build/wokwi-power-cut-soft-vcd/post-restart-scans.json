@@ -1,0 +1,117 @@
+{
+  "domain": "DIRECT_POST_RESTART_MISO_BYTES",
+  "scans": [
+    {
+      "purpose": "startup_scan",
+      "first_read_ns": 49290327000,
+      "last_read_ns": 49548180100,
+      "banks": [
+        {
+          "bank": 0,
+          "address": 8376320,
+          "generation": 1,
+          "advertised_records": 1,
+          "sequence": 1,
+          "snapshot_crc_stored": 3604945721,
+          "snapshot_crc_calculated": 3604945721,
+          "commit": 2772222810,
+          "valid_full_image": true,
+          "decoded_record_candidates": [
+            {
+              "seq": 1,
+              "kind": 3,
+              "t_ms": 22170,
+              "value": 1,
+              "crc_ok": true
+            }
+          ],
+          "observed_snapshot_hex": "4c4f473301000000010000000100000001000000030000009a5600000000000001000000460e25edffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff391bdfd65ac33ca5"
+        },
+        {
+          "bank": 1,
+          "address": 8380416,
+          "generation": 2,
+          "advertised_records": 2,
+          "sequence": 2,
+          "snapshot_crc_stored": 4294967295,
+          "snapshot_crc_calculated": 2903471222,
+          "commit": 4294967295,
+          "valid_full_image": false,
+          "decoded_record_candidates": [
+            {
+              "seq": 1,
+              "kind": 3,
+              "t_ms": 22170,
+              "value": 4294967295,
+              "crc_ok": false
+            },
+            {
+              "seq": 4294967295,
+              "kind": 4294967295,
+              "t_ms": 18446744073709551615,
+              "value": 4294967295,
+              "crc_ok": false
+            }
+          ],
+          "observed_snapshot_hex": "4c4f473302000000020000000200000001000000030000009a56000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      ]
+    },
+    {
+      "purpose": "post_restart_verify_scan",
+      "first_read_ns": 57608634500,
+      "last_read_ns": 58146477850,
+      "banks": [
+        {
+          "bank": 0,
+          "address": 8376320,
+          "generation": 1,
+          "advertised_records": 1,
+          "sequence": 1,
+          "snapshot_crc_stored": 3604945721,
+          "snapshot_crc_calculated": 3604945721,
+          "commit": 2772222810,
+          "valid_full_image": true,
+          "decoded_record_candidates": [
+            {
+              "seq": 1,
+              "kind": 3,
+              "t_ms": 22170,
+              "value": 1,
+              "crc_ok": true
+            }
+          ],
+          "observed_snapshot_hex": "4c4f473301000000010000000100000001000000030000009a5600000000000001000000460e25edffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff391bdfd65ac33ca5"
+        },
+        {
+          "bank": 1,
+          "address": 8380416,
+          "generation": 2,
+          "advertised_records": 2,
+          "sequence": 2,
+          "snapshot_crc_stored": 4294967295,
+          "snapshot_crc_calculated": 2903471222,
+          "commit": 4294967295,
+          "valid_full_image": false,
+          "decoded_record_candidates": [
+            {
+              "seq": 1,
+              "kind": 3,
+              "t_ms": 22170,
+              "value": 4294967295,
+              "crc_ok": false
+            },
+            {
+              "seq": 4294967295,
+              "kind": 4294967295,
+              "t_ms": 18446744073709551615,
+              "value": 4294967295,
+              "crc_ok": false
+            }
+          ],
+          "observed_snapshot_hex": "4c4f473302000000020000000200000001000000030000009a56000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      ]
+    }
+  ]
+}

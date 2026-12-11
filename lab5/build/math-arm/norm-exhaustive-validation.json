@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "domain": "HOST_INTEGER_ARITHMETIC_AGAINST_BINARY32_REFERENCE",
+  "cases": 50638279,
+  "physical_range_exhaustive": [
+    0,
+    48000000
+  ],
+  "additional": "full uint32 threshold neighborhoods and one million deterministic random values",
+  "log": "norm-exhaustive.log"
+}

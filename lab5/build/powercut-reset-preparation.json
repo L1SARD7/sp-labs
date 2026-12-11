@@ -1,0 +1,289 @@
+{
+  "result": "LOCAL_PREPARATION_AND_ACTUAL_SOFTWARE_RECOVERY_CONFIRMED",
+  "build_id": "src-c6cbc023fde8",
+  "elf_sha256": "db16c6248bdc2872cfcb560be14154363a270cb6b4dd672818e8c07fed3e77a5",
+  "flash_bytes": 32748,
+  "ram_with_msp_bytes": 12272,
+  "prior_target_failure": {
+    "result": "GUARDED_REBOOT_ATTEMPT_INCOMPLETE_RECOVERY_NOT_PROVEN",
+    "domain": "ACTUAL_WOKWI_POWER_CUT_ATTEMPT",
+    "build_id": "src-b1fe22a10450",
+    "elf_sha256": "03019ac53b82e65db01c2360ed14b5a1268f8931506da070b3925258c5a009dc",
+    "source_library_file_id": "libfile_8be6f85086048191b22792a06902aca6",
+    "source_sha256": "084c851a87f469ba45ec7aad858869f75cba709da177138ec0d5d8d4e545f1da",
+    "capture_duration_s": 60.4415055,
+    "boot_count": 2,
+    "console_ready_count": 1,
+    "first_saved_generation": 1,
+    "first_verify_generation": 1,
+    "first_verify_records": 1,
+    "first_saved_crc": 3604945721,
+    "first_saved_commit": 2772222810,
+    "readback_mismatches_before_reset": 0,
+    "incomplete_new_generation": 2,
+    "incomplete_new_records": 2,
+    "new_bank_programmed_payload_bytes": 32,
+    "new_bank_commit": 4294967295,
+    "second_boot_partial_fatal": true,
+    "fatal_module_and_id": null,
+    "post_reset_flash_read_captured": false,
+    "post_reset_verify_captured": false,
+    "separately_supplied_console_verify": {
+      "generation": 0,
+      "records": 0,
+      "in_this_vcd": false,
+      "manual_restart_reported": true,
+      "fresh_nor_instance_directly_captured": false
+    },
+    "interpretation": "Committed generation1/record1 is valid before the cut; only32 new payload bytes reached bank1. The attached VCD ends after a partial second BOOT/FATAL. The operator reports manual simulator restart; the separate0/0 verify is not an in-session recovery measurement.",
+    "working_hypothesis": "Exception gating alone did not complete recovery. A software vector re-entry with explicit core stack state is prepared separately.",
+    "limits": [
+      "SPI bank state is reconstructed from observed command bytes and corroborated by reads before reset, not observed after reset.",
+      "Fatal text is truncated; no module/id is invented.",
+      "A fresh simulator creates a fresh custom NOR instance; whether the separate console fragment came from that is unconfirmed."
+    ],
+    "manual_simulator_restart_reported": true
+  },
+  "earlier_target_failures": [
+    {
+      "result": "RESET_BOOT_ABORTED_FATAL_RECOVERY_NOT_PROVEN",
+      "domain": "ACTUAL_WOKWI_POWER_CUT_ATTEMPT",
+      "build_id": "src-25674315d29d",
+      "elf_sha256": "6845c61c65db7f775483cf24e9635b4df193efa21d9896cf006d045c32d13a11",
+      "source_library_file_id": "libfile_876798e3c6708191a075295179a2cb93",
+      "source_sha256": "2a68bb9441736bc9da94c2a5dc5b152ab1ff36bd77cf4900e6ce79bd7c0c1bdf",
+      "capture_duration_s": 57.900703,
+      "boot_count": 2,
+      "console_ready_count": 1,
+      "first_saved_generation": 1,
+      "first_verify_generation": 1,
+      "first_verify_records": 1,
+      "first_saved_crc": 3604945721,
+      "first_saved_commit": 2772222810,
+      "readback_mismatches_before_reset": 0,
+      "incomplete_new_generation": 2,
+      "incomplete_new_records": 2,
+      "new_bank_programmed_payload_bytes": 32,
+      "new_bank_commit": 4294967295,
+      "second_boot_partial_fatal": true,
+      "fatal_module_and_id": null,
+      "post_reset_flash_read_captured": false,
+      "post_reset_verify_captured": false,
+      "separately_supplied_console_verify": {
+        "generation": 0,
+        "records": 0,
+        "in_this_vcd": false,
+        "same_simulator_session_confirmed": false
+      },
+      "interpretation": "Old committed image was valid before reset. The other bank received only the first 32-byte payload chunk. Warm startup aborted during the next BOOT; no post-reset NOR read or verify exists in this VCD. The separate 0/0 console fragment cannot establish when the NOR instance changed.",
+      "working_hypothesis": "Enabled/pending exception state during warm reset; guarded reset mitigation awaits an actual target retry.",
+      "limits": [
+        "SPI bank state is reconstructed from observed command bytes and corroborated by reads before reset, not observed after reset.",
+        "Fatal text is truncated; no module/id is invented.",
+        "A fresh simulator creates a fresh custom NOR instance; whether the separate console fragment came from that is unconfirmed."
+      ]
+    }
+  ],
+  "local_arm": {
+    "result": "PASS_LOCAL_ARM_SOFTWARE_RESTART_ONLY",
+    "domain": "ACTUAL_ARM_LOGGER_TO_STARTUP_WITH_MODELED_CORE_AND_COMPLETED_SPI",
+    "build_id": "src-c6cbc023fde8",
+    "elf_sha256": "db16c6248bdc2872cfcb560be14154363a270cb6b4dd672818e8c07fed3e77a5",
+    "restart_mechanism": "SOFTWARE_VECTOR_REENTRY_NOT_SYSRESETREQ",
+    "modeled_preserved_control_examples": [
+      {
+        "modeled_initial_control": 0,
+        "at_hal_tick_setup": {
+          "control": 0,
+          "msp": 536882864,
+          "psp": 536879680,
+          "sp": 536882864,
+          "primask": 0
+        },
+        "modeled_irq_frame_overlaps_thread_stack": false
+      },
+      {
+        "modeled_initial_control": 2,
+        "at_hal_tick_setup": {
+          "control": 2,
+          "msp": 536883072,
+          "psp": 536882864,
+          "sp": 536882864,
+          "primask": 0
+        },
+        "modeled_irq_frame_overlaps_thread_stack": true
+      }
+    ],
+    "cases": [
+      {
+        "old_generation": 1,
+        "completed_program_offset": 0,
+        "software_restart": true,
+        "adapter_core_writes": [
+          [
+            3758153744,
+            0
+          ],
+          [
+            3758154112,
+            4294967295
+          ],
+          [
+            3758154368,
+            4294967295
+          ],
+          [
+            3758157060,
+            167772160
+          ]
+        ],
+        "reset_entry": {
+          "control": 0,
+          "msp": 536883200,
+          "psp": 0,
+          "sp": 536883200,
+          "primask": 0
+        },
+        "hal_tick_setup": {
+          "control": 0,
+          "msp": 536882864,
+          "psp": 0,
+          "sp": 536882864,
+          "primask": 0
+        }
+      },
+      {
+        "old_generation": 0,
+        "completed_program_offset": 0,
+        "software_restart": false,
+        "adapter_core_writes": [],
+        "reset_entry": {},
+        "hal_tick_setup": {}
+      },
+      {
+        "old_generation": 1,
+        "completed_program_offset": 32,
+        "software_restart": false,
+        "adapter_core_writes": [],
+        "reset_entry": {},
+        "hal_tick_setup": {}
+      },
+      {
+        "old_generation": 2,
+        "completed_program_offset": 0,
+        "software_restart": false,
+        "adapter_core_writes": [],
+        "reset_entry": {},
+        "hal_tick_setup": {}
+      },
+      {
+        "old_generation": 4294967295,
+        "completed_program_offset": 0,
+        "software_restart": false,
+        "adapter_core_writes": [],
+        "reset_entry": {},
+        "hal_tick_setup": {}
+      }
+    ],
+    "external_nor_write_or_erase_from_adapter": false,
+    "aircr_access": false,
+    "wokwi_recovery": "NOT_RUN",
+    "limits": [
+      "Preserved CONTROL is an explicit local regression scenario, not observed Wokwi register data.",
+      "Peripheral readiness, retained NOR and post-reboot verify require a real Wokwi capture."
+    ]
+  },
+  "unchanged_other_images": {
+    "normal": {
+      "build_id": "src-9824e92b48cf",
+      "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2"
+    },
+    "tick200": {
+      "build_id": "src-e472e4dcab16",
+      "elf_sha256": "71dc51f9053a8c64cd0a0869e66b0ee626889a8ac282a3d7eb792b758414d6ee"
+    },
+    "trace": {
+      "build_id": "src-058489a2126d",
+      "elf_sha256": "971f2a4e09d779dbb0da04d23bf83b55ce5463db631572415be47f10e2d0280d"
+    },
+    "owner": {
+      "build_id": "src-e43d6009427c",
+      "elf_sha256": "38dc0b211190ac177843792d3316f3e0311ccceb9de7595b5032bc59846c4278"
+    },
+    "mutex": {
+      "build_id": "src-ba57d5bcdfde",
+      "elf_sha256": "35410e9ebc5332803934106a21a63b5811ef99949e134e079fc235f077828a98"
+    },
+    "logger-block": {
+      "build_id": "src-8a6fadb029a5",
+      "elf_sha256": "852766f9e9971e06d163478092595bffa443099701d005bcb6bfd8fb5337a9bd"
+    },
+    "bus-block": {
+      "build_id": "src-386f8d1e91e7",
+      "elf_sha256": "a375a534c913202ba1aeaa091d7080825f6fdf6d78aa59da053810d5e763d650"
+    },
+    "chunks": {
+      "build_id": "src-c9f0d2b23d4b",
+      "elf_sha256": "b9e3f29505ca76f06e158f94436cade63a058b3191e6563f10c984534f42b6ff"
+    },
+    "long-rtc": {
+      "build_id": "src-c82f692f7c90",
+      "elf_sha256": "cd8d9ee89bb2332947ff2be38f9e891de1a9b2c2ba4fa2a8f1fa5cb233f7fe4d"
+    },
+    "controller-chunks": {
+      "build_id": "src-b5287c9949a9",
+      "elf_sha256": "44baef41712b2ce0fcc28ef2b160e016aa2669d983b036024aac0058b6f24bd3"
+    },
+    "controller-rtc": {
+      "build_id": "src-203d4484158a",
+      "elf_sha256": "91425065575350c95ce031220927269cdf928c1b6cfc4f405055019d35b6b04c"
+    },
+    "queue-strict": {
+      "build_id": "src-2e674d7ba908",
+      "elf_sha256": "916a4db2d486351597f5795b405b005022eea2bea651d43b11eaec135a41b2e3"
+    },
+    "queue-margin": {
+      "build_id": "src-253c18e596f9",
+      "elf_sha256": "1a34e76ee3e0997d2580f76bc98cd9b0c4cddbcb7c471d22e46831a5ebe816f4"
+    },
+    "pool-strict": {
+      "build_id": "src-f2a427251cb3",
+      "elf_sha256": "d5e4a68cddfcab333f2dedb6121d97b65683e03f60434d85878390c380b45890"
+    },
+    "pool-margin": {
+      "build_id": "src-f10bd7d99cfc",
+      "elf_sha256": "95957136ae75b336bf3e8f2312f0e487292530959a028c9908002646876c9ae8"
+    },
+    "starve": {
+      "build_id": "src-cbd68fdffd7d",
+      "elf_sha256": "b15b2568bab9145ccfd21e17e13c38589f0e7d3595b8837740fc53a48752a96f"
+    },
+    "stack": {
+      "build_id": "src-1bae92eccdd5",
+      "elf_sha256": "a3648b62325da3c1496a5cc40c82dcac25ef5d7d397af4e4fb6053823ba6ad7c"
+    }
+  },
+  "adapter_sources": {
+    "tests/powercut/console.h": "e66f2b350eb13adbc00b8845e64357abbb365fd736f5d57722284c3bfde79c06",
+    "tests/powercut/reset.c": "8c8bf628ea7e08d3cfda55775e51949730a6f8fe957e7186e07b712e55b67a4c",
+    "tests/powercut/reset.h": "bff934c8838716e3854022cde5fabc5173eb04abd19a02e4ec3903470fe6dc87",
+    "tests/powercut/reset.mk": "b9d816e56f7749d9b7e5db3335e80fdcc92baddc891f10d24f6c77448cec4258"
+  },
+  "restart_mechanism": "SOFTWARE_VECTOR_REENTRY_NOT_SYSRESETREQ",
+  "reset_actions": [
+    "Stop SysTick",
+    "Disable/clear NVIC",
+    "Clear pending SysTick/PendSV",
+    "Load MSP and Reset_Handler from Flash vector",
+    "CONTROL=0 and PSP=0",
+    "Restore normal boot interrupt mask",
+    "Branch into actual startup/data/BSS initialization"
+  ],
+  "target_recovery": "CONFIRMED_SOFTWARE_RESTART_ONLY",
+  "limits": [
+    "This is controlled software MCU restart and driver reinitialization, not physical power removal or AIRCR reset.",
+    "Preserved CONTROL is a local modeled regression case, not a measured Wokwi register value.",
+    "Local execution reaches HAL tick setup with cleared kernel BSS/bootstrap data; retained NOR and final verify need target evidence."
+  ],
+  "actual_target_evidence": "wokwi-power-cut-soft-vcd/evidence.json"
+}

@@ -1,0 +1,45 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "pool-strict.vcd",
+  "sha256": "18928637fa38a254fcb01e27a2f565350edf6dfd7de4d1b0c71f83294699b135",
+  "duration_s": 13.39296885,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 1,
+    "REACT": 1,
+    "IMU_TASK": 1,
+    "LONG_TASK": 1,
+    "DISPATCH_TOGGLE": 14,
+    "UART_TX": 1422,
+    "STRESS_EN": 2,
+    "UART_FLOOD": 1
+  },
+  "flood_decoded_bytes": 0,
+  "flood_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "batches": [],
+  "tx_decoded_bytes": 227,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-f2a427251cb3"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {
+    "run": 1
+  },
+  "verify_lines": [],
+  "fatal_lines": [
+    "> FATAL qp module=qf_dyn id=630\r",
+    "END_FATAL\r"
+  ],
+  "report_blocks": []
+}

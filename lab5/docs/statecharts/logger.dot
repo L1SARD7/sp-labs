@@ -1,0 +1,33 @@
+digraph G {
+graph [fontname="DejaVu Sans",rankdir=TB,pad="0.2",bgcolor="white"]; node [fontname="DejaVu Sans",shape=box,style="rounded,filled",fillcolor="#eef4fa",color="#35546e",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=9,color="#35546e"];
+label="Logger: solid = transition; dashed = superstate";
+init [shape=point];
+Logger_active [label="Logger_active",fillcolor="#c8dceb"];
+Logger_idle [label="Logger_idle"];
+Logger_identifying [label="Logger_identifying"];
+Logger_reading [label="Logger_reading"];
+Logger_erasing [label="Logger_erasing"];
+Logger_programming [label="Logger_programming"];
+Logger_polling [label="Logger_polling"];
+init -> Logger_identifying [label="initial"];
+Logger_active -> Logger_idle [label="Q_TRAN"];
+Logger_erasing -> Logger_idle [label="Q_TRAN"];
+Logger_erasing -> Logger_polling [label="Q_TRAN"];
+Logger_identifying -> Logger_idle [label="Q_TRAN"];
+Logger_identifying -> Logger_reading [label="Q_TRAN"];
+Logger_idle -> Logger_erasing [label="Q_TRAN"];
+Logger_idle -> Logger_reading [label="Q_TRAN"];
+Logger_polling -> Logger_idle [label="Q_TRAN"];
+Logger_polling -> Logger_programming [label="Q_TRAN"];
+Logger_polling -> Logger_reading [label="Q_TRAN"];
+Logger_programming -> Logger_idle [label="Q_TRAN"];
+Logger_programming -> Logger_polling [label="Q_TRAN"];
+Logger_reading -> Logger_idle [label="Q_TRAN"];
+Logger_reading -> Logger_reading [label="Q_TRAN"];
+Logger_idle -> Logger_active [style=dashed,label="super",color="#8999a8",constraint=false];
+Logger_identifying -> Logger_active [style=dashed,label="super",color="#8999a8",constraint=false];
+Logger_reading -> Logger_active [style=dashed,label="super",color="#8999a8",constraint=false];
+Logger_erasing -> Logger_active [style=dashed,label="super",color="#8999a8",constraint=false];
+Logger_programming -> Logger_active [style=dashed,label="super",color="#8999a8",constraint=false];
+Logger_polling -> Logger_active [style=dashed,label="super",color="#8999a8",constraint=false];
+}

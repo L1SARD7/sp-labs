@@ -1,0 +1,1048 @@
+{
+  "result": "PASS_LOCAL_ARM_TRACE_GPIO_ONLY",
+  "domain": "REAL_ARM_TRACE_SWITCH_MODELED_CLOCK_AND_GPIO_NOT_WOKWI",
+  "build_id": [
+    "src-57f91baa1109"
+  ],
+  "elf_sha256": "487ac37e1004cf5521a47e4539a542ad0b50732001423018ddef51c54312d3a5",
+  "cases": [
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 0,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 1,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 2,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 3,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 4,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "reset_dominant",
+      "old_id": 5,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 0,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 1,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 2,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 3,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 4,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 0,
+      "pb1_before": 0,
+      "bsrr": 12845058
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 0,
+      "pb1_before": 1,
+      "bsrr": 12976128
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 1,
+      "pb1_before": 0,
+      "bsrr": 12582918
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 1,
+      "pb1_before": 1,
+      "bsrr": 12713988
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 2,
+      "pb1_before": 0,
+      "bsrr": 8650818
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 2,
+      "pb1_before": 1,
+      "bsrr": 8781888
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 3,
+      "pb1_before": 0,
+      "bsrr": 8388678
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 3,
+      "pb1_before": 1,
+      "bsrr": 8519748
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 4,
+      "pb1_before": 0,
+      "bsrr": 4456578
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 4,
+      "pb1_before": 1,
+      "bsrr": 4587648
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 5,
+      "pb1_before": 0,
+      "bsrr": 4194438
+    },
+    {
+      "policy": "set_dominant",
+      "old_id": 5,
+      "new_id": 5,
+      "pb1_before": 1,
+      "bsrr": 4325508
+    }
+  ],
+  "case_count": 144,
+  "prior_negative_control": [
+    {
+      "selected_id": 1,
+      "bsrr": 12845062,
+      "resulting_id_bits": 0
+    },
+    {
+      "selected_id": 2,
+      "bsrr": 12845122,
+      "resulting_id_bits": 0
+    },
+    {
+      "selected_id": 3,
+      "bsrr": 12845126,
+      "resulting_id_bits": 0
+    },
+    {
+      "selected_id": 4,
+      "bsrr": 12845186,
+      "resulting_id_bits": 0
+    },
+    {
+      "selected_id": 5,
+      "bsrr": 12845190,
+      "resulting_id_bits": 0
+    }
+  ],
+  "wokwi_new_trace": "NOT_RUN",
+  "scope": "Actual rtos_trace_in instructions; registry/object inputs, clock sink and both GPIO collision policies are modeled. No target timing or startup PASS."
+}

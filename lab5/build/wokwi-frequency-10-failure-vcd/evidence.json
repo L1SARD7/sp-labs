@@ -1,0 +1,89 @@
+{
+  "result": "FREQUENCY_10MS_TASK_ALLOCATION_FATAL_NO_REPORT",
+  "domain": "ACTUAL_WOKWI_NORMAL_S1_REQUESTED_100HZ",
+  "build_id": "src-9824e92b48cf",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "source_library_file_id": "libfile_5076670107e88191bceb88d5597dfe04",
+  "source_sha256": "b7682d2ab9b55c0cd4a02753efd83a1eef2246baace8238465012264bc308ea7",
+  "source_name": "lr5-frequency.vcd",
+  "requested_period_ms": 10,
+  "requested_hz": 100,
+  "requested_scenario": "S1",
+  "requested_window_seconds": 60,
+  "fatal": {
+    "module": "qf_dyn",
+    "id": 630
+  },
+  "full_report": false,
+  "done": false,
+  "reported_imu_samples": null,
+  "reported_missed": null,
+  "reported_load": null,
+  "observed_allocation_failure": true,
+  "selected_pool_at_failure": null,
+  "selected_ao_at_failure": null,
+  "run_announcement_to_fatal_uart_s": 60.01748525,
+  "physical": {
+    "source_sha256": "b7682d2ab9b55c0cd4a02753efd83a1eef2246baace8238465012264bc308ea7",
+    "capture_duration_s": 211.83932025,
+    "run_announcement_first_bit_ns": 21061427250,
+    "run_announcement_last_stop_bit_ns": 21067878405.555557,
+    "fatal_first_bit_ns": 81078912500,
+    "fatal_message_last_stop_bit_ns": 81082713355.55556,
+    "announcement_first_bit_to_fatal_first_bit_s": 60.01748525,
+    "uart_bounded_window_s": 60.01103409444444,
+    "last_any_signal_edge_ns": 81082704750,
+    "recorded_flat_tail_s": 130.7566155,
+    "physical": {
+      "IMU_TASK": {
+        "rises_in_uart_bounded_window": 5969,
+        "closed_pulses_in_uart_bounded_window": 5968,
+        "open_at_fatal_since_ns": 81071568750,
+        "start_gap_us": {
+          "n": 5968,
+          "min": 8329.25,
+          "median": 10098.75,
+          "max": 19886.5,
+          "mean": 10051.728929289544
+        },
+        "pulse_width_us": {
+          "n": 5968,
+          "min": 7458.25,
+          "median": 7836.25,
+          "max": 9431.75,
+          "mean": 7819.354683310992
+        },
+        "last_closed_pulse_end_ns": 81069495250
+      },
+      "KERNEL_TICK_BODY": {
+        "rises_in_uart_bounded_window": 46056,
+        "closed_pulses_in_uart_bounded_window": 46056,
+        "open_at_fatal_since_ns": null,
+        "start_gap_us": {
+          "n": 46055,
+          "min": 882.75,
+          "median": 1000.0,
+          "max": 5002.25,
+          "mean": 1302.9801232222344
+        },
+        "pulse_width_us": {
+          "n": 46056,
+          "min": 65.025,
+          "median": 79.25,
+          "max": 591.5,
+          "mean": 117.48718136616293
+        },
+        "last_closed_pulse_end_ns": 81077104500
+      }
+    },
+    "scope": "Window is from end of UART RUN announcement to first UART FATAL bit, not an exact Controller phase GPIO boundary. No full REPORT exists; do not infer firmware sample/missed/LOAD counters from these GPIO counts."
+  },
+  "proven_source_condition": "QF_newX_ returns NULL for a mandatory Q_NEW allocation; qf_dyn.c assertion630 is margin!=QF_NO_MARGIN after the selected event pool get failed.",
+  "attribution": "Crash is close to the automatic report boundary and before any REPORT header. Allocation backlog during reporting is a hypothesis; failing AO and pool are not readable in this capture.",
+  "limits": [
+    "The211.839s capture contains130.757s of flat signals after the fault; this is not211s of successful runtime.",
+    "5969 starts and5968 complete IMU GPIO pulses belong to a60.011s UART-bounded observation window, not a frozen60s MCU REPORT. No firmware missed/LOAD metrics are inferred.",
+    "One failed100Hz attempt. This is a measured search failure, not an exact hardware frequency ceiling or evidence about200/500/1000Hz.",
+    "20ms reference completed full S1 with3000 samples andzero reported missed. It is the highest tested completed zero-missed S1 point, not a proof that every PRD timing requirement or hourly stability passes."
+  ]
+}

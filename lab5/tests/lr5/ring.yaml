@@ -1,0 +1,452 @@
+name: LR5 ring
+version: 1
+steps:
+- wait-serial: CONSOLE_READY
+- write-serial:
+  - 97
+  - 117
+  - 116
+  - 111
+  - 32
+  - 111
+  - 102
+  - 102
+  - 13
+- wait-serial: CMD received="auto off"
+- write-serial:
+  - 112
+  - 101
+  - 114
+  - 105
+  - 111
+  - 100
+  - 32
+  - 50
+  - 48
+  - 13
+- wait-serial: CMD received="period 20"
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 80ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- delay: 80ms
+- write-serial:
+  - 108
+  - 111
+  - 103
+  - 13
+- wait-serial: CMD received="log"
+- wait-serial: LOG_END
+- write-serial:
+  - 115
+  - 97
+  - 118
+  - 101
+  - 13
+- wait-serial: CMD received="save"
+- wait-serial: SAVE t_us=
+- write-serial:
+  - 118
+  - 101
+  - 114
+  - 105
+  - 102
+  - 121
+  - 13
+- wait-serial: CMD received="verify"
+- wait-serial: records=32

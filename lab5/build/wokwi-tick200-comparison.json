@@ -1,0 +1,61 @@
+{
+  "domain": "TWO_ACTUAL_WOKWI_S3_CAPTURES_NOT_IDENTICAL_PACKET_COUNT",
+  "normal_build_id": "src-9824e92b48cf",
+  "tick200_build_id": "src-e472e4dcab16",
+  "normal_source": "wokwi-9824-vcd/evidence.json",
+  "tick200_source": "wokwi-tick200-s3-vcd/evidence.json",
+  "rows": [
+    {
+      "metric": "kernel_tick_hz",
+      "normal": 1000,
+      "tick200": 200
+    },
+    {
+      "metric": "automatic_saves",
+      "normal": 36,
+      "tick200": 35
+    },
+    {
+      "metric": "status_requests_and_full_responses",
+      "normal": 1440,
+      "tick200": 1400
+    },
+    {
+      "metric": "imu_samples",
+      "normal": 2964,
+      "tick200": 2965
+    },
+    {
+      "metric": "imu_missed",
+      "normal": 36,
+      "tick200": 35
+    },
+    {
+      "metric": "load_permille",
+      "normal": 984,
+      "tick200": 908
+    },
+    {
+      "metric": "max_abs_imu_jitter_us",
+      "normal": 22017,
+      "tick200": 23140
+    },
+    {
+      "metric": "probe_firmware_max_us",
+      "normal": 29132,
+      "tick200": 26448
+    },
+    {
+      "metric": "full_status_wire_max_us",
+      "normal": 1554589.025,
+      "tick200": 1434068.175
+    },
+    {
+      "metric": "storage_max_us",
+      "normal": 1638849,
+      "tick200": 1486420
+    }
+  ],
+  "interpretation": "Observed LOAD fell by76permille, but the tick200 capture also has one fewer burst/SAVE. Both retain missed IMU samples and long full-wire responses. Not a controlled proof that all changes are caused by tick rate.",
+  "tick_body_gpio_scope": "PA15 bracket around kernel service body; includes preemption inside the bracket, excludes clock/read prefix and IRQ prologue/epilogue"
+}

@@ -1,0 +1,38 @@
+{
+  "result": "RESET_BOOT_ABORTED_FATAL_RECOVERY_NOT_PROVEN",
+  "domain": "ACTUAL_WOKWI_POWER_CUT_ATTEMPT",
+  "build_id": "src-25674315d29d",
+  "elf_sha256": "6845c61c65db7f775483cf24e9635b4df193efa21d9896cf006d045c32d13a11",
+  "source_library_file_id": "libfile_876798e3c6708191a075295179a2cb93",
+  "source_sha256": "2a68bb9441736bc9da94c2a5dc5b152ab1ff36bd77cf4900e6ce79bd7c0c1bdf",
+  "capture_duration_s": 57.900703,
+  "boot_count": 2,
+  "console_ready_count": 1,
+  "first_saved_generation": 1,
+  "first_verify_generation": 1,
+  "first_verify_records": 1,
+  "first_saved_crc": 3604945721,
+  "first_saved_commit": 2772222810,
+  "readback_mismatches_before_reset": 0,
+  "incomplete_new_generation": 2,
+  "incomplete_new_records": 2,
+  "new_bank_programmed_payload_bytes": 32,
+  "new_bank_commit": 4294967295,
+  "second_boot_partial_fatal": true,
+  "fatal_module_and_id": null,
+  "post_reset_flash_read_captured": false,
+  "post_reset_verify_captured": false,
+  "separately_supplied_console_verify": {
+    "generation": 0,
+    "records": 0,
+    "in_this_vcd": false,
+    "same_simulator_session_confirmed": false
+  },
+  "interpretation": "Old committed image was valid before reset. The other bank received only the first 32-byte payload chunk. Warm startup aborted during the next BOOT; no post-reset NOR read or verify exists in this VCD. The separate 0/0 console fragment cannot establish when the NOR instance changed.",
+  "working_hypothesis": "Enabled/pending exception state during warm reset; guarded reset mitigation awaits an actual target retry.",
+  "limits": [
+    "SPI bank state is reconstructed from observed command bytes and corroborated by reads before reset, not observed after reset.",
+    "Fatal text is truncated; no module/id is invented.",
+    "A fresh simulator creates a fresh custom NOR instance; whether the separate console fragment came from that is unconfirmed."
+  ]
+}

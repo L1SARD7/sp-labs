@@ -1,0 +1,620 @@
+name: LR5 impact-s3
+version: 1
+steps:
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- set-control:
+    part-id: imu
+    name: accelX
+    value: 0
+- set-control:
+    part-id: imu
+    name: accelY
+    value: 0
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- wait-serial: CONSOLE_READY
+- write-serial:
+  - 97
+  - 117
+  - 116
+  - 111
+  - 32
+  - 111
+  - 102
+  - 102
+  - 13
+- wait-serial: CMD received="auto off"
+- write-serial:
+  - 112
+  - 101
+  - 114
+  - 105
+  - 111
+  - 100
+  - 32
+  - 50
+  - 48
+  - 13
+- wait-serial: CMD received="period 20"
+- write-serial:
+  - 115
+  - 51
+  - 13
+- wait-serial: RUN scenario=S3
+- delay: 600ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 1
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 2.2
+- delay: 40ms
+- set-control:
+    part-id: imu
+    name: accelZ
+    value: 1
+- set-control:
+    part-id: impact_mark
+    name: pressed
+    value: 0
+- delay: 1460ms
+- wait-serial: DONE suite_finished=1
+- write-serial:
+  - 108
+  - 111
+  - 103
+  - 13
+- wait-serial: LOG_END
+- write-serial:
+  - 115
+  - 97
+  - 118
+  - 101
+  - 13
+- wait-serial: SAVE t_us=
+- write-serial:
+  - 118
+  - 101
+  - 114
+  - 105
+  - 102
+  - 121
+  - 13
+- wait-serial: SAVED status=OK
+- write-serial:
+  - 115
+  - 116
+  - 97
+  - 116
+  - 115
+  - 13
+- wait-serial: END_REPORT

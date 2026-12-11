@@ -1,0 +1,42 @@
+{
+  "result": "PASS_LOCAL_ARM_ALLOC_FAILURE_CONTEXT",
+  "domain": "REAL_ALLOCATOR_AND_FATAL_CODE_MODELED_NVIC_AND_UART_NOT_WOKWI",
+  "build_id": [
+    "src-6104ccd6c160"
+  ],
+  "elf_sha256": "1d2e82219f62295aced29c83b7512ea35205980c910581bbbb98bc3ea3d82f5e",
+  "cases": [
+    {
+      "modeled_current_ao": 0,
+      "observed_fatal": "FATAL qp module=qf_dyn id=630 ao=0\r\nEND_FATAL\r\n",
+      "strict_failed_at_allocation": 9
+    },
+    {
+      "modeled_current_ao": 1,
+      "observed_fatal": "FATAL qp module=qf_dyn id=630 ao=1 p1free=0\r\nEND_FATAL\r\n",
+      "strict_failed_at_allocation": 9
+    },
+    {
+      "modeled_current_ao": 2,
+      "observed_fatal": "FATAL qp module=qf_dyn id=630 ao=2 p1free=0\r\nEND_FATAL\r\n",
+      "strict_failed_at_allocation": 9
+    },
+    {
+      "modeled_current_ao": 3,
+      "observed_fatal": "FATAL qp module=qf_dyn id=630 ao=3 p1free=0\r\nEND_FATAL\r\n",
+      "strict_failed_at_allocation": 9
+    },
+    {
+      "modeled_current_ao": 4,
+      "observed_fatal": "FATAL qp module=qf_dyn id=630 ao=4 p1free=0\r\nEND_FATAL\r\n",
+      "strict_failed_at_allocation": 9
+    },
+    {
+      "modeled_current_ao": 5,
+      "observed_fatal": "FATAL qp module=qf_dyn id=630 ao=5 p1free=0\r\nEND_FATAL\r\n",
+      "strict_failed_at_allocation": 9
+    }
+  ],
+  "gc_returns_all8_blocks": true,
+  "scope": "Actual QF_poolInit/newX/getPoolFree/gc, nested mask and fatal-formatting instructions. Current AO IDs are injected test inputs; no inference about the failing actor of the original Wokwi capture."
+}

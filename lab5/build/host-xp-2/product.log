@@ -1,0 +1,16 @@
+BOOT lab=5 build=HOST_LOGIC release=rebuilt domain=HOST_LOGIC framework=QP/C-8.1.6 kernel=FreeRTOS-V11.1.0
+DIAG_READY a=2 b=0 c=0
+CMD received="run"
+> PROBE_LATENCY a=46 b=4 c=0
+MUTEX_PI base=1 inherited_max=3 after_release=1
+LOGGER_DONE a=220536 b=0 c=0
+ALARM_LATENCY a=209987 b=1 c=0
+RESOURCE_MUTEX a=215210 b=215210 c=9
+DIAG_DONE
+CMD received="qstat"
+> POOL id=1 min_free=13
+POOL id=2 min_free=1
+POOL id=3 min_free=5
+POOL id=4 min_free=1
+END_QSTAT
+HOST_QPC_EXPERIMENT PASS; functional completion only, NO MCU timings.

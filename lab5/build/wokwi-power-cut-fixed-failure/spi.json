@@ -1,0 +1,2836 @@
+{
+  "domain": "ACTUAL_VCD_SPI_BYTES_WITH_RECONSTRUCTED_NOR_STATE",
+  "source_name": "power-cut-fixed.vcd",
+  "source_sha256": "084c851a87f469ba45ec7aad858869f75cba709da177138ec0d5d8d4e545f1da",
+  "capture_end_ns": 60441505500,
+  "transaction_count": 261,
+  "opcode_counts": {
+    "0x9f": 1,
+    "0x03": 125,
+    "0x06": 29,
+    "0x20": 2,
+    "0x05": 77,
+    "0x02": 27
+  },
+  "transactions": [
+    {
+      "start_ns": 150624250,
+      "end_ns": 151410250,
+      "opcode": 159,
+      "address": null,
+      "mosi": "9fffffff",
+      "miso": "ffef4017",
+      "bits": 32,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 151533750,
+      "end_ns": 157149000,
+      "opcode": 3,
+      "address": 8376320,
+      "mosi": "037fd000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 157241500,
+      "end_ns": 161630250,
+      "opcode": 3,
+      "address": 8376352,
+      "mosi": "037fd020ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 161905500,
+      "end_ns": 167249500,
+      "opcode": 3,
+      "address": 8376384,
+      "mosi": "037fd040ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 167342000,
+      "end_ns": 171905500,
+      "opcode": 3,
+      "address": 8376416,
+      "mosi": "037fd060ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 171998000,
+      "end_ns": 177283100,
+      "opcode": 3,
+      "address": 8376448,
+      "mosi": "037fd080ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 177375525,
+      "end_ns": 182014750,
+      "opcode": 3,
+      "address": 8376480,
+      "mosi": "037fd0a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 182107250,
+      "end_ns": 187313750,
+      "opcode": 3,
+      "address": 8376512,
+      "mosi": "037fd0c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 187406250,
+      "end_ns": 192037000,
+      "opcode": 3,
+      "address": 8376544,
+      "mosi": "037fd0e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 192129500,
+      "end_ns": 197550750,
+      "opcode": 3,
+      "address": 8376576,
+      "mosi": "037fd100ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 197643250,
+      "end_ns": 202216000,
+      "opcode": 3,
+      "address": 8376608,
+      "mosi": "037fd120ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 202308500,
+      "end_ns": 207913250,
+      "opcode": 3,
+      "address": 8376640,
+      "mosi": "037fd140ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 208005750,
+      "end_ns": 212260700,
+      "opcode": 3,
+      "address": 8376672,
+      "mosi": "037fd160ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 212353000,
+      "end_ns": 217939250,
+      "opcode": 3,
+      "address": 8376704,
+      "mosi": "037fd180ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 218031750,
+      "end_ns": 222343750,
+      "opcode": 3,
+      "address": 8376736,
+      "mosi": "037fd1a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 222436250,
+      "end_ns": 227958350,
+      "opcode": 3,
+      "address": 8376768,
+      "mosi": "037fd1c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 228050750,
+      "end_ns": 232446250,
+      "opcode": 3,
+      "address": 8376800,
+      "mosi": "037fd1e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 232538750,
+      "end_ns": 238144250,
+      "opcode": 3,
+      "address": 8376832,
+      "mosi": "037fd200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 238236750,
+      "end_ns": 242627750,
+      "opcode": 3,
+      "address": 8376864,
+      "mosi": "037fd220ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 242902750,
+      "end_ns": 248239500,
+      "opcode": 3,
+      "address": 8376896,
+      "mosi": "037fd240ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 248332000,
+      "end_ns": 252913000,
+      "opcode": 3,
+      "address": 8376928,
+      "mosi": "037fd260ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 253005500,
+      "end_ns": 258289600,
+      "opcode": 3,
+      "address": 8376960,
+      "mosi": "037fd280ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 258382000,
+      "end_ns": 262618750,
+      "opcode": 3,
+      "address": 8376992,
+      "mosi": "037fd2a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 262755250,
+      "end_ns": 268127000,
+      "opcode": 3,
+      "address": 8377024,
+      "mosi": "037fd2c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 268219500,
+      "end_ns": 272385100,
+      "opcode": 3,
+      "address": 8377056,
+      "mosi": "037fd2e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 272477250,
+      "end_ns": 276564700,
+      "opcode": 3,
+      "address": 8377088,
+      "mosi": "037fd300ffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 224,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 276928000,
+      "end_ns": 281243750,
+      "opcode": 3,
+      "address": 8380416,
+      "mosi": "037fe000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 281336250,
+      "end_ns": 286936750,
+      "opcode": 3,
+      "address": 8380448,
+      "mosi": "037fe020ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 287029250,
+      "end_ns": 291342250,
+      "opcode": 3,
+      "address": 8380480,
+      "mosi": "037fe040ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 291434750,
+      "end_ns": 296957850,
+      "opcode": 3,
+      "address": 8380512,
+      "mosi": "037fe060ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 297050250,
+      "end_ns": 301308500,
+      "opcode": 3,
+      "address": 8380544,
+      "mosi": "037fe080ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 301401000,
+      "end_ns": 307064950,
+      "opcode": 3,
+      "address": 8380576,
+      "mosi": "037fe0a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 307157250,
+      "end_ns": 311548750,
+      "opcode": 3,
+      "address": 8380608,
+      "mosi": "037fe0c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 311641250,
+      "end_ns": 317246250,
+      "opcode": 3,
+      "address": 8380640,
+      "mosi": "037fe0e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 317338750,
+      "end_ns": 321643750,
+      "opcode": 3,
+      "address": 8380672,
+      "mosi": "037fe100ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 321918750,
+      "end_ns": 327032750,
+      "opcode": 3,
+      "address": 8380704,
+      "mosi": "037fe120ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 327125250,
+      "end_ns": 331494850,
+      "opcode": 3,
+      "address": 8380736,
+      "mosi": "037fe140ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 331587250,
+      "end_ns": 337111500,
+      "opcode": 3,
+      "address": 8380768,
+      "mosi": "037fe160ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 337204000,
+      "end_ns": 341461950,
+      "opcode": 3,
+      "address": 8380800,
+      "mosi": "037fe180ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 341554275,
+      "end_ns": 347140000,
+      "opcode": 3,
+      "address": 8380832,
+      "mosi": "037fe1a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 347232500,
+      "end_ns": 351627275,
+      "opcode": 3,
+      "address": 8380864,
+      "mosi": "037fe1c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 351902500,
+      "end_ns": 357108750,
+      "opcode": 3,
+      "address": 8380896,
+      "mosi": "037fe1e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 357201250,
+      "end_ns": 361565700,
+      "opcode": 3,
+      "address": 8380928,
+      "mosi": "037fe200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 361840500,
+      "end_ns": 366955100,
+      "opcode": 3,
+      "address": 8380960,
+      "mosi": "037fe220ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 367047500,
+      "end_ns": 371279350,
+      "opcode": 3,
+      "address": 8380992,
+      "mosi": "037fe240ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 371371750,
+      "end_ns": 377032750,
+      "opcode": 3,
+      "address": 8381024,
+      "mosi": "037fe260ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 377125250,
+      "end_ns": 381387850,
+      "opcode": 3,
+      "address": 8381056,
+      "mosi": "037fe280ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 381480250,
+      "end_ns": 386978600,
+      "opcode": 3,
+      "address": 8381088,
+      "mosi": "037fe2a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 387071000,
+      "end_ns": 391461950,
+      "opcode": 3,
+      "address": 8381120,
+      "mosi": "037fe2c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 391554250,
+      "end_ns": 396941250,
+      "opcode": 3,
+      "address": 8381152,
+      "mosi": "037fe2e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 397033500,
+      "end_ns": 400260950,
+      "opcode": 3,
+      "address": 8381184,
+      "mosi": "037fe300ffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 224,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30893274000,
+      "end_ns": 30893681350,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30893770250,
+      "end_ns": 30894414000,
+      "opcode": 32,
+      "address": 8376320,
+      "mosi": "207fd000",
+      "miso": "ffffffff",
+      "bits": 32,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30905654000,
+      "end_ns": 30906150500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30907696750,
+      "end_ns": 30908336000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30909627500,
+      "end_ns": 30910269250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30911627500,
+      "end_ns": 30912269250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30913628250,
+      "end_ns": 30924783500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30926893250,
+      "end_ns": 30927537250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30928627250,
+      "end_ns": 30929269000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30930627750,
+      "end_ns": 30931268500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30932627000,
+      "end_ns": 30945468250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30946626750,
+      "end_ns": 30947268500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30948627500,
+      "end_ns": 30949268250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30950626750,
+      "end_ns": 30951268500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30952626750,
+      "end_ns": 30965468250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30966627000,
+      "end_ns": 30967267750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30968626250,
+      "end_ns": 30969268000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30970626250,
+      "end_ns": 30971268000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30972627000,
+      "end_ns": 30985468000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30986626000,
+      "end_ns": 30987267750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30988626000,
+      "end_ns": 30989267750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30990626500,
+      "end_ns": 30991267250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 30992625750,
+      "end_ns": 31004606000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31006739500,
+      "end_ns": 31007234250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31008694750,
+      "end_ns": 31009333750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31010625500,
+      "end_ns": 31011267250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31012625500,
+      "end_ns": 31013267250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31025506250,
+      "end_ns": 31025957450,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31026155000,
+      "end_ns": 31026528750,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31026939750,
+      "end_ns": 31031390500,
+      "opcode": 2,
+      "address": 8376320,
+      "mosi": "027fd0004c4f473301000000010000000100000001000000030000003e48000000000000",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31032625750,
+      "end_ns": 31033266500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31033421750,
+      "end_ns": 31033795600,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31045638250,
+      "end_ns": 31050263000,
+      "opcode": 2,
+      "address": 8376352,
+      "mosi": "027fd02001000000ec6e556affffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31051625250,
+      "end_ns": 31052266000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31052421250,
+      "end_ns": 31052795100,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31065598500,
+      "end_ns": 31070228250,
+      "opcode": 2,
+      "address": 8376384,
+      "mosi": "027fd040ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31071625000,
+      "end_ns": 31072265750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31072421000,
+      "end_ns": 31072794850,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31085596750,
+      "end_ns": 31090227250,
+      "opcode": 2,
+      "address": 8376416,
+      "mosi": "027fd060ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31091624500,
+      "end_ns": 31092265250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31092420500,
+      "end_ns": 31092794350,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31105596500,
+      "end_ns": 31110227000,
+      "opcode": 2,
+      "address": 8376448,
+      "mosi": "027fd080ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31111624000,
+      "end_ns": 31112264750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31112420000,
+      "end_ns": 31112793850,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31126413000,
+      "end_ns": 31145379350,
+      "opcode": 2,
+      "address": 8376480,
+      "mosi": "027fd0a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31147514000,
+      "end_ns": 31147965450,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31148380750,
+      "end_ns": 31148754600,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31149357250,
+      "end_ns": 31153649000,
+      "opcode": 2,
+      "address": 8376512,
+      "mosi": "027fd0c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31165486250,
+      "end_ns": 31165937500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31166353000,
+      "end_ns": 31166726750,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31167329500,
+      "end_ns": 31171620750,
+      "opcode": 2,
+      "address": 8376544,
+      "mosi": "027fd0e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31172665500,
+      "end_ns": 31173308500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31173463750,
+      "end_ns": 31173837500,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31185403750,
+      "end_ns": 31189838000,
+      "opcode": 2,
+      "address": 8376576,
+      "mosi": "027fd100ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31191691000,
+      "end_ns": 31192330000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31192485250,
+      "end_ns": 31192858850,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31205726500,
+      "end_ns": 31210356700,
+      "opcode": 2,
+      "address": 8376608,
+      "mosi": "027fd120ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31211622000,
+      "end_ns": 31212262750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31212418000,
+      "end_ns": 31212791850,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31213394500,
+      "end_ns": 31229261500,
+      "opcode": 2,
+      "address": 8376640,
+      "mosi": "027fd140ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31230621500,
+      "end_ns": 31231262250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31231417500,
+      "end_ns": 31231791350,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31232394000,
+      "end_ns": 31249453500,
+      "opcode": 2,
+      "address": 8376672,
+      "mosi": "027fd160ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31250621250,
+      "end_ns": 31251262000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31251417250,
+      "end_ns": 31251791100,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31252393750,
+      "end_ns": 31267794600,
+      "opcode": 2,
+      "address": 8376704,
+      "mosi": "027fd180ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31269689250,
+      "end_ns": 31270328000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31270483250,
+      "end_ns": 31270857100,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31271459750,
+      "end_ns": 31288259750,
+      "opcode": 2,
+      "address": 8376736,
+      "mosi": "027fd1a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31289620500,
+      "end_ns": 31290261000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31290416250,
+      "end_ns": 31290790100,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31291392750,
+      "end_ns": 31307257750,
+      "opcode": 2,
+      "address": 8376768,
+      "mosi": "027fd1c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31308620000,
+      "end_ns": 31309260750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31309416000,
+      "end_ns": 31309789850,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31310392500,
+      "end_ns": 31325413500,
+      "opcode": 2,
+      "address": 8376800,
+      "mosi": "027fd1e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31326756500,
+      "end_ns": 31327399600,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31327554750,
+      "end_ns": 31327928500,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31328531250,
+      "end_ns": 31332880850,
+      "opcode": 2,
+      "address": 8376832,
+      "mosi": "027fd200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31345610500,
+      "end_ns": 31346251000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31346406250,
+      "end_ns": 31346780100,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31347382750,
+      "end_ns": 31351673950,
+      "opcode": 2,
+      "address": 8376864,
+      "mosi": "027fd220ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31353756000,
+      "end_ns": 31365556950,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31365712000,
+      "end_ns": 31366277600,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31366688500,
+      "end_ns": 31370897850,
+      "opcode": 2,
+      "address": 8376896,
+      "mosi": "027fd240ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31372755750,
+      "end_ns": 31373399100,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31373554250,
+      "end_ns": 31373928000,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31385772250,
+      "end_ns": 31390403000,
+      "opcode": 2,
+      "address": 8376928,
+      "mosi": "027fd260ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31391618250,
+      "end_ns": 31392258750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31392414000,
+      "end_ns": 31392787850,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31405588750,
+      "end_ns": 31410222000,
+      "opcode": 2,
+      "address": 8376960,
+      "mosi": "027fd280ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31411617750,
+      "end_ns": 31412258500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31412413750,
+      "end_ns": 31412787600,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31425589750,
+      "end_ns": 31430222500,
+      "opcode": 2,
+      "address": 8376992,
+      "mosi": "027fd2a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31431617500,
+      "end_ns": 31432258250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31432413500,
+      "end_ns": 31432787350,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31445589250,
+      "end_ns": 31450222000,
+      "opcode": 2,
+      "address": 8377024,
+      "mosi": "027fd2c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31451617000,
+      "end_ns": 31452257750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31452413000,
+      "end_ns": 31452786850,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31465589000,
+      "end_ns": 31470221500,
+      "opcode": 2,
+      "address": 8377056,
+      "mosi": "027fd2e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31471616500,
+      "end_ns": 31472257250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31472412500,
+      "end_ns": 31472786350,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31485433250,
+      "end_ns": 31488456450,
+      "opcode": 2,
+      "address": 8377088,
+      "mosi": "027fd300ffffffffffffffffffffffffffffffff391bdfd6",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 192,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31489615500,
+      "end_ns": 31490256500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31490411750,
+      "end_ns": 31490786100,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31490880250,
+      "end_ns": 31491982850,
+      "opcode": 2,
+      "address": 8377108,
+      "mosi": "027fd3145ac33ca5",
+      "miso": "ffffffffffffffff",
+      "bits": 64,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31505669250,
+      "end_ns": 31506311750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31506468000,
+      "end_ns": 31510902750,
+      "opcode": 3,
+      "address": 8376320,
+      "mosi": "037fd000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffff4c4f473301000000010000000100000001000000030000003e48000000000000",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31510995250,
+      "end_ns": 31525717250,
+      "opcode": 3,
+      "address": 8376352,
+      "mosi": "037fd020ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffff01000000ec6e556affffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31525809750,
+      "end_ns": 31530347500,
+      "opcode": 3,
+      "address": 8376384,
+      "mosi": "037fd040ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31530440000,
+      "end_ns": 31547254250,
+      "opcode": 3,
+      "address": 8376416,
+      "mosi": "037fd060ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31547346750,
+      "end_ns": 31551477350,
+      "opcode": 3,
+      "address": 8376448,
+      "mosi": "037fd080ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31551569750,
+      "end_ns": 31568237250,
+      "opcode": 3,
+      "address": 8376480,
+      "mosi": "037fd0a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31568329750,
+      "end_ns": 31572614750,
+      "opcode": 3,
+      "address": 8376512,
+      "mosi": "037fd0c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31572707250,
+      "end_ns": 31588553000,
+      "opcode": 3,
+      "address": 8376544,
+      "mosi": "037fd0e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31588645500,
+      "end_ns": 31592993600,
+      "opcode": 3,
+      "address": 8376576,
+      "mosi": "037fd100ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31605477000,
+      "end_ns": 31609906250,
+      "opcode": 3,
+      "address": 8376608,
+      "mosi": "037fd120ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31610190500,
+      "end_ns": 31625649000,
+      "opcode": 3,
+      "address": 8376640,
+      "mosi": "037fd140ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31625741500,
+      "end_ns": 31630216000,
+      "opcode": 3,
+      "address": 8376672,
+      "mosi": "037fd160ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31630308500,
+      "end_ns": 31634657950,
+      "opcode": 3,
+      "address": 8376704,
+      "mosi": "037fd180ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31634750250,
+      "end_ns": 31649351500,
+      "opcode": 3,
+      "address": 8376736,
+      "mosi": "037fd1a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31649444000,
+      "end_ns": 31653794100,
+      "opcode": 3,
+      "address": 8376768,
+      "mosi": "037fd1c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31653886500,
+      "end_ns": 31668216750,
+      "opcode": 3,
+      "address": 8376800,
+      "mosi": "037fd1e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31668309250,
+      "end_ns": 31672657450,
+      "opcode": 3,
+      "address": 8376832,
+      "mosi": "037fd200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31672749750,
+      "end_ns": 31690329750,
+      "opcode": 3,
+      "address": 8376864,
+      "mosi": "037fd220ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31690422250,
+      "end_ns": 31707320750,
+      "opcode": 3,
+      "address": 8376896,
+      "mosi": "037fd240ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31707413250,
+      "end_ns": 31711629750,
+      "opcode": 3,
+      "address": 8376928,
+      "mosi": "037fd260ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31711722250,
+      "end_ns": 31727566700,
+      "opcode": 3,
+      "address": 8376960,
+      "mosi": "037fd280ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31727659000,
+      "end_ns": 31732129750,
+      "opcode": 3,
+      "address": 8376992,
+      "mosi": "037fd2a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31732222250,
+      "end_ns": 31749406000,
+      "opcode": 3,
+      "address": 8377024,
+      "mosi": "037fd2c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31749498500,
+      "end_ns": 31753627000,
+      "opcode": 3,
+      "address": 8377056,
+      "mosi": "037fd2e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 31753719250,
+      "end_ns": 31768311250,
+      "opcode": 3,
+      "address": 8377088,
+      "mosi": "037fd300ffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffff391bdfd65ac33ca5",
+      "bits": 224,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36169611000,
+      "end_ns": 36186294850,
+      "opcode": 3,
+      "address": 8376320,
+      "mosi": "037fd000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffff4c4f473301000000010000000100000001000000030000003e48000000000000",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36186387250,
+      "end_ns": 36190811250,
+      "opcode": 3,
+      "address": 8376352,
+      "mosi": "037fd020ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffff01000000ec6e556affffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36191095500,
+      "end_ns": 36207702750,
+      "opcode": 3,
+      "address": 8376384,
+      "mosi": "037fd040ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36207795250,
+      "end_ns": 36212251250,
+      "opcode": 3,
+      "address": 8376416,
+      "mosi": "037fd060ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36212343750,
+      "end_ns": 36226682100,
+      "opcode": 3,
+      "address": 8376448,
+      "mosi": "037fd080ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36226774500,
+      "end_ns": 36231387100,
+      "opcode": 3,
+      "address": 8376480,
+      "mosi": "037fd0a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36231479500,
+      "end_ns": 36245481350,
+      "opcode": 3,
+      "address": 8376512,
+      "mosi": "037fd0c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36245573750,
+      "end_ns": 36250397850,
+      "opcode": 3,
+      "address": 8376544,
+      "mosi": "037fd0e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36250490250,
+      "end_ns": 36266964000,
+      "opcode": 3,
+      "address": 8376576,
+      "mosi": "037fd100ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36267056500,
+      "end_ns": 36271406750,
+      "opcode": 3,
+      "address": 8376608,
+      "mosi": "037fd120ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36271499250,
+      "end_ns": 36288281350,
+      "opcode": 3,
+      "address": 8376640,
+      "mosi": "037fd140ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36288373750,
+      "end_ns": 36292802750,
+      "opcode": 3,
+      "address": 8376672,
+      "mosi": "037fd160ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36292895250,
+      "end_ns": 36307416250,
+      "opcode": 3,
+      "address": 8376704,
+      "mosi": "037fd180ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36307508750,
+      "end_ns": 36311712250,
+      "opcode": 3,
+      "address": 8376736,
+      "mosi": "037fd1a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36311804750,
+      "end_ns": 36327739000,
+      "opcode": 3,
+      "address": 8376768,
+      "mosi": "037fd1c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36327831500,
+      "end_ns": 36332289850,
+      "opcode": 3,
+      "address": 8376800,
+      "mosi": "037fd1e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36332382250,
+      "end_ns": 36349118500,
+      "opcode": 3,
+      "address": 8376832,
+      "mosi": "037fd200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36349211000,
+      "end_ns": 36354448750,
+      "opcode": 3,
+      "address": 8376864,
+      "mosi": "037fd220ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36354541250,
+      "end_ns": 36368865450,
+      "opcode": 3,
+      "address": 8376896,
+      "mosi": "037fd240ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36369002000,
+      "end_ns": 36373334250,
+      "opcode": 3,
+      "address": 8376928,
+      "mosi": "037fd260ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36373426750,
+      "end_ns": 36389194350,
+      "opcode": 3,
+      "address": 8376960,
+      "mosi": "037fd280ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36389286750,
+      "end_ns": 36393556700,
+      "opcode": 3,
+      "address": 8376992,
+      "mosi": "037fd2a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36393649000,
+      "end_ns": 36409386850,
+      "opcode": 3,
+      "address": 8377024,
+      "mosi": "037fd2c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36409479250,
+      "end_ns": 36413822500,
+      "opcode": 3,
+      "address": 8377056,
+      "mosi": "037fd2e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36425348250,
+      "end_ns": 36428589600,
+      "opcode": 3,
+      "address": 8377088,
+      "mosi": "037fd300ffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffff391bdfd65ac33ca5",
+      "bits": 224,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36450734750,
+      "end_ns": 36467864450,
+      "opcode": 3,
+      "address": 8380416,
+      "mosi": "037fe000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36468001000,
+      "end_ns": 36472261700,
+      "opcode": 3,
+      "address": 8380448,
+      "mosi": "037fe020ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36472354000,
+      "end_ns": 36486761450,
+      "opcode": 3,
+      "address": 8380480,
+      "mosi": "037fe040ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36486853750,
+      "end_ns": 36491393350,
+      "opcode": 3,
+      "address": 8380512,
+      "mosi": "037fe060ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36491485750,
+      "end_ns": 36507170350,
+      "opcode": 3,
+      "address": 8380544,
+      "mosi": "037fe080ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36507262750,
+      "end_ns": 36511466200,
+      "opcode": 3,
+      "address": 8380576,
+      "mosi": "037fe0a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36511558500,
+      "end_ns": 36526288350,
+      "opcode": 3,
+      "address": 8380608,
+      "mosi": "037fe0c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36526380750,
+      "end_ns": 36530726275,
+      "opcode": 3,
+      "address": 8380640,
+      "mosi": "037fe0e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36530818750,
+      "end_ns": 36546230250,
+      "opcode": 3,
+      "address": 8380672,
+      "mosi": "037fe100ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36546322750,
+      "end_ns": 36550674700,
+      "opcode": 3,
+      "address": 8380704,
+      "mosi": "037fe120ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36550767000,
+      "end_ns": 36566475450,
+      "opcode": 3,
+      "address": 8380736,
+      "mosi": "037fe140ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36566567750,
+      "end_ns": 36571105000,
+      "opcode": 3,
+      "address": 8380768,
+      "mosi": "037fe160ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36571197500,
+      "end_ns": 36586717750,
+      "opcode": 3,
+      "address": 8380800,
+      "mosi": "037fe180ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36586810250,
+      "end_ns": 36591350750,
+      "opcode": 3,
+      "address": 8380832,
+      "mosi": "037fe1a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36591443250,
+      "end_ns": 36607302000,
+      "opcode": 3,
+      "address": 8380864,
+      "mosi": "037fe1c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36607394500,
+      "end_ns": 36611527000,
+      "opcode": 3,
+      "address": 8380896,
+      "mosi": "037fe1e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36611619500,
+      "end_ns": 36628492600,
+      "opcode": 3,
+      "address": 8380928,
+      "mosi": "037fe200ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36628585000,
+      "end_ns": 36632864950,
+      "opcode": 3,
+      "address": 8380960,
+      "mosi": "037fe220ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36633001500,
+      "end_ns": 36649275600,
+      "opcode": 3,
+      "address": 8380992,
+      "mosi": "037fe240ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36649368000,
+      "end_ns": 36653794350,
+      "opcode": 3,
+      "address": 8381024,
+      "mosi": "037fe260ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36653886750,
+      "end_ns": 36669750000,
+      "opcode": 3,
+      "address": 8381056,
+      "mosi": "037fe280ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36669842500,
+      "end_ns": 36686431250,
+      "opcode": 3,
+      "address": 8381088,
+      "mosi": "037fe2a0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36686523750,
+      "end_ns": 36691207750,
+      "opcode": 3,
+      "address": 8381120,
+      "mosi": "037fe2c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36691300250,
+      "end_ns": 36705566200,
+      "opcode": 3,
+      "address": 8381152,
+      "mosi": "037fe2e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 36705658250,
+      "end_ns": 36708950500,
+      "opcode": 3,
+      "address": 8381184,
+      "mosi": "037fe300ffffffffffffffffffffffffffffffffffffffffffffffff",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 224,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60052622750,
+      "end_ns": 60053030500,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60053119500,
+      "end_ns": 60065152000,
+      "opcode": 32,
+      "address": 8380416,
+      "mosi": "207fe000",
+      "miso": "ffffffff",
+      "bits": 32,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60067088500,
+      "end_ns": 60067728500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60069020000,
+      "end_ns": 60069661000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60071020500,
+      "end_ns": 60071660750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60084917250,
+      "end_ns": 60085368200,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60087156750,
+      "end_ns": 60087800250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60089020250,
+      "end_ns": 60089660250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60091019500,
+      "end_ns": 60091661000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60093019500,
+      "end_ns": 60104904250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60106019750,
+      "end_ns": 60106659750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60108019250,
+      "end_ns": 60108660500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60110019250,
+      "end_ns": 60110660000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60112019750,
+      "end_ns": 60124619000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60129740750,
+      "end_ns": 60130191600,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60132087250,
+      "end_ns": 60132728000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60144898000,
+      "end_ns": 60145350000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60145917250,
+      "end_ns": 60146368200,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60148087000,
+      "end_ns": 60148726500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60150018750,
+      "end_ns": 60150658750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60152018250,
+      "end_ns": 60152659750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60164974250,
+      "end_ns": 60165617500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60167018500,
+      "end_ns": 60167658750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60169018000,
+      "end_ns": 60169659500,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60171018000,
+      "end_ns": 60171658750,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60173018500,
+      "end_ns": 60184903250,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff01",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60186017500,
+      "end_ns": 60186659000,
+      "opcode": 5,
+      "address": null,
+      "mosi": "05ff",
+      "miso": "ff00",
+      "bits": 16,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60186812750,
+      "end_ns": 60187186600,
+      "opcode": 6,
+      "address": null,
+      "mosi": "06",
+      "miso": "ff",
+      "bits": 8,
+      "complete_bytes": true
+    },
+    {
+      "start_ns": 60187789250,
+      "end_ns": 60192227750,
+      "opcode": 2,
+      "address": 8380416,
+      "mosi": "027fe0004c4f473302000000020000000200000001000000030000003e48000000000000",
+      "miso": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "bits": 288,
+      "complete_bytes": true
+    }
+  ],
+  "applied_write_commands": [
+    {
+      "kind": "ERASE",
+      "address": 8376320,
+      "bytes": 4096,
+      "at_ns": 30894414000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376320,
+      "bytes": 32,
+      "at_ns": 31031390500
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376352,
+      "bytes": 32,
+      "at_ns": 31050263000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376384,
+      "bytes": 32,
+      "at_ns": 31070228250
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376416,
+      "bytes": 32,
+      "at_ns": 31090227250
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376448,
+      "bytes": 32,
+      "at_ns": 31110227000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376480,
+      "bytes": 32,
+      "at_ns": 31145379350
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376512,
+      "bytes": 32,
+      "at_ns": 31153649000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376544,
+      "bytes": 32,
+      "at_ns": 31171620750
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376576,
+      "bytes": 32,
+      "at_ns": 31189838000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376608,
+      "bytes": 32,
+      "at_ns": 31210356700
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376640,
+      "bytes": 32,
+      "at_ns": 31229261500
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376672,
+      "bytes": 32,
+      "at_ns": 31249453500
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376704,
+      "bytes": 32,
+      "at_ns": 31267794600
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376736,
+      "bytes": 32,
+      "at_ns": 31288259750
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376768,
+      "bytes": 32,
+      "at_ns": 31307257750
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376800,
+      "bytes": 32,
+      "at_ns": 31325413500
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376832,
+      "bytes": 32,
+      "at_ns": 31332880850
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376864,
+      "bytes": 32,
+      "at_ns": 31351673950
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376896,
+      "bytes": 32,
+      "at_ns": 31370897850
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376928,
+      "bytes": 32,
+      "at_ns": 31390403000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376960,
+      "bytes": 32,
+      "at_ns": 31410222000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8376992,
+      "bytes": 32,
+      "at_ns": 31430222500
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8377024,
+      "bytes": 32,
+      "at_ns": 31450222000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8377056,
+      "bytes": 32,
+      "at_ns": 31470221500
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8377088,
+      "bytes": 20,
+      "at_ns": 31488456450
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8377108,
+      "bytes": 4,
+      "at_ns": 31491982850
+    },
+    {
+      "kind": "ERASE",
+      "address": 8380416,
+      "bytes": 4096,
+      "at_ns": 60065152000
+    },
+    {
+      "kind": "PROGRAM",
+      "address": 8380416,
+      "bytes": 32,
+      "at_ns": 60192227750
+    }
+  ],
+  "reconstructed_banks": [
+    {
+      "bank": 0,
+      "address": 8376320,
+      "magic": 860311372,
+      "generation": 1,
+      "records": 1,
+      "sequence": 1,
+      "crc_stored": 3604945721,
+      "crc_calculated": 3604945721,
+      "commit": 2772222810,
+      "valid_header_crc_commit": true,
+      "snapshot_hex": "4c4f473301000000010000000100000001000000030000003e4800000000000001000000ec6e556affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff391bdfd65ac33ca5"
+    },
+    {
+      "bank": 1,
+      "address": 8380416,
+      "magic": 860311372,
+      "generation": 2,
+      "records": 2,
+      "sequence": 2,
+      "crc_stored": 4294967295,
+      "crc_calculated": 2110324368,
+      "commit": 4294967295,
+      "valid_header_crc_commit": false,
+      "snapshot_hex": "4c4f473302000000020000000200000001000000030000003e48000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    }
+  ],
+  "readback_mismatches": [],
+  "limits": [
+    "No claim about NOR after capture end or a new simulator session.",
+    "Bank validity includes header, whole-image CRC and commit; per-record CRC is not rechecked by this decoder."
+  ]
+}

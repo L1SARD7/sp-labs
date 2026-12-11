@@ -1,0 +1,33 @@
+{
+  "result": "PASS",
+  "domain": "HOST_LOGIC_NOT_MCU",
+  "kernel": "FreeRTOS V11.1.0 POSIX",
+  "framework": "QP/C 8.1.6 FreeRTOS port",
+  "mcu_timings_or_stacks": false,
+  "uart_model": "115200 paced FromISR completion; source buffer unchanged until TC",
+  "bootstrap_model": "tick gated until BSP task entry; queue wait requires release",
+  "entry_adapter_enabled": true,
+  "crc_chunks": {
+    "parts": 25,
+    "max_part": 32,
+    "samples_during_100ms_delay": 0
+  },
+  "cancellation": null,
+  "controller_preemption": {
+    "native_priority": 2,
+    "delay_us": 30000,
+    "sensor_starts": 2
+  },
+  "status_burst": {
+    "accepted": 120,
+    "receipts": 120,
+    "responses": 120,
+    "pending": 0,
+    "verify": 1,
+    "report_commands": 125
+  },
+  "slow_save": false,
+  "slow_imu": false,
+  "cadence": null,
+  "test": "slow-status"
+}

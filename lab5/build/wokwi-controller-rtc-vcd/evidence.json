@@ -1,0 +1,69 @@
+{
+  "domain": "ACTUAL_WOKWI_CONTROLLER_PROBE",
+  "elf_sha256": "91425065575350c95ce031220927269cdf928c1b6cfc4f405055019d35b6b04c",
+  "actual": {
+    "case": "controller-rtc",
+    "build_id": "src-203d4484158a",
+    "result": "RTC_PROBE_COMPLETED_CLEAN_SECOND_TRIAL_FIRST_INPUT_ERROR_EXCLUDED",
+    "source_library_file_id": "libfile_0dfcfb0d3af8819184a17f1972576131",
+    "source_name": "controller-rtc.vcd",
+    "source_sha256": "b133971fea06a09f9865751e3faeed201f4b2f85fe32002325fd3a7a071180a6",
+    "capture_duration_s": 18.016062025,
+    "complete_diagnostic": true,
+    "fatal": false,
+    "run_receipts": 1,
+    "workload_pulse_count": 2,
+    "diag_done_count": 2,
+    "all_trials": [
+      {
+        "trial": 1,
+        "work_start_ns": 9330243525,
+        "work_end_ns": 9392807175,
+        "probe_rising_ns": 9335243525,
+        "reaction_rising_ns": 9362365575,
+        "probe_delay_us": 5000.0,
+        "physical_work_pulse_us": 62563.65,
+        "physical_probe_to_reaction_us": 27122.05,
+        "firmware_isr_to_handler_us": 26092,
+        "input_status": "ERROR_USE_ENGLISH_NO_COMMAND_RECEIPT_WORKLOAD_STILL_RAN",
+        "used_for_clean_comparison": false
+      },
+      {
+        "trial": 2,
+        "work_start_ns": 13207270025,
+        "work_end_ns": 13269675150,
+        "probe_rising_ns": 13212270025,
+        "reaction_rising_ns": 13239212300,
+        "probe_delay_us": 5000.0,
+        "physical_work_pulse_us": 62405.125,
+        "physical_probe_to_reaction_us": 26942.275,
+        "firmware_isr_to_handler_us": 25908,
+        "input_status": "CMD_RECEIVED_RUN_NO_SUBSEQUENT_ERROR",
+        "used_for_clean_comparison": true
+      }
+    ],
+    "selected_clean_trial": {
+      "trial": 2,
+      "work_start_ns": 13207270025,
+      "work_end_ns": 13269675150,
+      "probe_rising_ns": 13212270025,
+      "reaction_rising_ns": 13239212300,
+      "probe_delay_us": 5000.0,
+      "physical_work_pulse_us": 62405.125,
+      "physical_probe_to_reaction_us": 26942.275,
+      "firmware_isr_to_handler_us": 25908,
+      "input_status": "CMD_RECEIVED_RUN_NO_SUBSEQUENT_ERROR",
+      "used_for_clean_comparison": true
+    },
+    "fixture": "tests/diagrams/qp-auto-probe.json",
+    "limits": [
+      "RTC contains two workload pulses but only one clean CMD receipt. The first prints ERROR: use English and is excluded from clean comparison.",
+      "The diagnostic Actor accepts the retained run text even when Console marks the first line invalid; no clean-input claim for the first pulse.",
+      "No UART_RX wire is captured, so the exact invalid input bytes cannot be reconstructed here.",
+      "Physical latency is PA9 rising to PA8 rising; firmware latency is ISR timestamp to handler entry before text formatting. The endpoints differ.",
+      "RTC uses 30 ms STEP until a 40 ms threshold checked between STEP; the full physical workload is about 62 ms, not one 30 ms RTC.",
+      "One clean trial gives no latency distribution or worst-case guarantee.",
+      "Controller-chunks is now measured separately; the former startup-only capture is preserved as history."
+    ]
+  }
+}

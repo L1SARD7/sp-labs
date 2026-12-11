@@ -1,0 +1,70 @@
+{
+  "result": "PASS_LOCAL_ANALYSIS_PARSER_ONLY",
+  "tool_sha256": "a891ea9a75739ad467949642c50ca5a80623c7e37e9e4521a16a8e719b0387f1",
+  "cases": [
+    {
+      "label_kind": "current",
+      "ao_ids": [
+        0,
+        1,
+        3,
+        2,
+        0
+      ],
+      "wall_us": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0
+      ]
+    },
+    {
+      "label_kind": "legacy",
+      "ao_ids": [
+        0,
+        1,
+        3,
+        2,
+        0
+      ],
+      "wall_us": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0
+      ]
+    },
+    {
+      "label_kind": "digital",
+      "ao_ids": [
+        0,
+        1,
+        3,
+        2,
+        0
+      ],
+      "wall_us": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0
+      ]
+    }
+  ],
+  "negative_cases": [
+    {
+      "kind": "flat",
+      "exit_nonzero": true,
+      "result": "UNUSABLE_FLAT_AO_ID"
+    },
+    {
+      "kind": "zero_width",
+      "exit_nonzero": true,
+      "result": "UNUSABLE_FLAT_AO_ID"
+    }
+  ],
+  "scope": "Known synthetic schedules verify current/legacy/D0-D7 labels; flat and zero-width GPIO are rejected. Not a successful Wokwi MCU trace."
+}

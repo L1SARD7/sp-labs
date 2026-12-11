@@ -1,0 +1,13 @@
+digraph G {
+graph [fontname="DejaVu Sans",rankdir=TB,pad="0.2",bgcolor="white"]; node [fontname="DejaVu Sans",shape=box,style="rounded,filled",fillcolor="#eef4fa",color="#35546e",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=9,color="#35546e"];
+label="Console: solid = transition; dashed = superstate";
+init [shape=point];
+Console_active [label="Console_active",fillcolor="#c8dceb"];
+Console_idle [label="Console_idle"];
+Console_transmitting [label="Console_transmitting"];
+init -> Console_idle [label="initial"];
+Console_idle -> Console_transmitting [label="Q_TRAN"];
+Console_transmitting -> Console_idle [label="Q_TRAN"];
+Console_idle -> Console_active [style=dashed,label="super",color="#8999a8",constraint=false];
+Console_transmitting -> Console_active [style=dashed,label="super",color="#8999a8",constraint=false];
+}

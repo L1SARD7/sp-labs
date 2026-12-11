@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/b468c4ec11a2/LR5_Final/tools/test_kernel_tick_arm.py", line 105, in <module>
+    assert not t.calls, (name, 'kernel entered protected context', t.calls)
+           ^^^^^^^^^^^
+AssertionError: ('held_bsp_mask', 'kernel entered protected context', [(1, 0, 1)])

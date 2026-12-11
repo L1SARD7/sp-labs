@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "domain": "ACTUAL_ARM_TX_RX_TC_WITH_MODELED_UART_CLOCK_QP_SINKS_NOT_WOKWI",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "cases": [
+    "txe_sends_one_byte_with_tracked_depth_without_kernel_lock_or_post",
+    "txe_body_time_is_charged_to_irq_and_debited_from_idle",
+    "nested_txe_leaves_cost_to_outer_irq_without_double_charge",
+    "tc_completion_stays_on_full_kernel_safe_path_once_per_frame",
+    "simultaneous_user_rx_uses_full_parser_while_tx_remains_intact",
+    "ready_raw_line_uses_full_parser_even_with_txe_enabled"
+  ],
+  "txe_arm_instructions": 145,
+  "txe_bsp_lock_calls": 0,
+  "baseline": {
+    "result": "BASELINE_MEASURED",
+    "domain": "LINKED_ARM_WITH_MODELED_MMIO_NOT_WOKWI",
+    "elf_sha256": "9a80aee7820033e912723c7a0e4e8fff62affa60941ef8b71f2214aff47cb834",
+    "txe_arm_instructions": 351,
+    "txe_bsp_lock_calls": 4
+  },
+  "wire_timing": "NOT_MEASURED"
+}

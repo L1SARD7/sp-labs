@@ -1,0 +1,13 @@
+name: LR3 LR4 os-tests
+version: 1
+steps:
+- wait-serial: CONSOLE_READY
+- write-serial:
+  - 111
+  - 115
+  - 32
+  - 97
+  - 108
+  - 108
+  - 13
+- wait-serial: DONE os_tests_finished=1

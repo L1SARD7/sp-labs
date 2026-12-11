@@ -1,0 +1,197 @@
+{
+  "result": "PASS_LOCAL_CHECKS_ONLY_WOKWI_RETRY_REQUIRED",
+  "build_id": "src-b1fe22a10450",
+  "elf_sha256": "03019ac53b82e65db01c2360ed14b5a1268f8931506da070b3925258c5a009dc",
+  "flash_bytes": 32764,
+  "ram_with_msp_bytes": 12272,
+  "prior_target_failure": {
+    "result": "RESET_BOOT_ABORTED_FATAL_RECOVERY_NOT_PROVEN",
+    "domain": "ACTUAL_WOKWI_POWER_CUT_ATTEMPT",
+    "build_id": "src-25674315d29d",
+    "elf_sha256": "6845c61c65db7f775483cf24e9635b4df193efa21d9896cf006d045c32d13a11",
+    "source_library_file_id": "libfile_876798e3c6708191a075295179a2cb93",
+    "source_sha256": "2a68bb9441736bc9da94c2a5dc5b152ab1ff36bd77cf4900e6ce79bd7c0c1bdf",
+    "capture_duration_s": 57.900703,
+    "boot_count": 2,
+    "console_ready_count": 1,
+    "first_saved_generation": 1,
+    "first_verify_generation": 1,
+    "first_verify_records": 1,
+    "first_saved_crc": 3604945721,
+    "first_saved_commit": 2772222810,
+    "readback_mismatches_before_reset": 0,
+    "incomplete_new_generation": 2,
+    "incomplete_new_records": 2,
+    "new_bank_programmed_payload_bytes": 32,
+    "new_bank_commit": 4294967295,
+    "second_boot_partial_fatal": true,
+    "fatal_module_and_id": null,
+    "post_reset_flash_read_captured": false,
+    "post_reset_verify_captured": false,
+    "separately_supplied_console_verify": {
+      "generation": 0,
+      "records": 0,
+      "in_this_vcd": false,
+      "same_simulator_session_confirmed": false
+    },
+    "interpretation": "Old committed image was valid before reset. The other bank received only the first 32-byte payload chunk. Warm startup aborted during the next BOOT; no post-reset NOR read or verify exists in this VCD. The separate 0/0 console fragment cannot establish when the NOR instance changed.",
+    "working_hypothesis": "Enabled/pending exception state during warm reset; guarded reset mitigation awaits an actual target retry.",
+    "limits": [
+      "SPI bank state is reconstructed from observed command bytes and corroborated by reads before reset, not observed after reset.",
+      "Fatal text is truncated; no module/id is invented.",
+      "A fresh simulator creates a fresh custom NOR instance; whether the separate console fragment came from that is unconfirmed."
+    ]
+  },
+  "local_arm": {
+    "result": "PASS_LOCAL_ARM_RESET_ORDER_ONLY",
+    "domain": "ACTUAL_ARM_LOGGER_INSTRUCTIONS_MODELED_CORE_MMIO_AND_COMPLETED_SPI",
+    "build_id": "src-b1fe22a10450",
+    "elf_sha256": "03019ac53b82e65db01c2360ed14b5a1268f8931506da070b3925258c5a009dc",
+    "cases": [
+      {
+        "old_generation": 1,
+        "completed_program_offset": 0,
+        "reset_requested": true,
+        "core_writes": [
+          [
+            3758153744,
+            0
+          ],
+          [
+            3758154112,
+            4294967295
+          ],
+          [
+            3758154368,
+            4294967295
+          ],
+          [
+            3758157060,
+            167772160
+          ],
+          [
+            3758157068,
+            100270084
+          ]
+        ]
+      },
+      {
+        "old_generation": 0,
+        "completed_program_offset": 0,
+        "reset_requested": false,
+        "core_writes": []
+      },
+      {
+        "old_generation": 1,
+        "completed_program_offset": 32,
+        "reset_requested": false,
+        "core_writes": []
+      },
+      {
+        "old_generation": 2,
+        "completed_program_offset": 0,
+        "reset_requested": false,
+        "core_writes": []
+      },
+      {
+        "old_generation": 4294967295,
+        "completed_program_offset": 0,
+        "reset_requested": false,
+        "core_writes": []
+      }
+    ],
+    "external_nor_write_or_erase_from_reset_adapter": false,
+    "ready_line_abbreviated_only_in_test_image": true,
+    "wokwi_recovery": "NOT_RUN"
+  },
+  "unchanged_other_images": {
+    "normal": {
+      "build_id": "src-9824e92b48cf",
+      "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2"
+    },
+    "tick200": {
+      "build_id": "src-e472e4dcab16",
+      "elf_sha256": "71dc51f9053a8c64cd0a0869e66b0ee626889a8ac282a3d7eb792b758414d6ee"
+    },
+    "trace": {
+      "build_id": "src-058489a2126d",
+      "elf_sha256": "971f2a4e09d779dbb0da04d23bf83b55ce5463db631572415be47f10e2d0280d"
+    },
+    "owner": {
+      "build_id": "src-e43d6009427c",
+      "elf_sha256": "38dc0b211190ac177843792d3316f3e0311ccceb9de7595b5032bc59846c4278"
+    },
+    "mutex": {
+      "build_id": "src-ba57d5bcdfde",
+      "elf_sha256": "35410e9ebc5332803934106a21a63b5811ef99949e134e079fc235f077828a98"
+    },
+    "logger-block": {
+      "build_id": "src-8a6fadb029a5",
+      "elf_sha256": "852766f9e9971e06d163478092595bffa443099701d005bcb6bfd8fb5337a9bd"
+    },
+    "bus-block": {
+      "build_id": "src-386f8d1e91e7",
+      "elf_sha256": "a375a534c913202ba1aeaa091d7080825f6fdf6d78aa59da053810d5e763d650"
+    },
+    "chunks": {
+      "build_id": "src-c9f0d2b23d4b",
+      "elf_sha256": "b9e3f29505ca76f06e158f94436cade63a058b3191e6563f10c984534f42b6ff"
+    },
+    "long-rtc": {
+      "build_id": "src-c82f692f7c90",
+      "elf_sha256": "cd8d9ee89bb2332947ff2be38f9e891de1a9b2c2ba4fa2a8f1fa5cb233f7fe4d"
+    },
+    "controller-chunks": {
+      "build_id": "src-b5287c9949a9",
+      "elf_sha256": "44baef41712b2ce0fcc28ef2b160e016aa2669d983b036024aac0058b6f24bd3"
+    },
+    "controller-rtc": {
+      "build_id": "src-203d4484158a",
+      "elf_sha256": "91425065575350c95ce031220927269cdf928c1b6cfc4f405055019d35b6b04c"
+    },
+    "queue-strict": {
+      "build_id": "src-2e674d7ba908",
+      "elf_sha256": "916a4db2d486351597f5795b405b005022eea2bea651d43b11eaec135a41b2e3"
+    },
+    "queue-margin": {
+      "build_id": "src-253c18e596f9",
+      "elf_sha256": "1a34e76ee3e0997d2580f76bc98cd9b0c4cddbcb7c471d22e46831a5ebe816f4"
+    },
+    "pool-strict": {
+      "build_id": "src-f2a427251cb3",
+      "elf_sha256": "d5e4a68cddfcab333f2dedb6121d97b65683e03f60434d85878390c380b45890"
+    },
+    "pool-margin": {
+      "build_id": "src-f10bd7d99cfc",
+      "elf_sha256": "95957136ae75b336bf3e8f2312f0e487292530959a028c9908002646876c9ae8"
+    },
+    "starve": {
+      "build_id": "src-cbd68fdffd7d",
+      "elf_sha256": "b15b2568bab9145ccfd21e17e13c38589f0e7d3595b8837740fc53a48752a96f"
+    },
+    "stack": {
+      "build_id": "src-1bae92eccdd5",
+      "elf_sha256": "a3648b62325da3c1496a5cc40c82dcac25ef5d7d397af4e4fb6053823ba6ad7c"
+    }
+  },
+  "adapter_sources": {
+    "tests/powercut/console.h": "3d4aace02f66830256563819bd2c012a5d76f6a7f8ccca1ab9ee940da256740c",
+    "tests/powercut/reset.c": "5d11d0fe298d930888037e36e701928905cd2909aba04f75758e9703cf16bff6",
+    "tests/powercut/reset.h": "bff934c8838716e3854022cde5fabc5173eb04abd19a02e4ec3903470fe6dc87",
+    "tests/powercut/reset.mk": "43c602d6904a726735fc45d0126a0c258027dd06a2246a71896e49cea69ec8a4"
+  },
+  "reset_actions": [
+    "CPSID i",
+    "SysTick CTRL=0",
+    "NVIC ICER=all",
+    "NVIC ICPR=all",
+    "clear pending SysTick/PendSV",
+    "AIRCR SYSRESETREQ"
+  ],
+  "target_recovery": "NOT_RUN",
+  "limits": [
+    "ARM checks use completed-SPI stub and modeled core MMIO.",
+    "They verify trigger and ordered writes, not Wokwi reset semantics or recovered NOR contents.",
+    "Only this test image shortens the CONSOLE_READY announcement; command and echo implementations remain enabled."
+  ]
+}

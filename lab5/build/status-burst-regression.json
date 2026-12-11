@@ -1,0 +1,107 @@
+{
+  "result": "PASS",
+  "build_id": "src-0f18b2dd04f0",
+  "domain": "LOCAL_LOGIC_AND_ARM_REGRESSION_NOT_WOKWI",
+  "prior_actual_wokwi": {
+    "build_id": "src-74fb72ae5e91",
+    "source_log": "wokwi-s3-74fb.log",
+    "scenario": "S3",
+    "window_us": 60001762,
+    "imu_n": 1410,
+    "imu_missed": 1588,
+    "rx_bytes": 3956,
+    "rx_dropped": 3664,
+    "load_permille": 997,
+    "completed_saves_in_window": 15,
+    "last_verify_generation": 23,
+    "extra_saves_after_DONE": 2,
+    "fatal": false,
+    "result": "FAIL_LOAD_REQUIREMENTS"
+  },
+  "negative_arm": {
+    "build_id": "src-74fb72ae5e91",
+    "elf_sha256": "31755740f0cbd5dec36e312d28e21abeadf979d07e9b3b7ae73fe205896a8e3b",
+    "log": "status-burst-legacy.log",
+    "requests": 40,
+    "accepted": 2,
+    "rejected_bytes": 266,
+    "model": "two retained line allocations; no intervening consumer"
+  },
+  "new_arm": {
+    "receipt": "status-burst-arm-validation.json",
+    "cases": 5,
+    "requests_in_one_batch": 40,
+    "line_event_allocations": 0,
+    "capacity": 64,
+    "overflow_and_post_rejection": "reported as dropped bytes",
+    "raw_pipeline_receipt": "rx-irq-arm-validation.json"
+  },
+  "new_host": {
+    "receipt": "host-status-burst/validation.json",
+    "accepted": 80,
+    "receipts": 80,
+    "responses": 80,
+    "pending": 0,
+    "verify": 1,
+    "report_commands": 85,
+    "during": "paced115200 serial output and SAVE/VERIFY",
+    "batches": [
+      40,
+      40
+    ]
+  },
+  "limits": [
+    "UART flags, timestamp inputs and post sink are modeled in the ARM test.",
+    "POSIX host verifies actual QP/FreeRTOS logic, not MCU timing.",
+    "Other commands retain the existing bounded LineEvt path.",
+    "Each accepted status request retains one receipt and one response; requests are not silently discarded."
+  ],
+  "target_wokwi_verification": "NOT_RUN",
+  "latest_actual_wokwi": {
+    "build_id": "src-385d1e314571",
+    "evidence": "wokwi-385-vcd/wire.json",
+    "result": "FAIL_IMU_TIMING_REQUIREMENTS",
+    "fatal": false,
+    "window_us": 60004997,
+    "wire_packets": 34,
+    "wire_status_requests": 1360,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1360,
+    "status_receipts_and_responses_including_manual": 1361,
+    "imu_n": 1950,
+    "imu_missed": 1009,
+    "load_permille": 992,
+    "rx_bytes": 9542,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "successful_saves_in_report": 33,
+    "successful_s3_saves_including_after_DONE": 35,
+    "last_verify_generation": 36,
+    "last_verify_records": 0,
+    "physical_stress_windows": [
+      {
+        "start_ns": 22636470750,
+        "end_ns": 82642447250,
+        "duration_s": 60.0059765,
+        "imu_start_edges": 1951,
+        "imu_start_gap_us_min_median_max": [
+          15714.45,
+          21018.25,
+          82127.5
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 100,
+      "Sensor": 180,
+      "Controller": 224,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 4,
+    "native_sensor_priority": 3,
+    "clock_backsteps": 3306,
+    "tick_defer_count": 18543
+  }
+}

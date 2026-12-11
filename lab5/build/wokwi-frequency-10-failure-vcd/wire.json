@@ -1,0 +1,55 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "lr5-frequency.vcd",
+  "sha256": "b7682d2ab9b55c0cd4a02753efd83a1eef2246baace8238465012264bc308ea7",
+  "duration_s": 211.83932025,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 2,
+    "REACT": 1,
+    "IMU_TASK": 14248,
+    "LONG_TASK": 1,
+    "KERNEL_TICK_BODY": 129443,
+    "UART_TX": 3168,
+    "STRESS_EN": 1,
+    "UART_FLOOD": 116
+  },
+  "flood_channel_captured": true,
+  "flood_decoded_bytes": 16,
+  "flood_framing_errors": [],
+  "rx_channel_captured": false,
+  "rx_decoded_bytes": 0,
+  "rx_framing_errors": [],
+  "batches": [
+    {
+      "first_ns": 0,
+      "last_ns": 1302000,
+      "count": 16,
+      "status_commands": 0,
+      "is_exact_280_status_bytes": false,
+      "prefix": "SOURCE_V5_READY\n"
+    }
+  ],
+  "tx_decoded_bytes": 517,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-9824e92b48cf"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {
+    "auto off": 1,
+    "period 10": 1,
+    "s1": 1
+  },
+  "verify_lines": [],
+  "fatal_lines": [
+    "w\b \bFATAL qp module=qf_dyn id=630\r",
+    "END_FATAL\r"
+  ],
+  "report_blocks": []
+}

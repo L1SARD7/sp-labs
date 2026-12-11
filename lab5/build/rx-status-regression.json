@@ -1,0 +1,82 @@
+{
+  "result": "PASS_LOCAL_ONLY",
+  "build_id": "src-1b91b8768750",
+  "elf_sha256": "e81b25b6b4e507d729a4192c5308e3bc2d05b6de466bc3daf47d15486fc6417b",
+  "actual_previous_wokwi": {
+    "build_id": "src-2fdb85c6457e",
+    "evidence": "wokwi-2fdb-vcd/wire.json",
+    "result": "FAIL_IMU_TIMING_REQUIREMENTS",
+    "functional_s3_completed": true,
+    "fatal": false,
+    "window_us": 60008213,
+    "wire_packets": 33,
+    "wire_status_requests": 1320,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1320,
+    "status_receipts_and_responses": 1320,
+    "imu_n": 2962,
+    "imu_missed": 38,
+    "imu_count_deficit_vs_3000": 38,
+    "imu_max_report_jitter_us": 29156,
+    "load_permille": 992,
+    "rx_bytes": 9243,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "successful_saves_in_report": 32,
+    "successful_s3_saves_including_after_DONE": 33,
+    "successful_saves_after_DONE": 1,
+    "last_verify_generation": 33,
+    "last_verify_records": 0,
+    "storage_max_us_in_report": 1857105,
+    "probe_latency_max_us_in_report": 19193,
+    "command_latency_max_us_in_report": 25791,
+    "physical_stress_windows": [
+      {
+        "start_ns": 7748182150,
+        "end_ns": 67762791750,
+        "duration_s": 60.0146096,
+        "imu_start_edges": 2963,
+        "imu_start_gap_us_min_median_max": [
+          11918.975,
+          20000.0,
+          49155.25
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 120,
+      "Sensor": 180,
+      "Controller": 228,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 2,
+    "native_sensor_priority": 3,
+    "clock_backsteps": 1884,
+    "tick_defer_count": 17429,
+    "lost_lines_logs_probes_echo": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "arm_receipt": "rx-status-arm-validation.json",
+  "legacy_receipt": "rx-status-legacy-validation.json",
+  "complete_line_consumer_instructions": 730,
+  "prior_consumer_instructions": 1514,
+  "arm_grammar_and_boundary_cases": 44,
+  "raw_slots": 16,
+  "raw_payload_capacity": 15,
+  "consumer_byte_bound": 8,
+  "shortcut_complete_line_bytes": 7,
+  "per_accepted_request_responses": 1,
+  "input_origin": "Same first RDR capture time and saturating conversion to SysTick64.",
+  "full_parser_fallback": "Partial prefix, mismatch, escape/edit, invalid input or CRLF state.",
+  "private_parser_layout": "Existing64byte object; explicit3reserved zero bytes fill its prior padding. No extra ring slots.",
+  "tiny_error_text_change": "Oversize command: ERROR: line too long; input limit and invalid flag unchanged.",
+  "powercut_condition": "(generation|offset)==1 is equivalent to generation1&&offset0 because every NOR offset is a multiple of4.",
+  "current_wokwi": "NOT_RUN",
+  "wire_timing_claim": false
+}

@@ -1,0 +1,131 @@
+{
+  "domain": "ACTUAL_WOKWI_CURRENT_NORMAL_BUILD",
+  "source_library_file_id": "libfile_44c588ca1c4c819190f682f019f10980",
+  "source_name": "lr5-metrics(10).vcd",
+  "source_sha256": "0ec94f3c9d73b04660f0d5fb3d05b270a782d5c58fb1680c1574319dfdc0466a",
+  "actual": {
+    "build_id": "src-9824e92b48cf",
+    "evidence": "wokwi-9824-vcd/wire.json",
+    "result": "UART_FLASH_PASS_IMU_AND_PROBE_TIMING_LIMITS_REMAIN",
+    "completed_timed_s3": true,
+    "functional_s3_completed_losslessly": true,
+    "zero_missed_imu_requirement_met": false,
+    "fatal": false,
+    "capture_duration_s": 267.082816,
+    "hourly_soak": false,
+    "window_us": 60012308,
+    "wire_packets": 36,
+    "wire_status_requests": 1440,
+    "wire_framing_errors_after_uart_init": 0,
+    "accepted_test_status_requests": 1440,
+    "status_receipts_and_responses": 1440,
+    "unanswered_status_requests": 0,
+    "imu_n": 2964,
+    "imu_missed": 36,
+    "imu_count_deficit_vs_3000": 36,
+    "imu_max_report_jitter_us": 22017,
+    "load_permille": 984,
+    "rx_bytes": 10083,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "successful_saves_in_report": 36,
+    "successful_s3_saves_total": 36,
+    "successful_saves_after_DONE": 0,
+    "planned_s3_save_limit": 35,
+    "observed_save_limit_overshoot": 1,
+    "save_limit_note": "An already requested SAVE can complete beyond the 35-completed-save scheduling gate. Existing CLI exact-35 check is not a valid PASS for this capture; neither firmware nor runner is altered by this evidence update.",
+    "last_verify_generation": 36,
+    "last_verify_records": 0,
+    "storage_max_us_in_report": 1638849,
+    "probe_latency_max_us_in_report": 29132,
+    "command_admission_latency_max_us_in_report": 35552,
+    "wire_response_completion_from_input_line_stop_us": {
+      "min": 49572.8,
+      "median": 769992.1,
+      "max": 1554589.025,
+      "mean": 772916.9865451389
+    },
+    "wire_response_completion_from_first_byte_us": {
+      "min": 50179.606,
+      "median": 770599.3935,
+      "max": 1555196.831,
+      "mean": 773524.6176145833
+    },
+    "physical_stress_windows": [
+      {
+        "start_ns": 11974828750,
+        "end_ns": 71988262775,
+        "duration_s": 60.013434025,
+        "imu_start_edges": 2965,
+        "imu_start_gap_us_min_median_max": [
+          15346.425,
+          20000.375,
+          42016.25
+        ]
+      }
+    ],
+    "imu_gaps_over_30ms": 36,
+    "imu_long_gaps_crossing_go": 36,
+    "physical_imu_long_gap_ms_min_max": [
+      37.736,
+      42.01625
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 100,
+      "Sensor": 196,
+      "Controller": 216,
+      "Bus": 232,
+      "IDLE": 236
+    },
+    "msp_used_bytes": 464,
+    "msp_reserved_bytes": 1024,
+    "native_priorities": {
+      "Bus": 4,
+      "Sensor": 3,
+      "Controller": 2,
+      "Console": 2,
+      "Logger": 1,
+      "IDLE": 0
+    },
+    "queue_peak_by_qp_id": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 5,
+      "5": 1
+    },
+    "pool_min_free": {
+      "1": 2,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    },
+    "pool_final_free": {
+      "1": 8,
+      "2": 2,
+      "3": 3,
+      "4": 1
+    },
+    "rtc_max_us_by_qp_id": {
+      "1": 61706,
+      "2": 11872,
+      "3": 11258,
+      "4": 33761,
+      "5": 3619
+    },
+    "clock_backsteps": 1499,
+    "tick_defer_count": 31657,
+    "tx_dropped": 0,
+    "lost_lines_logs_probes_echo": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "wire_backlog_peak": 40,
+    "tasks_and_qstat_scope": "Global counters after S3 and subsequent S1 monitoring; runtime shares are not the S3-only CPU breakdown."
+  },
+  "tx_decoder_note": "Initial low before UART setup creates one candidate at 0 ns; no subsequent framing errors.",
+  "interpretation": "All 1440 requests have a receipt and full response. All 36 SAVE operations finish inside REPORT and VERIFY confirms generation 36. The 36 IMU gaps above 30 ms all cross a GO edge, which also triggers a 40-command burst; this is correlation, not proof of the internal cause. Physical 2965 start edges versus 2964 reported completions differ at the measurement boundary. Full response completion is distinct from command admission. This 267-second capture is not an hourly soak."
+}

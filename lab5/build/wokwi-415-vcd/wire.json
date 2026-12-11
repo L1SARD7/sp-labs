@@ -1,0 +1,330 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "lr5-metrics(3).vcd",
+  "sha256": "31573c73b3a4f1de361cf1e854e5f78f28a1442e984af6ea909ec9e9474702aa",
+  "duration_s": 421.79300925,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 64,
+    "REACT": 63,
+    "IMU_TASK": 20856,
+    "LONG_TASK": 65,
+    "DISPATCH_TOGGLE": 429300,
+    "UART_TX": 181610,
+    "STRESS_EN": 3,
+    "UART_FLOOD": 54676
+  },
+  "flood_decoded_bytes": 8696,
+  "flood_framing_errors": [],
+  "batches": [
+    {
+      "first_ns": 0,
+      "last_ns": 1302000,
+      "count": 16,
+      "status_commands": 0,
+      "is_exact_280_status_bytes": false,
+      "prefix": "SOURCE_V5_READY\n"
+    },
+    {
+      "first_ns": 28501900000,
+      "last_ns": 28526118000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 30391400000,
+      "last_ns": 30415618000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 32446500000,
+      "last_ns": 32470718000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 34445300000,
+      "last_ns": 34469518000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 36508600000,
+      "last_ns": 36532818000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 38430100000,
+      "last_ns": 38454318000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 40310100000,
+      "last_ns": 40334318025,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 42236700000,
+      "last_ns": 42260918000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 44158400000,
+      "last_ns": 44182618000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 46095400000,
+      "last_ns": 46119618000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 48052200000,
+      "last_ns": 48076418000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 50067500000,
+      "last_ns": 50091718000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 52072300000,
+      "last_ns": 52096518025,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 54112100000,
+      "last_ns": 54136318000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 56094000000,
+      "last_ns": 56118218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 58176800000,
+      "last_ns": 58201018000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 60169300000,
+      "last_ns": 60193518000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 62136600000,
+      "last_ns": 62160818000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 64176700000,
+      "last_ns": 64200918000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 66162000000,
+      "last_ns": 66186218000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 68194700000,
+      "last_ns": 68218918000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 70131900000,
+      "last_ns": 70156118025,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 72120700000,
+      "last_ns": 72144918000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 74103800000,
+      "last_ns": 74128018000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 76078600000,
+      "last_ns": 76102818000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 78017500000,
+      "last_ns": 78041718000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 80100700000,
+      "last_ns": 80124918000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 82025500000,
+      "last_ns": 82049718000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 83980300000,
+      "last_ns": 84004518000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 85860800000,
+      "last_ns": 85885018000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    },
+    {
+      "first_ns": 87728100000,
+      "last_ns": 87752318000,
+      "count": 280,
+      "status_commands": 40,
+      "is_exact_280_status_bytes": true,
+      "prefix": "status\nstatus\nstatus\nstatus\nst"
+    }
+  ],
+  "tx_decoded_bytes": 29422,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-415dfdca13d9"
+  ],
+  "physical_stress_windows": [
+    {
+      "start_ns": 27937614250,
+      "end_ns": 87942273000,
+      "duration_s": 60.00465875,
+      "imu_start_edges": 1401,
+      "imu_start_gap_us_min_median_max": [
+        19055.0,
+        39999.25,
+        171796.35
+      ]
+    }
+  ],
+  "command_receipts": {
+    "atu": 1,
+    "atus": 27,
+    "atusstatu": 1,
+    "au": 1,
+    "aus": 18,
+    "qstat": 1,
+    "s3": 1,
+    "satus": 2,
+    "save": 1,
+    "stats": 2,
+    "statsstatus": 1,
+    "statu": 5,
+    "status": 114,
+    "staus": 1,
+    "sttus": 2,
+    "task": 1,
+    "tasks": 1,
+    "tatus": 1,
+    "verify": 2
+  },
+  "verify_lines": [
+    "> SAVED status=OK generation=1 records=0\r",
+    "> SAVED status=OK generation=32 records=0\r"
+  ],
+  "fatal_lines": [],
+  "report_blocks": [
+    "REPORT build=src-415dfdca13d9 scenario=S3 window_us=60002309 imu_period_us=20000\r\nSTAT name=imu n=1401 min_us=15406 avg_us=20553 max_us=115617\r\nSTAT name=ntc n=60 min_us=2058 avg_us=7444 max_us=22444\r\nSTAT name=lid n=26234 min_us=0 avg_us=90 max_us=5778\r\nSTAT name=command n=93 min_us=47 avg_us=2673 max_us=8085\r\nSTAT name=storage n=30 min_us=1811552 avg_us=1911606 max_us=2024881\r\nSTAT name=event n=31 min_us=3023 avg_us=11276 max_us=18180\r\nSTAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0\r\nSTAT name=probe_latency n=31 min_us=738 avg_us=10332 max_us=31533\r\nSTAT name=command_latency n=175 min_us=2253 avg_us=25970 max_us=63828\r\nJITTER name=imu n=1400 min_us=-945 max_us=148770 avg_abs_us=22830 missed=1566\r\nHIST name=imu 7 5 15 604 748 21\r\nJITTER name=ntc n=59 min_us=-112896 max_us=135353 avg_abs_us=21262 missed=0\r\nHIST name=ntc 3 2 13 17 22 2\r\nLOAD busy_us=59569801 window_us=60002309 permille=992\r\nMEM stack_used=464 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=7181 journal_bytes=776 snapshot_bytes=792\r\nCOUNTS commands=175 rx_dropped=6054 rx_ore=0 probes=31 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=30\r\nSTARTUP first_imu_us=165650 first_ntc_us=163665\r\nEND_REPORT"
+  ],
+  "source_library_file_id": "libfile_a1f8185e23cc81919d5036915e5bad2c"
+}

@@ -1,0 +1,115 @@
+{
+  "result": "PASS_LOCAL_ONLY",
+  "build_id": "src-9824e92b48cf",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "actual_previous_wokwi": {
+    "build_id": "src-1b91b8768750",
+    "evidence": "wokwi-1b91-vcd/wire.json",
+    "result": "FAIL_UART_LOSS_AND_IMU_TIMING_REQUIREMENTS",
+    "completed_timed_s3": true,
+    "functional_s3_completed_losslessly": false,
+    "fatal": false,
+    "capture_duration_s": 334.58245475,
+    "hourly_soak": false,
+    "window_us": 60004155,
+    "wire_packets": 34,
+    "wire_status_requests": 1360,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1359,
+    "status_receipts_and_responses": 1359,
+    "unanswered_status_requests": 1,
+    "imu_n": 2957,
+    "imu_missed": 43,
+    "imu_count_deficit_vs_3000": 43,
+    "imu_max_report_jitter_us": 27102,
+    "load_permille": 992,
+    "rx_bytes": 9523,
+    "rx_dropped": 7,
+    "rx_ore": 0,
+    "successful_saves_in_report": 33,
+    "successful_s3_saves_including_after_DONE": 34,
+    "successful_saves_after_DONE": 1,
+    "last_verify_generation": 34,
+    "last_verify_records": 0,
+    "storage_max_us_in_report": 1800820,
+    "probe_latency_max_us_in_report": 20848,
+    "command_latency_max_us_in_report": 25906,
+    "physical_stress_windows": [
+      {
+        "start_ns": 5404262525,
+        "end_ns": 65411031500,
+        "duration_s": 60.006768975,
+        "imu_start_edges": 2957,
+        "imu_start_gap_us_min_median_max": [
+          12791.0,
+          19998.0,
+          47035.725
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 100,
+      "Sensor": 180,
+      "Controller": 216,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 2,
+    "native_sensor_priority": 3,
+    "native_controller_priority": 4,
+    "clock_backsteps": 1810,
+    "tick_defer_count": 55202,
+    "lost_lines_logs_probes_echo": [
+      7,
+      0,
+      0,
+      0
+    ],
+    "wire_backlog_peak": 41
+  },
+  "native_priorities": {
+    "Bus": 4,
+    "Sensor": 3,
+    "Controller": 2,
+    "Console": 2,
+    "Logger": 1
+  },
+  "qp_ids_unchanged": true,
+  "status_capacity": 128,
+  "static_batch_bytes": 24,
+  "timestamp_order_case": {
+    "prior_elf_sha256": "e81b25b6b4e507d729a4192c5308e3bc2d05b6de466bc3daf47d15486fc6417b",
+    "valid_origins_us": [
+      1000900,
+      1000500
+    ],
+    "prior_accepted": 1,
+    "prior_rejected_bytes": 7,
+    "current_accepted": 2,
+    "current_rejected_bytes": 0,
+    "receipt": "status-batch-arm-validation.json"
+  },
+  "timestamp_arithmetic_vectors": 128,
+  "host_busy_controller": {
+    "native_priority": 2,
+    "delay_us": 30000,
+    "sensor_starts": 2
+  },
+  "host_three_close_bursts": {
+    "accepted": 120,
+    "receipts": 120,
+    "responses": 120,
+    "pending": 0,
+    "verify": 1,
+    "report_commands": 125
+  },
+  "negative_priority_receipt": "slow-status-priority4-negative.log",
+  "negative_capacity_receipt": "slow-status-capacity64-negative.log",
+  "fast_exact_parser": "Removed after actual1b91 failed S3; existing bounded byte parser retained.",
+  "same_mcu_clock_uart_tick_stimulus_and_sensor_period": true,
+  "current_wokwi": "MEASURED_S3_UART_FLASH_PASS_TIMING_LIMITS_REMAIN",
+  "mcu_timing_claim": false,
+  "current_wokwi_evidence": "wokwi-9824-vcd/evidence.json",
+  "measurement_scope": "The result field remains a local regression verdict; actual Wokwi timing limits are recorded separately."
+}

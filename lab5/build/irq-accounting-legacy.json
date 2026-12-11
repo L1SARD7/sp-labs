@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "domain": "ACTUAL_ARM_CLOCK_AND_LOCKS_WITH_MODELED_MMIO_NOT_WOKWI",
+  "build_id": [
+    "src-415dfdca13d9"
+  ],
+  "elf_sha256": "2d75de6461541ef6f997cf9ac90b22806cc2e6364dd6595dcbd0ff07259ae7d6",
+  "cases": [
+    "nested_irq_from_task",
+    "nested_irq_from_idle",
+    "boot_tick_advances_both_clocks_before_scheduler",
+    "fatal_decimal_ids_keep_complete_end_marker"
+  ],
+  "observations": [
+    {
+      "case": "nested_irq_from_task",
+      "arm_instructions": 433,
+      "lock_calls": 7
+    },
+    {
+      "case": "nested_irq_from_idle",
+      "arm_instructions": 443,
+      "lock_calls": 7
+    }
+  ],
+  "measured_wokwi_throughput": false
+}

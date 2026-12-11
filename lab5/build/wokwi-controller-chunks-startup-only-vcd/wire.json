@@ -1,0 +1,40 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "controller-chunks.vcd",
+  "sha256": "addefc39764317ac8dcc1d04272b83d505117b3375d568a6f57f60288986fb51",
+  "duration_s": 14.063548875,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 1,
+    "REACT": 1,
+    "IMU_TASK": 1,
+    "LONG_TASK": 1,
+    "DISPATCH_TOGGLE": 9,
+    "UART_TX": 988,
+    "STRESS_EN": 1,
+    "UART_FLOOD": 1
+  },
+  "flood_decoded_bytes": 0,
+  "flood_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "batches": [],
+  "tx_decoded_bytes": 157,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-b5287c9949a9"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {},
+  "verify_lines": [],
+  "fatal_lines": [],
+  "report_blocks": []
+}

@@ -1,0 +1,10 @@
+BOOT lab=5 build=src-203d4484158a clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+DIAG_READY a=8 b=0 c=0
+run
+ERROR: use English.
+> PROBE_LATENCY a=26092 b=4 c=0
+DIAG_DONE
+run
+CMD received="run"
+> PROBE_LATENCY a=25908 b=4 c=0
+DIAG_DONE

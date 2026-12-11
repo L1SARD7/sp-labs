@@ -1,0 +1,48 @@
+{
+  "source_attachment": "lr5-metrics(2).vcd",
+  "library_file_id": "libfile_8a7e11e711508191875d3c2f90629cee",
+  "sha256": "956f4b987f2861063a3239dec3d63c20df12f6e1524f926dea612a7fe87b5108",
+  "firmware_build_id": "src-5104b3e62993",
+  "domain": "ACTUAL_WOKWI_GPIO_AND_UART",
+  "closed_imu_request_pulses": 140,
+  "steady_start_gaps_us": {
+    "n": 119,
+    "min": 997963.75,
+    "median": 999979.25,
+    "avg": 999979.8235294118,
+    "max": 1001996.75
+  },
+  "read_wall_us_excluding_initialization": {
+    "n": 139,
+    "min": 21877.75,
+    "median": 25645.25,
+    "avg": 25309.04676258993,
+    "max": 29704.5
+  },
+  "uart_report": {
+    "window_us": 87065397,
+    "imu": {
+      "n": 105,
+      "min_us": 20318,
+      "avg_us": 23313,
+      "max_us": 27652
+    },
+    "imu_jitter": {
+      "n": 104,
+      "min_us": 2338,
+      "max_us": 982018,
+      "avg_abs_us": 811671,
+      "missed": 4221
+    }
+  },
+  "save_verify_ok": true,
+  "fatal_in_capture": false,
+  "inference": "Transition to ~1s pacing begins around the first NTC interval; the exact internal cause is not exposed by these eight channels.",
+  "new_policy": "Rearm IMU only when entering idle after BUS_DONE; skip past nominal slots without catch-up burst.",
+  "new_policy_wokwi_verification": "FAIL on timer-only src-19371acf1b3e:60 IMU samples in60000900us, missed2891, Ready id25 after DONE",
+  "current_bsp_change": {
+    "build_id": "src-74fb72ae5e91",
+    "change": "logical mask / ISR tracking / deferred kernel tick",
+    "target_wokwi_verification": "NOT_RUN"
+  }
+}

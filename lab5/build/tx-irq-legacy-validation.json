@@ -1,0 +1,7 @@
+{
+  "result": "BASELINE_MEASURED",
+  "domain": "LINKED_ARM_WITH_MODELED_MMIO_NOT_WOKWI",
+  "elf_sha256": "9a80aee7820033e912723c7a0e4e8fff62affa60941ef8b71f2214aff47cb834",
+  "txe_arm_instructions": 351,
+  "txe_bsp_lock_calls": 4
+}

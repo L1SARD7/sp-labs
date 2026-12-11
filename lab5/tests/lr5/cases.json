@@ -1,0 +1,443 @@
+{
+  "smoke": {
+    "scenario": "tests/lr5/smoke.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/smoke.json",
+    "require": [
+      "BOOT lab=5 ",
+      "framework=QP/C-8\\.1\\.6",
+      "SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK",
+      "SAVE .*status=OK generation=1",
+      "SAVED status=OK generation=1 records=0",
+      "END_REPORT",
+      "END_TASKS",
+      "END_QSTAT",
+      "rx_bytes=59\\b",
+      "COUNTS commands=8 .*rx_dropped=0 rx_ore=0",
+      "saves=1\\b"
+    ],
+    "kind": "smoke",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "baseline-s1": {
+    "scenario": "tests/lr5/baseline-s1.yaml",
+    "variant": "normal",
+    "diagram": "diagram.json",
+    "require": [
+      "END_REPORT",
+      "DONE suite_finished=1",
+      "SAVED status=OK"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000,
+    "lab4_scenario": "tests/lr5/baseline-s1-lab4.yaml",
+    "qp_scenario": "tests/lr5/baseline-s1-qp.yaml"
+  },
+  "baseline-s2": {
+    "scenario": "tests/lr5/baseline-s2.yaml",
+    "variant": "normal",
+    "diagram": "diagram.json",
+    "require": [
+      "END_REPORT",
+      "DONE suite_finished=1",
+      "SAVED status=OK"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000,
+    "lab4_scenario": "tests/lr5/baseline-s2-lab4.yaml",
+    "qp_scenario": "tests/lr5/baseline-s2-qp.yaml"
+  },
+  "baseline-s3": {
+    "scenario": "tests/lr5/baseline-s3.yaml",
+    "variant": "normal",
+    "diagram": "diagram.json",
+    "require": [
+      "END_REPORT",
+      "DONE suite_finished=1",
+      "SAVED status=OK"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000,
+    "lab4_scenario": "tests/lr5/baseline-s3-lab4.yaml",
+    "qp_scenario": "tests/lr5/baseline-s3-qp.yaml"
+  },
+  "tick200-s3": {
+    "scenario": "tests/lr5/tick200-s3.yaml",
+    "variant": "tick200",
+    "diagram": "tests/diagrams/tick200-s3.json",
+    "require": [
+      "END_REPORT",
+      "DONE suite_finished=1",
+      "SAVED status=OK",
+      "kernel_tick_hz=200\\b"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000,
+    "lab4_scenario": "tests/lr5/tick200-s3-lab4.yaml",
+    "qp_scenario": "tests/lr5/tick200-s3-qp.yaml"
+  },
+  "frequency-20": {
+    "scenario": "tests/lr5/frequency-20.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/frequency.json",
+    "require": [
+      "imu_period_us=20000",
+      "END_REPORT",
+      "DONE suite_finished=1"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000
+  },
+  "frequency-10": {
+    "scenario": "tests/lr5/frequency-10.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/frequency.json",
+    "require": [
+      "imu_period_us=10000",
+      "END_REPORT",
+      "DONE suite_finished=1"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000
+  },
+  "frequency-5": {
+    "scenario": "tests/lr5/frequency-5.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/frequency.json",
+    "require": [
+      "imu_period_us=5000",
+      "END_REPORT",
+      "DONE suite_finished=1"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000
+  },
+  "frequency-2": {
+    "scenario": "tests/lr5/frequency-2.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/frequency.json",
+    "require": [
+      "imu_period_us=2000",
+      "END_REPORT",
+      "DONE suite_finished=1"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000
+  },
+  "frequency-1": {
+    "scenario": "tests/lr5/frequency-1.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/frequency.json",
+    "require": [
+      "imu_period_us=1000",
+      "END_REPORT",
+      "DONE suite_finished=1"
+    ],
+    "kind": "baseline",
+    "expected_fatal": "",
+    "timeout_ms": 90000
+  },
+  "impact-s1": {
+    "scenario": "tests/lr5/impact-s1.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/impact.json",
+    "require": [
+      "LOG_END",
+      "RECORD .*type=IMPACT",
+      "SAVED status=OK"
+    ],
+    "kind": "functional",
+    "expected_fatal": "",
+    "timeout_ms": 90000
+  },
+  "impact-s3": {
+    "scenario": "tests/lr5/impact-s3.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/impact.json",
+    "require": [
+      "LOG_END",
+      "RECORD .*type=IMPACT",
+      "SAVED status=OK"
+    ],
+    "kind": "functional",
+    "expected_fatal": "",
+    "timeout_ms": 90000
+  },
+  "sda-fault": {
+    "scenario": "tests/lr5/sda-fault.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/sda.json",
+    "require": [
+      "MPU_FAULT",
+      "MPU_RECOVERED",
+      "END_REPORT"
+    ],
+    "kind": "functional",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "scl-fault": {
+    "scenario": "tests/lr5/scl-fault.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/scl.json",
+    "require": [
+      "MPU_FAULT",
+      "MPU_RECOVERED",
+      "END_REPORT"
+    ],
+    "kind": "functional",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "startup-bus": {
+    "scenario": "tests/lr5/startup-bus.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/startup-bus.json",
+    "require": [
+      "MPU_FAULT",
+      "MPU_RECOVERED",
+      "END_REPORT"
+    ],
+    "kind": "functional",
+    "expected_fatal": "",
+    "timeout_ms": 15000
+  },
+  "ring": {
+    "scenario": "tests/lr5/ring.yaml",
+    "variant": "normal",
+    "diagram": "diagram.json",
+    "require": [
+      "LOG_BEGIN count=32",
+      "LOG_END",
+      "SAVED status=OK"
+    ],
+    "kind": "functional",
+    "expected_fatal": "",
+    "timeout_ms": 25000
+  },
+  "trace": {
+    "scenario": "tests/lr5/trace.yaml",
+    "variant": "trace",
+    "diagram": "tests/diagrams/qp-trace.json",
+    "require": [
+      "RUN scenario=S3"
+    ],
+    "kind": "trace",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "late": {
+    "scenario": "tests/lr5/late.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/smoke.json",
+    "require": [
+      "OP_TIMEOUT cancelled=1",
+      "LATE_IGNORED",
+      "SAVED status=OK generation=2"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "owner": {
+    "scenario": "tests/lr5/owner.yaml",
+    "variant": "owner",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "mutex": {
+    "scenario": "tests/lr5/mutex.yaml",
+    "variant": "mutex",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE",
+      "MUTEX_PI base=1 inherited_max=3 after_release=1"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "logger-block": {
+    "scenario": "tests/lr5/logger-block.yaml",
+    "variant": "logger-block",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE",
+      "ALARM_LATENCY"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "bus-block": {
+    "scenario": "tests/lr5/bus-block.yaml",
+    "variant": "bus-block",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "chunks": {
+    "scenario": "tests/lr5/chunks.yaml",
+    "variant": "chunks",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "long-rtc": {
+    "scenario": "tests/lr5/long-rtc.yaml",
+    "variant": "long-rtc",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "controller-chunks": {
+    "scenario": "tests/lr5/controller-chunks.yaml",
+    "variant": "controller-chunks",
+    "diagram": "tests/diagrams/qp-auto-probe.json",
+    "require": [
+      "DIAG_DONE",
+      "PROBE_LATENCY"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000,
+    "extra_chips": [
+      {
+        "name": "lr5-auto-probe",
+        "binary": "tests/chips/lr5-auto-probe.chip.wasm"
+      }
+    ]
+  },
+  "controller-rtc": {
+    "scenario": "tests/lr5/controller-rtc.yaml",
+    "variant": "controller-rtc",
+    "diagram": "tests/diagrams/qp-auto-probe.json",
+    "require": [
+      "DIAG_DONE",
+      "PROBE_LATENCY"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000,
+    "extra_chips": [
+      {
+        "name": "lr5-auto-probe",
+        "binary": "tests/chips/lr5-auto-probe.chip.wasm"
+      }
+    ]
+  },
+  "queue-strict": {
+    "scenario": "tests/lr5/queue-strict.yaml",
+    "variant": "queue-strict",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [],
+    "kind": "negative-control",
+    "expected_fatal": "FATAL qp module=qf_port id=630",
+    "timeout_ms": 20000
+  },
+  "queue-margin": {
+    "scenario": "tests/lr5/queue-margin.yaml",
+    "variant": "queue-margin",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE",
+      "OVERFLOW accepted=3 lost=47 handled=3"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "pool-strict": {
+    "scenario": "tests/lr5/pool-strict.yaml",
+    "variant": "pool-strict",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [],
+    "kind": "negative-control",
+    "expected_fatal": "FATAL qp module=qf_dyn id=630",
+    "timeout_ms": 20000
+  },
+  "pool-margin": {
+    "scenario": "tests/lr5/pool-margin.yaml",
+    "variant": "pool-margin",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE",
+      "OVERFLOW accepted=1 lost=49 handled=1 pool_free=1"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "starve": {
+    "scenario": "tests/lr5/starve.yaml",
+    "variant": "starve",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [
+      "DIAG_DONE"
+    ],
+    "kind": "diagnostic",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "stack": {
+    "scenario": "tests/lr5/stack.yaml",
+    "variant": "stack",
+    "diagram": "tests/diagrams/qp-diagnostic.json",
+    "require": [],
+    "kind": "negative-control",
+    "expected_fatal": "FATAL qp module=stack_overflow",
+    "timeout_ms": 20000
+  },
+  "power-cut": {
+    "scenario": "tests/lr5/power-cut.yaml",
+    "variant": "power-cut",
+    "diagram": "tests/diagrams/smoke.json",
+    "require": [
+      "SAVED status=OK generation=1 records=1"
+    ],
+    "kind": "reset-during-program",
+    "expected_fatal": "",
+    "timeout_ms": 20000
+  },
+  "soak": {
+    "scenario": "tests/lr5/soak.yaml",
+    "variant": "normal",
+    "diagram": "tests/diagrams/soak.json",
+    "require": [
+      "END_REPORT",
+      "DONE suite_finished=1",
+      "SAVED status=OK"
+    ],
+    "kind": "soak",
+    "expected_fatal": "",
+    "timeout_ms": 3700000,
+    "lab4_scenario": "tests/lr5/soak-lab4.yaml",
+    "qp_scenario": "tests/lr5/soak-qp.yaml"
+  }
+}

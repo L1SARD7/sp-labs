@@ -1,0 +1,11 @@
+BOOT lab=5 build=HOST_LOGIC release=rebuilt domain=HOST_LOGIC framework=QP/C-8.1.6 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=55906 domain=HOST_LOGIC
+CONSOLE_READY input_echo=ON backspace=ON
+> CMD received="auto off"
+> CMD received="period 20"
+> CMD received="save"
+> EVENT seq=1 t_ms=213 type=IMPACT value=2200 crc=OK
+HOST_STATUS_PREEMPT native_priority=4 delay_us=30000 sensor_starts=0
+qp-product: tests/host/qp_product.c:60: __wrap_text_start: Assertion `starts>=1' failed.
+

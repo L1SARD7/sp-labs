@@ -1,0 +1,217 @@
+s3
+CMD received="s3"
+> RUN scenario=S3 seconds=60 t_us=5800077660 domain=Wokwi
+CMD received="satus"
+> CMD received="atus"
+> EVT t_us=5800702909 event_us=5800682254 latency_us=20655 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+STATUS t_us=5801078154 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5802079806 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5803079804 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5804078979 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5800673582 duration_us=3805946 status=OK generation=7
+CMD received="statusstatus"
+> CMD received="atsstatus"
+> HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5804641321 event_us=5804639126 latency_us=2195 name=probe_reaction source=PA9
+STATUS t_us=5805077941 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5806078919 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5807079811 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5808079986 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5804575944 duration_us=3921850 status=OK generation=8
+CMD received="status"
+> CMD received="aus"
+> STATUS t_us=5808597207 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5808630902 event_us=5808621490 latency_us=9412 name=probe_reaction source=PA9
+STATUS t_us=5809078861 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5810078863 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5811081159 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5812079814 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5808565884 duration_us=3916105 status=OK generation=9
+CMD received="status"
+> CMD received="aus"
+> STATUS t_us=5812650871 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5812685508 event_us=5812682938 latency_us=2570 name=probe_reaction source=PA9
+STATUS t_us=5813079946 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5814081160 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5815077966 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5816078993 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5812615683 duration_us=4078038 status=OK generation=10
+CMD received="status"
+> CMD received="atu"
+> STATUS t_us=5816804923 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5816823498 event_us=5816807763 latency_us=15735 name=probe_reaction source=PA9
+STATUS t_us=5817077945 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5818078907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5819080071 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5820078982 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5816767963 duration_us=3929645 status=OK generation=11
+CMD received="status"
+> CMD received="atusstatus"
+> STATUS t_us=5820846982 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5820899312 event_us=5820898413 latency_us=899 name=probe_reaction source=PA9
+STATUS t_us=5821078978 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5822079052 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5823078978 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5824078981 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5820812941 duration_us=3569685 status=OK generation=12
+CMD received="status"
+> CMD received="aus"
+> EVT t_us=5824489567 event_us=5824471026 latency_us=18541 name=probe_reaction source=PA9
+STATUS t_us=5824510948 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+STATUS t_us=5825077944 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5826077946 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5827079967 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5828079954 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5824458737 duration_us=4042869 status=OK generation=13
+CMD received="status"
+> CMD received="atus"
+> STATUS t_us=5828608883 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5828645755 event_us=5828642541 latency_us=3214 name=probe_reaction source=PA9
+STATUS t_us=5829078924 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5830078554 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5831078980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5828573898 duration_us=3405801 status=OK generation=14
+CMD received="status"
+> CMD received="atsstatus"
+> STATUS t_us=5832102719 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=5832112224 event_us=5832081040 latency_us=31184 name=probe_reaction source=PA9
+STATUS t_us=5832129759 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+STATUS t_us=5833079159 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5834079945 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5835081558 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5832071933 duration_us=3843033 status=OK generation=15
+CMD received="status"
+> CMD received="aus"
+> STATUS t_us=5836041366 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5836065896 event_us=5836053633 latency_us=12263 name=probe_reaction source=PA9
+STATUS t_us=5836089671 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5837079803 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5838078993 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5839078887 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5836009522 duration_us=3782568 status=OK generation=16
+CMD received="satus"
+> CMD received="atus"
+> HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5839938809 event_us=5839936703 latency_us=2106 name=probe_reaction source=PA9
+STATUS t_us=5840077933 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5841078908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5842079966 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5843077940 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5839861682 duration_us=3819119 status=OK generation=17
+CMD received="sttus"
+> CMD received="atus"
+> HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5843812742 event_us=5843805523 latency_us=7219 name=probe_reaction source=PA9
+STATUS t_us=5844079966 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5845078916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5846078980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5847077967 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5843753995 duration_us=3687605 status=OK generation=18
+CMD received="satus"
+> CMD received="atus"
+> HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5847567734 event_us=5847559072 latency_us=8662 name=probe_reaction source=PA9
+STATUS t_us=5848080994 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5849077954 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5850080857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5851079959 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5847509928 duration_us=3774141 status=OK generation=19
+CMD received="statu"
+> CMD received="atus"
+> EVT t_us=5851395737 event_us=5851368795 latency_us=26942 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+STATUS t_us=5852080579 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5853077958 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5854077969 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5855079964 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5851359766 duration_us=3881731 status=OK generation=20
+CMD received="status"
+> CMD received="atu"
+> STATUS t_us=5855345972 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+EVT t_us=5855375969 event_us=5855360246 latency_us=15723 name=probe_reaction source=PA9
+STATUS t_us=5856078982 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5857077950 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5858079811 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=5855311941 duration_us=3625850 status=OK generation=21
+CMD received="status"
+> CMD received="aus"
+> STATUS t_us=5859039840 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+HELP status log stats save verify s1/s2/s3 suite auto off period fault soak tasks qstat os bench
+STATUS t_us=5859079830 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVT t_us=5859098910 event_us=5859095738 latency_us=3172 name=probe_reaction source=PA9
+REPORT build=src-74fb72ae5e91 scenario=S3 window_us=60001762 imu_period_us=20000
+STAT name=imu n=1410 min_us=16961 avg_us=25923 max_us=49767
+STAT name=ntc n=60 min_us=2870 avg_us=6432 max_us=11816
+STAT name=lid n=25286 min_us=0 avg_us=235 max_us=10537
+STAT name=command n=32 min_us=977 avg_us=7471 max_us=15832
+STAT name=storage n=15 min_us=3405801 avg_us=3805599 max_us=4078038
+STAT name=event n=16 min_us=4675 avg_us=11666 max_us=18902
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=16 min_us=899 avg_us=11280 max_us=31184
+STAT name=command_latency n=32 min_us=28727 avg_us=41310 max_us=78402
+JITTER name=imu n=1409 min_us=3536 max_us=124068 avg_abs_us=22542 missed=1588
+HIST name=imu 0 0 2 639 754 14
+JITTER name=ntc n=59 min_us=-87186 max_us=83808 avg_abs_us=12694 missed=0
+HIST name=ntc 2 6 13 32 6 0
+LOAD busy_us=59826821 window_us=60001762 permille=997
+MEM stack_used=472 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=3956 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=32 rx_dropped=3664 rx_ore=0 probes=16 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=15
+STARTUP first_imu_us=175669 first_ntc_us=171568
+END_REPORT
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+RUN scenario=S1 seconds=0 t_us=5860413504 domain=Wokwi
+SAVE t_us=5859005980 duration_us=4607523 status=OK generation=22
+SAVE t_us=5863685772 duration_us=3262096 status=OK generation=23
+verify
+CMD received="verify"
+> SAVED status=OK generation=23 records=0
+tasks
+CMD received="tasks"
+> TASK name=Logger priority=1 state=2 runtime_us=12782549 permille=2 stack_reserved_bytes=704 stack_free_min_bytes=108
+TASK name=Console priority=4 state=0 runtime_us=1634123 permille=0 stack_reserved_bytes=704 stack_free_min_bytes=244
+TASK name=Sensor priority=3 state=1 runtime_us=655117864 permille=109 stack_reserved_bytes=576 stack_free_min_bytes=156
+TASK name=Controller priority=4 state=1 runtime_us=2644524605 permille=440 stack_reserved_bytes=896 stack_free_min_bytes=192
+TASK name=Bus priority=4 state=2 runtime_us=1522116631 permille=253 stack_reserved_bytes=576 stack_free_min_bytes=204
+TASK name=IDLE priority=0 state=1 runtime_us=1172996984 permille=195 stack_reserved_bytes=320 stack_free_min_bytes=236
+HEAP total=0
+OS_COUNTS at_us=6009263624 native_total_us=6009113605 kernel_tick_hz=1000 irq_us=1545572995 tx_dropped=0 clock_backsteps=128413 defer=1762351
+OS_STAT name=tick_body n=4246436 min_us=146 avg_us=284 max_us=4332
+OS_STARTUP scheduler_begin_us=123302 first_task_us=123969 bootstrap_us=667
+END_TASKS
+qstat
+CMD received="qstat"
+> QUEUE prio=1 max_used=1 capacity=6 used=1
+QUEUE prio=2 max_used=2 capacity=12 used=0
+QUEUE prio=3 max_used=3 capacity=6 used=0
+QUEUE prio=4 max_used=4 capacity=12 used=0
+QUEUE prio=5 max_used=1 capacity=6 used=0
+POOL id=1 min_free=5 free=5 used=3
+POOL id=2 min_free=0 free=2 used=0
+POOL id=3 min_free=2 free=4 used=0
+POOL id=4 min_free=0 free=1 used=0
+OS_STAT name=rtc n=6222 min_us=0 avg_us=13443 max_us=429803 ao=1
+OS_STAT name=rtc n=720 min_us=0 avg_us=1165 max_us=15881 ao=2
+OS_STAT name=rtc n=328746 min_us=0 avg_us=10658 max_us=208368 ao=3
+OS_STAT name=rtc n=2869356 min_us=0 avg_us=320 max_us=52062 ao=4
+OS_STAT name=rtc n=1557067 min_us=0 avg_us=1230 max_us=17004 ao=5
+LOST lines=3664 logs=0 probes=0 echo=0
+END_QSTAT
+DEFER Logger min_free=3 capacity=3

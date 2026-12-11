@@ -1,0 +1,98 @@
+BOOT lab=5 build=src-9824e92b48cf clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0 framework=QP/C-8.1.6
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=399409 domain=Wokwi
+CONSOLE_READY input_echo=ON backspace=ON
+> ay it  uto off
+ERROR: use English.
+> atu  uto off
+CMD received="auto off"
+> period 20
+CMD received="period 20"
+> status
+CMD received="status"
+> STATUS t_us=23905463 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+fault neck
+CMD received="fault neck"
+> ERROR: see README
+fault nacl k
+CMD received="fault nack"
+> INJECTION duration_ms=3000 status=NACK
+EVENT seq=1 t_ms=39202 type=MPU_FAULT value=1 crc=OK
+EVENT seq=2 t_ms=42173 type=MPU_RECOVERED value=0 crc=OK
+fault timeout
+CMD received="fault timeout"
+> INJECTION duration_ms=3000 status=TIMEOUT
+EVENT seq=3 t_ms=55902 type=MPU_FAULT value=2 crc=OK
+EVENT seq=4 t_ms=58973 type=MPU_RECOVERED value=0 crc=OK
+status
+CMD received="status"
+> STATUS t_us=64224256 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+log
+CMD received="log"
+> LOG_BEGIN count=4
+RECORD seq=1 t_ms=39202 type=MPU_FAULT value=1 crc=OK
+RECORD seq=2 t_ms=42173 type=MPU_RECOVERED value=0 crc=OK
+RECORD seq=3 t_ms=55902 type=MPU_FAULT value=2 crc=OK
+RECORD seq=4 t_ms=58973 type=MPU_RECOVERED value=0 crc=OK
+LOG_END
+save
+CMD received="save"
+> SAVE t_us=68792810 duration_us=873769 status=OK generation=1
+verufy   iy fy
+CMD received="verify"
+> SAVED status=OK generation=1 records=4
+stats
+CMD received="stats"
+> REPORT build=src-9824e92b48cf scenario=S1 window_us=79474303 imu_period_us=20000
+STAT name=imu n=3731 min_us=2264 avg_us=7679 max_us=9231
+STAT name=ntc n=79 min_us=1775 avg_us=2786 max_us=3302
+STAT name=lid n=10514 min_us=72 avg_us=79 max_us=492
+STAT name=command n=10 min_us=49 avg_us=4174 max_us=11748
+STAT name=storage n=1 min_us=873769 avg_us=873769 max_us=873769
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=12 min_us=754605 avg_us=3254194 max_us=6069425
+JITTER name=imu n=2753 min_us=-5866 max_us=90878 avg_abs_us=1777 missed=240
+HIST name=imu 2646 28 18 2 59 0
+JITTER name=ntc n=78 min_us=-4475 max_us=1303 avg_abs_us=517 missed=0
+HIST name=ntc 4 68 6 0 0 0
+LOAD busy_us=50496033 window_us=79474303 permille=635
+MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=129 journal_bytes=776 snapshot_bytes=792
+COUNTS commands=12 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=63 oversized_commands=0 saves=1
+STARTUP first_imu_us=142584 first_ntc_us=141892
+END_REPORT
+ts asks
+CMD received="tasks"
+> TASK name=Logger priority=1 state=2 runtime_us=859452 permille=10 stack_reserved_bytes=704 stack_free_min_bytes=92
+TASK name=Console priority=2 state=0 runtime_us=112795 permille=1 stack_reserved_bytes=632 stack_free_min_bytes=244
+TASK name=Sensor priority=3 state=2 runtime_us=7756196 permille=92 stack_reserved_bytes=576 stack_free_min_bytes=196
+TASK name=Controller priority=2 state=2 runtime_us=9274435 permille=110 stack_reserved_bytes=896 stack_free_min_bytes=180
+TASK name=Bus priority=4 state=2 runtime_us=26627561 permille=318 stack_reserved_bytes=576 stack_free_min_bytes=232
+TASK name=IDLE priority=0 state=1 runtime_us=39145878 permille=467 stack_reserved_bytes=320 stack_free_min_bytes=236
+HEAP total=0
+OS_COUNTS at_us=83830340 native_total_us=83705591 kernel_tick_hz=1000 irq_us=13459329 tx_dropped=0 clock_backsteps=169 defer=8257
+OS_STAT name=tick_body n=75468 min_us=67 avg_us=113 max_us=425
+OS_STARTUP scheduler_begin_us=122901 first_task_us=123613 bootstrap_us=712
+END_TASKS
+qstat
+CMD received="qstat"
+> QUEUE prio=1 max_used=1 capacity=6 used=0
+QUEUE prio=2 max_used=2 capacity=12 used=0
+QUEUE prio=3 max_used=2 capacity=6 used=0
+QUEUE prio=4 max_used=4 capacity=12 used=2
+QUEUE prio=5 max_used=1 capacity=6 used=0
+POOL id=1 min_free=4 free=8 used=0
+POOL id=2 min_free=1 free=2 used=0
+POOL id=3 min_free=1 free=3 used=1
+POOL id=4 min_free=0 free=1 used=0
+OS_STAT name=rtc n=590 min_us=245 avg_us=2443 max_us=38511 ao=1
+OS_STAT name=rtc n=129 min_us=79 avg_us=840 max_us=11872 ao=2
+OS_STAT name=rtc n=8697 min_us=0 avg_us=3827 max_us=10985 ao=3
+OS_STAT name=rtc n=16050 min_us=43 avg_us=159 max_us=13365 ao=4
+OS_STAT name=rtc n=16526 min_us=48 avg_us=1470 max_us=3300 ao=5
+LOST lines=0 logs=0 probes=0 echo=0
+END_QSTAT
+DEFER Logger min_free=3 capacity=3

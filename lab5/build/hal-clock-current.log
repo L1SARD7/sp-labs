@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "domain": "ACTUAL_ARM_COUNTFLAG_AND_HAL_WITH_MODELED_MMIO_NOT_WOKWI",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "cases": [
+    "twenty_four_sampled_wraps_advance_hal_without_systick_exception",
+    "delayed_systick_after_consumed_flag_does_not_double_increment",
+    "ordinary_systick_and_repeated_reads_count_one_wrap",
+    "hal_32bit_wrap_preserves_64bit_microseconds"
+  ],
+  "counter_limit": "COUNTFLAG retains one pending wrap; assumes at least one clock observation per hardware period. Multiple wholly unobserved wraps cannot be reconstructed."
+}

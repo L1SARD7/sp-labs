@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "domain": "ARM_INSTRUCTION_EMULATION_WITH_MODELED_UART_AND_EVENT_SINK",
+  "build_id": "src-9824e92b48cf",
+  "cases": [
+    "first_frame_preserves_all_irq_enable_bits_and_primask",
+    "yield_requested_before_irq_tracking_ends",
+    "uart_already_disabled_stays_disabled",
+    "visible_before_enter_no_spurious_completion",
+    "single_command_for_crlf",
+    "backspace_edits_input_and_screen",
+    "clear_line_and_uppercase_normalization",
+    "echo_follows_intact_report_frame",
+    "pending_echo_and_newline_finish_before_reply",
+    "maximum_input_line_during_output",
+    "bounded_echo_overflow_preserves_command_and_next_frame",
+    "fixture_uart_does_not_echo"
+  ],
+  "mcu_timing_test": false
+}

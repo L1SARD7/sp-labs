@@ -1,0 +1,11 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_PHYSICAL_EDGE_MEASUREMENT",
+  "logger_busy_spans": [
+    {
+      "start_ns": 9196367025,
+      "end_ns": 9200124750,
+      "duration_us": 3757.725
+    }
+  ],
+  "scope": "Full Logger workload pulse; the CANCEL post itself has no dedicated GPIO."
+}

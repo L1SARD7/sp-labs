@@ -1,0 +1,68 @@
+{
+  "domain": "ACTUAL_WOKWI_NOT_CURRENT_BUILD",
+  "source_library_file_id": "libfile_41f2854033d48191ada2734c3cd2261b",
+  "source_name": "lr5-metrics(7).vcd",
+  "source_sha256": "936c0b8fdcbb7b0ef9130eb55b0db71460bd7e6112c2b5e440344b1a33184173",
+  "actual": {
+    "build_id": "src-0f18b2dd04f0",
+    "evidence": "wokwi-0f18-vcd/wire.json",
+    "result": "FAIL_IMU_TIMING_REQUIREMENTS",
+    "functional_s3_completed": true,
+    "fatal": false,
+    "window_us": 60005084,
+    "wire_packets": 33,
+    "wire_status_requests": 1320,
+    "wire_framing_errors": 0,
+    "accepted_test_status_requests": 1320,
+    "status_receipts_and_responses": 1320,
+    "imu_n": 2933,
+    "imu_missed": 33,
+    "imu_count_deficit_vs_3000": 67,
+    "imu_max_report_jitter_us": 43960,
+    "load_permille": 992,
+    "rx_bytes": 9243,
+    "rx_dropped": 0,
+    "rx_ore": 0,
+    "successful_saves_in_report": 32,
+    "successful_s3_saves_including_after_DONE": 34,
+    "successful_saves_after_DONE": 2,
+    "last_verify_generation": 34,
+    "last_verify_records": 0,
+    "storage_max_us_in_report": 1825411,
+    "probe_latency_max_us_in_report": 17579,
+    "command_latency_max_us_in_report": 25102,
+    "physical_stress_windows": [
+      {
+        "start_ns": 13533763750,
+        "end_ns": 73539888750,
+        "duration_s": 60.006125,
+        "imu_start_edges": 2933,
+        "imu_start_gap_us_min_median_max": [
+          14597.075,
+          19999.125,
+          63959.0
+        ]
+      }
+    ],
+    "stack_min_free_bytes": {
+      "Logger": 92,
+      "Console": 120,
+      "Sensor": 180,
+      "Controller": 232,
+      "Bus": 196,
+      "IDLE": 236
+    },
+    "native_console_priority": 2,
+    "native_sensor_priority": 3,
+    "clock_backsteps": 1980,
+    "tick_defer_count": 17636,
+    "lost_lines_logs_probes_echo": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "tx_decoder_note": "Initial low at0ns yields one pre-initialization framing candidate; no later TX framing errors. All flood packets decode cleanly.",
+  "interpretation": "All1320 requests have receipts and responses.34S3 saves complete,32before REPORT and2after DONE; VERIFY34OK. Report missed33 and deficit67are distinct observations. Physical2933starts in60.006125s, maxgap63.959ms. Long gaps cluster around SAVE starts; this alone does not prove an internal root cause. Different SAVE-triggered packet counts prevent equal-workload attribution."
+}

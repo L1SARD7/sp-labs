@@ -1,0 +1,4 @@
+{
+  "name": "LR5 probe after 5 ms",
+  "pins": ["GO", "GND", "OUT"]
+}

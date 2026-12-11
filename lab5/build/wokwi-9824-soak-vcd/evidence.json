@@ -1,0 +1,388 @@
+{
+  "result": "PASS_HOURLY_S2_FUNCTIONAL_AND_ZERO_MISSED_SAMPLING",
+  "domain": "ACTUAL_WOKWI_NORMAL_S2_SINGLE_CAPTURE_WITH_SAME_INSTANCE_POSTCHECKS",
+  "source_library_file_id": "libfile_34e212c12be88191881e578c6bd513ef",
+  "source_name": "lr5-soak.vcd",
+  "source_sha256": "b5137f96a0c99c2a2867f991c4c78b7bf0b4ccc1bd01f98bbee65c434ea6be1f",
+  "duration_s": 4609.94156475,
+  "build_id": "src-9824e92b48cf",
+  "elf_sha256": "9ec9f3241a034472c593e9190936b4d2910b5d63a7fb40a417ee8c354b757ef2",
+  "hourly_soak": true,
+  "requested_seconds": 3600,
+  "full_report": true,
+  "done": true,
+  "boot_count": 1,
+  "report": {
+    "header": "REPORT build=src-9824e92b48cf scenario=S2 window_us=3600000998 imu_period_us=20000",
+    "stats": {
+      "imu": {
+        "n": 180000,
+        "min_us": 7210,
+        "avg_us": 7436,
+        "max_us": 10308
+      },
+      "ntc": {
+        "n": 3600,
+        "min_us": 2084,
+        "avg_us": 2474,
+        "max_us": 3712
+      },
+      "lid": {
+        "n": 356413,
+        "min_us": 0,
+        "avg_us": 81,
+        "max_us": 12420
+      },
+      "command": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "storage": {
+        "n": 359,
+        "min_us": 821713,
+        "avg_us": 851556,
+        "max_us": 884311
+      },
+      "event": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "uart_tx": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "loop_work": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "loop_period": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "probe_latency": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "command_latency": {
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      }
+    },
+    "jitter": {
+      "imu": {
+        "n": 179999,
+        "min_us": -4124,
+        "max_us": 4058,
+        "avg_abs_us": 54,
+        "missed": 0
+      },
+      "ntc": {
+        "n": 3599,
+        "min_us": -590,
+        "max_us": 589,
+        "avg_abs_us": 256,
+        "missed": 0
+      }
+    },
+    "hist": {
+      "imu": [
+        165527,
+        11568,
+        2904,
+        0,
+        0,
+        0
+      ],
+      "ntc": [
+        1413,
+        2186,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "lines": [
+      "REPORT build=src-9824e92b48cf scenario=S2 window_us=3600000998 imu_period_us=20000",
+      "STAT name=imu n=180000 min_us=7210 avg_us=7436 max_us=10308",
+      "STAT name=ntc n=3600 min_us=2084 avg_us=2474 max_us=3712",
+      "STAT name=lid n=356413 min_us=0 avg_us=81 max_us=12420",
+      "STAT name=command n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=storage n=359 min_us=821713 avg_us=851556 max_us=884311",
+      "STAT name=event n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=uart_tx n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0",
+      "STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0",
+      "JITTER name=imu n=179999 min_us=-4124 max_us=4058 avg_abs_us=54 missed=0",
+      "HIST name=imu 165527 11568 2904 0 0 0",
+      "JITTER name=ntc n=3599 min_us=-590 max_us=589 avg_abs_us=256 missed=0",
+      "HIST name=ntc 1413 2186 0 0 0 0",
+      "LOAD busy_us=2388975655 window_us=3600000998 permille=663",
+      "MEM stack_used=456 heap_attempts=0 heap_used=0 stack_reserved=1024 rx_bytes=48 journal_bytes=776 snapshot_bytes=792",
+      "COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=359",
+      "STARTUP first_imu_us=142584 first_ntc_us=141892",
+      "END_REPORT"
+    ],
+    "load": {
+      "busy_us": 2388975655,
+      "window_us": 3600000998,
+      "permille": 663
+    },
+    "mem": {
+      "stack_used": 456,
+      "heap_attempts": 0,
+      "heap_used": 0,
+      "stack_reserved": 1024,
+      "rx_bytes": 48,
+      "journal_bytes": 776,
+      "snapshot_bytes": 792
+    },
+    "counts": {
+      "commands": 0,
+      "rx_dropped": 0,
+      "rx_ore": 0,
+      "probes": 0,
+      "event_dropped": 0,
+      "sensor_errors": 0,
+      "oversized_commands": 0,
+      "saves": 359
+    },
+    "startup": {
+      "first_imu_us": 142584,
+      "first_ntc_us": 141892
+    },
+    "build": "src-9824e92b48cf",
+    "scenario": "S2",
+    "window_us": "3600000998",
+    "imu_period_us": "20000"
+  },
+  "completed_automatic_saves": 359,
+  "save_generations_contiguous": true,
+  "last_verify": {
+    "status": "OK",
+    "generation": 359,
+    "records": 0
+  },
+  "manual_save_after_done": false,
+  "log_count": 0,
+  "status_count": 3601,
+  "all_statuses_healthy_closed_empty_journal": true,
+  "tasks": [
+    {
+      "name": "Logger",
+      "priority": 1,
+      "state": 2,
+      "runtime_us": 131535375,
+      "permille": 28,
+      "stack_reserved_bytes": 704,
+      "stack_free_min_bytes": 92
+    },
+    {
+      "name": "Console",
+      "priority": 2,
+      "state": 0,
+      "runtime_us": 8330845,
+      "permille": 1,
+      "stack_reserved_bytes": 632,
+      "stack_free_min_bytes": 228
+    },
+    {
+      "name": "Sensor",
+      "priority": 3,
+      "state": 2,
+      "runtime_us": 477015562,
+      "permille": 103,
+      "stack_reserved_bytes": 576,
+      "stack_free_min_bytes": 196
+    },
+    {
+      "name": "Controller",
+      "priority": 2,
+      "state": 1,
+      "runtime_us": 450296867,
+      "permille": 97,
+      "stack_reserved_bytes": 896,
+      "stack_free_min_bytes": 232
+    },
+    {
+      "name": "Bus",
+      "priority": 4,
+      "state": 2,
+      "runtime_us": 1525689388,
+      "permille": 331,
+      "stack_reserved_bytes": 576,
+      "stack_free_min_bytes": 232
+    },
+    {
+      "name": "IDLE",
+      "priority": 0,
+      "state": 1,
+      "runtime_us": 2008333105,
+      "permille": 436,
+      "stack_reserved_bytes": 320,
+      "stack_free_min_bytes": 236
+    }
+  ],
+  "queues": [
+    {
+      "prio": 1,
+      "max_used": 1,
+      "capacity": 6,
+      "used": 1
+    },
+    {
+      "prio": 2,
+      "max_used": 2,
+      "capacity": 12,
+      "used": 0
+    },
+    {
+      "prio": 3,
+      "max_used": 2,
+      "capacity": 6,
+      "used": 0
+    },
+    {
+      "prio": 4,
+      "max_used": 4,
+      "capacity": 12,
+      "used": 0
+    },
+    {
+      "prio": 5,
+      "max_used": 1,
+      "capacity": 6,
+      "used": 0
+    }
+  ],
+  "pools": [
+    {
+      "id": 1,
+      "min_free": 4,
+      "free": 8,
+      "used": 0
+    },
+    {
+      "id": 2,
+      "min_free": 1,
+      "free": 2,
+      "used": 0
+    },
+    {
+      "id": 3,
+      "min_free": 1,
+      "free": 3,
+      "used": 1
+    },
+    {
+      "id": 4,
+      "min_free": 0,
+      "free": 1,
+      "used": 0
+    }
+  ],
+  "os_counts": {
+    "at_us": 4601258645,
+    "native_total_us": 4601121513,
+    "kernel_tick_hz": 1000,
+    "irq_us": 710888935,
+    "tx_dropped": 0,
+    "clock_backsteps": 15957,
+    "defer": 803717
+  },
+  "lost": {
+    "lines": 0,
+    "logs": 0,
+    "probes": 0,
+    "echo": 0
+  },
+  "fatal": false,
+  "rx_dropped": 0,
+  "rx_ore": 0,
+  "tx_dropped": 0,
+  "report_sensor_errors": 0,
+  "report_imu_samples": 180000,
+  "report_imu_missed": 0,
+  "report_ntc_samples": 3600,
+  "report_ntc_missed": 0,
+  "report_load_permille": 663,
+  "clock": {
+    "last_status_t_us": 4597080941,
+    "os_counts_at_us": 4601258645,
+    "uint32_microsecond_limit": 4294967296,
+    "observed_post_run_microseconds_exceed_uint32": true,
+    "status_timestamps_strictly_increasing": true,
+    "clock_backstep_candidates_clamped": 15957,
+    "limits": "The uint64 timestamp is observed above2^32us during post-S2 monitoring; this is not a forced49.7-day HAL millisecond wrap or a SAVE spanning that32-bit-us boundary.15957 clamped candidates mean a perfect raw clock is not established."
+  },
+  "physical": {
+    "uart_run_announcement": {
+      "first_bit_s": 26.02873925,
+      "last_stop_bit_s": 26.035636555555556
+    },
+    "uart_done_announcement": {
+      "first_bit_s": 3626.34972125,
+      "last_stop_bit_s": 3626.3573665055555
+    },
+    "uart_verify_result": {
+      "first_bit_s": 4587.8483725,
+      "last_stop_bit_s": 4587.853452105555
+    },
+    "uart_qstat_defer_tail": {
+      "first_bit_s": 4605.001658,
+      "last_stop_bit_s": 4605.005765455556
+    },
+    "run_to_report_uart_bounded_s": 3599.919061194444,
+    "imu_starts_uart_bounded_window": 180000,
+    "imu_gap_min_median_max_us": [
+      15875.5,
+      19999.5,
+      24057.5
+    ],
+    "save_long_gpio_pulses": 359,
+    "save_long_pulse_min_median_max_us": [
+      821595.0,
+      855788.0,
+      884191.5
+    ],
+    "last_gpio_imu_edge_s": 4609.94014925,
+    "scope": "D2/D3/D5 mapping comes from unchangedsoak fixture. UART-bounded edges are not exact MCU REPORT phase boundaries. LONG_TASK pulse endpoints differ from controller-to-completion software duration; no CPU attribution is inferred."
+  },
+  "rejected_inputs_before_soak": 1,
+  "input_errors_in_timed_soak": 0,
+  "interior_uart_framing_errors": [],
+  "boundary_uart_artifacts": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    },
+    {
+      "at_ns": 4609941564750,
+      "byte_candidate": 0
+    }
+  ],
+  "limits": [
+    "One normal50Hz S2 run in the Wokwi domain. This is not a physical-board endurance or universal worst-case proof.",
+    "VERIFY reads the last completed generation359 in the same NOR instance, without a new manualSAVE or reboot. Emptyrecords0 is expected; populated journal CRC/recovery has separate captures.",
+    "One rejected English-layout input occurred before the timed RUN; it is preserved, not treated as a timed firmware failure.",
+    "At0ns UART initializes LOW and at exact VCD EOF the exporter forces UART LOW. Both are outside all complete UART frames; END_QSTAT/DEFER precede EOF by over4s.",
+    "TASKS/QSTAT were requested after about16min of post-DONE monitoring, so their HWM/RTC/counts cover the whole uptime, not only S2.",
+    "Clock-backstep candidates and long RTC wall times are retained. Successful S2 does not erase normal100Hz fatal, diagnostic100Hz missed periods, or S3 timing limitations."
+  ]
+}

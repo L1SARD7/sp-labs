@@ -1,0 +1,11 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_PHYSICAL_EDGE_MEASUREMENT",
+  "long_task_spans": [
+    {
+      "start_ns": 3032246700,
+      "end_ns": 3162923075,
+      "duration_us": 130676.375
+    }
+  ],
+  "scope": "Logger busy pulse; not Sensor round-trip or queue wait. Resource metrics come from firmware SysTick64."
+}

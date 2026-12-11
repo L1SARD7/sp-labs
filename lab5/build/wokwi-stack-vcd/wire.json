@@ -1,0 +1,45 @@
+{
+  "domain": "ACTUAL_WOKWI_VCD_WIRE_MEASUREMENT",
+  "source_name": "stack.vcd",
+  "sha256": "619963bdffb92edf386e0c60a3ab74139b2832802eaa69253887fe506fa7c432",
+  "duration_s": 10.213904575,
+  "baud": 115200,
+  "signals": {
+    "EVENT": 1,
+    "REACT": 1,
+    "IMU_TASK": 1,
+    "LONG_TASK": 1,
+    "DISPATCH_TOGGLE": 14,
+    "UART_TX": 1468,
+    "STRESS_EN": 2,
+    "UART_FLOOD": 1
+  },
+  "flood_decoded_bytes": 0,
+  "flood_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "batches": [],
+  "tx_decoded_bytes": 233,
+  "tx_framing_errors": [
+    {
+      "at_ns": 0,
+      "byte_candidate": 0
+    }
+  ],
+  "build_ids": [
+    "src-1bae92eccdd5"
+  ],
+  "physical_stress_windows": [],
+  "command_receipts": {
+    "run": 1
+  },
+  "verify_lines": [],
+  "fatal_lines": [
+    "> FATAL qp module=stack_overflow id=2\r",
+    "END_FATAL\r"
+  ],
+  "report_blocks": []
+}
