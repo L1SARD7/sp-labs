@@ -1,0 +1,79 @@
+{
+  "domain": "HOST_RUNNER_TEST_NO_SIMULATION",
+  "powershell": "7.4.7 Linux; no Wokwi runtime claimed",
+  "status": "PASS",
+  "checks": [
+    {
+      "fixture": "prompt-save-pass",
+      "expected_status": "PASS",
+      "observed_status": "PASS",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "plain-save-pass",
+      "expected_status": "PASS",
+      "observed_status": "PASS",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "rx58-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "rx590-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "missing-save-byte-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "generation0-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "no-completed-save-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "fatal-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    }
+  ]
+}

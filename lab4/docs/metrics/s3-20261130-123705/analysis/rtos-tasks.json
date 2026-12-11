@@ -1,0 +1,74 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "name": "cmd",
+    "priority": "2",
+    "state": "0",
+    "runtime_us": "3959559",
+    "permille": "64",
+    "stack_reserved_bytes": "1216",
+    "stack_free_min_bytes": "564"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "name": "uart_tx",
+    "priority": "1",
+    "state": "1",
+    "runtime_us": "822843",
+    "permille": "13",
+    "stack_reserved_bytes": "320",
+    "stack_free_min_bytes": "136"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "name": "IDLE",
+    "priority": "0",
+    "state": "1",
+    "runtime_us": "10134170",
+    "permille": "165",
+    "stack_reserved_bytes": "384",
+    "stack_free_min_bytes": "304"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "name": "event",
+    "priority": "4",
+    "state": "2",
+    "runtime_us": "14475716",
+    "permille": "235",
+    "stack_reserved_bytes": "640",
+    "stack_free_min_bytes": "224"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "name": "sensor",
+    "priority": "3",
+    "state": "2",
+    "runtime_us": "26434381",
+    "permille": "430",
+    "stack_reserved_bytes": "832",
+    "stack_free_min_bytes": "344"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "name": "storage",
+    "priority": "1",
+    "state": "2",
+    "runtime_us": "5584109",
+    "permille": "90",
+    "stack_reserved_bytes": "832",
+    "stack_free_min_bytes": "248"
+  }
+]

@@ -1,0 +1,849 @@
+BOOT lab=3 build=src-d7e9e9ef0d87 clock=SysTick64 units=us domain=Wokwi console=115200 auto=fixture-check fixture=source-v5
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=60 t_us=264529 domain=Wokwi
+FIXTURE_SELFTEST_BEGIN
+SAVE t_us=279837 duration_us=264351 status=OK generation=1
+EVT t_us=552055 event_us=288306 latency_us=263749 name=probe_reaction source=PA9
+STATUS t_us=567372 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=584109 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=601117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=618116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=629415 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=646109 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=663116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=680115 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=697118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=708412 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=725122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=742115 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=759119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=770410 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=787118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=804118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=821121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=838110 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+FIXTURE_SELFTEST events_seen=1 commands_seen=18 result=PASS
+RUN scenario=S1 seconds=60 t_us=1287220 domain=Wokwi
+
+CONSOLE_READY input_echo=ON backspace=ON
+Type status, then Enter.
+> auto off
+CMD received="auto off"> period 20
+CMD received="period 20"> s3
+CMD received="s3"
+RUN scenario=S3 seconds=60 t_us=1326361 domain=Wokwi
+> SAVE t_us=1838939 duration_us=266250 status=OK generation=2
+EVT t_us=2114046 event_us=1901926 latency_us=212120 name=probe_reaction source=PA9
+STATUS t_us=2129754 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2147116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2164115 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2181118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2192408 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2209116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2226110 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2243117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2260116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2271414 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2288116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2305118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2322110 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2340263 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2349754 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2367116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2384110 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2401117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2412412 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3340121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=3349590 duration_us=265581 status=OK generation=3
+EVT t_us=3624046 event_us=3405149 latency_us=218897 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=3651412 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3668117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3685120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3702115 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3719109 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3730411 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3747120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3764117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3781121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3792412 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3809122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3826118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3843122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3860116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3871416 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3888118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3905120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=4340129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=4838947 duration_us=266225 status=OK generation=4
+FIXTURE_CHECK events_seen=2 commands_seen=36 result=INPUT_ACTIVE
+EVT t_us=5120045 event_us=4906155 latency_us=213890 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=5153118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5170116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5187120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5204117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5221121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5232413 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5249123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5266116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5283120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5300119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5311419 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5328118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5337627 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5356272 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5373123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5390109 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5407118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5424117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6341135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=6350623 duration_us=265565 status=OK generation=5
+EVT t_us=6625046 event_us=6390325 latency_us=234721 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=6652419 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6669119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6686116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6703118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6720119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6731416 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6748121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6765121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6782120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6799118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6810416 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6827120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6844121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6861121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6872416 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6889122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6906121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=7341130 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=7839950 duration_us=266237 status=OK generation=6
+EVT t_us=8115046 event_us=7925228 latency_us=189818 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=8148121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8165122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8182121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8199115 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8210413 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8227121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8244119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8261122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8272413 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8289122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8306120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8323122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8332653 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8351270 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8368120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8385123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8402119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8419121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9340135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=9349641 duration_us=265550 status=OK generation=7
+EVT t_us=9624046 event_us=9361878 latency_us=262168 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=9651420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9668122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9685122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9702121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9719122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9730414 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9747122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9764123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9781122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9792414 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9809122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9826122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9843123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9860122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9871420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9888121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9905123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=10340132 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=10838950 duration_us=266237 status=OK generation=8
+EVT t_us=11114046 event_us=10907508 latency_us=206538 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=11147122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11164122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11181122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11192420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11210122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11227122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11244122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11261123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11272414 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11290120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11307122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11324122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11333809 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11352273 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11369122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11386123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11403120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=11420122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12341134 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=12350772 duration_us=264378 status=OK generation=9
+EVT t_us=12624046 event_us=12359673 latency_us=264373 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=12651420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12669122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12686119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12703121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12720123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12731421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12749123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12766123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12783122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12800122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12811417 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12829122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12846119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12863122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12880121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12891420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12909122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=13340132 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=13838951 duration_us=266236 status=OK generation=10
+EVT t_us=14114046 event_us=13882908 latency_us=231138 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=14147121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14164122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14181124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14192420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14210124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14227122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14244122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14261123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14272418 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14290122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14307125 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14324124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14333820 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14352272 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14369122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14386120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14403123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14420123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15341137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=15350800 duration_us=264388 status=OK generation=11
+EVT t_us=15624046 event_us=15425671 latency_us=198375 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=15651420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15669123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15686121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15703123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15720123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15731423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15749129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15766122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15783122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15800122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15811421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15829129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15846122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15863123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15880122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15891420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15909121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=16340136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=16838953 duration_us=266234 status=OK generation=12
+EVT t_us=17114046 event_us=16890245 latency_us=223801 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=17147123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17164123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17181123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17192418 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17210122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17227121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17244123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17261123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17272421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17290121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17307124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17324122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17333831 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17352273 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17369122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17386122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17403124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17420120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18341138 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=18350807 duration_us=264367 status=OK generation=13
+EVT t_us=18624046 event_us=18399871 latency_us=224175 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=18651423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18669123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18686123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18703122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18720122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18731421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18749124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18766122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18783122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18800122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18811424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18829122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18846121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18863123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18880122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18891423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18909128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=19340134 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=19838952 duration_us=266202 status=OK generation=14
+EVT t_us=20114046 event_us=19847872 latency_us=266174 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=20147123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20164129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20181128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20192422 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20210125 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20227128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20244123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20261128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20272421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20290123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20307124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20324129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20333842 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20352279 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20369124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20386123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20403129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20420129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21341136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=21350803 duration_us=264406 status=OK generation=15
+EVT t_us=21624046 event_us=21399003 latency_us=225043 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=21651421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21669123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21686122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21703122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21720123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21731423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21749129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21766120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21783123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21800121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21811423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21829128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21846121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21863122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21880123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21891422 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=21909123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=22340135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=22838952 duration_us=266236 status=OK generation=16
+EVT t_us=23114045 event_us=22927158 latency_us=186887 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=23147122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23164124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23181122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23192421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23210122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23227124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23244122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23261127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23272423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23290123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23307122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23324122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23333842 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23352272 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23369123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23386122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23403122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23420128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24341137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=24350809 duration_us=264381 status=OK generation=17
+EVT t_us=24624046 event_us=24371195 latency_us=252851 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=24651420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24669122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24686123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24703122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24720122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24731421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24749122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24766122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24783122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24800121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24811423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24829123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24846121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24863122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24880122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24891422 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24909121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=25340136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=25838951 duration_us=266238 status=OK generation=18
+EVT t_us=26114046 event_us=25909847 latency_us=204199 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=26147122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26164122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26181129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26192420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26210124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26227124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26244128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26261124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26272419 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26290123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26307129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26324124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26333840 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26352275 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26369129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26386122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26403122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26420124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27341137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=27350812 duration_us=264375 status=OK generation=19
+EVT t_us=27624046 event_us=27377656 latency_us=246390 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=27651420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27669123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27686122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27703123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27720122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27731423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27749128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27766123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27783122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27800122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27811423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27829130 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27846122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27863123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27880122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27891426 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27909127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=28340136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=28838952 duration_us=266233 status=OK generation=20
+EVT t_us=29114045 event_us=28862350 latency_us=251695 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=29147123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29164124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29181129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29192418 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29210122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29227123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29244123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29261122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29272421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29290121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29307124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29324123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29333850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29352273 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29369124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29386123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29403122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29420124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30341141 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=30350827 duration_us=264346 status=OK generation=21
+EVT t_us=30624046 event_us=30412809 latency_us=211237 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=30651429 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30669128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30686129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30703128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30720129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30731421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30749123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30766123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30783122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30800121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30811424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30829124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30846121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30863123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30880122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30891424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30909129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=31340136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=31838953 duration_us=266234 status=OK generation=22
+EVT t_us=32114046 event_us=31861118 latency_us=252928 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=32147129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32164129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32181129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32192422 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32210128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32227128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32244129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32261135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32272421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32290123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32307124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32324128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32333847 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32352279 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32369129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32386129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32403124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32420128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33341137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=33350832 duration_us=264319 status=OK generation=23
+EVT t_us=33624045 event_us=33357397 latency_us=266648 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=33651425 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33669127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33686122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33703122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33720123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33731424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33749128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33766121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33783129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33800122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33811421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33829123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33846122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33863122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33880122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33891422 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33909127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=34340134 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=34838952 duration_us=266219 status=OK generation=24
+EVT t_us=35114046 event_us=34899920 latency_us=214126 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=35147121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35164124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35181129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35192424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35210122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35227124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35244124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35261129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35272422 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35290124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35307129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35324128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35333871 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35352272 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35369122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35386122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35403122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35420123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36341142 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=36350844 duration_us=264344 status=OK generation=25
+EVT t_us=36624046 event_us=36371957 latency_us=252089 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=36651427 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36669127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36686122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36703129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36720128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36731430 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36749128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36766123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36783129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36800127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36811429 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36829129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36846128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36863127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36880122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36891423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36909123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=37340137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=37838959 duration_us=266227 status=OK generation=26
+EVT t_us=38114046 event_us=37882540 latency_us=231506 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=38147129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38164124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38181129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38192423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38210128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38227128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38244129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38261129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38272421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38290124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38307129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38324127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38333872 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38352278 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38369129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38386128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38403128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38420124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39341143 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=39350837 duration_us=264350 status=OK generation=27
+EVT t_us=39624046 event_us=39371034 latency_us=253012 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=39651427 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39669129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39686122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39703123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39720123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39731427 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39749135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39766123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39783124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39800129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39811426 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39829130 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39846124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39863127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39880129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39891428 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39909136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=40340141 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=40838958 duration_us=266216 status=OK generation=28
+EVT t_us=41114046 event_us=40933662 latency_us=180384 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=41147123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41164122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41181123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41192423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41210124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41227122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41244122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41261124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41272423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41290121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41307122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41324121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41333861 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41352273 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41369124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41386122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41403123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=41420124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42341142 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=42350845 duration_us=264341 status=OK generation=29
+EVT t_us=42624046 event_us=42412111 latency_us=211935 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=42651427 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42669127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42686129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42703128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42720129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42731429 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42749135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42766122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42783129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42800123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42811429 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42829130 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42846128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42863128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42880129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42891427 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42909128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=43340137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=43838957 duration_us=266231 status=OK generation=30
+EVT t_us=44114046 event_us=43890197 latency_us=223849 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=44147128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44164129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44181128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44192423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44210128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44227128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44244129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44261130 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44272426 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44290127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44307129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44324127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44333867 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44352279 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44369127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44386128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44403129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44420129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45341137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=45350846 duration_us=264345 status=OK generation=31
+EVT t_us=45624046 event_us=45360351 latency_us=263695 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=45651425 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45669129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45686124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45703121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45720124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45731425 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45749128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45766122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45783129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45800123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45811428 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45829137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45846121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45863123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45880129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45891426 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45909128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=46340141 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=46838959 duration_us=266227 status=OK generation=32
+EVT t_us=47114045 event_us=46870741 latency_us=243304 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=47147124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47164127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47181128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47192424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47210124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47227129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47244124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47261129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47272424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47290129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47307124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47324128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47333880 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47352280 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47369124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47386123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47403129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47420129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48341143 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=48350846 duration_us=264342 status=OK generation=33
+EVT t_us=48624046 event_us=48417880 latency_us=206166 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=48651427 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48669127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48686124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48703129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48720129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48731430 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48749135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48766129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48783129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48800128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48811430 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48829137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48846129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48863130 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48880129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48891433 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48909129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=49340134 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=49838952 duration_us=266221 status=OK generation=34
+EVT t_us=50114046 event_us=49867054 latency_us=246992 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=50147127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50164129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50181129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50192420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50210124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50227123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50244128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50261129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50272421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50290124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50307129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50324123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50333873 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50352275 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50369129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50386123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50403129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50420127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51341135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=51350836 duration_us=264336 status=OK generation=35
+EVT t_us=51624046 event_us=51409565 latency_us=214481 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=51651425 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51669129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51686124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51703129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51720122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51731424 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51749129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51766122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51783123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51800123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51811425 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51829128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51846122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51863121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51880124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51891427 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=51909129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=52340140 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=52838953 duration_us=266198 status=OK generation=36
+EVT t_us=53114046 event_us=52920959 latency_us=193087 name=probe_reaction source=PA9
+HELP status|log|stats|save|verify|s1|s2|s3|suite|auto off|period 20|fault nack|fault timeout|soak
+STATUS t_us=53147129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53164129 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53181135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53192427 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53210128 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53227130 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53244135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53261123 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53272421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53290121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53307124 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53324122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53333871 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53352275 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53369127 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53386122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53403122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53420121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=54341143 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=55340135 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=56341137 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=57340148 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=58341141 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=59340141 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=60341141 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+REPORT build=src-d7e9e9ef0d87 scenario=S3 window_us=60000536 imu_period_us=20000
+STAT name=imu n=2528 min_us=5679 avg_us=5688 max_us=5753
+STAT name=ntc n=60 min_us=1135 avg_us=1156 max_us=1158
+STAT name=lid n=15256 min_us=96 avg_us=114 max_us=127
+STAT name=command n=725 min_us=39 avg_us=9345 max_us=10812
+STAT name=storage n=35 min_us=264319 avg_us=265423 max_us=266250
+STAT name=event n=35 min_us=9575 avg_us=9980 max_us=10105
+STAT name=uart_tx n=761 min_us=138 avg_us=8104 max_us=9148
+STAT name=loop_work n=15257 min_us=203 avg_us=2262 max_us=289089
+STAT name=loop_period n=15255 min_us=1999 avg_us=3932 max_us=291001
+STAT name=probe_latency n=35 min_us=180384 avg_us=227962 max_us=266648
+STAT name=command_latency n=630 min_us=290644 avg_us=502794 max_us=1790741
+JITTER name=imu n=2527 min_us=-9006 max_us=280697 avg_abs_us=5500 missed=472
+HIST name=imu 24 730 1600 138 0 35
+JITTER name=ntc n=59 min_us=-15000 max_us=16003 avg_abs_us=7084 missed=0
+HIST name=ntc 4 6 15 34 0 0
+LOAD busy_us=32616491 window_us=60000536 permille=543
+MEM stack_used=484 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=630 rx_dropped=5355 rx_ore=0 probes=35 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=35
+STARTUP first_imu_us=182701 first_ntc_us=183859
+END_REPORT
+RUN scenario=S1 seconds=0 t_us=61482874 domain=Wokwi
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+log
+CMD received="log"
+LOG_BEGIN count=0
+LOG_END> save
+CMD received="save"
+> SAVE t_us=61519718 duration_us=263469 status=OK generation=37
+verify
+CMD received="verify"
+SAVED status=OK generation=37 records=0
+> stats
+CMD received="stats"
+REPORT build=src-d7e9e9ef0d87 scenario=S1 window_us=426582 imu_period_us=20000
+STAT name=imu n=4 min_us=5679 avg_us=5710 max_us=5743
+STAT name=ntc n=1 min_us=1135 avg_us=1135 max_us=1135
+STAT name=lid n=4 min_us=116 avg_us=118 max_us=121
+STAT name=command n=3 min_us=2802 avg_us=38497 max_us=107418
+STAT name=storage n=1 min_us=263469 avg_us=263469 max_us=263469
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=34 min_us=45 avg_us=817 max_us=6084
+STAT name=loop_work n=3 min_us=12308 avg_us=135048 max_us=279460
+STAT name=loop_period n=3 min_us=14000 avg_us=136666 max_us=281000
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=4 min_us=8406 avg_us=11260 max_us=12986
+JITTER name=imu n=3 min_us=-5994 max_us=260999 avg_abs_us=120665 missed=17
+HIST name=imu 0 0 0 1 1 1
+JITTER name=ntc n=0 min_us=0 max_us=0 avg_abs_us=0 missed=0
+HIST name=ntc 0 0 0 0 0 0
+LOAD busy_us=403407 window_us=426582 permille=945
+MEM stack_used=484 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=4 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=182701 first_ntc_us=183859
+END_REPORT

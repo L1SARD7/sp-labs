@@ -1,0 +1,62 @@
+{
+  "domain": "Wokwi",
+  "run": "20261130-112329",
+  "checks": [
+    {
+      "prefix": "freertos-baseline-s1",
+      "build": "src-4878351b6358",
+      "all_identity_hashes_match": true,
+      "exit_code": 0,
+      "full_uart_report": true,
+      "vcd_present": true,
+      "complete_capture": true
+    },
+    {
+      "prefix": "freertos-baseline-s2",
+      "build": "src-4878351b6358",
+      "all_identity_hashes_match": true,
+      "exit_code": 0,
+      "full_uart_report": true,
+      "vcd_present": true,
+      "complete_capture": true
+    },
+    {
+      "prefix": "lab3-control-baseline-s1",
+      "build": "src-75cad88558b9",
+      "all_identity_hashes_match": true,
+      "exit_code": 0,
+      "full_uart_report": true,
+      "vcd_present": true,
+      "complete_capture": true
+    },
+    {
+      "prefix": "lab3-control-baseline-s2",
+      "build": "src-75cad88558b9",
+      "all_identity_hashes_match": true,
+      "exit_code": 0,
+      "full_uart_report": true,
+      "vcd_present": true,
+      "complete_capture": true
+    },
+    {
+      "prefix": "lab3-control-baseline-s3",
+      "build": "src-75cad88558b9",
+      "all_identity_hashes_match": true,
+      "exit_code": 1,
+      "full_uart_report": true,
+      "vcd_present": false,
+      "complete_capture": false
+    }
+  ],
+  "complete_pairs": [
+    "S1",
+    "S2"
+  ],
+  "uart_only_report": "lab3-control-baseline-s3",
+  "missing_vcd": "lab3-control-baseline-s3.vcd",
+  "not_started": "freertos-baseline-s3",
+  "failure": "CLI transport code 1006 after control S3 scenario success, while finishing/exporting VCD",
+  "next_case": "CompareS3",
+  "firmware_changes": false,
+  "comparison_limit": "S3 is not a complete captured pair; no S3 PASS verdict or GPIO maximum claimed."
+}

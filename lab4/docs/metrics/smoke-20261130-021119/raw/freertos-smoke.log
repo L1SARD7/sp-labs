@@ -1,0 +1,26 @@
+BOOT lab=4 build=src-2a4f14053cf2 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=355126 domain=Wokwi
+CONSOLE_READY> auto off
+CMD received="auto off"
+> period 20
+CMD received="period 20"
+> status
+CMD received="status"
+STATUS t_us=944277 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+> save
+CMD received="save"
+> verify
+CMD received="verify"
+> SAVE t_us=1165940 duration_us=1479058 status=TIMEOUT generation=0
+os benc
+CMD received="os benc"
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+> SAVED status=TIMEOUT generation=0 records=0
+asks
+CMD received="asks"
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+> tat
+CMD received="tat"
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+> 

@@ -1,0 +1,5 @@
+Memory region         Used Size  Region Size  %age Used
+             RAM:       12144 B        12 KB     98.83%
+           FLASH:       24768 B        32 KB     75.59%
+   text	   data	    bss	    dec	    hex	filename
+  24660	    108	  12040	  36808	   8fc8	../variants/os-tests/firmware.elf

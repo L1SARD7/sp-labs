@@ -1,0 +1,83 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+Connected to Wokwi Simulation API 1.0.0-20261126-gb061761c
+Starting simulation...
+GDB server listening on port 59529. Simulation is paused until gdb connects: target remote localhost:59529
+GDB client connected
+BOOT lab=4 build=src-59161ad21a0f clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=353141 domain=Wokwi
+CONSOLE_READY
+[LR3 LR4 smoke] Expected text matched: "CONSOLE_READY"
+[LR3 LR4 smoke] delay 200ms
+ input_echo=ON backspace=ON
+status + Enter
+> 
+[LR3 LR4 smoke] delay 150ms
+auto off
+CMD received="auto off"
+> 
+[LR3 LR4 smoke] delay 150ms
+period 20
+CMD received="period 20"
+> 
+[LR3 LR4 smoke] delay 250ms
+status
+CMD received="status"
+STATUS t_us=1027673 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+> 
+[LR3 LR4 smoke] delay 1500ms
+save
+CMD received="save"
+> SAVE t_us=1267926 duration_us=918701 status=OK generation=1
+[LR3 LR4 smoke] delay 250ms
+verify
+CMD received="verify"
+> 
+[LR3 LR4 smoke] delay 600ms
+os bench
+CMD received="os bench"
+OS_STAT name=notify_dispatch n=50 min_us=142 avg_us=143 max_us=219
+> SAVED status=OK generation=1 records=0
+[LR3 LR4 smoke] delay 500ms
+tasks
+CMD received="tasks"
+TASK name=cmd priority=2 state=0 runtime_us=409213 permille=112 stack_reserved_bytes=1280 stack_free_min_bytes=596 traced_cpu_us=309163
+TASK name=storage priority=1 state=1 runtime_us=755080 permille=208 stack_reserved_bytes=896 stack_free_min_bytes=288 traced_cpu_us=582150
+TASK name=uart_tx priority=1 state=1 runtime_us=67360 permille=18 stack_reserved_bytes=512 stack_free_min_bytes=148 traced_cpu_us=43146
+TASK name=IDLE priority=0 state=1 runtime_us=388784 permille=107 stack_reserved_bytes=384 stack_free_min_bytes=304 traced_cpu_us=257783
+TASK name=event priority=4 state=2 runtime_us=850448 permille=234 stack_reserved_bytes=704 stack_free_min_bytes=336 traced_cpu_us=404929
+TASK name=sensor priority=3 state=2 runtime_us=1153119 permille=317 stack_reserved_bytes=896 stack_free_min_bytes=408 traced_cpu_us=1060258
+HEAP free=0 min_ever_free=0 total=0
+OS_COUNTS at_us=3627936 native_total_us=3627470 kernel_tick_hz=1000 irq_us=297714 switch_trace_gap_us=388579 tx_dropped=0
+OS_STAT name=tick_body n=3433 min_us=14 avg_us=43 max_us=129
+OS_STAT name=notify_dispatch n=50 min_us=142 avg_us=143 max_us=219
+OS_STARTUP scheduler_begin_us=364539 first_task_us=371962 bootstrap_us=7423
+END_TASKS
+> stats
+CMD received="stats"
+REPORT build=src-59161ad21a0f scenario=S1 window_us=3765566 imu_period_us=20000
+STAT name=imu n=188 min_us=7397 avg_us=8072 max_us=14023
+STAT name=ntc n=4 min_us=1608 avg_us=1618 max_us=1624
+STAT name=lid n=1921 min_us=90 avg_us=104 max_us=253
+STAT name=command n=7 min_us=25342 avg_us=103979 max_us=301490
+STAT name=storage n=1 min_us=918701 avg_us=918701 max_us=918701
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=87 min_us=287 avg_us=3632 max_us=22796
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=8 min_us=20017 avg_us=30947 max_us=42556
+JITTER name=imu n=161 min_us=-314 max_us=308 avg_abs_us=27 missed=0
+HIST name=imu 140 21 0 0 0 0
+JITTER name=ntc n=3 min_us=-19847 max_us=-9 avg_abs_us=6650 missed=0
+HIST name=ntc 2 0 0 1 0 0
+LOAD busy_us=3461357 window_us=3765566 permille=919
+MEM stack_used=568 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=59 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=8 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=181729 first_ntc_us=182895
+END_REPORT
+[LR3 LR4 smoke] Expected text matched: "END_REPORT"
+[LR3 LR4 smoke] delay 100ms
+> 
+[LR3 LR4 smoke] Scenario completed successfully
+VCD file written to: E:\vsstudio\sp_labs\lab4\results\20261129-232723\assert-state\assert-state.vcd

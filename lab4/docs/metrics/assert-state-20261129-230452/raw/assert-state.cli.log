@@ -1,0 +1,26 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+Connected to Wokwi Simulation API 1.0.0-20261126-gb061761c
+Starting simulation...
+GDB server listening on port 63792. Simulation is paused until gdb connects: target remote localhost:63792
+GDB client connected
+BOOT lab=4 build=src-1b3388997485 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=353141 domain=Wokwi
+CONSOLE_READY
+[LR3 LR4 smoke] Expected text matched: "CONSOLE_READY"
+[LR3 LR4 smoke] delay 200ms
+ input_echo=ON backspace=ON
+status + Enter
+> 
+[LR3 LR4 smoke] delay 150ms
+auto off
+CMD received="auto off"
+> 
+FATAL assert
+[LR3 LR4 smoke] delay 150ms
+[LR3 LR4 smoke] delay 250ms
+[LR3 LR4 smoke] delay 1500ms
+[LR3 LR4 smoke] delay 250ms
+[LR3 LR4 smoke] delay 600ms
+[LR3 LR4 smoke] delay 500ms
+VCD file written to: E:\vsstudio\sp_labs\lab4\results\assert-state-20261129-230452\assert-state.vcd

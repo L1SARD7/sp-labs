@@ -1,0 +1,37 @@
+{
+  "domain": "HOST_MODEL_NOT_MCU",
+  "status": "PASS",
+  "checks": [
+    {
+      "model": "valid",
+      "path_failed": 0,
+      "gate_failed": 0,
+      "guard_failed": 0
+    },
+    {
+      "model": "broken-mask",
+      "path_failed": 48,
+      "gate_failed": 0,
+      "guard_failed": 0
+    },
+    {
+      "model": "broken-cps",
+      "path_failed": 16,
+      "gate_failed": 0,
+      "guard_failed": 0
+    },
+    {
+      "model": "broken-msr",
+      "path_failed": 32,
+      "gate_failed": 0,
+      "guard_failed": 0
+    },
+    {
+      "model": "broken-gates",
+      "path_failed": 0,
+      "gate_failed": 8,
+      "guard_failed": 0
+    }
+  ],
+  "Wokwi_probe_measured": false
+}

@@ -1,0 +1,3 @@
+BOOT lab=4 build=src-022aef185e57 variant=os-tests kernel=FreeRTOS-V11.1.0 domain=Wokwi
+
+FATAL stack_overflow

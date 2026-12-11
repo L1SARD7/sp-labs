@@ -1,0 +1,115 @@
+{
+  "build_id": "src-1be24de8537d",
+  "elf_sha256": "cdc994b703013575a81f6b264e8182bcbbce5bb7e62a3b7b50cde9e4d0df8038",
+  "domain": "STATIC_ELF_CALL_SITES_NOT_RUNTIME",
+  "sites": {
+    "134222159": {
+      "call_address": 134222154,
+      "return_address": 134222159,
+      "symbol": "rtos_trace_in",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/RTOS/rtos_app.c:166 (discriminator 1)"
+    },
+    "134222441": {
+      "call_address": 134222436,
+      "return_address": 134222441,
+      "symbol": "xQueueGenericCreateStatic",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/queue.c:406 (discriminator 1)"
+    },
+    "134222567": {
+      "call_address": 134222562,
+      "return_address": 134222567,
+      "symbol": "vTaskGenericNotifyGiveFromISR",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:8128 (discriminator 1)"
+    },
+    "134223153": {
+      "call_address": 134223148,
+      "return_address": 134223153,
+      "symbol": "prvCreateStaticTask",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:1265 (discriminator 1)"
+    },
+    "134223517": {
+      "call_address": 134223512,
+      "return_address": 134223517,
+      "symbol": "xTaskRemoveFromEventList",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:5365 (discriminator 1)"
+    },
+    "134223947": {
+      "call_address": 134223942,
+      "return_address": 134223947,
+      "symbol": "xTaskIncrementTick",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:4703 (discriminator 1)"
+    },
+    "134224235": {
+      "call_address": 134224230,
+      "return_address": 134224235,
+      "symbol": "xTaskResumeAll",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:3979 (discriminator 1)"
+    },
+    "134224493": {
+      "call_address": 134224488,
+      "return_address": 134224493,
+      "symbol": "vTaskDelay",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:2446 (discriminator 1)"
+    },
+    "134224683": {
+      "call_address": 134224678,
+      "return_address": 134224683,
+      "symbol": "xQueueGenericSend",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/queue.c:950 (discriminator 1)"
+    },
+    "134225421": {
+      "call_address": 134225416,
+      "return_address": 134225421,
+      "symbol": "xTaskGenericNotify",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:7845 (discriminator 1)"
+    },
+    "134225823": {
+      "call_address": 134225818,
+      "return_address": 134225823,
+      "symbol": "vTaskSwitchContext",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:5114 (discriminator 7)"
+    },
+    "134225969": {
+      "call_address": 134225964,
+      "return_address": 134225969,
+      "symbol": "vTaskSetThreadLocalStoragePointer",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:5951 (discriminator 1)"
+    },
+    "134230207": {
+      "call_address": 134230202,
+      "return_address": 134230207,
+      "symbol": "rtos_start",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/RTOS/rtos_app.c:557 (discriminator 9)"
+    },
+    "134230859": {
+      "call_address": 134230854,
+      "return_address": 134230859,
+      "symbol": "__wrap_vPortExitCritical",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/RTOS/rtos_irqmask.c:61 (discriminator 1)"
+    },
+    "134230909": {
+      "call_address": 134230904,
+      "return_address": 134230909,
+      "symbol": "rtos_mask_start",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/RTOS/rtos_irqmask.c:72 (discriminator 1)"
+    },
+    "134231015": {
+      "call_address": 134231010,
+      "return_address": 134231015,
+      "symbol": "prvTaskExitError",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:652 (discriminator 1)"
+    },
+    "134231111": {
+      "call_address": 134231106,
+      "return_address": 134231111,
+      "symbol": "vPortSVCHandler_C",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:901 (discriminator 1)"
+    },
+    "134231291": {
+      "call_address": 134231286,
+      "return_address": 134231291,
+      "symbol": "xPortStartScheduler",
+      "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:1296 (discriminator 1)"
+    }
+  }
+}

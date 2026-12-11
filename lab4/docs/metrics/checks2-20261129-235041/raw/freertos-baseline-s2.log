@@ -1,0 +1,90 @@
+BOOT lab=4 build=src-33260437f957 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=353142 domain=Wokwi
+CONSOLE_READY> auto off
+CMD received="auto off"> period 20
+CMD received="period 20"> s2
+CMD received="s2"RUN scenario=S2 seconds=60 t_us=520734 domain=Wokwi
+> STATUS t_us=1546574 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2546582 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3546583 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=4546580 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5546583 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6546583 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=7546586 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8546584 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9546586 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=10546586 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=10559659 duration_us=960017 status=OK generation=1
+STATUS t_us=11546587 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12546583 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=13546588 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14546587 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15546590 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=16546586 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17546587 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18546588 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=19546590 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20546585 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=20559674 duration_us=963150 status=OK generation=2
+STATUS t_us=21546588 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=22546587 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23546596 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24546594 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=25546591 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=28546591 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=30559767 duration_us=963841 status=OK generation=3
+STATUS t_us=31546579 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33546590 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=34546594 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35546594 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=37546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39546596 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=40546594 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=40559788 duration_us=963748 status=OK generation=4
+STATUS t_us=41546591 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=43546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44546591 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45546596 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=46546596 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47546597 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48546596 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=49546591 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50546594 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=50559795 duration_us=963798 status=OK generation=5
+STATUS t_us=51546594 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=52546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=54546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=55546597 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=56546596 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=57546593 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=58546594 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=59546594 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+REPORT build=src-33260437f957 scenario=S2 window_us=60000830 imu_period_us=20000
+STAT name=imu n=3000 min_us=7391 avg_us=7757 max_us=10009
+STAT name=ntc n=60 min_us=1206 avg_us=1514 max_us=1720
+STAT name=lid n=30001 min_us=91 avg_us=113 max_us=204
+STAT name=command n=1 min_us=44391 avg_us=44391 max_us=44391
+STAT name=storage n=5 min_us=960017 avg_us=962910 max_us=963841
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=65 min_us=7608 avg_us=17037 max_us=19712
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0
+JITTER name=imu n=2999 min_us=-365 max_us=391 avg_abs_us=15 missed=0
+HIST name=imu 2877 122 0 0 0 0
+JITTER name=ntc n=59 min_us=-614 max_us=528 avg_abs_us=200 missed=0
+HIST name=ntc 37 22 0 0 0 0
+LOAD busy_us=50377512 window_us=60000830 permille=839
+
+FATAL ready prior=4294902017 now=3

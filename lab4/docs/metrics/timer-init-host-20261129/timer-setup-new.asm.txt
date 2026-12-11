@@ -1,0 +1,22 @@
+
+/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/build/firmware.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08002f38 <vPortSetupTimerInterrupt>:
+ 8002f38:	21fa      	movs	r1, #250	@ 0xfa
+ 8002f3a:	4b06      	ldr	r3, [pc, #24]	@ (8002f54 <vPortSetupTimerInterrupt+0x1c>)
+ 8002f3c:	b510      	push	{r4, lr}
+ 8002f3e:	6818      	ldr	r0, [r3, #0]
+ 8002f40:	0089      	lsls	r1, r1, #2
+ 8002f42:	f001 fef1 	bl	8004d28 <__udivsi3>
+ 8002f46:	2207      	movs	r2, #7
+ 8002f48:	4b03      	ldr	r3, [pc, #12]	@ (8002f58 <vPortSetupTimerInterrupt+0x20>)
+ 8002f4a:	3801      	subs	r0, #1
+ 8002f4c:	6058      	str	r0, [r3, #4]
+ 8002f4e:	601a      	str	r2, [r3, #0]
+ 8002f50:	bd10      	pop	{r4, pc}
+ 8002f52:	46c0      	nop			@ (mov r8, r8)
+ 8002f54:	20000000 	.word	0x20000000
+ 8002f58:	e000e010 	.word	0xe000e010

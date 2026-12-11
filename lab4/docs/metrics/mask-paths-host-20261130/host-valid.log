@@ -1,0 +1,61 @@
+PATH_CASE kind=uart_sw set=cps release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=cps release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=msr release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=msr release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=roundtrip release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=roundtrip release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=cps release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=cps release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=msr release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=msr release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=roundtrip release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=roundtrip release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=pendsv set=cps release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=cps release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=msr release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=msr release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=roundtrip release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=roundtrip release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=systick_hw set=cps release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=cps release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=msr release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=msr release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=roundtrip release=cps thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=roundtrip release=msr thread_psp=0 control=0 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+GATE_CASE kind=uart_sw thread_psp=0 primask=0 source_seen=1 while_gated=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+GATE_CASE kind=uart_hw thread_psp=0 primask=0 source_seen=1 while_gated=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+GATE_CASE kind=systick_hw thread_psp=0 primask=0 source_seen=1 while_gated=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+GATE_CASE kind=tim17_sw thread_psp=0 primask=0 source_seen=1 while_gated=0 after_release=1 handler_primask=0 handler_ipsr=38 result=PASS
+GUARD_CASE kind=pendsv thread_psp=0 primask=1 work_while_masked=0 deferred=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=uart_sw set=cps release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=cps release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=msr release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=msr release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=roundtrip release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_sw set=roundtrip release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=cps release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=cps release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=msr release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=msr release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=roundtrip release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=uart_hw set=roundtrip release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+PATH_CASE kind=pendsv set=cps release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=cps release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=msr release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=msr release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=roundtrip release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=pendsv set=roundtrip release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_CASE kind=systick_hw set=cps release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=cps release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=msr release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=msr release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=roundtrip release=cps thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+PATH_CASE kind=systick_hw set=roundtrip release=msr thread_psp=1 control=2 thread_ipsr=0 mask_before=1 mask_held=1 mask_after=0 source_seen=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+GATE_CASE kind=uart_sw thread_psp=1 primask=0 source_seen=1 while_gated=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+GATE_CASE kind=uart_hw thread_psp=1 primask=0 source_seen=1 while_gated=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+GATE_CASE kind=systick_hw thread_psp=1 primask=0 source_seen=1 while_gated=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+GATE_CASE kind=tim17_sw thread_psp=1 primask=0 source_seen=1 while_gated=0 after_release=1 handler_primask=0 handler_ipsr=38 result=PASS
+GUARD_CASE kind=pendsv thread_psp=1 primask=1 work_while_masked=0 deferred=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+PATH_SUMMARY cases=48 failed=0
+GATE_SUMMARY cases=8 failed=0
+GUARD_SUMMARY cases=2 failed=0

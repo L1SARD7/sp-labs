@@ -1,0 +1,3 @@
+# Межі перевірок
+
+result.json і .log містять HOST_LOGIC_NOT_MCU: реальний FreeRTOS POSIX із тим самим bitmap backend і перевіркою фактичних Ready-list. Інтеграційний тест додатково вимагає lid n>0 у повному REPORT; snapshot/RX/TC/clock/PI/queue/starvation перевірки збережені. ready-contract.log перевіряє всі31 непорожні набори пріоритетів, highest-first, незмінність бітів при виборі й збереження інших пріоритетів при add/remove. Це контракт порту, не відтворення причини збою симулятора. selector-assembly.txt — фактичний код MCU; апаратної CLZ в ELF немає. identity-checks.json — source IDs/SHA256 і незмінні vendor/control. Новий STM32/Wokwi runtime, стеки й часові метрики ще очікуються.

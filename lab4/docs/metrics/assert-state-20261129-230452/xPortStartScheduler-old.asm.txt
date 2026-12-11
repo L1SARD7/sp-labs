@@ -1,0 +1,55 @@
+
+/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/assert-state-20261129-230452/reference-build-1b/firmware.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08005e4c <xPortStartScheduler>:
+ 8005e4c:	4b16      	ldr	r3, [pc, #88]	@ (8005ea8 <xPortStartScheduler+0x5c>)
+ 8005e4e:	b510      	push	{r4, lr}
+ 8005e50:	681c      	ldr	r4, [r3, #0]
+ 8005e52:	4b16      	ldr	r3, [pc, #88]	@ (8005eac <xPortStartScheduler+0x60>)
+ 8005e54:	6ae2      	ldr	r2, [r4, #44]	@ 0x2c
+ 8005e56:	429a      	cmp	r2, r3
+ 8005e58:	d004      	beq.n	8005e64 <xPortStartScheduler+0x18>
+ 8005e5a:	21a2      	movs	r1, #162	@ 0xa2
+ 8005e5c:	4814      	ldr	r0, [pc, #80]	@ (8005eb0 <xPortStartScheduler+0x64>)
+ 8005e5e:	00c9      	lsls	r1, r1, #3
+ 8005e60:	f7fc fcc8 	bl	80027f4 <rtos_assert>
+ 8005e64:	4b13      	ldr	r3, [pc, #76]	@ (8005eb4 <xPortStartScheduler+0x68>)
+ 8005e66:	6ba2      	ldr	r2, [r4, #56]	@ 0x38
+ 8005e68:	429a      	cmp	r2, r3
+ 8005e6a:	d003      	beq.n	8005e74 <xPortStartScheduler+0x28>
+ 8005e6c:	4810      	ldr	r0, [pc, #64]	@ (8005eb0 <xPortStartScheduler+0x64>)
+ 8005e6e:	4912      	ldr	r1, [pc, #72]	@ (8005eb8 <xPortStartScheduler+0x6c>)
+ 8005e70:	f7fc fcc0 	bl	80027f4 <rtos_assert>
+ 8005e74:	22ff      	movs	r2, #255	@ 0xff
+ 8005e76:	4b11      	ldr	r3, [pc, #68]	@ (8005ebc <xPortStartScheduler+0x70>)
+ 8005e78:	0412      	lsls	r2, r2, #16
+ 8005e7a:	6819      	ldr	r1, [r3, #0]
+ 8005e7c:	2400      	movs	r4, #0
+ 8005e7e:	430a      	orrs	r2, r1
+ 8005e80:	601a      	str	r2, [r3, #0]
+ 8005e82:	22ff      	movs	r2, #255	@ 0xff
+ 8005e84:	6819      	ldr	r1, [r3, #0]
+ 8005e86:	0612      	lsls	r2, r2, #24
+ 8005e88:	430a      	orrs	r2, r1
+ 8005e8a:	601a      	str	r2, [r3, #0]
+ 8005e8c:	4b0c      	ldr	r3, [pc, #48]	@ (8005ec0 <xPortStartScheduler+0x74>)
+ 8005e8e:	601c      	str	r4, [r3, #0]
+ 8005e90:	f7fd f852 	bl	8002f38 <vPortSetupTimerInterrupt>
+ 8005e94:	4b0b      	ldr	r3, [pc, #44]	@ (8005ec4 <xPortStartScheduler+0x78>)
+ 8005e96:	601c      	str	r4, [r3, #0]
+ 8005e98:	f000 f832 	bl	8005f00 <vStartFirstTask>
+ 8005e9c:	f7fe fe3c 	bl	8004b18 <vTaskSwitchContext>
+ 8005ea0:	f7ff ff1a 	bl	8005cd8 <prvTaskExitError>
+ 8005ea4:	0020      	movs	r0, r4
+ 8005ea6:	bd10      	pop	{r4, pc}
+ 8005ea8:	e000ed08 	.word	0xe000ed08
+ 8005eac:	08005f71 	.word	0x08005f71
+ 8005eb0:	080076e8 	.word	0x080076e8
+ 8005eb4:	08005f21 	.word	0x08005f21
+ 8005eb8:	00000511 	.word	0x00000511
+ 8005ebc:	e000ed20 	.word	0xe000ed20
+ 8005ec0:	e000ed1c 	.word	0xe000ed1c
+ 8005ec4:	2000000c 	.word	0x2000000c

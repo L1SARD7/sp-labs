@@ -1,0 +1,22 @@
+{
+  "sizeof(TCB_t)": 104,
+  "offsetof(TCB_t,pxTopOfStack)": 0,
+  "offsetof(TCB_t,xStateListItem)": 4,
+  "offsetof(TCB_t,xEventListItem)": 24,
+  "offsetof(TCB_t,uxPriority)": 44,
+  "offsetof(TCB_t,pxStack)": 48,
+  "offsetof(TCB_t,pcTaskName)": 52,
+  "offsetof(TCB_t,ulRunTimeCounter)": 80,
+  "offsetof(TCB_t,ulNotifiedValue)": 88,
+  "offsetof(TCB_t,ucNotifyState)": 96,
+  "sizeof(List_t)": 20,
+  "offsetof(List_t,uxNumberOfItems)": 0,
+  "offsetof(List_t,pxIndex)": 4,
+  "offsetof(List_t,xListEnd)": 8,
+  "sizeof(ListItem_t)": 20,
+  "offsetof(ListItem_t,xItemValue)": 0,
+  "offsetof(ListItem_t,pxNext)": 4,
+  "offsetof(ListItem_t,pxPrevious)": 8,
+  "offsetof(ListItem_t,pvOwner)": 12,
+  "offsetof(ListItem_t,pxContainer)": 16
+}

@@ -1,0 +1,1 @@
+HOST_SPI_POLL8 PASS: 257 byte frames/one CS, aliasing, delayed-ready byte, TX/RX/BSY timeouts, tick wrap, bus errors, no partial success and CS release; not MCU timing

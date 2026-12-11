@@ -1,0 +1,5 @@
+send ?
+recv chars=3
+send qSupported
+recv chars=0
+send c

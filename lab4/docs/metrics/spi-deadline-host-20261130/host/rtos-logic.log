@@ -1,0 +1,55 @@
+BOOT lab=4 build=HOST-RTOS-LOGIC clock=SysTick64 units=us domain=HOST_LOGIC_NOT_MCU console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=53498 domain=HOST_LOGIC_NOT_MCU
+CONSOLE_READY
+> RUN scenario=S3 seconds=2 t_us=65081 domain=HOST_LOGIC_NOT_MCU
+EVT t_us=630034 event_us=628256 latency_us=1778 name=probe_reaction source=PA9
+EVENT seq=1 t_ms=716 type=IMPACT value=2200 crc=OK
+SAVE t_us=618256 duration_us=349732 status=OK generation=1
+STATUS t_us=1068779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+REPORT build=HOST-RTOS-LOGIC scenario=S3 window_us=2002485 imu_period_us=20000
+STAT name=imu n=89 min_us=0 avg_us=1 max_us=13
+STAT name=ntc n=2 min_us=1 avg_us=1 max_us=2
+STAT name=lid n=890 min_us=0 avg_us=0 max_us=8
+STAT name=command n=1 min_us=1112 avg_us=1112 max_us=1112
+STAT name=storage n=1 min_us=349732 avg_us=349732 max_us=349732
+STAT name=event n=1 min_us=28 avg_us=28 max_us=28
+STAT name=uart_tx n=4 min_us=23 avg_us=24 max_us=28
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=1 min_us=1778 avg_us=1778 max_us=1778
+STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0
+JITTER name=imu n=88 min_us=1706 max_us=16189 avg_abs_us=2480 missed=11
+HIST name=imu 0 0 85 3 0 0
+JITTER name=ntc n=1 min_us=8093 max_us=8093 avg_abs_us=8093 missed=0
+HIST name=ntc 0 0 0 1 0 0
+LOAD busy_us=83705 window_us=2002485 permille=41
+MEM stack_used=0 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=22 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=1 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=50221 first_ntc_us=50232
+END_REPORT
+RUN scenario=S1 seconds=0 t_us=2076379 domain=HOST_LOGIC_NOT_MCU
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+SAVED status=OK generation=1 records=0
+LOG_BEGIN count=1
+RECORD seq=1 t_ms=716 type=IMPACT value=2200 crc=OK
+LOG_END
+OS_STAT name=notify_dispatch n=50 min_us=20 avg_us=25 max_us=62
+PI kind=mutex wait_us=8083 low_effective_priority=3 low_base_priority=1 high_priority=3 medium_priority=2
+PI kind=binary wait_us=48319 low_effective_priority=1 low_base_priority=1 high_priority=3 medium_priority=2
+QUEUE_TEST capacity=4 attempts=32 accepted=4 lost_or_timeout=28 drained=4 duration_us=9
+QUEUE_TEST capacity=4 attempts=32 accepted=4 lost_or_timeout=28 drained=4 duration_us=157268
+STARVATION duration_us=100000 idle_cpu_us=0 starving_priority=3 event_priority=4
+TASK name=cmd priority=2 state=0 runtime_us=8 permille=33 stack_reserved_bytes=2432 stack_free_min_bytes=2392
+TASK name=IDLE priority=0 state=1 runtime_us=217 permille=904 stack_reserved_bytes=768 stack_free_min_bytes=728
+TASK name=event priority=4 state=2 runtime_us=1 permille=4 stack_reserved_bytes=1280 stack_free_min_bytes=1240
+TASK name=sensor priority=3 state=2 runtime_us=10 permille=41 stack_reserved_bytes=1664 stack_free_min_bytes=1624
+TASK name=storage priority=1 state=2 runtime_us=4 permille=16 stack_reserved_bytes=1664 stack_free_min_bytes=1624
+TASK name=uart_tx priority=1 state=2 runtime_us=0 permille=0 stack_reserved_bytes=640 stack_free_min_bytes=600
+HEAP free=0 min_ever_free=0 total=0
+OS_COUNTS at_us=2592918 native_total_us=240 kernel_tick_hz=1000 irq_us=0 tx_dropped=0
+OS_STAT name=tick_body n=0 min_us=0 avg_us=0 max_us=0
+OS_STAT name=notify_dispatch n=50 min_us=20 avg_us=25 max_us=62
+OS_STARTUP scheduler_begin_us=53501 first_task_us=54027 bootstrap_us=526
+END_TASKS
+HOST_RTOS_LOGIC PASS: product sampled during Flash; PI inheritance, queue accounting and starvation checked. No MCU timing claims.

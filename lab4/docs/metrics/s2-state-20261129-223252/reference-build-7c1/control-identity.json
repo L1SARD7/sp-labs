@@ -1,0 +1,24 @@
+{
+  "build_id": "src-66f04bf11699",
+  "matched_timestamp_conversion": true,
+  "matched_clock_wrap_ownership": "COUNTFLAG consumed under PRIMASK by clock reader or SysTick",
+  "matched_help_and_prompt_format": true,
+  "sha256": {
+    "firmware.map": "4853a0dc5bb7a1127e0c0772f5bb72bc765348cc15bf5803dcb6bb75d2a92bf5",
+    "firmware.hex": "d10ab5eea3ab597d1073038234bafd9e9ab6e081cdcee0f56f5da2310d024c60",
+    "firmware.elf": "5425bd40b874b79fb9bcd4bc218a8ab1d32352302ba00d697d26a464789c0019",
+    "firmware.bin": "e8ef759cebf767524f7d3e58ac32e554fc340b9774aa49ca5fdde87e13d53e26"
+  },
+  "control_irq_priorities": {
+    "uart": 0,
+    "systick": 1,
+    "exti": 1
+  },
+  "current_rtos_irq_priorities": {
+    "uart": 0,
+    "systick": 3,
+    "exti": 1,
+    "pendsv": 3
+  },
+  "priority_comparison_note": "Control source and executables unchanged. Current RTOS candidate restores ARM_CM0 default SysTick/PendSV lowest priority; this NVIC difference must be reported in comparisons."
+}

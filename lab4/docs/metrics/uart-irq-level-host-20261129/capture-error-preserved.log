@@ -1,0 +1,24 @@
+RESULTS_DIR=/workspace/scratch/b468c4ec11a2/lr4_irq_level_runner_qa/capture-error-preserved/results/20261129-215914
+CLI=0.29.1 HOST_MOCK_NOT_MCU
+CHECK_SEQUENCE=smoke,baseline-s2
+RUN freertos-smoke
+SMOKE_PROTOCOL=paced-v1
+BOOT build=HOST_MOCK_NOT_MCU
+FATAL assert
+
+AUTO_ASSERT_CAPTURE=1
+RESULTS_DIR=/workspace/scratch/b468c4ec11a2/lr4_irq_level_runner_qa/capture-error-preserved/results/20261129-215914/assert-state
+BUILD=src-cd9041a15d14
+CAPTURE_PROTOCOL=live-cli-assert-v1
+Starting the same firmware and Smoke inputs; capturing state when FATAL appears.
+Waiting for FATAL. No SAVE is required in this mode.
+CAPTURE_NOTE=CLI exited before capture trigger. Logs are preserved.
+STATE_CAPTURED=False
+RESULTS_ZIP=/workspace/scratch/b468c4ec11a2/lr4_irq_level_runner_qa/capture-error-preserved/results/20261129-215914/assert-state.zip
+WARNING: Automatic assert capture failed: CLI exited before capture trigger. Logs are preserved.
+RESULTS_ZIP=/workspace/scratch/b468c4ec11a2/lr4_irq_level_runner_qa/capture-error-preserved/results/20261129-215914.zip
+Exception: /workspace/scratch/b468c4ec11a2/lr4_irq_level_runner_qa/capture-error-preserved/tools/Run-LR4.ps1:166
+Line |
+ 166 |              throw "Case failed: $Prefix. Send its .log, .vcd and .cli …
+     |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Case failed: freertos-smoke. Send its .log, .vcd and .cli.log files.

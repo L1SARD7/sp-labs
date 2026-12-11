@@ -1,0 +1,20 @@
+{
+  "domain": "HOST_RUNNER_TEST_NO_SIMULATION",
+  "status": "PASS",
+  "checks": [
+    {
+      "mode": "pass",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "results_zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "mode": "fail",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "results_zip_created": true,
+      "token_not_logged": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "domain": "HOST_MODEL_NOT_MCU",
+  "status": "PASS",
+  "checks": [
+    "correct behavior accepted",
+    "masked IRQ delivery rejected",
+    "wrong ISR preemption order rejected"
+  ],
+  "Wokwi_probe_measured": false
+}

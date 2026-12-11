@@ -1,0 +1,21 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "variants": {
+    "normal": "src-59161ad21a0f",
+    "tick100": "src-ed3a46ff7a16",
+    "os-tests": "src-d6f53ac53c24",
+    "stack-fault": "src-944f7124ed08",
+    "stack-unchecked": "src-e648e369a7c7",
+    "heap-fault": "src-0dbcad1137fa"
+  },
+  "firmware_change": "Remove HAL SysTick priority write from vPortSetupTimerInterrupt; preserve stock port settings for both SysTick/PendSV.",
+  "guard_policy": "Software ready bitmap, actual higher-Ready-list assertions and MCU PRIMASK guard retained.",
+  "Wokwi_new_build": "pending",
+  "unchanged_vs_canonical_v12": {
+    "baseline/lab3-reference/": 189,
+    "baseline/lab3-control/": 192,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  }
+}

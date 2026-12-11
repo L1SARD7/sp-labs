@@ -1,0 +1,28 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "variants": {
+    "normal": "src-be57aaa07b33",
+    "tick100": "src-725b847bd808",
+    "os-tests": "src-ee8582e39d2c",
+    "stack-fault": "src-6fda663771b1",
+    "stack-unchecked": "src-e8015fc3d929",
+    "heap-fault": "src-27bb00849c34"
+  },
+  "control_id": "src-66f04bf11699",
+  "irq_priorities": {
+    "uart": 0,
+    "systick": 1,
+    "exti": 1,
+    "pendsv": 3
+  },
+  "clock": "serialized COUNTFLAG owner; UART may preempt SysTick",
+  "no_division_helper_in_timestamp": true,
+  "compiled_RDR_before_profile": true,
+  "original_archive_comparisons": {
+    "baseline/lab3-reference/": 189,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  },
+  "candidate_Wokwi": "pending"
+}

@@ -1,0 +1,4 @@
+name: LR3 LR4 heap-fault
+version: 1
+steps:
+- wait-serial: FATAL heap_exhausted

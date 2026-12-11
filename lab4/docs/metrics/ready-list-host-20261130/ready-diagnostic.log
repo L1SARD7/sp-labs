@@ -1,0 +1,2 @@
+HOST_READY_DIAGNOSTIC PASS: selector, independent guard, original input and fatal text
+HOST_FATAL_TERMINATOR PASS: complete row and task name precede END_FATAL

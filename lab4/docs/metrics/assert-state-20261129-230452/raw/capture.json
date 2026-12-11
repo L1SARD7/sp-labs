@@ -1,0 +1,33 @@
+{
+    "domain":  "Wokwi_PAUSED_DIAGNOSTIC_NOT_TIMING_BENCHMARK",
+    "build":  "src-1b3388997485",
+    "started_local":  "2026-11-29T23:04:52.4429307+02:00",
+    "cli_version":  "0.29.1 (0aa185144b92)",
+    "firmware_bin_sha256":  "1bdc613e3ac26fccd8dbd62fe442332e682df73d6b52f74256b995d85decad89",
+    "firmware_hex_sha256":  "e5745165f3436dfe76cd786b4bde6a936fd2651f79abb776b5c08709a9474f4a",
+    "elf_sha256":  "031f259fe60a2adbb46473290a8f6d5b98c0cbe3e01901efea2e5e6b14747e77",
+    "capture_protocol":  "live-cli-assert-v1",
+    "trigger":  "live CLI FATAL then immediate pause",
+    "captured":  true,
+    "capture_on_fatal":  true,
+    "scenario":  "tests/scenarios/smoke.yaml",
+    "diagram":  "tests/diagrams/smoke.json",
+    "gdb_loopback_port":  63792,
+    "initial_stop":  "S05",
+    "gdb_features":  "",
+    "fatal_line":  "FATAL assert",
+    "trigger_source":  "live_cli_stdout",
+    "trigger_seen_local":  "2026-11-29T23:04:57.8862298+02:00",
+    "capture_stop":  "S02",
+    "captured_local":  "2026-11-29T23:05:15.2633587+02:00",
+    "sram_bytes":  12288,
+    "optional_register_errors":  [
+
+                                 ],
+    "detach":  "unsupported; resumed with c",
+    "cli_exit_code":  42,
+    "expected_cli_timeout_after_fatal":  true,
+    "fatal_seen":  true,
+    "finished_local":  "2026-11-29T23:05:46.2909761+02:00",
+    "config_unchanged":  true
+}

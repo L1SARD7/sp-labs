@@ -1,0 +1,279 @@
+{
+  "domain": "Wokwi_ACTUAL_PRIMARY_AND_GDB_REPLAY",
+  "build": "src-59161ad21a0f",
+  "primary_verdict": "FAIL_FATAL",
+  "s2_started": false,
+  "replay_verdict": "COMPLETED_SHORT_DIAGNOSTIC_NO_FATAL_NOT_RELEASE_PASS",
+  "state_captured": false,
+  "capture_trigger_missing_reason": "Replay completed without FATAL; no registers or SRAM were captured.",
+  "physical_rx_start_shift_us": [
+    133334.04999999993,
+    133334.04999999993,
+    133334.04999999993,
+    133334.05000000005,
+    133334.0499999998,
+    133334.0499999998,
+    133334.0499999998,
+    133334.0499999998
+  ],
+  "root_cause": "Unresolved. Input phase differs; it does not establish the causal instruction.",
+  "runs": {
+    "primary": {
+      "build": "src-59161ad21a0f",
+      "uart_rx_bytes": 59,
+      "physical_commands": [
+        {
+          "text": "auto off",
+          "first_byte_us": 564978.2000000001,
+          "last_byte_us": 565673.25
+        },
+        {
+          "text": "period 20",
+          "first_byte_us": 714978.2000000001,
+          "last_byte_us": 715760.125
+        },
+        {
+          "text": "status",
+          "first_byte_us": 864978.2000000001,
+          "last_byte_us": 865499.475
+        },
+        {
+          "text": "save",
+          "first_byte_us": 1114978.2,
+          "last_byte_us": 1115325.725
+        },
+        {
+          "text": "verify",
+          "first_byte_us": 2614978.2,
+          "last_byte_us": 2615499.475
+        },
+        {
+          "text": "os bench",
+          "first_byte_us": 2864978.2,
+          "last_byte_us": 2865673.25
+        },
+        {
+          "text": "tasks",
+          "first_byte_us": 3464978.2,
+          "last_byte_us": 3465412.6
+        },
+        {
+          "text": "stats",
+          "first_byte_us": 3964978.2,
+          "last_byte_us": 3965412.6
+        }
+      ],
+      "fatal": true,
+      "reports": []
+    },
+    "debug_replay": {
+      "build": "src-59161ad21a0f",
+      "uart_rx_bytes": 59,
+      "physical_commands": [
+        {
+          "text": "auto off",
+          "first_byte_us": 698312.25,
+          "last_byte_us": 699007.3
+        },
+        {
+          "text": "period 20",
+          "first_byte_us": 848312.25,
+          "last_byte_us": 849094.175
+        },
+        {
+          "text": "status",
+          "first_byte_us": 998312.25,
+          "last_byte_us": 998833.55
+        },
+        {
+          "text": "save",
+          "first_byte_us": 1248312.25,
+          "last_byte_us": 1248659.7750000001
+        },
+        {
+          "text": "verify",
+          "first_byte_us": 2748312.25,
+          "last_byte_us": 2748833.5500000003
+        },
+        {
+          "text": "os bench",
+          "first_byte_us": 2998312.25,
+          "last_byte_us": 2999007.3000000003
+        },
+        {
+          "text": "tasks",
+          "first_byte_us": 3598312.25,
+          "last_byte_us": 3598746.65
+        },
+        {
+          "text": "stats",
+          "first_byte_us": 4098312.25,
+          "last_byte_us": 4098746.65
+        }
+      ],
+      "fatal": false,
+      "reports": [
+        {
+          "header": "REPORT build=src-59161ad21a0f scenario=S1 window_us=3765566 imu_period_us=20000",
+          "stats": {
+            "imu": {
+              "n": 188,
+              "min_us": 7397,
+              "avg_us": 8072,
+              "max_us": 14023
+            },
+            "ntc": {
+              "n": 4,
+              "min_us": 1608,
+              "avg_us": 1618,
+              "max_us": 1624
+            },
+            "lid": {
+              "n": 1921,
+              "min_us": 90,
+              "avg_us": 104,
+              "max_us": 253
+            },
+            "command": {
+              "n": 7,
+              "min_us": 25342,
+              "avg_us": 103979,
+              "max_us": 301490
+            },
+            "storage": {
+              "n": 1,
+              "min_us": 918701,
+              "avg_us": 918701,
+              "max_us": 918701
+            },
+            "event": {
+              "n": 0,
+              "min_us": 0,
+              "avg_us": 0,
+              "max_us": 0
+            },
+            "uart_tx": {
+              "n": 87,
+              "min_us": 287,
+              "avg_us": 3632,
+              "max_us": 22796
+            },
+            "loop_work": {
+              "n": 0,
+              "min_us": 0,
+              "avg_us": 0,
+              "max_us": 0
+            },
+            "loop_period": {
+              "n": 0,
+              "min_us": 0,
+              "avg_us": 0,
+              "max_us": 0
+            },
+            "probe_latency": {
+              "n": 0,
+              "min_us": 0,
+              "avg_us": 0,
+              "max_us": 0
+            },
+            "command_latency": {
+              "n": 8,
+              "min_us": 20017,
+              "avg_us": 30947,
+              "max_us": 42556
+            }
+          },
+          "jitter": {
+            "imu": {
+              "n": 161,
+              "min_us": -314,
+              "max_us": 308,
+              "avg_abs_us": 27,
+              "missed": 0
+            },
+            "ntc": {
+              "n": 3,
+              "min_us": -19847,
+              "max_us": -9,
+              "avg_abs_us": 6650,
+              "missed": 0
+            }
+          },
+          "hist": {
+            "imu": [
+              140,
+              21,
+              0,
+              0,
+              0,
+              0
+            ],
+            "ntc": [
+              2,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "lines": [
+            "REPORT build=src-59161ad21a0f scenario=S1 window_us=3765566 imu_period_us=20000",
+            "STAT name=imu n=188 min_us=7397 avg_us=8072 max_us=14023",
+            "STAT name=ntc n=4 min_us=1608 avg_us=1618 max_us=1624",
+            "STAT name=lid n=1921 min_us=90 avg_us=104 max_us=253",
+            "STAT name=command n=7 min_us=25342 avg_us=103979 max_us=301490",
+            "STAT name=storage n=1 min_us=918701 avg_us=918701 max_us=918701",
+            "STAT name=event n=0 min_us=0 avg_us=0 max_us=0",
+            "STAT name=uart_tx n=87 min_us=287 avg_us=3632 max_us=22796",
+            "STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0",
+            "STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0",
+            "STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0",
+            "STAT name=command_latency n=8 min_us=20017 avg_us=30947 max_us=42556",
+            "JITTER name=imu n=161 min_us=-314 max_us=308 avg_abs_us=27 missed=0",
+            "HIST name=imu 140 21 0 0 0 0",
+            "JITTER name=ntc n=3 min_us=-19847 max_us=-9 avg_abs_us=6650 missed=0",
+            "HIST name=ntc 2 0 0 1 0 0",
+            "LOAD busy_us=3461357 window_us=3765566 permille=919",
+            "MEM stack_used=568 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=59 journal_bytes=776 snapshot_bytes=804",
+            "COUNTS commands=8 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1",
+            "STARTUP first_imu_us=181729 first_ntc_us=182895",
+            "END_REPORT> "
+          ],
+          "load": {
+            "busy_us": 3461357,
+            "window_us": 3765566,
+            "permille": 919
+          },
+          "mem": {
+            "stack_used": 568,
+            "heap_attempts": 0,
+            "heap_used": 0,
+            "stack_reserved": 768,
+            "rx_bytes": 59,
+            "journal_bytes": 776,
+            "snapshot_bytes": 804
+          },
+          "counts": {
+            "commands": 8,
+            "rx_dropped": 0,
+            "rx_ore": 0,
+            "probes": 0,
+            "event_dropped": 0,
+            "sensor_errors": 0,
+            "oversized_commands": 0,
+            "saves": 1
+          },
+          "startup": {
+            "first_imu_us": 181729,
+            "first_ntc_us": 182895
+          },
+          "build": "src-59161ad21a0f",
+          "scenario": "S1",
+          "window_us": "3765566",
+          "imu_period_us": "20000"
+        }
+      ]
+    }
+  }
+}

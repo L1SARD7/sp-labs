@@ -1,0 +1,51 @@
+{
+  "domain": "HOST_MOCK_CAPTURE_NOT_MCU",
+  "status": "PASS",
+  "script_sha256": "5d102b9ec884e4e4771c0981e2eac7eec9c86ad4151650a5b332dff39c7e5ad8",
+  "checks": [
+    {
+      "fixture": "fatal-ok",
+      "status": "PASS",
+      "captured": true,
+      "exit_code": 0,
+      "cli_exit": 42,
+      "expected_fatal": true,
+      "fatal_seen": true,
+      "config_unchanged": true,
+      "zip_preserved": true
+    },
+    {
+      "fixture": "fatal-empty",
+      "status": "PASS",
+      "captured": true,
+      "exit_code": 0,
+      "cli_exit": 42,
+      "expected_fatal": true,
+      "fatal_seen": true,
+      "config_unchanged": true,
+      "zip_preserved": true
+    },
+    {
+      "fixture": "fatal-absent",
+      "status": "PASS",
+      "captured": false,
+      "exit_code": 1,
+      "cli_exit": null,
+      "expected_fatal": true,
+      "fatal_seen": false,
+      "config_unchanged": true,
+      "zip_preserved": true
+    },
+    {
+      "fixture": "s2-compatible",
+      "status": "PASS",
+      "captured": true,
+      "exit_code": 0,
+      "cli_exit": 0,
+      "expected_fatal": false,
+      "fatal_seen": false,
+      "config_unchanged": true,
+      "zip_preserved": true
+    }
+  ]
+}

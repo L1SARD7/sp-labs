@@ -1,0 +1,31 @@
+
+/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/assert-state-20261129-230452/reference-build-1b/firmware.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08002f38 <vPortSetupTimerInterrupt>:
+ 8002f38:	22c0      	movs	r2, #192	@ 0xc0
+ 8002f3a:	490a      	ldr	r1, [pc, #40]	@ (8002f64 <vPortSetupTimerInterrupt+0x2c>)
+ 8002f3c:	0612      	lsls	r2, r2, #24
+ 8002f3e:	6a0b      	ldr	r3, [r1, #32]
+ 8002f40:	b510      	push	{r4, lr}
+ 8002f42:	021b      	lsls	r3, r3, #8
+ 8002f44:	0a1b      	lsrs	r3, r3, #8
+ 8002f46:	4313      	orrs	r3, r2
+ 8002f48:	620b      	str	r3, [r1, #32]
+ 8002f4a:	21fa      	movs	r1, #250	@ 0xfa
+ 8002f4c:	4b06      	ldr	r3, [pc, #24]	@ (8002f68 <vPortSetupTimerInterrupt+0x30>)
+ 8002f4e:	0089      	lsls	r1, r1, #2
+ 8002f50:	6818      	ldr	r0, [r3, #0]
+ 8002f52:	f001 fef3 	bl	8004d3c <__udivsi3>
+ 8002f56:	2207      	movs	r2, #7
+ 8002f58:	4b04      	ldr	r3, [pc, #16]	@ (8002f6c <vPortSetupTimerInterrupt+0x34>)
+ 8002f5a:	3801      	subs	r0, #1
+ 8002f5c:	6058      	str	r0, [r3, #4]
+ 8002f5e:	601a      	str	r2, [r3, #0]
+ 8002f60:	bd10      	pop	{r4, pc}
+ 8002f62:	46c0      	nop			@ (mov r8, r8)
+ 8002f64:	e000ed00 	.word	0xe000ed00
+ 8002f68:	20000000 	.word	0x20000000
+ 8002f6c:	e000e010 	.word	0xe000e010

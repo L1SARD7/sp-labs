@@ -1,0 +1,83 @@
+{
+  "board": "NUCLEO-C031C6",
+  "cpu_hz": 48000000,
+  "flash_limit": 32768,
+  "ram_limit": 12288,
+  "kernel": "FreeRTOS-Kernel V11.1.0",
+  "port": "GCC/ARM_CM0",
+  "measurements": "normal src-1b3388997485 Smoke20261129-225122 FAIL: FATAL assert after auto off, S2 not started. Assert-mode capture pending; other variants unmeasured in Wokwi.",
+  "variants": {
+    "normal": {
+      "flags": "",
+      "build_id": "src-1b3388997485",
+      "directory": "build",
+      "sha256": {
+        "firmware.map": "d703a24978e1c72b75c5736303d9d0f42c003ca8dd7679c370dc7095f322ef35",
+        "firmware.hex": "e5745165f3436dfe76cd786b4bde6a936fd2651f79abb776b5c08709a9474f4a",
+        "firmware.elf": "031f259fe60a2adbb46473290a8f6d5b98c0cbe3e01901efea2e5e6b14747e77",
+        "firmware.bin": "1bdc613e3ac26fccd8dbd62fe442332e682df73d6b52f74256b995d85decad89"
+      },
+      "within_real_linker_limits": true
+    },
+    "tick100": {
+      "flags": "-DLR4_TICK_HZ=100",
+      "build_id": "src-0dd5f487d4ac",
+      "directory": "variants/tick100",
+      "sha256": {
+        "firmware.map": "cb2b4e687bf05a9499975b2718809dd5f5e348bc82ae47d527a6dfc379fa0396",
+        "firmware.hex": "b5a626e65eb1ed9c3f01d827b7243a8f8e183a472ef52ff79c2161da81b443df",
+        "firmware.elf": "ae4df0af1ccc880cc329b992220bef48df18e21e728a824412ecd30515eff510",
+        "firmware.bin": "22eaaf94afc44ec4a4a88f0c0bf153da10a187f358d7f591d3cb483d84ceaaa8"
+      },
+      "within_real_linker_limits": true
+    },
+    "os-tests": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY",
+      "build_id": "src-7af9557f7c23",
+      "directory": "variants/os-tests",
+      "sha256": {
+        "firmware.map": "1cba7191957fe1bda0018115cdf1fc49b84a3ebb9143889f5e2e7119f08c90f3",
+        "firmware.hex": "ed45382d312155d5242c10adb7972e6baff3f376dc3ac6664eb1886969c48bcc",
+        "firmware.elf": "37f7c430bdc5195f6fd1db6ea6b100cf9db0ebb92dd416826f428e8d2927d05d",
+        "firmware.bin": "323ffa5c7cde684993ccbb56cb2d4f87bc4cf6494752a2062f45358e141918e3"
+      },
+      "within_real_linker_limits": true
+    },
+    "stack-fault": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_STACK_FAULT",
+      "build_id": "src-440cd79d832e",
+      "directory": "variants/stack-fault",
+      "sha256": {
+        "firmware.map": "0dc14eca6269fe71f2598dfdbbf23547b91fc60c3192798155be05b1dba6fd10",
+        "firmware.hex": "cfb27ed16668673801610ac49190fae43229698de860f5e782ac80869ee531a3",
+        "firmware.elf": "b312fb15561fb43c9218edcc097f837e0dfa9a1d70e688f41cac49a987827cde",
+        "firmware.bin": "6db4b69d83ce500e09339efe8f3d9f2a281194ccd98c950e1491e38ebd130d8d"
+      },
+      "within_real_linker_limits": true
+    },
+    "stack-unchecked": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_STACK_FAULT -DLR4_OVERFLOW_CHECK=0",
+      "build_id": "src-763b8d274029",
+      "directory": "variants/stack-unchecked",
+      "sha256": {
+        "firmware.map": "01ea27779d57e50c0d496432c6e46fdf953c0e5be4f1b29c24e13425c0a3b1ec",
+        "firmware.hex": "733aa9e99aad4948e4ba33295761654c2b0850a387e50bd89909cff69c28958b",
+        "firmware.elf": "c0df5a2e92eb18bffa6bc12394716b26a01ce75cf7ab5de8cd3bb295dde54120",
+        "firmware.bin": "79fc9bdde26b88436a58723a989aaff631e393f747efb17fc901616b8e72326a"
+      },
+      "within_real_linker_limits": true
+    },
+    "heap-fault": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_HEAP_BYTES=64 -DLR4_HEAP_FAULT",
+      "build_id": "src-4477fdfa2c42",
+      "directory": "variants/heap-fault",
+      "sha256": {
+        "firmware.map": "2d045f94ea0d835d85f84c1f34be819871ef82e6d3c461c21685f8ce6376ac29",
+        "firmware.hex": "c14e923e3fcff09d8f8445aa19c99a161a93ce3e0e117165891f2b229ad5550c",
+        "firmware.elf": "081b9108a0aa4e0a5b78fbd6fc61811918e80308e33025fa480bc531e477467c",
+        "firmware.bin": "fe15173bc3e0b355693f4e59af271219dfb2bf905b0f5d6169f6094008c551ec"
+      },
+      "within_real_linker_limits": true
+    }
+  }
+}

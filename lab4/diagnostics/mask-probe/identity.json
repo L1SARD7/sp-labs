@@ -1,0 +1,14 @@
+{
+  "build_id": "mask-8614a4de7e27",
+  "kernel": "NONE",
+  "purpose": "PRIMASK/NVIC architecture only, not Lab4 baseline PASS",
+  "expected_mask_cases": 36,
+  "expected_nesting_cases": 12,
+  "sha256": {
+    "firmware.elf": "f9bfffc21b20b4e5bfd1ea9b178dd567a88799814ff4175e3435a3f10c96497c",
+    "firmware.hex": "b706e0fb79265e7427bf53e57b6ad0e7b0c5f256cac667af8de606df9041bf2f",
+    "firmware.bin": "8fc0931f9d0b960fcfc32db7b3d545c7c4cb8c0414f7660924a2389e22674638",
+    "firmware.map": "98ba945f965368945707c1e27bb3e40a46483221ca98a6ffbe87f2485a1834f3"
+  },
+  "within_real_linker_limits": true
+}

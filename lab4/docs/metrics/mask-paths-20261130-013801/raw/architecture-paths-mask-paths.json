@@ -1,0 +1,48 @@
+{
+    "role":  "architecture-paths",
+    "case":  "mask-paths",
+    "variant":  "mask-paths",
+    "kind":  "architecture-capability-capture-not-baseline",
+    "started_local":  "2026-11-30T01:38:01.8212188+02:00",
+    "calendar_day":  "2026-11-30",
+    "cli_version":  "0.29.1 (0aa185144b92)",
+    "expected_build":  "paths-28cd34c92b17",
+    "diagram":  "diagram.json",
+    "scenario":  "tests/scenarios/mask-paths.yaml",
+    "firmware_sha256":  "904754cc1af0fe06919d72b8db021aac32e392a8f8856afab919f9d32dd1a829",
+    "firmware_hex_sha256":  "b84d1ece664aa9186621e2ee3bc26f85ecb9583f5f46a7d2428c980c4fefcf22",
+    "elf_sha256":  "8efd89df4f2c1b781d5b8351720940a0191a28c97a2f8ecbc33f0113fb14ad49",
+    "scenario_sha256":  "d4567b780d8083e62ed530daa1615ea337d225f729ecc680cb0ebd6513d18318",
+    "diagram_sha256":  "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+    "domain":  "Wokwi",
+    "cpu_hz":  48000000,
+    "uart_baud":  115200,
+    "kernel":  "NONE",
+    "lab4_baseline_pass":  false,
+    "simulation_api":  "1.0.0-20261126-gb061761c",
+    "exit_code":  0,
+    "finished_local":  "2026-11-30T01:38:08.4353525+02:00",
+    "serial_log":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-013801\\architecture-paths-mask-paths.log",
+    "vcd_file":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-013801\\architecture-paths-mask-paths.vcd",
+    "architecture_paths":  {
+                               "completed":  true,
+                               "protocol":  "paths-v1",
+                               "kernel":  "NONE",
+                               "lab4_baseline_pass":  false,
+                               "set_paths":  {
+                                                 "cps":  "FAILED_OR_INCOMPLETE",
+                                                 "msr":  "FAILED_OR_INCOMPLETE",
+                                                 "roundtrip":  "FAILED_OR_INCOMPLETE"
+                                             },
+                               "gate_contract":  "PASS",
+                               "pendsv_guard":  "PASS",
+                               "failed_cases":  {
+                                                    "GATE":  0,
+                                                    "PATH":  36,
+                                                    "GUARD":  0
+                                                },
+                               "errors":  [
+
+                                          ]
+                           }
+}

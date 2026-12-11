@@ -1,0 +1,27 @@
+{
+  "domain": "Wokwi evidence plus host/static checks",
+  "old_build": "src-4878351b6358",
+  "metadata_hashes_match": true,
+  "sixth_save_result": "TIMEOUT generation=5",
+  "failed_stage": "Readback, third read packet: opcode 0x03 transmitted, no address bytes",
+  "failed_cs_start_us": 9467429.975,
+  "opcode_clock_end_us": 9467460.175,
+  "storage_deselected_us": 9467976.55,
+  "storage_reselected_us": 9484911.75,
+  "storage_off_selected_us": 16935.2,
+  "failed_cs_end_us": 9484928.75,
+  "wire_read_packet_mismatches_before_failure": 0,
+  "complete_read_packets_before_failure": 179,
+  "reconstructed_valid_bank_generations": [
+    5,
+    6
+  ],
+  "causal_limit": "VCD locates the truncated read and preemption but does not expose the CPU SR snapshot. Exact old C and old ELF fail the separately controlled stale-status regression. New Wokwi confirmation remains required.",
+  "new_build": "src-09884a344112",
+  "new_control": "src-d7e9e9ef0d87",
+  "fix": "Clock sample before the volatile SPI SR sample on each poll; error and readiness checks still precede timeout return",
+  "spi_timeout_ms": 15,
+  "nor_timeout_ms": 600,
+  "next_case": "checks3",
+  "new_wokwi_result": "NOT_YET_RUN"
+}

@@ -1,0 +1,8 @@
+BOOT lab=4 build=src-f158cf11810b clock=SysTick64 units=us domain=Wokwi console=115200 auto=off fixture=source-v5 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=357210 domain=Wokwi
+
+CONSOLE_READY input_echo=ON backspace=ON
+Type status and press Enter.
+> auto off
+CMD received="auto off"

@@ -1,0 +1,9 @@
+{
+  "domain": "HOST_ACTUAL_PRODUCTION_FATAL_BODY_NOT_MCU",
+  "status": "PASS",
+  "checks": [
+    "complete numeric row before END_FATAL",
+    "optional task name before END_FATAL",
+    "IRQ stop requested before emergency writes"
+  ]
+}

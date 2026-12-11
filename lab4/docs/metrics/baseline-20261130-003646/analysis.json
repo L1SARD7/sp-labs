@@ -1,0 +1,15 @@
+{
+  "domain": "Wokwi_ACTUAL",
+  "build": "src-b6c789797487",
+  "verdict": "FAIL_BEFORE_S2_START",
+  "s2_started": false,
+  "assertion": "vPortExitCritical: configASSERT(ulCriticalNesting)",
+  "critical_nesting_at_assert": 0,
+  "return_pc": 134241735,
+  "call_address": 134241730,
+  "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c:803 (discriminator 1)",
+  "cached_bitmap": 3,
+  "PRIMASK_at_selector_read": 1,
+  "cause_status": "Unresolved. An unbalanced critical exit, unwanted switch/interrupt, or corruption must be distinguished; the PC alone does not identify why nesting became zero.",
+  "next_probe": "Standalone PRIMASK/NVIC diagnostic, normal firmware unchanged."
+}

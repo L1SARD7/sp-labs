@@ -1,0 +1,20 @@
+BOOT lab=4 build=src-d26454201fd9 variant=os-tests kernel=FreeRTOS-V11.1.0 domain=Wokwi
+CONSOLE_READY> OS_STAT name=notify_dispatch n=50 min_us=197 avg_us=201 max_us=310
+PI kind=mutex wait_us=9324 low_effective_priority=3 low_base_priority=1 high_priority=3 medium_priority=2
+PI kind=binary wait_us=50007 low_effective_priority=1 low_base_priority=1 high_priority=3 medium_priority=2
+QUEUE_TEST capacity=4 attempts=32 accepted=4 lost_or_timeout=28 drained=4 duration_us=3157
+QUEUE_TEST capacity=4 attempts=32 accepted=4 lost_or_timeout=28 drained=4 duration_us=143521
+STARVATION duration_us=100029 idle_cpu_us=0 starving_priority=3 event_priority=4
+TASK name=cmd priority=2 state=0 runtime_us=123494 permille=178 stack_reserved_bytes=1472 stack_free_min_bytes=748
+TASK name=uart_tx priority=1 state=1 runtime_us=7566 permille=10 stack_reserved_bytes=320 stack_free_min_bytes=168
+TASK name=IDLE priority=0 state=1 runtime_us=186525 permille=270 stack_reserved_bytes=384 stack_free_min_bytes=304
+TASK name=event priority=4 state=2 runtime_us=257241 permille=372 stack_reserved_bytes=640 stack_free_min_bytes=264
+TASK name=sensor priority=3 state=2 runtime_us=97717 permille=141 stack_reserved_bytes=512 stack_free_min_bytes=168
+TASK name=storage priority=1 state=2 runtime_us=14325 permille=20 stack_reserved_bytes=448 stack_free_min_bytes=96
+HEAP free=0 min_ever_free=0 total=0
+OS_COUNTS at_us=691251 native_total_us=690506 kernel_tick_hz=1000 irq_us=124340 tx_dropped=0
+OS_STAT name=tick_body n=689 min_us=23 avg_us=62 max_us=203
+OS_STAT name=notify_dispatch n=50 min_us=197 avg_us=201 max_us=310
+OS_STARTUP scheduler_begin_us=113704 first_task_us=120308 bootstrap_us=6604
+END_TASKS
+DONE os_tests_finished=1

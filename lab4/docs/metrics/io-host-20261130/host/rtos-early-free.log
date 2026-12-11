@@ -1,0 +1,10 @@
+BOOT lab=4 build=HOST-RTOS-LOGIC clock=SysTick64 units=us domain=HOST_LOGIC_NOT_MCU console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=53440 domain=HOST_LOGIC_NOT_MCU
+CONSOLE_READY
+> RUN scenario=S3 seconds=2 t_us=64953 domain=HOST_LOGIC_NOT_MCU
+EVT t_us=623691 event_us=623104 latency_us=587 name=probe_reaction source=PA9
+EVENT seq=1 t_ms=707 type=IMPACT value=2200 crc=OK
+SAVE t_us=613104 duration_us=345929 status=OK generation=1
+STATUS t_us=1071862 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+rtos-early-free: tests/host_rtos.c:114: board_uart_send_frame: Assertion `memcmp(held,text,n+1)==0 && "TX payload changed before TC"' failed.

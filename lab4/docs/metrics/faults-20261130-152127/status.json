@@ -1,0 +1,18 @@
+{
+  "domain": "Wokwi",
+  "run": "20261130-152127",
+  "validated_cases": 6,
+  "fault_and_recovery": "PASS",
+  "physical_clamps": "CONFIRMED_BY_VCD",
+  "record_crc": "ALL_OK",
+  "rx_dropped": 0,
+  "rx_ore": 0,
+  "startup_first_imu_before_release_us": 0,
+  "startup_first_imu_after_release": "NONZERO_BOTH_ROLES",
+  "images": {
+    "freertos": "src-09884a344112",
+    "lab3-control": "src-d7e9e9ef0d87"
+  },
+  "next_case": "Os",
+  "remaining": "OS experiments, frequency and soak; S3 RX/missed/command performance and live telemetry limitations remain recorded."
+}

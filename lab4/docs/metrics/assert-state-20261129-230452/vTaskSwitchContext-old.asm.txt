@@ -1,0 +1,178 @@
+
+/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/assert-state-20261129-230452/reference-build-1b/firmware.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08004b18 <vTaskSwitchContext>:
+ 8004b18:	b5f0      	push	{r4, r5, r6, r7, lr}
+ 8004b1a:	4c52      	ldr	r4, [pc, #328]	@ (8004c64 <vTaskSwitchContext+0x14c>)
+ 8004b1c:	4b52      	ldr	r3, [pc, #328]	@ (8004c68 <vTaskSwitchContext+0x150>)
+ 8004b1e:	6fa5      	ldr	r5, [r4, #120]	@ 0x78
+ 8004b20:	b085      	sub	sp, #20
+ 8004b22:	2d00      	cmp	r5, #0
+ 8004b24:	d003      	beq.n	8004b2e <vTaskSwitchContext+0x16>
+ 8004b26:	2201      	movs	r2, #1
+ 8004b28:	645a      	str	r2, [r3, #68]	@ 0x44
+ 8004b2a:	b005      	add	sp, #20
+ 8004b2c:	bdf0      	pop	{r4, r5, r6, r7, pc}
+ 8004b2e:	645d      	str	r5, [r3, #68]	@ 0x44
+ 8004b30:	6961      	ldr	r1, [r4, #20]
+ 8004b32:	7c23      	ldrb	r3, [r4, #16]
+ 8004b34:	2b00      	cmp	r3, #0
+ 8004b36:	d029      	beq.n	8004b8c <vTaskSwitchContext+0x74>
+ 8004b38:	2204      	movs	r2, #4
+ 8004b3a:	a803      	add	r0, sp, #12
+ 8004b3c:	f002 fc6c 	bl	8007418 <memcpy>
+ 8004b40:	9b03      	ldr	r3, [sp, #12]
+ 8004b42:	484a      	ldr	r0, [pc, #296]	@ (8004c6c <vTaskSwitchContext+0x154>)
+ 8004b44:	681b      	ldr	r3, [r3, #0]
+ 8004b46:	3303      	adds	r3, #3
+ 8004b48:	d15e      	bne.n	8004c08 <vTaskSwitchContext+0xf0>
+ 8004b4a:	f7fb ffb1 	bl	8000ab0 <now>
+ 8004b4e:	4f48      	ldr	r7, [pc, #288]	@ (8004c70 <vTaskSwitchContext+0x158>)
+ 8004b50:	9000      	str	r0, [sp, #0]
+ 8004b52:	687e      	ldr	r6, [r7, #4]
+ 8004b54:	9101      	str	r1, [sp, #4]
+ 8004b56:	2e00      	cmp	r6, #0
+ 8004b58:	db10      	blt.n	8004b7c <vTaskSwitchContext+0x64>
+ 8004b5a:	6d23      	ldr	r3, [r4, #80]	@ 0x50
+ 8004b5c:	2b00      	cmp	r3, #0
+ 8004b5e:	d10d      	bne.n	8004b7c <vTaskSwitchContext+0x64>
+ 8004b60:	6da0      	ldr	r0, [r4, #88]	@ 0x58
+ 8004b62:	6de1      	ldr	r1, [r4, #92]	@ 0x5c
+ 8004b64:	00f6      	lsls	r6, r6, #3
+ 8004b66:	19a6      	adds	r6, r4, r6
+ 8004b68:	6a32      	ldr	r2, [r6, #32]
+ 8004b6a:	6a73      	ldr	r3, [r6, #36]	@ 0x24
+ 8004b6c:	1a12      	subs	r2, r2, r0
+ 8004b6e:	418b      	sbcs	r3, r1
+ 8004b70:	9800      	ldr	r0, [sp, #0]
+ 8004b72:	9901      	ldr	r1, [sp, #4]
+ 8004b74:	1812      	adds	r2, r2, r0
+ 8004b76:	414b      	adcs	r3, r1
+ 8004b78:	6232      	str	r2, [r6, #32]
+ 8004b7a:	6273      	str	r3, [r6, #36]	@ 0x24
+ 8004b7c:	9900      	ldr	r1, [sp, #0]
+ 8004b7e:	9a01      	ldr	r2, [sp, #4]
+ 8004b80:	2301      	movs	r3, #1
+ 8004b82:	425b      	negs	r3, r3
+ 8004b84:	607b      	str	r3, [r7, #4]
+ 8004b86:	4b38      	ldr	r3, [pc, #224]	@ (8004c68 <vTaskSwitchContext+0x150>)
+ 8004b88:	6219      	str	r1, [r3, #32]
+ 8004b8a:	625a      	str	r2, [r3, #36]	@ 0x24
+ 8004b8c:	2000      	movs	r0, #0
+ 8004b8e:	f7fb fa97 	bl	80000c0 <metrics_now_us>
+ 8004b92:	0006      	movs	r6, r0
+ 8004b94:	000f      	movs	r7, r1
+ 8004b96:	4b37      	ldr	r3, [pc, #220]	@ (8004c74 <vTaskSwitchContext+0x15c>)
+ 8004b98:	651e      	str	r6, [r3, #80]	@ 0x50
+ 8004b9a:	655f      	str	r7, [r3, #84]	@ 0x54
+ 8004b9c:	6d9e      	ldr	r6, [r3, #88]	@ 0x58
+ 8004b9e:	6ddf      	ldr	r7, [r3, #92]	@ 0x5c
+ 8004ba0:	6d18      	ldr	r0, [r3, #80]	@ 0x50
+ 8004ba2:	6d59      	ldr	r1, [r3, #84]	@ 0x54
+ 8004ba4:	42b9      	cmp	r1, r7
+ 8004ba6:	d802      	bhi.n	8004bae <vTaskSwitchContext+0x96>
+ 8004ba8:	d110      	bne.n	8004bcc <vTaskSwitchContext+0xb4>
+ 8004baa:	42b0      	cmp	r0, r6
+ 8004bac:	d90e      	bls.n	8004bcc <vTaskSwitchContext+0xb4>
+ 8004bae:	6d19      	ldr	r1, [r3, #80]	@ 0x50
+ 8004bb0:	6d5a      	ldr	r2, [r3, #84]	@ 0x54
+ 8004bb2:	9100      	str	r1, [sp, #0]
+ 8004bb4:	9201      	str	r2, [sp, #4]
+ 8004bb6:	6962      	ldr	r2, [r4, #20]
+ 8004bb8:	6d10      	ldr	r0, [r2, #80]	@ 0x50
+ 8004bba:	6d51      	ldr	r1, [r2, #84]	@ 0x54
+ 8004bbc:	1b80      	subs	r0, r0, r6
+ 8004bbe:	41b9      	sbcs	r1, r7
+ 8004bc0:	9e00      	ldr	r6, [sp, #0]
+ 8004bc2:	9f01      	ldr	r7, [sp, #4]
+ 8004bc4:	1980      	adds	r0, r0, r6
+ 8004bc6:	4179      	adcs	r1, r7
+ 8004bc8:	6510      	str	r0, [r2, #80]	@ 0x50
+ 8004bca:	6551      	str	r1, [r2, #84]	@ 0x54
+ 8004bcc:	6d18      	ldr	r0, [r3, #80]	@ 0x50
+ 8004bce:	6d59      	ldr	r1, [r3, #84]	@ 0x54
+ 8004bd0:	6598      	str	r0, [r3, #88]	@ 0x58
+ 8004bd2:	65d9      	str	r1, [r3, #92]	@ 0x5c
+ 8004bd4:	6963      	ldr	r3, [r4, #20]
+ 8004bd6:	4928      	ldr	r1, [pc, #160]	@ (8004c78 <vTaskSwitchContext+0x160>)
+ 8004bd8:	6b1b      	ldr	r3, [r3, #48]	@ 0x30
+ 8004bda:	681a      	ldr	r2, [r3, #0]
+ 8004bdc:	428a      	cmp	r2, r1
+ 8004bde:	d108      	bne.n	8004bf2 <vTaskSwitchContext+0xda>
+ 8004be0:	6859      	ldr	r1, [r3, #4]
+ 8004be2:	4291      	cmp	r1, r2
+ 8004be4:	d105      	bne.n	8004bf2 <vTaskSwitchContext+0xda>
+ 8004be6:	689a      	ldr	r2, [r3, #8]
+ 8004be8:	428a      	cmp	r2, r1
+ 8004bea:	d102      	bne.n	8004bf2 <vTaskSwitchContext+0xda>
+ 8004bec:	68db      	ldr	r3, [r3, #12]
+ 8004bee:	4293      	cmp	r3, r2
+ 8004bf0:	d005      	beq.n	8004bfe <vTaskSwitchContext+0xe6>
+ 8004bf2:	6961      	ldr	r1, [r4, #20]
+ 8004bf4:	4821      	ldr	r0, [pc, #132]	@ (8004c7c <vTaskSwitchContext+0x164>)
+ 8004bf6:	6963      	ldr	r3, [r4, #20]
+ 8004bf8:	3134      	adds	r1, #52	@ 0x34
+ 8004bfa:	f7fd fdd9 	bl	80027b0 <fatal>
+ 8004bfe:	4b20      	ldr	r3, [pc, #128]	@ (8004c80 <vTaskSwitchContext+0x168>)
+ 8004c00:	68db      	ldr	r3, [r3, #12]
+ 8004c02:	2b00      	cmp	r3, #0
+ 8004c04:	d103      	bne.n	8004c0e <vTaskSwitchContext+0xf6>
+ 8004c06:	481f      	ldr	r0, [pc, #124]	@ (8004c84 <vTaskSwitchContext+0x16c>)
+ 8004c08:	2100      	movs	r1, #0
+ 8004c0a:	e7f6      	b.n	8004bfa <vTaskSwitchContext+0xe2>
+ 8004c0c:	3501      	adds	r5, #1
+ 8004c0e:	085b      	lsrs	r3, r3, #1
+ 8004c10:	d1fc      	bne.n	8004c0c <vTaskSwitchContext+0xf4>
+ 8004c12:	3314      	adds	r3, #20
+ 8004c14:	436b      	muls	r3, r5
+ 8004c16:	4a1c      	ldr	r2, [pc, #112]	@ (8004c88 <vTaskSwitchContext+0x170>)
+ 8004c18:	18d1      	adds	r1, r2, r3
+ 8004c1a:	6888      	ldr	r0, [r1, #8]
+ 8004c1c:	2800      	cmp	r0, #0
+ 8004c1e:	d0f2      	beq.n	8004c06 <vTaskSwitchContext+0xee>
+ 8004c20:	000b      	movs	r3, r1
+ 8004c22:	68c8      	ldr	r0, [r1, #12]
+ 8004c24:	3310      	adds	r3, #16
+ 8004c26:	6840      	ldr	r0, [r0, #4]
+ 8004c28:	60c8      	str	r0, [r1, #12]
+ 8004c2a:	4298      	cmp	r0, r3
+ 8004c2c:	d101      	bne.n	8004c32 <vTaskSwitchContext+0x11a>
+ 8004c2e:	694b      	ldr	r3, [r1, #20]
+ 8004c30:	60cb      	str	r3, [r1, #12]
+ 8004c32:	2114      	movs	r1, #20
+ 8004c34:	434d      	muls	r5, r1
+ 8004c36:	1955      	adds	r5, r2, r5
+ 8004c38:	68eb      	ldr	r3, [r5, #12]
+ 8004c3a:	3208      	adds	r2, #8
+ 8004c3c:	68db      	ldr	r3, [r3, #12]
+ 8004c3e:	6163      	str	r3, [r4, #20]
+ 8004c40:	6963      	ldr	r3, [r4, #20]
+ 8004c42:	6adb      	ldr	r3, [r3, #44]	@ 0x2c
+ 8004c44:	3301      	adds	r3, #1
+ 8004c46:	2b04      	cmp	r3, #4
+ 8004c48:	d904      	bls.n	8004c54 <vTaskSwitchContext+0x13c>
+ 8004c4a:	6960      	ldr	r0, [r4, #20]
+ 8004c4c:	f7fd fdfc 	bl	8002848 <rtos_trace_in>
+ 8004c50:	6963      	ldr	r3, [r4, #20]
+ 8004c52:	e76a      	b.n	8004b2a <vTaskSwitchContext+0x12>
+ 8004c54:	0008      	movs	r0, r1
+ 8004c56:	4358      	muls	r0, r3
+ 8004c58:	5880      	ldr	r0, [r0, r2]
+ 8004c5a:	2800      	cmp	r0, #0
+ 8004c5c:	d1d3      	bne.n	8004c06 <vTaskSwitchContext+0xee>
+ 8004c5e:	3301      	adds	r3, #1
+ 8004c60:	e7f1      	b.n	8004c46 <vTaskSwitchContext+0x12e>
+ 8004c62:	46c0      	nop			@ (mov r8, r8)
+ 8004c64:	200000e0 	.word	0x200000e0
+ 8004c68:	20000260 	.word	0x20000260
+ 8004c6c:	08007e75 	.word	0x08007e75
+ 8004c70:	20000000 	.word	0x20000000
+ 8004c74:	200003e0 	.word	0x200003e0
+ 8004c78:	a5a5a5a5 	.word	0xa5a5a5a5
+ 8004c7c:	08007e79 	.word	0x08007e79
+ 8004c80:	20000160 	.word	0x20000160
+ 8004c84:	0800797e 	.word	0x0800797e
+ 8004c88:	200001e0 	.word	0x200001e0

@@ -1,0 +1,860 @@
+{
+  "domain": "Wokwi",
+  "build_id": "src-09884a344112",
+  "run": "20261130-143407",
+  "firmware_validation": "FLASH_CONFIRMED_IN_SMOKE_S2_S3",
+  "script_error": "Raw original S3 validator selected the first partial report; corrected validator selects final 60010160us report and its own COUNTS. Original raw metadata kept unchanged.",
+  "requires_rerun": false,
+  "cases": [
+    {
+      "case": "smoke",
+      "storage_validation": "PASS",
+      "report_count": 1,
+      "selected_window_us": 3643934,
+      "report": {
+        "header": "REPORT build=src-09884a344112 scenario=S1 window_us=3643934 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 182,
+            "min_us": 9024,
+            "avg_us": 9611,
+            "max_us": 19376
+          },
+          "ntc": {
+            "n": 4,
+            "min_us": 1950,
+            "avg_us": 1965,
+            "max_us": 1976
+          },
+          "lid": {
+            "n": 1839,
+            "min_us": 97,
+            "avg_us": 119,
+            "max_us": 467
+          },
+          "command": {
+            "n": 7,
+            "min_us": 21971,
+            "avg_us": 120413,
+            "max_us": 358541
+          },
+          "storage": {
+            "n": 1,
+            "min_us": 600392,
+            "avg_us": 600392,
+            "max_us": 600392
+          },
+          "event": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "uart_tx": {
+            "n": 88,
+            "min_us": 417,
+            "avg_us": 7393,
+            "max_us": 38177
+          },
+          "loop_work": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "command_latency": {
+            "n": 8,
+            "min_us": 12684,
+            "avg_us": 28855,
+            "max_us": 60046
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 161,
+            "min_us": -1185,
+            "max_us": 1141,
+            "avg_abs_us": 89,
+            "missed": 0
+          },
+          "ntc": {
+            "n": 3,
+            "min_us": 40,
+            "max_us": 478,
+            "avg_abs_us": 216,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            124,
+            35,
+            2,
+            0,
+            0,
+            0
+          ],
+          "ntc": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 3077081,
+          "window_us": 3643934,
+          "permille": 844
+        },
+        "mem": {
+          "stack_used": 408,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 768,
+          "rx_bytes": 59,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 8,
+          "rx_dropped": 0,
+          "rx_ore": 0,
+          "probes": 0,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 1
+        },
+        "startup": {
+          "first_imu_us": 181806,
+          "first_ntc_us": 183046
+        },
+        "build": "src-09884a344112",
+        "scenario": "S1",
+        "window_us": "3643934",
+        "imu_period_us": "20000"
+      },
+      "save_pairs": [
+        {
+          "software_start_us": 1069525,
+          "software_duration_us": 600392,
+          "status": "OK",
+          "generation": 1,
+          "gpio_start_us": 1074178.25,
+          "gpio_duration_us": 600357.0,
+          "duration_difference_us": 35.0
+        }
+      ],
+      "task_free_min_bytes": {
+        "cmd": 532,
+        "uart_tx": 136,
+        "IDLE": 304,
+        "event": 272,
+        "sensor": 344,
+        "storage": 272
+      },
+      "image_scenario_diagram_hashes": "MATCH",
+      "tx_dropped": 0,
+      "last_vcd_edge_us": 4459712.25,
+      "rx_wire_bytes": 59
+    },
+    {
+      "case": "baseline-s2",
+      "storage_validation": "PASS",
+      "report_count": 1,
+      "selected_window_us": 60000135,
+      "report": {
+        "header": "REPORT build=src-09884a344112 scenario=S2 window_us=60000135 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 3000,
+            "min_us": 9066,
+            "avg_us": 9776,
+            "max_us": 17687
+          },
+          "ntc": {
+            "n": 60,
+            "min_us": 942,
+            "avg_us": 1865,
+            "max_us": 1993
+          },
+          "lid": {
+            "n": 29999,
+            "min_us": 101,
+            "avg_us": 125,
+            "max_us": 331
+          },
+          "command": {
+            "n": 1,
+            "min_us": 56411,
+            "avg_us": 56411,
+            "max_us": 56411
+          },
+          "storage": {
+            "n": 5,
+            "min_us": 613502,
+            "avg_us": 626926,
+            "max_us": 662243
+          },
+          "event": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "uart_tx": {
+            "n": 65,
+            "min_us": 1065,
+            "avg_us": 23776,
+            "max_us": 34955
+          },
+          "loop_work": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "command_latency": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 2999,
+            "min_us": -1291,
+            "max_us": 1108,
+            "avg_abs_us": 16,
+            "missed": 0
+          },
+          "ntc": {
+            "n": 59,
+            "min_us": -23857,
+            "max_us": 23880,
+            "avg_abs_us": 1277,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            2861,
+            136,
+            2,
+            0,
+            0,
+            0
+          ],
+          "ntc": [
+            34,
+            19,
+            3,
+            1,
+            2,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 44217276,
+          "window_us": 60000135,
+          "permille": 736
+        },
+        "mem": {
+          "stack_used": 408,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 768,
+          "rx_bytes": 22,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 0,
+          "rx_dropped": 0,
+          "rx_ore": 0,
+          "probes": 0,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 5
+        },
+        "startup": {
+          "first_imu_us": 181806,
+          "first_ntc_us": 183046
+        },
+        "build": "src-09884a344112",
+        "scenario": "S2",
+        "window_us": "60000135",
+        "imu_period_us": "20000"
+      },
+      "save_pairs": [
+        {
+          "software_start_us": 10454997,
+          "software_duration_us": 617722,
+          "status": "OK",
+          "generation": 1,
+          "gpio_start_us": 10460819.4,
+          "gpio_duration_us": 616322.85,
+          "duration_difference_us": 1399.15
+        },
+        {
+          "software_start_us": 20456532,
+          "software_duration_us": 615658,
+          "status": "OK",
+          "generation": 2,
+          "gpio_start_us": 20460781.1,
+          "gpio_duration_us": 615623.15,
+          "duration_difference_us": 34.85
+        },
+        {
+          "software_start_us": 30454361,
+          "software_duration_us": 625507,
+          "status": "OK",
+          "generation": 3,
+          "gpio_start_us": 30458402.25,
+          "gpio_duration_us": 625471.75,
+          "duration_difference_us": 35.25
+        },
+        {
+          "software_start_us": 40454367,
+          "software_duration_us": 662243,
+          "status": "OK",
+          "generation": 4,
+          "gpio_start_us": 40458199.0,
+          "gpio_duration_us": 662207.75,
+          "duration_difference_us": 35.25
+        },
+        {
+          "software_start_us": 50478479,
+          "software_duration_us": 613502,
+          "status": "OK",
+          "generation": 5,
+          "gpio_start_us": 50482103.0,
+          "gpio_duration_us": 613466.75,
+          "duration_difference_us": 35.25
+        }
+      ],
+      "task_free_min_bytes": {
+        "cmd": 532,
+        "uart_tx": 136,
+        "IDLE": 304,
+        "sensor": 344,
+        "event": 272,
+        "storage": 248
+      },
+      "image_scenario_diagram_hashes": "MATCH",
+      "tx_dropped": 0,
+      "last_vcd_edge_us": 61921887.2
+    },
+    {
+      "case": "baseline-s3",
+      "storage_validation": "PASS",
+      "report_count": 2,
+      "selected_window_us": 60010160,
+      "report": {
+        "header": "REPORT build=src-09884a344112 scenario=S3 window_us=60010160 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 2930,
+            "min_us": 9066,
+            "avg_us": 10879,
+            "max_us": 22083
+          },
+          "ntc": {
+            "n": 61,
+            "min_us": 1309,
+            "avg_us": 1958,
+            "max_us": 2004
+          },
+          "lid": {
+            "n": 29570,
+            "min_us": 101,
+            "avg_us": 146,
+            "max_us": 1663
+          },
+          "command": {
+            "n": 658,
+            "min_us": 68,
+            "avg_us": 16867,
+            "max_us": 530894
+          },
+          "storage": {
+            "n": 35,
+            "min_us": 933421,
+            "avg_us": 1176089,
+            "max_us": 1597012
+          },
+          "event": {
+            "n": 35,
+            "min_us": 2193,
+            "avg_us": 4819,
+            "max_us": 13292
+          },
+          "uart_tx": {
+            "n": 754,
+            "min_us": 1003,
+            "avg_us": 27265,
+            "max_us": 53038
+          },
+          "loop_work": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "n": 35,
+            "min_us": 184,
+            "avg_us": 1241,
+            "max_us": 8321
+          },
+          "command_latency": {
+            "n": 624,
+            "min_us": 35239,
+            "avg_us": 354355,
+            "max_us": 1638567
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 2929,
+            "min_us": -8037,
+            "max_us": 24077,
+            "avg_abs_us": 700,
+            "missed": 70
+          },
+          "ntc": {
+            "n": 60,
+            "min_us": -27967,
+            "max_us": 38022,
+            "avg_abs_us": 11480,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            1835,
+            894,
+            111,
+            77,
+            12,
+            0
+          ],
+          "ntc": [
+            9,
+            2,
+            11,
+            26,
+            12,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 54396906,
+          "window_us": 60010160,
+          "permille": 906
+        },
+        "mem": {
+          "stack_used": 408,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 768,
+          "rx_bytes": 9204,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 624,
+          "rx_dropped": 4726,
+          "rx_ore": 0,
+          "probes": 35,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 35
+        },
+        "startup": {
+          "first_imu_us": 181806,
+          "first_ntc_us": 183046
+        },
+        "build": "src-09884a344112",
+        "scenario": "S3",
+        "window_us": "60010160",
+        "imu_period_us": "20000"
+      },
+      "save_pairs": [
+        {
+          "software_start_us": 952417,
+          "software_duration_us": 933421,
+          "status": "OK",
+          "generation": 1,
+          "gpio_start_us": 957072.5,
+          "gpio_duration_us": 933379.5,
+          "duration_difference_us": 41.5
+        },
+        {
+          "software_start_us": 2464844,
+          "software_duration_us": 1232375,
+          "status": "OK",
+          "generation": 2,
+          "gpio_start_us": 2469468.25,
+          "gpio_duration_us": 1232327.5,
+          "duration_difference_us": 47.5
+        },
+        {
+          "software_start_us": 3951178,
+          "software_duration_us": 1211513,
+          "status": "OK",
+          "generation": 3,
+          "gpio_start_us": 3955770.75,
+          "gpio_duration_us": 1211466.25,
+          "duration_difference_us": 46.75
+        },
+        {
+          "software_start_us": 5468901,
+          "software_duration_us": 1131914,
+          "status": "OK",
+          "generation": 4,
+          "gpio_start_us": 5473461.850000001,
+          "gpio_duration_us": 1131869.15,
+          "duration_difference_us": 44.85
+        },
+        {
+          "software_start_us": 6956835,
+          "software_duration_us": 1216962,
+          "status": "OK",
+          "generation": 5,
+          "gpio_start_us": 6961365.25,
+          "gpio_duration_us": 1216914.75,
+          "duration_difference_us": 47.25
+        },
+        {
+          "software_start_us": 8454765,
+          "software_duration_us": 1233988,
+          "status": "OK",
+          "generation": 6,
+          "gpio_start_us": 8459264.5,
+          "gpio_duration_us": 1233939.75,
+          "duration_difference_us": 48.25
+        },
+        {
+          "software_start_us": 9950820,
+          "software_duration_us": 1208784,
+          "status": "OK",
+          "generation": 7,
+          "gpio_start_us": 9955287.75,
+          "gpio_duration_us": 1208737.5,
+          "duration_difference_us": 46.5
+        },
+        {
+          "software_start_us": 11465436,
+          "software_duration_us": 1115251,
+          "status": "OK",
+          "generation": 8,
+          "gpio_start_us": 11469871.975,
+          "gpio_duration_us": 1114524.275,
+          "duration_difference_us": 726.725
+        },
+        {
+          "software_start_us": 12953837,
+          "software_duration_us": 1197132,
+          "status": "OK",
+          "generation": 9,
+          "gpio_start_us": 12958242.25,
+          "gpio_duration_us": 1197085.0,
+          "duration_difference_us": 47.0
+        },
+        {
+          "software_start_us": 14451818,
+          "software_duration_us": 1170129,
+          "status": "OK",
+          "generation": 10,
+          "gpio_start_us": 14456192.5,
+          "gpio_duration_us": 1170082.25,
+          "duration_difference_us": 46.75
+        },
+        {
+          "software_start_us": 15958861,
+          "software_duration_us": 1212826,
+          "status": "OK",
+          "generation": 11,
+          "gpio_start_us": 15963203.5,
+          "gpio_duration_us": 1212779.0,
+          "duration_difference_us": 47.0
+        },
+        {
+          "software_start_us": 17450815,
+          "software_duration_us": 1053977,
+          "status": "OK",
+          "generation": 12,
+          "gpio_start_us": 17455126.25,
+          "gpio_duration_us": 1053933.5,
+          "duration_difference_us": 43.5
+        },
+        {
+          "software_start_us": 18960286,
+          "software_duration_us": 1179438,
+          "status": "OK",
+          "generation": 13,
+          "gpio_start_us": 18964565.75,
+          "gpio_duration_us": 1179392.5,
+          "duration_difference_us": 45.5
+        },
+        {
+          "software_start_us": 20456529,
+          "software_duration_us": 1111810,
+          "status": "OK",
+          "generation": 14,
+          "gpio_start_us": 20460777.35,
+          "gpio_duration_us": 1111765.9,
+          "duration_difference_us": 44.1
+        },
+        {
+          "software_start_us": 21954417,
+          "software_duration_us": 1089494,
+          "status": "OK",
+          "generation": 15,
+          "gpio_start_us": 21958635.0,
+          "gpio_duration_us": 1089449.75,
+          "duration_difference_us": 44.25
+        },
+        {
+          "software_start_us": 23467724,
+          "software_duration_us": 1052201,
+          "status": "OK",
+          "generation": 16,
+          "gpio_start_us": 23471909.975,
+          "gpio_duration_us": 1052158.025,
+          "duration_difference_us": 42.975
+        },
+        {
+          "software_start_us": 24955858,
+          "software_duration_us": 1258931,
+          "status": "OK",
+          "generation": 17,
+          "gpio_start_us": 24960013.75,
+          "gpio_duration_us": 1258882.5,
+          "duration_difference_us": 48.5
+        },
+        {
+          "software_start_us": 26455886,
+          "software_duration_us": 1090424,
+          "status": "OK",
+          "generation": 18,
+          "gpio_start_us": 26460009.325,
+          "gpio_duration_us": 1090379.925,
+          "duration_difference_us": 44.075
+        },
+        {
+          "software_start_us": 27951824,
+          "software_duration_us": 1091857,
+          "status": "OK",
+          "generation": 19,
+          "gpio_start_us": 27955917.0,
+          "gpio_duration_us": 1091812.75,
+          "duration_difference_us": 44.25
+        },
+        {
+          "software_start_us": 29465950,
+          "software_duration_us": 1247916,
+          "status": "OK",
+          "generation": 20,
+          "gpio_start_us": 29470011.5,
+          "gpio_duration_us": 1247867.75,
+          "duration_difference_us": 48.25
+        },
+        {
+          "software_start_us": 30953826,
+          "software_duration_us": 1213133,
+          "status": "OK",
+          "generation": 21,
+          "gpio_start_us": 30957856.0,
+          "gpio_duration_us": 1213086.5,
+          "duration_difference_us": 46.5
+        },
+        {
+          "software_start_us": 32452417,
+          "software_duration_us": 1231576,
+          "status": "OK",
+          "generation": 22,
+          "gpio_start_us": 32456416.25,
+          "gpio_duration_us": 1231528.75,
+          "duration_difference_us": 47.25
+        },
+        {
+          "software_start_us": 33962380,
+          "software_duration_us": 1230798,
+          "status": "OK",
+          "generation": 23,
+          "gpio_start_us": 33966348.0,
+          "gpio_duration_us": 1230750.0,
+          "duration_difference_us": 48.0
+        },
+        {
+          "software_start_us": 35459533,
+          "software_duration_us": 1096652,
+          "status": "OK",
+          "generation": 24,
+          "gpio_start_us": 35463469.4,
+          "gpio_duration_us": 1096607.35,
+          "duration_difference_us": 44.65
+        },
+        {
+          "software_start_us": 36951823,
+          "software_duration_us": 1114955,
+          "status": "OK",
+          "generation": 25,
+          "gpio_start_us": 36955728.25,
+          "gpio_duration_us": 1114910.25,
+          "duration_difference_us": 44.75
+        },
+        {
+          "software_start_us": 38468732,
+          "software_duration_us": 1153546,
+          "status": "OK",
+          "generation": 26,
+          "gpio_start_us": 38472672.775,
+          "gpio_duration_us": 1153432.975,
+          "duration_difference_us": 113.025
+        },
+        {
+          "software_start_us": 39958830,
+          "software_duration_us": 1217876,
+          "status": "OK",
+          "generation": 27,
+          "gpio_start_us": 39962673.0,
+          "gpio_duration_us": 1217828.25,
+          "duration_difference_us": 47.75
+        },
+        {
+          "software_start_us": 41450824,
+          "software_duration_us": 1255606,
+          "status": "OK",
+          "generation": 28,
+          "gpio_start_us": 41454635.25,
+          "gpio_duration_us": 1255558.75,
+          "duration_difference_us": 47.25
+        },
+        {
+          "software_start_us": 42958891,
+          "software_duration_us": 1275804,
+          "status": "OK",
+          "generation": 29,
+          "gpio_start_us": 42962671.75,
+          "gpio_duration_us": 1275754.75,
+          "duration_difference_us": 49.25
+        },
+        {
+          "software_start_us": 44451824,
+          "software_duration_us": 1046508,
+          "status": "OK",
+          "generation": 30,
+          "gpio_start_us": 44455573.25,
+          "gpio_duration_us": 1046464.75,
+          "duration_difference_us": 43.25
+        },
+        {
+          "software_start_us": 45959874,
+          "software_duration_us": 1597012,
+          "status": "OK",
+          "generation": 31,
+          "gpio_start_us": 45963591.5,
+          "gpio_duration_us": 1596957.25,
+          "duration_difference_us": 54.75
+        },
+        {
+          "software_start_us": 47571422,
+          "software_duration_us": 1132565,
+          "status": "OK",
+          "generation": 32,
+          "gpio_start_us": 47575106.25,
+          "gpio_duration_us": 1132519.25,
+          "duration_difference_us": 45.75
+        },
+        {
+          "software_start_us": 48960903,
+          "software_duration_us": 1172570,
+          "status": "OK",
+          "generation": 33,
+          "gpio_start_us": 48964557.75,
+          "gpio_duration_us": 1172524.5,
+          "duration_difference_us": 45.5
+        },
+        {
+          "software_start_us": 50458723,
+          "software_duration_us": 1134032,
+          "status": "OK",
+          "generation": 34,
+          "gpio_start_us": 50462414.325,
+          "gpio_duration_us": 1133919.425,
+          "duration_difference_us": 112.575
+        },
+        {
+          "software_start_us": 51951827,
+          "software_duration_us": 1250155,
+          "status": "OK",
+          "generation": 35,
+          "gpio_start_us": 51955420.0,
+          "gpio_duration_us": 1250107.0,
+          "duration_difference_us": 48.0
+        }
+      ],
+      "task_free_min_bytes": {
+        "cmd": 532,
+        "uart_tx": 136,
+        "IDLE": 304,
+        "event": 224,
+        "sensor": 344,
+        "storage": 248
+      },
+      "image_scenario_diagram_hashes": "MATCH",
+      "last_vcd_edge_us": 61952138.85,
+      "probe_gpio_max_us": 8509.425000000745,
+      "probe_software_max_us": 8321,
+      "stress_wire_bytes": 9800,
+      "performance_targets": {
+        "probe_gpio_lt_10000_us": true,
+        "imu_zero_missed": false,
+        "rx_zero_dropped": false,
+        "command_latency_lt_50000_us": false
+      },
+      "tx_dropped_reported_after_done": 0,
+      "tx_dropped_s3": null,
+      "tx_counter_scope": "OS_COUNTS after DONE reports the new S1 phase, not completed S3; zero there cannot establish S3 TX loss."
+    }
+  ],
+  "remaining": "Product impacts, faults, frequency, OS and soak; S3 performance goals for RX/MPU/commands still unmet."
+}

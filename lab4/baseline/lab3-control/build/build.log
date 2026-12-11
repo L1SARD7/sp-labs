@@ -1,0 +1,5 @@
+Memory region         Used Size  Region Size  %age Used
+             RAM:        7440 B        12 KB     60.55%
+           FLASH:       23056 B        32 KB     70.36%
+   text	   data	    bss	    dec	    hex	filename
+  22960	     96	   7352	  30408	   76c8	../build/firmware.elf

@@ -1,0 +1,22 @@
+{
+  "domain": "HOST_LOGIC_NOT_MCU",
+  "status": "PASS",
+  "checks": [
+    "portable devices",
+    "frozen snapshot remains consistent after live journal changes",
+    "actual UART IRQ waits for physical TC and not stale TXE/TC flags",
+    "fixed TX slot pool remains immutable through delayed TC; early-release negative control rejected",
+    "paired COUNTFLAG clock: UART/ISR wrap ownership, snapshot races, zero/reload and PRIMASK restoration",
+    "combined NVIC/PRIMASK masks, bootstrap gating, nested tokens and six IRQ injection windows; guard/gate negative controls",
+    "byte SPI transport keeps CS, waits for real data and rejects incomplete/error transfers; matched control source",
+    "timer setup preserves port priority settings and VAL; old override fails contract",
+    "actual Ready-queue selection across 992 cache/list combinations; independent guard and fatal data",
+    "real FreeRTOS POSIX product run survives injected zero, ghost and full cached bitmaps",
+    "RDR drained before IRQ profiling, RX byte count, wrap, overruns and line notifications",
+    "real FreeRTOS POSIX product sampling during long Flash operation",
+    "mutex priority inheritance versus binary semaphore",
+    "queue timeout/drop counters",
+    "high-priority starvation"
+  ],
+  "mcu_timing_and_stack_claims": false
+}

@@ -1,0 +1,16 @@
+{
+  "domain": "SOURCE_AND_ELF_STATIC_NOT_MCU",
+  "status": "PASS",
+  "base_package_version": 24,
+  "protected_files_identical": 367,
+  "changed_firmware": [
+    "baseline/lab3-control/firmware/Platform/spi_poll8.c",
+    "firmware/Platform/spi_poll8.c"
+  ],
+  "timeouts_unchanged_ms": {
+    "spi": 15,
+    "nor": 600
+  },
+  "normal_build": "src-09884a344112",
+  "control_build": "src-d7e9e9ef0d87"
+}

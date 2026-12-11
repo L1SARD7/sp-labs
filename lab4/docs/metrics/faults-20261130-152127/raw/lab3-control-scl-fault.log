@@ -1,0 +1,84 @@
+BOOT lab=3 build=src-d7e9e9ef0d87 clock=SysTick64 units=us domain=Wokwi console=115200 auto=fixture-check fixture=source-v5
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=60 t_us=264529 domain=Wokwi
+FIXTURE_SELFTEST_BEGIN
+SAVE t_us=279837 duration_us=264351 status=OK generation=1
+EVT t_us=552055 event_us=288306 latency_us=263749 name=probe_reaction source=PA9
+STATUS t_us=567372 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=584109 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=601117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=618116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=629415 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=646109 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=663116 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=680115 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=697118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=708412 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=725122 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=742115 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=759119 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=770410 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=787118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=804118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=821121 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=838110 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+FIXTURE_SELFTEST events_seen=1 commands_seen=18 result=PASS
+RUN scenario=S1 seconds=60 t_us=1287220 domain=Wokwi
+
+CONSOLE_READY input_echo=ON backspace=ON
+Type status, then Enter.
+> auto off
+CMD received="auto off"> period 20
+CMD received="period 20"> status
+CMD received="status"STATUS t_us=1326907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+> EVENT seq=1 t_ms=1274 type=MPU_FAULT value=2 crc=OKstatus
+CMD received="status"STATUS t_us=3390223 mpu=TIMEOUT norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+> stats
+CMD received="stats"REPORT build=src-d7e9e9ef0d87 scenario=S1 window_us=2113546 imu_period_us=20000
+STAT name=imu n=106 min_us=1861 avg_us=2051 max_us=9757
+STAT name=ntc n=3 min_us=1135 avg_us=1142 max_us=1147
+STAT name=lid n=920 min_us=96 avg_us=102 max_us=110
+STAT name=command n=4 min_us=3597 avg_us=8317 max_us=13128
+STAT name=storage n=0 min_us=0 avg_us=0 max_us=0
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=52 min_us=45 avg_us=806 max_us=8597
+STAT name=loop_work n=919 min_us=196 avg_us=477 max_us=18493
+STAT name=loop_period n=919 min_us=1999 avg_us=2287 max_us=19999
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=5 min_us=2048 avg_us=7416 max_us=13055
+JITTER name=imu n=104 min_us=-2005 max_us=5001 avg_abs_us=117 missed=0
+HIST name=imu 98 1 4 1 0 0
+JITTER name=ntc n=2 min_us=-10686 max_us=-1000 avg_abs_us=5843 missed=0
+HIST name=ntc 0 0 1 1 0 0
+LOAD busy_us=348495 window_us=2113546 permille=164
+MEM stack_used=508 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=5 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=104 oversized_commands=0 saves=0
+STARTUP first_imu_us=182701 first_ntc_us=183859
+END_REPORT> EVENT seq=2 t_ms=3450 type=MPU_RECOVERED value=0 crc=OKstatus
+CMD received="status"STATUS t_us=4566017 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+> log
+CMD received="log"LOG_BEGIN count=2
+RECORD seq=1 t_ms=1274 type=MPU_FAULT value=2 crc=OK
+RECORD seq=2 t_ms=3450 type=MPU_RECOVERED value=0 crc=OK
+LOG_END> stats
+CMD received="stats"REPORT build=src-d7e9e9ef0d87 scenario=S1 window_us=3317397 imu_period_us=20000
+STAT name=imu n=160 min_us=1861 avg_us=3371 max_us=20438
+STAT name=ntc n=4 min_us=1135 avg_us=1143 max_us=1147
+STAT name=lid n=1295 min_us=96 avg_us=103 max_us=112
+STAT name=command n=7 min_us=3597 avg_us=28513 max_us=136181
+STAT name=storage n=0 min_us=0 avg_us=0 max_us=0
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=81 min_us=45 avg_us=933 max_us=8597
+STAT name=loop_work n=1294 min_us=196 avg_us=773 max_us=138250
+STAT name=loop_period n=1294 min_us=1999 avg_us=2551 max_us=139999
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=8 min_us=1176 avg_us=7524 max_us=13480
+JITTER name=imu n=158 min_us=-6998 max_us=120002 avg_abs_us=1242 missed=6
+HIST name=imu 99 20 35 3 0 1
+JITTER name=ntc n=3 min_us=-10686 max_us=1000 avg_abs_us=4228 missed=0
+HIST name=ntc 0 0 2 1 0 0
+LOAD busy_us=877534 window_us=3317397 permille=264
+MEM stack_used=508 heap_attempts=0 heap_used=0 stack_reserved=3072 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=8 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=104 oversized_commands=0 saves=0
+STARTUP first_imu_us=182701 first_ntc_us=183859
+END_REPORT

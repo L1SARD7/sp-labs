@@ -1,0 +1,5 @@
+Memory region         Used Size  Region Size  %age Used
+             RAM:       12232 B        12 KB     99.54%
+           FLASH:       25152 B        32 KB     76.76%
+   text	   data	    bss	    dec	    hex	filename
+  25044	    108	  12128	  37280	   91a0	../variants/heap-fault/firmware.elf

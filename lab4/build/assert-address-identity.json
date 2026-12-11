@@ -1,0 +1,39 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "purpose": "Resolve generic assert from primary run; not a claimed scheduler fix.",
+  "Wokwi_new_build": "pending",
+  "variants": {
+    "normal": {
+      "build": "src-15edd1a09441",
+      "assert_sites": 20
+    },
+    "tick100": {
+      "build": "src-dc7a089f2c8e",
+      "assert_sites": 20
+    },
+    "os-tests": {
+      "build": "src-76cd3ab06c44",
+      "assert_sites": 24
+    },
+    "stack-fault": {
+      "build": "src-fb80e46e0935",
+      "assert_sites": 17
+    },
+    "stack-unchecked": {
+      "build": "src-aa831fbcbeae",
+      "assert_sites": 17
+    },
+    "heap-fault": {
+      "build": "src-b46e74d11d5f",
+      "assert_sites": 24
+    }
+  },
+  "unchanged_vs_v15": {
+    "baseline/lab3-reference/": 189,
+    "baseline/lab3-control/": 192,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  },
+  "selector_irq_priorities_and_linker_unchanged": true
+}

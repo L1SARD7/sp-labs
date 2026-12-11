@@ -1,0 +1,31 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "variants": {
+    "normal": "src-cd9041a15d14",
+    "tick100": "src-da740697fe3d",
+    "os-tests": "src-488e691a7d86",
+    "stack-fault": "src-29eca8350b3f",
+    "stack-unchecked": "src-2137ff953c04",
+    "heap-fault": "src-7367cb5b251a"
+  },
+  "purpose": "Controlled UART interrupt-priority candidate after observed Ready bitmap change 1 to 3 with selector PRIMASK=1. Root cause not declared proven.",
+  "Wokwi_new_build": "pending",
+  "irq_change": "USART1/2 priority 0 -> 1 in RTOS and matched super-loop control.",
+  "control_build": "src-f2cb7f731d7e",
+  "guard_policy": "Software bitmap, zero-input stop, independent higher-Ready-list guard and MCU PRIMASK guard unchanged.",
+  "unchanged_vs_canonical_v14": {
+    "baseline/lab3-reference/": 189,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  },
+  "selector_hooks_stacks_and_linker_unchanged": true,
+  "control_changed_files": [
+    "build/build.log",
+    "build/firmware.bin",
+    "build/firmware.elf",
+    "build/firmware.hex",
+    "build/firmware.map",
+    "firmware/Platform/metrics_stm32.c"
+  ]
+}

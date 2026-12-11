@@ -1,0 +1,83 @@
+{
+  "board": "NUCLEO-C031C6",
+  "cpu_hz": 48000000,
+  "flash_limit": 32768,
+  "ram_limit": 12288,
+  "kernel": "FreeRTOS-Kernel V11.1.0",
+  "port": "GCC/ARM_CM0",
+  "measurements": "build outputs only; Wokwi test results pending",
+  "variants": {
+    "normal": {
+      "flags": "",
+      "build_id": "src-59161ad21a0f",
+      "directory": "build",
+      "sha256": {
+        "firmware.map": "c2f6a5d02c3989d13830c8f2b2c45bd6e9afacccbbe05448803534692a2f3333",
+        "firmware.hex": "72c4ae44c2258a9c17a3b8c4d1f746bc73c3fc18361ba8c425bd7378726addcf",
+        "firmware.elf": "46c60c465b7cfc15ebc1fdba2f37cb49cda72d6aeaaf5e606a98600608da0e73",
+        "firmware.bin": "25c90560b25e71409bbe85c1581be1a0bd04fc717746bfb4bae77a5d325baa48"
+      },
+      "within_real_linker_limits": true
+    },
+    "tick100": {
+      "flags": "-DLR4_TICK_HZ=100",
+      "build_id": "src-ed3a46ff7a16",
+      "directory": "variants/tick100",
+      "sha256": {
+        "firmware.map": "0f7932a3a160756a5c7b7dec61e44cc924322335d18a1b67ef2e84778baf7f3e",
+        "firmware.hex": "4657a96efd139a75e60e0d0db4bc41942b557e4067622a8c48fe334a3e7c7def",
+        "firmware.elf": "a0199b1edd7a40c81b77ab3bd070d7e4a6d2ef497bb9e5dca253d280ed41184f",
+        "firmware.bin": "045b71b7adc763476ed6d22fde5ce94e69f98302373b78f369c8e8675181f3d7"
+      },
+      "within_real_linker_limits": true
+    },
+    "os-tests": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY",
+      "build_id": "src-d6f53ac53c24",
+      "directory": "variants/os-tests",
+      "sha256": {
+        "firmware.map": "924f1c21869d055e1f9bfc821160b42103ac3473a14f9945c9bf5957e3be5baf",
+        "firmware.hex": "c70b331a6c77eaf61688f2fdbdabc1b65a4f9cef7900da4e34e0f3fd208538a2",
+        "firmware.elf": "5ab6716eb940e5f642aacf1d1f1f67a4c8c361922f722f64ed1527e0b605d141",
+        "firmware.bin": "398cf00b8954b6e7e11357ffdbf969d8ea01cb3a8811b2130e6df581f5328ab4"
+      },
+      "within_real_linker_limits": true
+    },
+    "stack-fault": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_STACK_FAULT",
+      "build_id": "src-944f7124ed08",
+      "directory": "variants/stack-fault",
+      "sha256": {
+        "firmware.map": "a1c3b3edbcf1ef74084958f79b46bbe9cebe9ef5df5879b0ebbda79f7c2d46a6",
+        "firmware.hex": "2b314a93cd71d23b8b90018a8bd992054e450d9d8837b388dc5ec9747b11f13b",
+        "firmware.elf": "acb82039d2747218dfd46a21b21668129b82ef17dd0ebcd65527a1c252b61798",
+        "firmware.bin": "192c14bf1287b6d4fc1664196338332e94a5e75a4e804c1d01302881e0b464e4"
+      },
+      "within_real_linker_limits": true
+    },
+    "stack-unchecked": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_STACK_FAULT -DLR4_OVERFLOW_CHECK=0",
+      "build_id": "src-e648e369a7c7",
+      "directory": "variants/stack-unchecked",
+      "sha256": {
+        "firmware.map": "4456b2ff93eed57fcbbde325ac6ae53fed06cd229d0806353f47d4774bbefc8f",
+        "firmware.hex": "dedc563da9ecc9ea591b64e5f3a36ad3657936a2294d96f10c31d6c5a4ba01ac",
+        "firmware.elf": "cb1bd068eeaf9f11a20a83c38ae1890cec34a99d418d91559c053a2aa2fb97a2",
+        "firmware.bin": "10c3891877ed0320004421089b2c252d4643070ad513045b4459f29c03bba8df"
+      },
+      "within_real_linker_limits": true
+    },
+    "heap-fault": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_HEAP_BYTES=64 -DLR4_HEAP_FAULT",
+      "build_id": "src-0dbcad1137fa",
+      "directory": "variants/heap-fault",
+      "sha256": {
+        "firmware.map": "a99d6253be6ffa94d8a6583f264dfa8a3b602017f24db17ba866f67fd529aed1",
+        "firmware.hex": "5cb060d07dbd6e3a455d8031fdd0e5d0b551bb2386fc4324e49874a781554c56",
+        "firmware.elf": "74ffca6cbe2bffb4a136d009ec78d80d2190a6b5d80b025a28c1d2405898c894",
+        "firmware.bin": "ca20b8cc98721d124c62959c8acef822ab76a25bb735a76f0e192ab08765f19f"
+      },
+      "within_real_linker_limits": true
+    }
+  }
+}

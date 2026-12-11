@@ -1,0 +1,224 @@
+{
+  "domain": "ACTUAL_PAUSED_Wokwi_SRAM",
+  "build_id": "src-be57aaa07b33",
+  "elf_sha256": "ba66cb18e2bda11c7c217362ae05ea066b8af1d4ff712cbbdbb0cc52c5f02bfc",
+  "sram_sha256": "6d20e5b213f5ca3de038a67e7575c6c71f4ed7902ff92d90eed5d232882eb574",
+  "layout": {
+    "sizeof(TCB_t)": 104,
+    "offsetof(TCB_t,pxTopOfStack)": 0,
+    "offsetof(TCB_t,xStateListItem)": 4,
+    "offsetof(TCB_t,xEventListItem)": 24,
+    "offsetof(TCB_t,uxPriority)": 44,
+    "offsetof(TCB_t,pxStack)": 48,
+    "offsetof(TCB_t,pcTaskName)": 52,
+    "offsetof(TCB_t,ulRunTimeCounter)": 80,
+    "offsetof(TCB_t,ulNotifiedValue)": 88,
+    "offsetof(TCB_t,ucNotifyState)": 96,
+    "sizeof(List_t)": 20,
+    "offsetof(List_t,uxNumberOfItems)": 0,
+    "offsetof(List_t,pxIndex)": 4,
+    "offsetof(List_t,xListEnd)": 8,
+    "sizeof(ListItem_t)": 20,
+    "offsetof(ListItem_t,xItemValue)": 0,
+    "offsetof(ListItem_t,pxNext)": 4,
+    "offsetof(ListItem_t,pxPrevious)": 8,
+    "offsetof(ListItem_t,pvOwner)": 12,
+    "offsetof(ListItem_t,pxContainer)": 16
+  },
+  "core_registers": {
+    "r0": "0x168bc28",
+    "r1": "0x168bc28",
+    "r2": "0xaaab",
+    "r3": "0x200003e0",
+    "r4": "0x200000e0",
+    "r5": "0x20000260",
+    "r6": "0x168b8ed",
+    "r7": "0x0",
+    "r8": "0x8080808",
+    "r9": "0x9090909",
+    "r10": "0x10101010",
+    "r11": "0x11111111",
+    "r12": "0x12121212",
+    "r13": "0x20002f18",
+    "r14": "0x8004b69",
+    "r15": "0x8004b86",
+    "xPSR": "0x2100000e"
+  },
+  "core_PC_function": [
+    "vTaskSwitchContext",
+    "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:5088"
+  ],
+  "tick_count": 23266,
+  "cached_highest_ready": 1,
+  "actual_highest_ready": 4,
+  "ready_lists": [
+    {
+      "priority": 0,
+      "address": 536871436,
+      "count": 1,
+      "owners": [
+        536878432
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 1,
+      "address": 536871456,
+      "count": 1,
+      "owners": [
+        536878224
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 2,
+      "address": 536871476,
+      "count": 1,
+      "owners": [
+        536878120
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 3,
+      "address": 536871496,
+      "count": 1,
+      "owners": [
+        536878016
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 4,
+      "address": 536871516,
+      "count": 1,
+      "owners": [
+        536877912
+      ],
+      "links_valid": true
+    }
+  ],
+  "tasks": [
+    {
+      "name": "event",
+      "TCB": 536877912,
+      "priority": 4,
+      "state_list": {
+        "xItemValue": 21081,
+        "pxNext": 536871524,
+        "pxPrevious": 536871524,
+        "pvOwner": 536877912,
+        "pxContainer": 536871516
+      },
+      "state": "ready",
+      "saved_stack": 536878892,
+      "saved_exc_return": 4294967293,
+      "saved_PC": 134241476,
+      "saved_LR": 134233165,
+      "stack_reserved_bytes": 704,
+      "stack_free_min_bytes": 336
+    },
+    {
+      "name": "sensor",
+      "TCB": 536878016,
+      "priority": 3,
+      "state_list": {
+        "xItemValue": 21081,
+        "pxNext": 536871504,
+        "pxPrevious": 536871504,
+        "pvOwner": 536878016,
+        "pxContainer": 536871496
+      },
+      "state": "ready",
+      "saved_stack": 536877612,
+      "saved_exc_return": 4294967293,
+      "saved_PC": 134241476,
+      "saved_LR": 134231179,
+      "stack_reserved_bytes": 896,
+      "stack_free_min_bytes": 408
+    },
+    {
+      "name": "cmd",
+      "TCB": 536878120,
+      "priority": 2,
+      "state_list": {
+        "xItemValue": 21081,
+        "pxNext": 536871484,
+        "pxPrevious": 536871484,
+        "pvOwner": 536878120,
+        "pxContainer": 536871476
+      },
+      "state": "ready",
+      "saved_stack": 536876636,
+      "saved_exc_return": 4294967293,
+      "saved_PC": 134241476,
+      "saved_LR": 134233165,
+      "stack_reserved_bytes": 1280,
+      "stack_free_min_bytes": 624
+    },
+    {
+      "name": "storage",
+      "TCB": 536878224,
+      "priority": 1,
+      "state_list": {
+        "xItemValue": 23266,
+        "pxNext": 536871464,
+        "pxPrevious": 536871464,
+        "pvOwner": 536878224,
+        "pxContainer": 536871456
+      },
+      "state": "ready",
+      "saved_stack": 536875348,
+      "saved_exc_return": 4294967293,
+      "saved_PC": 134241476,
+      "saved_LR": 134233165,
+      "stack_reserved_bytes": 896,
+      "stack_free_min_bytes": 288
+    },
+    {
+      "name": "uart_tx",
+      "TCB": 536878328,
+      "priority": 1,
+      "state_list": {
+        "xItemValue": 21280,
+        "pxNext": 536871324,
+        "pxPrevious": 536871324,
+        "pvOwner": 536878328,
+        "pxContainer": 536871316
+      },
+      "state": "suspended/wait-notification",
+      "saved_stack": 536874508,
+      "saved_exc_return": 4294967293,
+      "saved_PC": 134241476,
+      "saved_LR": 134233165,
+      "stack_reserved_bytes": 512,
+      "stack_free_min_bytes": 148
+    },
+    {
+      "name": "IDLE",
+      "TCB": 536878432,
+      "priority": 0,
+      "state_list": {
+        "xItemValue": 0,
+        "pxNext": 536871444,
+        "pxPrevious": 536871444,
+        "pvOwner": 536878432,
+        "pxContainer": 536871436
+      },
+      "state": "ready",
+      "saved_stack": 536874244,
+      "saved_exc_return": 4294967293,
+      "saved_PC": 134224922,
+      "saved_LR": 134241425,
+      "stack_reserved_bytes": 384,
+      "stack_free_min_bytes": 304
+    }
+  ],
+  "scheduler_suspended": 0,
+  "tx_pending": 0,
+  "tx_dropped": 0,
+  "mask_state": "PRIMASK was not included in the g packet; cannot infer it from MMIO dumps",
+  "mmio_note": "all debugger MMIO blocks are zero; not proof of disabled SysTick/NVIC",
+  "invariant": "FAIL: cached highest ready priority is 1 although lists 2/3/4 each contain a ready task; links and saved EXC_RETURN are valid",
+  "causality_limit": "This demonstrates stale priority bookkeeping, not the instruction-level origin. SysTick1/PendSV3 interleaving is a candidate; restored port default requires real Wokwi validation."
+}

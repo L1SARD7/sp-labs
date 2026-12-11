@@ -1,0 +1,4 @@
+Diagram issues in E:\vsstudio\sp_labs\lab4\diagram.json:
+⚠ [invalid-attribute] Unknown attribute "value" for part "lid" (type: wokwi-slide-switch) (lid)
+⚠ [invalid-attribute] Unknown attribute "channelNames" for part "logic" (type: wokwi-logic-analyzer) (logic)
+⚠ [invalid-attribute] Unknown attribute "value" for part "fault" (type: wokwi-slide-switch) (fault)

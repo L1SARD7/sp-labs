@@ -1,0 +1,36 @@
+{
+    "role":  "freertos",
+    "case":  "baseline-s2",
+    "variant":  "normal",
+    "kind":  "baseline-60s",
+    "started_local":  "2026-11-30T00:20:54.4766424+02:00",
+    "calendar_day":  "2026-11-30",
+    "cli_version":  "0.29.1 (0aa185144b92)",
+    "expected_build":  "src-15edd1a09441",
+    "diagram":  "diagram.json",
+    "scenario":  "tests/scenarios/baseline-s2-rtos.yaml",
+    "firmware_sha256":  "c07462f6ffb150f2a1cdc26a218a9cf99616e89ec85f1ba9832f2df7bbe52b14",
+    "firmware_hex_sha256":  "4660c1a9acf7649390e9e1f69c563816233783aafb9bfe086430cc9f0d44826c",
+    "elf_sha256":  "e410dcf3871594b260eef2c3963814b6771d49ed0976d0e0ee17c72cd35f3367",
+    "scenario_sha256":  "14fc62272812cdad95f3a3bae54bb7375a4a9d8a06eda5509429c8cab05f3147",
+    "diagram_sha256":  "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+    "domain":  "Wokwi",
+    "cpu_hz":  48000000,
+    "uart_baud":  115200,
+    "failure_terminator":  "END_FATAL",
+    "simulation_api":  "1.0.0-20261126-gb061761c",
+    "exit_code":  1,
+    "finished_local":  "2026-11-30T00:21:00.5857616+02:00",
+    "serial_log":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-002054\\freertos-baseline-s2.log",
+    "vcd_file":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-002054\\freertos-baseline-s2.vcd",
+    "assert_failure":  {
+                           "return_pc":  134237321,
+                           "last_selector_observation":  4294902023,
+                           "site":  {
+                                        "call_address":  134237316,
+                                        "return_address":  134237321,
+                                        "symbol":  "vTaskSwitchContext",
+                                        "source":  "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/tasks.c:5114 (discriminator 7)"
+                                    }
+                       }
+}

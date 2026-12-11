@@ -1,0 +1,1159 @@
+{
+  "domain": "Wokwi",
+  "captures": [
+    {
+      "role": "lab3-control",
+      "vcd_last_edge_us": 61631536.7,
+      "save_pairs": [
+        {
+          "software_start_us": 275447,
+          "software_duration_us": 263535,
+          "status": "OK",
+          "generation": 1,
+          "gpio_start_us": 278326.5,
+          "gpio_duration_us": 263516.5,
+          "duration_difference_us": 18.5
+        },
+        {
+          "software_start_us": 1833939,
+          "software_duration_us": 264042,
+          "status": "OK",
+          "generation": 2,
+          "gpio_start_us": 1836785.5,
+          "gpio_duration_us": 264024.0,
+          "duration_difference_us": 18.0
+        },
+        {
+          "software_start_us": 3345588,
+          "software_duration_us": 263397,
+          "status": "OK",
+          "generation": 3,
+          "gpio_start_us": 3348403.15,
+          "gpio_duration_us": 263379.35,
+          "duration_difference_us": 17.65
+        },
+        {
+          "software_start_us": 4833948,
+          "software_duration_us": 264018,
+          "status": "OK",
+          "generation": 4,
+          "gpio_start_us": 4836732.25,
+          "gpio_duration_us": 264000.0,
+          "duration_difference_us": 18.0
+        },
+        {
+          "software_start_us": 6345620,
+          "software_duration_us": 263358,
+          "status": "OK",
+          "generation": 5,
+          "gpio_start_us": 6348372.7,
+          "gpio_duration_us": 263340.55,
+          "duration_difference_us": 17.45
+        },
+        {
+          "software_start_us": 7833948,
+          "software_duration_us": 264031,
+          "status": "OK",
+          "generation": 6,
+          "gpio_start_us": 7836669.75,
+          "gpio_duration_us": 264013.25,
+          "duration_difference_us": 17.75
+        },
+        {
+          "software_start_us": 9345644,
+          "software_duration_us": 263322,
+          "status": "OK",
+          "generation": 7,
+          "gpio_start_us": 9348334.1,
+          "gpio_duration_us": 263303.9,
+          "duration_difference_us": 18.1
+        },
+        {
+          "software_start_us": 10833951,
+          "software_duration_us": 264030,
+          "status": "OK",
+          "generation": 8,
+          "gpio_start_us": 10836610.0,
+          "gpio_duration_us": 264012.75,
+          "duration_difference_us": 17.25
+        },
+        {
+          "software_start_us": 12345772,
+          "software_duration_us": 262194,
+          "status": "OK",
+          "generation": 9,
+          "gpio_start_us": 12348399.8,
+          "gpio_duration_us": 262176.45,
+          "duration_difference_us": 17.55
+        },
+        {
+          "software_start_us": 13834949,
+          "software_duration_us": 264029,
+          "status": "OK",
+          "generation": 10,
+          "gpio_start_us": 13837546.0,
+          "gpio_duration_us": 264010.75,
+          "duration_difference_us": 18.25
+        },
+        {
+          "software_start_us": 15344801,
+          "software_duration_us": 262165,
+          "status": "OK",
+          "generation": 11,
+          "gpio_start_us": 15347366.35,
+          "gpio_duration_us": 262146.65,
+          "duration_difference_us": 18.35
+        },
+        {
+          "software_start_us": 16833952,
+          "software_duration_us": 264027,
+          "status": "OK",
+          "generation": 12,
+          "gpio_start_us": 16836486.75,
+          "gpio_duration_us": 264008.25,
+          "duration_difference_us": 18.75
+        },
+        {
+          "software_start_us": 18345800,
+          "software_duration_us": 262187,
+          "status": "OK",
+          "generation": 13,
+          "gpio_start_us": 18348302.650000002,
+          "gpio_duration_us": 262169.6,
+          "duration_difference_us": 17.4
+        },
+        {
+          "software_start_us": 19834953,
+          "software_duration_us": 264025,
+          "status": "OK",
+          "generation": 14,
+          "gpio_start_us": 19837424.5,
+          "gpio_duration_us": 264007.75,
+          "duration_difference_us": 17.25
+        },
+        {
+          "software_start_us": 21344805,
+          "software_duration_us": 262175,
+          "status": "OK",
+          "generation": 15,
+          "gpio_start_us": 21347244.6,
+          "gpio_duration_us": 262157.9,
+          "duration_difference_us": 17.1
+        },
+        {
+          "software_start_us": 22833952,
+          "software_duration_us": 264032,
+          "status": "OK",
+          "generation": 16,
+          "gpio_start_us": 22836361.0,
+          "gpio_duration_us": 264014.0,
+          "duration_difference_us": 18.0
+        },
+        {
+          "software_start_us": 24345804,
+          "software_duration_us": 262162,
+          "status": "OK",
+          "generation": 17,
+          "gpio_start_us": 24348181.3,
+          "gpio_duration_us": 262144.2,
+          "duration_difference_us": 17.8
+        },
+        {
+          "software_start_us": 25834952,
+          "software_duration_us": 264029,
+          "status": "OK",
+          "generation": 18,
+          "gpio_start_us": 25837298.5,
+          "gpio_duration_us": 264011.25,
+          "duration_difference_us": 17.75
+        },
+        {
+          "software_start_us": 27344826,
+          "software_duration_us": 262160,
+          "status": "OK",
+          "generation": 19,
+          "gpio_start_us": 27347140.55,
+          "gpio_duration_us": 262142.45,
+          "duration_difference_us": 17.55
+        },
+        {
+          "software_start_us": 28833951,
+          "software_duration_us": 264015,
+          "status": "OK",
+          "generation": 20,
+          "gpio_start_us": 28836235.0,
+          "gpio_duration_us": 263997.75,
+          "duration_difference_us": 17.25
+        },
+        {
+          "software_start_us": 30345826,
+          "software_duration_us": 262152,
+          "status": "OK",
+          "generation": 21,
+          "gpio_start_us": 30348078.75,
+          "gpio_duration_us": 262134.5,
+          "duration_difference_us": 17.5
+        },
+        {
+          "software_start_us": 31834953,
+          "software_duration_us": 264028,
+          "status": "OK",
+          "generation": 22,
+          "gpio_start_us": 31837175.25,
+          "gpio_duration_us": 264010.0,
+          "duration_difference_us": 18.0
+        },
+        {
+          "software_start_us": 33344825,
+          "software_duration_us": 262154,
+          "status": "OK",
+          "generation": 23,
+          "gpio_start_us": 33347015.25,
+          "gpio_duration_us": 262136.5,
+          "duration_difference_us": 17.5
+        },
+        {
+          "software_start_us": 34833951,
+          "software_duration_us": 264030,
+          "status": "OK",
+          "generation": 24,
+          "gpio_start_us": 34836110.5,
+          "gpio_duration_us": 264011.75,
+          "duration_difference_us": 18.25
+        },
+        {
+          "software_start_us": 36345841,
+          "software_duration_us": 262125,
+          "status": "OK",
+          "generation": 25,
+          "gpio_start_us": 36347968.95,
+          "gpio_duration_us": 262107.05,
+          "duration_difference_us": 17.95
+        },
+        {
+          "software_start_us": 37834958,
+          "software_duration_us": 264020,
+          "status": "OK",
+          "generation": 26,
+          "gpio_start_us": 37837055.0,
+          "gpio_duration_us": 264001.5,
+          "duration_difference_us": 18.5
+        },
+        {
+          "software_start_us": 39344829,
+          "software_duration_us": 262137,
+          "status": "OK",
+          "generation": 27,
+          "gpio_start_us": 39346893.9,
+          "gpio_duration_us": 262119.1,
+          "duration_difference_us": 17.9
+        },
+        {
+          "software_start_us": 40833958,
+          "software_duration_us": 264007,
+          "status": "OK",
+          "generation": 28,
+          "gpio_start_us": 40835992.5,
+          "gpio_duration_us": 263989.0,
+          "duration_difference_us": 18.0
+        },
+        {
+          "software_start_us": 42345835,
+          "software_duration_us": 262131,
+          "status": "OK",
+          "generation": 29,
+          "gpio_start_us": 42347837.300000004,
+          "gpio_duration_us": 262113.7,
+          "duration_difference_us": 17.3
+        },
+        {
+          "software_start_us": 43834957,
+          "software_duration_us": 264021,
+          "status": "OK",
+          "generation": 30,
+          "gpio_start_us": 43836928.75,
+          "gpio_duration_us": 264003.0,
+          "duration_difference_us": 18.0
+        },
+        {
+          "software_start_us": 45344845,
+          "software_duration_us": 262120,
+          "status": "OK",
+          "generation": 31,
+          "gpio_start_us": 45346784.6,
+          "gpio_duration_us": 262103.15,
+          "duration_difference_us": 16.85
+        },
+        {
+          "software_start_us": 46833957,
+          "software_duration_us": 264028,
+          "status": "OK",
+          "generation": 32,
+          "gpio_start_us": 46835866.25,
+          "gpio_duration_us": 264009.75,
+          "duration_difference_us": 18.25
+        },
+        {
+          "software_start_us": 48345836,
+          "software_duration_us": 262144,
+          "status": "OK",
+          "generation": 33,
+          "gpio_start_us": 48347713.7,
+          "gpio_duration_us": 262125.8,
+          "duration_difference_us": 18.2
+        },
+        {
+          "software_start_us": 49834953,
+          "software_duration_us": 264028,
+          "status": "OK",
+          "generation": 34,
+          "gpio_start_us": 49836799.5,
+          "gpio_duration_us": 264010.25,
+          "duration_difference_us": 17.75
+        },
+        {
+          "software_start_us": 51344842,
+          "software_duration_us": 262140,
+          "status": "OK",
+          "generation": 35,
+          "gpio_start_us": 51346657.275,
+          "gpio_duration_us": 262121.725,
+          "duration_difference_us": 18.275
+        },
+        {
+          "software_start_us": 52833959,
+          "software_duration_us": 264021,
+          "status": "OK",
+          "generation": 36,
+          "gpio_start_us": 52835743.0,
+          "gpio_duration_us": 264003.25,
+          "duration_difference_us": 17.75
+        }
+      ],
+      "s3_probes": [
+        {
+          "event_gpio_us": 1899758.0,
+          "reaction_gpio_us": 2108886.9,
+          "gpio_latency_us": 209128.9,
+          "software_latency_us": 209120,
+          "software_time_us": 2106046
+        },
+        {
+          "event_gpio_us": 3403949.0,
+          "reaction_gpio_us": 3619855.65,
+          "gpio_latency_us": 215906.65,
+          "software_latency_us": 215897,
+          "software_time_us": 3617046
+        },
+        {
+          "event_gpio_us": 4903924.0,
+          "reaction_gpio_us": 5115824.75,
+          "gpio_latency_us": 211900.75,
+          "software_latency_us": 211891,
+          "software_time_us": 5113046
+        },
+        {
+          "event_gpio_us": 6388063.0,
+          "reaction_gpio_us": 6619793.4,
+          "gpio_latency_us": 231730.4,
+          "software_latency_us": 231721,
+          "software_time_us": 6617046
+        },
+        {
+          "event_gpio_us": 7921934.0,
+          "reaction_gpio_us": 8108761.9,
+          "gpio_latency_us": 186827.9,
+          "software_latency_us": 186818,
+          "software_time_us": 8106046
+        },
+        {
+          "event_gpio_us": 9360549.0,
+          "reaction_gpio_us": 9619730.0,
+          "gpio_latency_us": 259181.0,
+          "software_latency_us": 259167,
+          "software_time_us": 9617045
+        },
+        {
+          "event_gpio_us": 10905152.0,
+          "reaction_gpio_us": 11109699.375,
+          "gpio_latency_us": 204547.375,
+          "software_latency_us": 204538,
+          "software_time_us": 11107046
+        },
+        {
+          "event_gpio_us": 12357287.0,
+          "reaction_gpio_us": 12619668.65,
+          "gpio_latency_us": 262381.65,
+          "software_latency_us": 262374,
+          "software_time_us": 12617047
+        },
+        {
+          "event_gpio_us": 13881490.0,
+          "reaction_gpio_us": 14110637.0,
+          "gpio_latency_us": 229147.0,
+          "software_latency_us": 229138,
+          "software_time_us": 14108046
+        },
+        {
+          "event_gpio_us": 15422221.0,
+          "reaction_gpio_us": 15618605.25,
+          "gpio_latency_us": 196384.25,
+          "software_latency_us": 196375,
+          "software_time_us": 15616046
+        },
+        {
+          "event_gpio_us": 16887764.0,
+          "reaction_gpio_us": 17109574.375,
+          "gpio_latency_us": 221810.375,
+          "software_latency_us": 221801,
+          "software_time_us": 17107046
+        },
+        {
+          "event_gpio_us": 18397359.0,
+          "reaction_gpio_us": 18619543.0,
+          "gpio_latency_us": 222184.0,
+          "software_latency_us": 222175,
+          "software_time_us": 18617046
+        },
+        {
+          "event_gpio_us": 19846330.0,
+          "reaction_gpio_us": 20110512.0,
+          "gpio_latency_us": 264182.0,
+          "software_latency_us": 264174,
+          "software_time_us": 20108046
+        },
+        {
+          "event_gpio_us": 21395425.0,
+          "reaction_gpio_us": 21618480.675,
+          "gpio_latency_us": 223055.675,
+          "software_latency_us": 223043,
+          "software_time_us": 21616046
+        },
+        {
+          "event_gpio_us": 22924552.0,
+          "reaction_gpio_us": 23109449.5,
+          "gpio_latency_us": 184897.5,
+          "software_latency_us": 184888,
+          "software_time_us": 23107046
+        },
+        {
+          "event_gpio_us": 24368559.0,
+          "reaction_gpio_us": 24619418.0,
+          "gpio_latency_us": 250859.0,
+          "software_latency_us": 250851,
+          "software_time_us": 24617046
+        },
+        {
+          "event_gpio_us": 25908178.0,
+          "reaction_gpio_us": 26110387.35,
+          "gpio_latency_us": 202209.35,
+          "software_latency_us": 202200,
+          "software_time_us": 26108046
+        },
+        {
+          "event_gpio_us": 27373957.0,
+          "reaction_gpio_us": 27618355.425,
+          "gpio_latency_us": 244398.425,
+          "software_latency_us": 244390,
+          "software_time_us": 27616046
+        },
+        {
+          "event_gpio_us": 28859620.0,
+          "reaction_gpio_us": 29109324.5,
+          "gpio_latency_us": 249704.5,
+          "software_latency_us": 249696,
+          "software_time_us": 29107046
+        },
+        {
+          "event_gpio_us": 30410047.0,
+          "reaction_gpio_us": 30619293.400000002,
+          "gpio_latency_us": 209246.4,
+          "software_latency_us": 209237,
+          "software_time_us": 30617046
+        },
+        {
+          "event_gpio_us": 31859326.0,
+          "reaction_gpio_us": 32110261.6,
+          "gpio_latency_us": 250935.6,
+          "software_latency_us": 250928,
+          "software_time_us": 32108046
+        },
+        {
+          "event_gpio_us": 33353573.0,
+          "reaction_gpio_us": 33618230.75,
+          "gpio_latency_us": 264657.75,
+          "software_latency_us": 264649,
+          "software_time_us": 33616046
+        },
+        {
+          "event_gpio_us": 34897064.0,
+          "reaction_gpio_us": 35109199.125,
+          "gpio_latency_us": 212135.125,
+          "software_latency_us": 212126,
+          "software_time_us": 35107046
+        },
+        {
+          "event_gpio_us": 36369071.0,
+          "reaction_gpio_us": 36619168.15,
+          "gpio_latency_us": 250097.15,
+          "software_latency_us": 250089,
+          "software_time_us": 36617046
+        },
+        {
+          "event_gpio_us": 37880622.0,
+          "reaction_gpio_us": 38110137.25,
+          "gpio_latency_us": 229515.25,
+          "software_latency_us": 229506,
+          "software_time_us": 38108046
+        },
+        {
+          "event_gpio_us": 39366985.0,
+          "reaction_gpio_us": 39618105.75,
+          "gpio_latency_us": 251120.75,
+          "software_latency_us": 251112,
+          "software_time_us": 39616046
+        },
+        {
+          "event_gpio_us": 40930680.0,
+          "reaction_gpio_us": 41109074.625,
+          "gpio_latency_us": 178394.625,
+          "software_latency_us": 178385,
+          "software_time_us": 41107046
+        },
+        {
+          "event_gpio_us": 42409099.0,
+          "reaction_gpio_us": 42619043.0,
+          "gpio_latency_us": 209944.0,
+          "software_latency_us": 209935,
+          "software_time_us": 42617046
+        },
+        {
+          "event_gpio_us": 43888154.0,
+          "reaction_gpio_us": 44110012.25,
+          "gpio_latency_us": 221858.25,
+          "software_latency_us": 221849,
+          "software_time_us": 44108046
+        },
+        {
+          "event_gpio_us": 45356277.0,
+          "reaction_gpio_us": 45617980.675000004,
+          "gpio_latency_us": 261703.675,
+          "software_latency_us": 261695,
+          "software_time_us": 45616046
+        },
+        {
+          "event_gpio_us": 46867636.0,
+          "reaction_gpio_us": 47108949.75,
+          "gpio_latency_us": 241313.75,
+          "software_latency_us": 241305,
+          "software_time_us": 47107046
+        },
+        {
+          "event_gpio_us": 48414743.0,
+          "reaction_gpio_us": 48618918.0,
+          "gpio_latency_us": 204175.0,
+          "software_latency_us": 204166,
+          "software_time_us": 48617046
+        },
+        {
+          "event_gpio_us": 49864886.0,
+          "reaction_gpio_us": 50109886.85,
+          "gpio_latency_us": 245000.85,
+          "software_latency_us": 244992,
+          "software_time_us": 50108046
+        },
+        {
+          "event_gpio_us": 51405365.0,
+          "reaction_gpio_us": 51617855.175000004,
+          "gpio_latency_us": 212490.175,
+          "software_latency_us": 212481,
+          "software_time_us": 51616046
+        },
+        {
+          "event_gpio_us": 52917728.0,
+          "reaction_gpio_us": 53108824.25,
+          "gpio_latency_us": 191096.25,
+          "software_latency_us": 191087,
+          "software_time_us": 53107046
+        }
+      ],
+      "s3_probe_gpio_max_us": 264657.75,
+      "s3_probe_software_max_us": 264649,
+      "spi_recorded": false,
+      "largest_save_clock_difference_us": 18.75
+    },
+    {
+      "role": "freertos",
+      "vcd_last_edge_us": 61763117.35,
+      "save_pairs": [
+        {
+          "software_start_us": 946802,
+          "software_duration_us": 972106,
+          "status": "OK",
+          "generation": 1,
+          "gpio_start_us": 951457.5,
+          "gpio_duration_us": 972063.75,
+          "duration_difference_us": 42.25
+        },
+        {
+          "software_start_us": 2460721,
+          "software_duration_us": 1191075,
+          "status": "OK",
+          "generation": 2,
+          "gpio_start_us": 2465344.75,
+          "gpio_duration_us": 1191028.5,
+          "duration_difference_us": 46.5
+        },
+        {
+          "software_start_us": 3947239,
+          "software_duration_us": 1190368,
+          "status": "OK",
+          "generation": 3,
+          "gpio_start_us": 3951832.0,
+          "gpio_duration_us": 1190321.0,
+          "duration_difference_us": 47.0
+        },
+        {
+          "software_start_us": 5461986,
+          "software_duration_us": 1071748,
+          "status": "OK",
+          "generation": 4,
+          "gpio_start_us": 5467933.05,
+          "gpio_duration_us": 1070318.2,
+          "duration_difference_us": 1429.8
+        },
+        {
+          "software_start_us": 6952835,
+          "software_duration_us": 1191014,
+          "status": "OK",
+          "generation": 5,
+          "gpio_start_us": 6957365.25,
+          "gpio_duration_us": 1190967.25,
+          "duration_difference_us": 46.75
+        },
+        {
+          "software_start_us": 8446817,
+          "software_duration_us": 1033663,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 8451316.5,
+          "gpio_duration_us": 1033619.25,
+          "duration_difference_us": 43.75
+        },
+        {
+          "software_start_us": 9954282,
+          "software_duration_us": 1157062,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 9958749.75,
+          "gpio_duration_us": 1157016.5,
+          "duration_difference_us": 45.5
+        },
+        {
+          "software_start_us": 11445818,
+          "software_duration_us": 1231903,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 11450255.0,
+          "gpio_duration_us": 1231855.25,
+          "duration_difference_us": 47.75
+        },
+        {
+          "software_start_us": 12954835,
+          "software_duration_us": 1289951,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 12959240.5,
+          "gpio_duration_us": 1289902.5,
+          "duration_difference_us": 48.5
+        },
+        {
+          "software_start_us": 14446417,
+          "software_duration_us": 1169374,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 14450791.5,
+          "gpio_duration_us": 1169327.25,
+          "duration_difference_us": 46.75
+        },
+        {
+          "software_start_us": 15955833,
+          "software_duration_us": 1296812,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 15960176.25,
+          "gpio_duration_us": 1296762.5,
+          "duration_difference_us": 49.5
+        },
+        {
+          "software_start_us": 17454426,
+          "software_duration_us": 1093299,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 17458736.95,
+          "gpio_duration_us": 1093255.3,
+          "duration_difference_us": 43.7
+        },
+        {
+          "software_start_us": 18947417,
+          "software_duration_us": 1214929,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 18951697.75,
+          "gpio_duration_us": 1214881.25,
+          "duration_difference_us": 47.75
+        },
+        {
+          "software_start_us": 20462609,
+          "software_duration_us": 1174734,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 20466925.075,
+          "gpio_duration_us": 1174620.675,
+          "duration_difference_us": 113.325
+        },
+        {
+          "software_start_us": 21949829,
+          "software_duration_us": 1311610,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 21954046.5,
+          "gpio_duration_us": 1311561.25,
+          "duration_difference_us": 48.75
+        },
+        {
+          "software_start_us": 23447417,
+          "software_duration_us": 1133223,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 23451604.0,
+          "gpio_duration_us": 1133177.25,
+          "duration_difference_us": 45.75
+        },
+        {
+          "software_start_us": 24956415,
+          "software_duration_us": 1292029,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 24960570.75,
+          "gpio_duration_us": 1291979.5,
+          "duration_difference_us": 49.5
+        },
+        {
+          "software_start_us": 26454512,
+          "software_duration_us": 1150818,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 26458635.875,
+          "gpio_duration_us": 1150772.375,
+          "duration_difference_us": 45.625
+        },
+        {
+          "software_start_us": 27949715,
+          "software_duration_us": 1294461,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 27953807.75,
+          "gpio_duration_us": 1294413.0,
+          "duration_difference_us": 48.0
+        },
+        {
+          "software_start_us": 29445818,
+          "software_duration_us": 1210001,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 29449879.5,
+          "gpio_duration_us": 1209954.5,
+          "duration_difference_us": 46.5
+        },
+        {
+          "software_start_us": 30956436,
+          "software_duration_us": 1298921,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 30960466.0,
+          "gpio_duration_us": 1298872.25,
+          "duration_difference_us": 48.75
+        },
+        {
+          "software_start_us": 32453667,
+          "software_duration_us": 1151608,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 32457665.6,
+          "gpio_duration_us": 1151562.9,
+          "duration_difference_us": 45.1
+        },
+        {
+          "software_start_us": 33949715,
+          "software_duration_us": 1253630,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 33953682.75,
+          "gpio_duration_us": 1253582.75,
+          "duration_difference_us": 47.25
+        },
+        {
+          "software_start_us": 35464597,
+          "software_duration_us": 1091755,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 35468533.25,
+          "gpio_duration_us": 1091710.75,
+          "duration_difference_us": 44.25
+        },
+        {
+          "software_start_us": 36952829,
+          "software_duration_us": 1291492,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 36956734.75,
+          "gpio_duration_us": 1291442.75,
+          "duration_difference_us": 49.25
+        },
+        {
+          "software_start_us": 38450943,
+          "software_duration_us": 1272787,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 38454816.75,
+          "gpio_duration_us": 1272739.25,
+          "duration_difference_us": 47.75
+        },
+        {
+          "software_start_us": 39945821,
+          "software_duration_us": 1295524,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 39949664.0,
+          "gpio_duration_us": 1295475.75,
+          "duration_difference_us": 48.25
+        },
+        {
+          "software_start_us": 41461537,
+          "software_duration_us": 1137194,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 41465348.25,
+          "gpio_duration_us": 1137148.5,
+          "duration_difference_us": 45.5
+        },
+        {
+          "software_start_us": 42949889,
+          "software_duration_us": 1300464,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 42953669.0,
+          "gpio_duration_us": 1300416.0,
+          "duration_difference_us": 48.0
+        },
+        {
+          "software_start_us": 44450920,
+          "software_duration_us": 1288258,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 44488060.5,
+          "gpio_duration_us": 1254817.75,
+          "duration_difference_us": 33440.25
+        },
+        {
+          "software_start_us": 45954713,
+          "software_duration_us": 1279634,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 45958431.0,
+          "gpio_duration_us": 1279585.5,
+          "duration_difference_us": 48.5
+        },
+        {
+          "software_start_us": 47453738,
+          "software_duration_us": 1131095,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 47457492.175000004,
+          "gpio_duration_us": 1130981.825,
+          "duration_difference_us": 113.175
+        },
+        {
+          "software_start_us": 48946417,
+          "software_duration_us": 1149386,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 48950072.75,
+          "gpio_duration_us": 1149340.25,
+          "duration_difference_us": 45.75
+        },
+        {
+          "software_start_us": 50463422,
+          "software_duration_us": 1131037,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 50467110.325,
+          "gpio_duration_us": 1130926.925,
+          "duration_difference_us": 110.075
+        },
+        {
+          "software_start_us": 51953445,
+          "software_duration_us": 1274290,
+          "status": "TIMEOUT",
+          "generation": 5,
+          "gpio_start_us": 51957038.0,
+          "gpio_duration_us": 1274242.0,
+          "duration_difference_us": 48.0
+        }
+      ],
+      "s3_probes": [
+        {
+          "event_gpio_us": 959871.0,
+          "reaction_gpio_us": 963979.175,
+          "gpio_latency_us": 4108.175,
+          "software_latency_us": 3960,
+          "software_time_us": 959257
+        },
+        {
+          "event_gpio_us": 2528358.0,
+          "reaction_gpio_us": 2528798.0,
+          "gpio_latency_us": 440.0,
+          "software_latency_us": 389,
+          "software_time_us": 2524175
+        },
+        {
+          "event_gpio_us": 4007349.0,
+          "reaction_gpio_us": 4008098.4250000003,
+          "gpio_latency_us": 749.425,
+          "software_latency_us": 632,
+          "software_time_us": 4003439
+        },
+        {
+          "event_gpio_us": 5535124.0,
+          "reaction_gpio_us": 5535412.5,
+          "gpio_latency_us": 288.5,
+          "software_latency_us": 237,
+          "software_time_us": 5530852
+        },
+        {
+          "event_gpio_us": 6997063.0,
+          "reaction_gpio_us": 6997351.5,
+          "gpio_latency_us": 288.5,
+          "software_latency_us": 238,
+          "software_time_us": 6992822
+        },
+        {
+          "event_gpio_us": 8536634.0,
+          "reaction_gpio_us": 8536922.5,
+          "gpio_latency_us": 288.5,
+          "software_latency_us": 238,
+          "software_time_us": 8532425
+        },
+        {
+          "event_gpio_us": 9970949.0,
+          "reaction_gpio_us": 9973362.925,
+          "gpio_latency_us": 2413.925,
+          "software_latency_us": 2210,
+          "software_time_us": 9968828
+        },
+        {
+          "event_gpio_us": 11518752.0,
+          "reaction_gpio_us": 11519105.0,
+          "gpio_latency_us": 353.0,
+          "software_latency_us": 299,
+          "software_time_us": 11514670
+        },
+        {
+          "event_gpio_us": 12968187.0,
+          "reaction_gpio_us": 12971957.75,
+          "gpio_latency_us": 3770.75,
+          "software_latency_us": 3626,
+          "software_time_us": 12967488
+        },
+        {
+          "event_gpio_us": 14494690.0,
+          "reaction_gpio_us": 14495041.25,
+          "gpio_latency_us": 351.25,
+          "software_latency_us": 296,
+          "software_time_us": 14490668
+        },
+        {
+          "event_gpio_us": 16035021.0,
+          "reaction_gpio_us": 16035769.275,
+          "gpio_latency_us": 748.275,
+          "software_latency_us": 632,
+          "software_time_us": 16031361
+        },
+        {
+          "event_gpio_us": 17510064.0,
+          "reaction_gpio_us": 17510469.5,
+          "gpio_latency_us": 405.5,
+          "software_latency_us": 355,
+          "software_time_us": 17506159
+        },
+        {
+          "event_gpio_us": 19000659.0,
+          "reaction_gpio_us": 19001166.275000002,
+          "gpio_latency_us": 507.275,
+          "software_latency_us": 363,
+          "software_time_us": 18996820
+        },
+        {
+          "event_gpio_us": 20475830.0,
+          "reaction_gpio_us": 20484614.0,
+          "gpio_latency_us": 8784.0,
+          "software_latency_us": 8172,
+          "software_time_us": 20479949
+        },
+        {
+          "event_gpio_us": 22002225.0,
+          "reaction_gpio_us": 22002640.75,
+          "gpio_latency_us": 415.75,
+          "software_latency_us": 365,
+          "software_time_us": 21998424
+        },
+        {
+          "event_gpio_us": 23539852.0,
+          "reaction_gpio_us": 23540140.5,
+          "gpio_latency_us": 288.5,
+          "software_latency_us": 238,
+          "software_time_us": 23535956
+        },
+        {
+          "event_gpio_us": 24980959.0,
+          "reaction_gpio_us": 24983848.0,
+          "gpio_latency_us": 2889.0,
+          "software_latency_us": 2672,
+          "software_time_us": 24979542
+        },
+        {
+          "event_gpio_us": 26529578.0,
+          "reaction_gpio_us": 26529802.75,
+          "gpio_latency_us": 224.75,
+          "software_latency_us": 174,
+          "software_time_us": 26525680
+        },
+        {
+          "event_gpio_us": 27980657.0,
+          "reaction_gpio_us": 27981407.25,
+          "gpio_latency_us": 750.25,
+          "software_latency_us": 609,
+          "software_time_us": 27977315
+        },
+        {
+          "event_gpio_us": 29473220.0,
+          "reaction_gpio_us": 29474565.25,
+          "gpio_latency_us": 1345.25,
+          "software_latency_us": 1292,
+          "software_time_us": 29470504
+        },
+        {
+          "event_gpio_us": 31022447.0,
+          "reaction_gpio_us": 31022898.75,
+          "gpio_latency_us": 451.75,
+          "software_latency_us": 402,
+          "software_time_us": 31018870
+        },
+        {
+          "event_gpio_us": 32479826.0,
+          "reaction_gpio_us": 32481724.675,
+          "gpio_latency_us": 1898.675,
+          "software_latency_us": 1782,
+          "software_time_us": 32477659
+        },
+        {
+          "event_gpio_us": 33960173.0,
+          "reaction_gpio_us": 33966614.925,
+          "gpio_latency_us": 6441.925,
+          "software_latency_us": 6228,
+          "software_time_us": 33962493
+        },
+        {
+          "event_gpio_us": 35529464.0,
+          "reaction_gpio_us": 35529759.5,
+          "gpio_latency_us": 295.5,
+          "software_latency_us": 237,
+          "software_time_us": 35525824
+        },
+        {
+          "event_gpio_us": 36977871.0,
+          "reaction_gpio_us": 36980649.0,
+          "gpio_latency_us": 2778.0,
+          "software_latency_us": 2571,
+          "software_time_us": 36976590
+        },
+        {
+          "event_gpio_us": 38498422.0,
+          "reaction_gpio_us": 38498710.5,
+          "gpio_latency_us": 288.5,
+          "software_latency_us": 237,
+          "software_time_us": 38494837
+        },
+        {
+          "event_gpio_us": 39969785.0,
+          "reaction_gpio_us": 39971468.925000004,
+          "gpio_latency_us": 1683.925,
+          "software_latency_us": 1514,
+          "software_time_us": 39967559
+        },
+        {
+          "event_gpio_us": 41560080.0,
+          "reaction_gpio_us": 41560253.0,
+          "gpio_latency_us": 173.0,
+          "software_latency_us": 122,
+          "software_time_us": 41556444
+        },
+        {
+          "event_gpio_us": 43014899.0,
+          "reaction_gpio_us": 43015611.425000004,
+          "gpio_latency_us": 712.425,
+          "software_latency_us": 597,
+          "software_time_us": 43011765
+        },
+        {
+          "event_gpio_us": 44539254.0,
+          "reaction_gpio_us": 44540066.25,
+          "gpio_latency_us": 812.25,
+          "software_latency_us": 705,
+          "software_time_us": 44536319
+        },
+        {
+          "event_gpio_us": 45967977.0,
+          "reaction_gpio_us": 45970369.25,
+          "gpio_latency_us": 2392.25,
+          "software_latency_us": 2228,
+          "software_time_us": 45966585
+        },
+        {
+          "event_gpio_us": 47489236.0,
+          "reaction_gpio_us": 47489524.5,
+          "gpio_latency_us": 288.5,
+          "software_latency_us": 238,
+          "software_time_us": 47485839
+        },
+        {
+          "event_gpio_us": 49017043.0,
+          "reaction_gpio_us": 49017338.75,
+          "gpio_latency_us": 295.75,
+          "software_latency_us": 245,
+          "software_time_us": 49013685
+        },
+        {
+          "event_gpio_us": 50495286.0,
+          "reaction_gpio_us": 50495574.5,
+          "gpio_latency_us": 288.5,
+          "software_latency_us": 237,
+          "software_time_us": 50491951
+        },
+        {
+          "event_gpio_us": 52015765.0,
+          "reaction_gpio_us": 52016381.425000004,
+          "gpio_latency_us": 616.425,
+          "software_latency_us": 458,
+          "software_time_us": 52012723
+        }
+      ],
+      "s3_probe_gpio_max_us": 8784.0,
+      "s3_probe_software_max_us": 8172,
+      "spi_recorded": false,
+      "largest_save_clock_difference_us": 33440.25
+    }
+  ],
+  "timing_limit": "Under S3 software SAVE durations can diverge from GPIO; retain both, do not assume clock agreement."
+}

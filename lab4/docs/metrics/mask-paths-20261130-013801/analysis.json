@@ -1,0 +1,32 @@
+{
+  "domain": "Wokwi",
+  "build_id": "paths-28cd34c92b17",
+  "kernel": "NONE",
+  "simulation_api": "1.0.0-20261126-gb061761c",
+  "hashes_match": true,
+  "path_cases": {
+    "uart_sw": {
+      "FAIL": 12
+    },
+    "uart_hw": {
+      "FAIL": 12
+    },
+    "pendsv": {
+      "FAIL": 12
+    },
+    "systick_hw": {
+      "PASS": 12
+    }
+  },
+  "gate_cases": {
+    "n": 8,
+    "failed": 0
+  },
+  "guard_cases": {
+    "n": 2,
+    "failed": 0
+  },
+  "conclusion": "CPS and MSR independently fail to block UART/PendSV in both Thread stack modes; hardware SysTick respects the mask. NVIC/TICKINT gates and PendSV prologue guard passed the standalone probe.",
+  "limits": "Isolated evidence supports a compatibility candidate; does not establish a Lab4 baseline pass or prove the cause of every historical failure.",
+  "lab4_baseline_pass": false
+}

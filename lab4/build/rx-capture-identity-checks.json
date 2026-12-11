@@ -1,0 +1,19 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "variants": [
+    "normal: src-56db493d9ab3",
+    "tick100: src-2dea23cce4c3",
+    "os-tests: src-eda6352a92c6",
+    "stack-fault: src-30663a9f96e2",
+    "stack-unchecked: src-3c9f26f11414",
+    "heap-fault: src-8c9e8291da64"
+  ],
+  "lab3_control": "src-df4178f2f452",
+  "original_archive_comparisons": {
+    "baseline/lab3-reference/": 189,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  },
+  "wokwi_candidate_result": "pending"
+}

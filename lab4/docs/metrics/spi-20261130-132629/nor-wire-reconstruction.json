@@ -1,0 +1,26 @@
+{
+  "domain": "OFFLINE_RECONSTRUCTION_FROM_WOKWI_SPI",
+  "model": "Exact provided chip NOR command rules, initially erased memory, decoded MOSI/MISO",
+  "complete_read_packets": 179,
+  "read_data_mismatches": 0,
+  "first_mismatches": [],
+  "banks_at_first_timeout": [
+    {
+      "bank": 0,
+      "magic": "0x33474f4c",
+      "generation": 5,
+      "count": 0,
+      "commit": "0xa53cc35a",
+      "crc_matches": true
+    },
+    {
+      "bank": 1,
+      "magic": "0x33474f4c",
+      "generation": 6,
+      "count": 0,
+      "commit": "0xa53cc35a",
+      "crc_matches": true
+    }
+  ],
+  "limit": "Reconstructs modeled flash contents from complete wire commands; does not inspect CPU SPI registers."
+}

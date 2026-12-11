@@ -1,0 +1,24 @@
+RESULTS_DIR=/workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/legacy-fatal-captured/results/20261129-221549
+CLI=0.29.1 HOST_MOCK_NOT_MCU
+RUN freertos-smoke
+SMOKE_PROTOCOL=paced-v1
+BOOT build=HOST_MOCK_NOT_MCU
+FATAL assert
+
+AUTO_ASSERT_CAPTURE=1
+RESULTS_DIR=/workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/legacy-fatal-captured/results/20261129-221549/assert-state
+BUILD=src-15edd1a09441
+CAPTURE_PROTOCOL=live-cli-assert-v1
+Starting the same firmware and Smoke inputs; capturing state when FATAL appears.
+Waiting for FATAL. No SAVE is required in this mode.
+Pausing and collecting registers and 12 KiB SRAM.
+State captured. Waiting for the short diagnostic scenario to finish.
+STATE_CAPTURED=True
+RESULTS_ZIP=/workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/legacy-fatal-captured/results/20261129-221549/assert-state.zip
+DONE. Send the state-capture ZIP. This is diagnostic data, not a baseline PASS.
+RESULTS_ZIP=/workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/legacy-fatal-captured/results/20261129-221549.zip
+Exception: /workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/legacy-fatal-captured/tools/Run-LR4.ps1:187
+Line |
+ 187 |              throw "Case failed: $Prefix. Send its .log, .vcd and .cli …
+     |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Case failed: freertos-smoke. Send its .log, .vcd and .cli.log files.

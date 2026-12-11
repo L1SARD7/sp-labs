@@ -1,0 +1,898 @@
+BOOT lab=4 build=src-09884a344112 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=265151 domain=Wokwi
+CONSOLE_READY> auto off
+CMD received="auto off"> period 20
+CMD received="period 20"> s3
+CMD received="s3"
+RUN scenario=S3 seconds=60 t_us=410339 domain=Wokwi
+> EVT t_us=964855 event_us=960895 latency_us=3960 name=probe_reaction source=PA9
+STATUS t_us=988544 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=998633 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1026750 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+EVENT seq=1 t_ms=960 type=IMPACT value=2200 crc=OK
+STATUS t_us=1038590 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=1068905 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1080474 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1106685 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1120507 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1155630 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1187390 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1207633 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1248963 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1284830 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=1327411 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1364988 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1388881 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1400513 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=1461875 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+SAVE t_us=952417 duration_us=1015542 status=OK generation=1
+STATUS t_us=2461475 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+EVT t_us=2528275 event_us=2527886 latency_us=389 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=2518491 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=1 seq=1
+STATUS t_us=2559606 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2591286 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2637673 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2674747 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2691293 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2759981 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2795790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2819694 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2854861 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2878957 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2914502 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=2950474 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=2998236 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=3055838 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=3450482 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+SAVE t_us=2464843 duration_us=1212966 status=OK generation=2
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=4006946 event_us=4006708 latency_us=238 name=probe_reaction source=PA9
+STATUS t_us=3988272 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=4002117 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=4028691 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=2 seq=2
+STATUS t_us=4090474 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4126617 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4161890 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4187474 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4209595 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4248756 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4286754 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4326721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4361776 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4389423 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=4450757 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4488415 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4510602 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=4542168 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+SAVE t_us=3951178 duration_us=1217733 status=OK generation=3
+FIXTURE_CHECK events_seen=3 commands_seen=54 result=INPUT_ACTIVE
+STATUS t_us=5463799 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=5534406 event_us=5534018 latency_us=388 name=probe_reaction source=PA9
+STATUS t_us=5512602 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=3 seq=3
+STATUS t_us=5555624 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5581210 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5603420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5635810 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5703715 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5739511 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5775485 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5801759 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5815826 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5843514 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5881539 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=5918193 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=5964609 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=6002778 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=6063837 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=6457952 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+SAVE t_us=5466765 duration_us=1216060 status=OK generation=4
+EVT t_us=6996440 event_us=6996203 latency_us=237 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVENT seq=5 t_ms=6940 type=IMPACT value=2200 crc=OK
+STATUS t_us=6992876 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=7030579 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=4 seq=4
+STATUS t_us=7069752 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7114581 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7150907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7174777 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7246590 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7272212 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7286772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7314514 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7352872 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7390866 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7414483 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7455968 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=7526513 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7554436 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=7588975 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+SAVE t_us=6956465 duration_us=1171422 status=OK generation=5
+STATUS t_us=8451403 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+EVT t_us=8540413 event_us=8540086 latency_us=327 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=8503788 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=8529760 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=5 seq=5
+STATUS t_us=8590717 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8625987 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8649785 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8703235 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8728693 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8767790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8783191 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8831454 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8867695 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8902847 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=8930447 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=8989459 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=9011787 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=9071840 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=9464476 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+SAVE t_us=8454766 duration_us=1250560 status=OK generation=6
+EVT t_us=9963794 event_us=9963288 latency_us=506 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVENT seq=7 t_ms=9932 type=IMPACT value=2200 crc=OK
+STATUS t_us=9997605 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=10023210 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=6 seq=6
+STATUS t_us=10040897 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10097477 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10123836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10157857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10197494 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10223874 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10265591 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10304946 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10325542 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10365997 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10402768 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=10445609 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10484725 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10497974 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+STATUS t_us=10537557 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+SAVE t_us=9950956 duration_us=1209258 status=OK generation=7
+STATUS t_us=11459941 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=7 seq=7
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=11533361 event_us=11532968 latency_us=393 name=probe_reaction source=PA9
+EVENT seq=8 t_ms=11455 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=11815935 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=8 seq=8
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=11876999 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=8 seq=8
+STATUS t_us=11914543 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=8 seq=8
+STATUS t_us=11939232 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=8 seq=8
+STATUS t_us=12457120 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=8 seq=8
+SAVE t_us=11464418 duration_us=1119553 status=OK generation=8
+EVT t_us=12967706 event_us=12964279 latency_us=3427 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVENT seq=9 t_ms=12942 type=IMPACT value=2200 crc=OK
+STATUS t_us=13013637 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=8 seq=8
+STATUS t_us=13050861 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13065760 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13110876 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13134781 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13192730 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13232419 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13252733 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13293933 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13314475 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13354796 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13390474 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13406232 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=13452590 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13474916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13530756 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=13554550 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+SAVE t_us=12955267 duration_us=1216497 status=OK generation=9
+EVT t_us=14494905 event_us=14494668 latency_us=237 name=probe_reaction source=PA9
+EVENT seq=10 t_ms=14435 type=IMPACT value=2200 crc=OK
+STATUS t_us=14465920 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=14504968 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=9 seq=9
+STATUS t_us=14584888 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14622992 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14658382 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14684465 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14721796 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14744748 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14806932 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14843380 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14857740 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14883603 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14905702 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=14945547 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=15017676 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=15044835 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=15065550 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=15459502 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+SAVE t_us=14450715 duration_us=1294908 status=OK generation=10
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=16032968 event_us=16032731 latency_us=237 name=probe_reaction source=PA9
+EVENT seq=11 t_ms=15941 type=IMPACT value=2200 crc=OK
+STATUS t_us=15995210 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=16015739 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=10 seq=10
+STATUS t_us=16050702 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16116210 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16152984 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16194706 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16236334 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16256744 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16308182 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16334824 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16356741 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16396868 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16433730 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=16454652 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16507734 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16533789 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=16573769 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+SAVE t_us=15957842 duration_us=1257497 status=OK generation=11
+STATUS t_us=17465823 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+EVT t_us=17503478 event_us=17502803 latency_us=675 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVENT seq=12 t_ms=17453 type=IMPACT value=2200 crc=OK
+STATUS t_us=17493814 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=17521998 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=17545422 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=11 seq=11
+STATUS t_us=17605950 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17642833 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17679183 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17705900 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17742902 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17779443 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17805136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17841376 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17879234 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=17906136 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=17965528 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=18460502 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+SAVE t_us=17451417 duration_us=1216369 status=OK generation=12
+EVT t_us=19008320 event_us=19007931 latency_us=389 name=probe_reaction source=PA9
+EVENT seq=13 t_ms=18942 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=18996162 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=19034866 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=12 seq=12
+STATUS t_us=19093337 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19115851 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19169208 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19195784 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19233728 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19268839 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19294763 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19333207 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19349239 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19389244 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19429213 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19468753 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19495438 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19557702 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19596738 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=19632552 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+SAVE t_us=18958841 duration_us=1217668 status=OK generation=13
+EVT t_us=20464348 event_us=20460745 latency_us=3603 name=probe_reaction source=PA9
+STATUS t_us=20490654 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+EVENT seq=14 t_ms=20442 type=IMPACT value=2200 crc=OK
+STATUS t_us=20494399 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=20503748 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=13 seq=13
+STATUS t_us=20561242 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20607243 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20627493 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20667747 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20721240 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20747952 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20784892 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20821398 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20847607 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20885954 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20927556 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=20969398 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=21029233 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=21049867 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=21089693 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=21462499 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+SAVE t_us=20451823 duration_us=1229145 status=OK generation=14
+EVT t_us=22009424 event_us=22009059 latency_us=365 name=probe_reaction source=PA9
+EVENT seq=15 t_ms=21931 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=21998274 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=14 seq=14
+STATUS t_us=22050553 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22079553 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22130780 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22170728 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22198865 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22234381 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22258710 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22298704 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22338708 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22378708 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22430916 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22472551 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22480394 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=22560851 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22600701 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+STATUS t_us=22634718 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+SAVE t_us=21960853 duration_us=1198948 status=OK generation=15
+STATUS t_us=23454964 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=15 seq=15
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=23548310 event_us=23547918 latency_us=392 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=23752805 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=16 seq=16
+STATUS t_us=23776711 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=16 seq=16
+STATUS t_us=23836769 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=16 seq=16
+STATUS t_us=23874182 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=16 seq=16
+STATUS t_us=23908855 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=16 seq=16
+STATUS t_us=24453785 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=16 seq=16
+SAVE t_us=23459640 duration_us=1132074 status=OK generation=16
+EVT t_us=24972519 event_us=24971072 latency_us=1447 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVENT seq=17 t_ms=24932 type=IMPACT value=2200 crc=OK
+STATUS t_us=24998671 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=16 seq=16
+STATUS t_us=25025883 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=16 seq=16
+STATUS t_us=25060742 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25087853 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25123870 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25166740 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25218695 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25246255 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25266550 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25318724 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25345856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25366549 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25407955 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25444361 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25460566 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25485582 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+STATUS t_us=25507628 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+SAVE t_us=24950551 duration_us=1249272 status=OK generation=17
+STATUS t_us=26460953 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=17 seq=17
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=26537315 event_us=26536714 latency_us=601 name=probe_reaction source=PA9
+EVENT seq=18 t_ms=26456 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=26816952 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=18 seq=18
+STATUS t_us=26839793 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=18 seq=18
+STATUS t_us=26875807 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=18 seq=18
+STATUS t_us=26915641 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=18 seq=18
+STATUS t_us=26941628 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=18 seq=18
+STATUS t_us=27457496 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=18 seq=18
+SAVE t_us=26465652 duration_us=1171684 status=OK generation=18
+EVT t_us=27982953 event_us=27982716 latency_us=237 name=probe_reaction source=PA9
+EVENT seq=19 t_ms=27940 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=28006371 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=18 seq=18
+STATUS t_us=28032980 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=18 seq=18
+STATUS t_us=28090779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28125851 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28153873 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28190206 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28206212 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28254693 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28294761 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28334790 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28371213 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28393554 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28467454 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28471335 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28495770 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28547772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28587844 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=28627851 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+SAVE t_us=27955825 duration_us=1233867 status=OK generation=19
+STATUS t_us=29452403 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+EVT t_us=29514573 event_us=29513822 latency_us=751 name=probe_reaction source=PA9
+EVENT seq=20 t_ms=29454 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=29530697 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=29542674 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=19 seq=19
+STATUS t_us=29603923 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29649884 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29660711 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29690703 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29727784 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29742212 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29768989 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29804588 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29830821 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29870726 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=29910714 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=29970706 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=30028736 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=30070178 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=30463977 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+SAVE t_us=29490398 duration_us=1253412 status=OK generation=20
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=31024707 event_us=31024469 latency_us=238 name=probe_reaction source=PA9
+STATUS t_us=30998948 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=31020854 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=20 seq=20
+STATUS t_us=31060551 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31092336 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31152339 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31178714 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31218807 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31255772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31292256 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31320727 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31360774 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31400778 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31436982 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31479523 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=31521707 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31561706 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=31601710 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+SAVE t_us=30962435 duration_us=1251363 status=OK generation=21
+EVT t_us=32482938 event_us=32481779 latency_us=1159 name=probe_reaction source=PA9
+STATUS t_us=32455577 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+EVENT seq=22 t_ms=32441 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=32531206 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=21 seq=21
+STATUS t_us=32550600 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32631856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32668394 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32694768 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32732858 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32767882 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32807473 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32847670 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32887741 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32915740 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=32951452 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=33007944 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=33067821 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=33452380 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+SAVE t_us=32459487 duration_us=1273627 status=OK generation=22
+EVT t_us=33963425 event_us=33957365 latency_us=6060 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVENT seq=23 t_ms=33932 type=IMPACT value=2200 crc=OK
+STATUS t_us=33997671 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=34025957 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=22 seq=22
+STATUS t_us=34060712 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34098723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34138752 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34166798 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34202963 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34225707 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34298501 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=34358757 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34383969 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34398775 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34438915 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34466418 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34482897 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34544739 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=34583421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+SAVE t_us=33950821 duration_us=1293788 status=OK generation=23
+STATUS t_us=35460481 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+EVT t_us=35526529 event_us=35525404 latency_us=1125 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=35511612 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=23 seq=23
+STATUS t_us=35553671 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35594213 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35634337 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35694468 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35720711 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35758769 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35793865 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35821904 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35859740 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35901853 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35953695 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=35981181 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=36040876 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=36061737 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=36102714 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=36455958 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+SAVE t_us=35464436 duration_us=1317275 status=OK generation=24
+EVT t_us=36977756 event_us=36975616 latency_us=2140 name=probe_reaction source=PA9
+EVENT seq=25 t_ms=36937 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=37004369 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=37031531 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=24 seq=24
+STATUS t_us=37088873 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37123937 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37163686 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37191822 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37227845 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37252853 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37304384 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37330695 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37367118 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37403741 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37432841 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=37471836 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=37531827 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+SAVE t_us=36954427 duration_us=1296895 status=OK generation=25
+EVT t_us=38494637 event_us=38494400 latency_us=237 name=probe_reaction source=PA9
+EVENT seq=26 t_ms=38432 type=IMPACT value=2200 crc=OK
+STATUS t_us=38487973 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=38526774 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=25 seq=25
+STATUS t_us=38587999 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38622812 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38659385 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38679254 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38739382 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38765772 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38803846 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38838863 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38878912 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38918839 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38946739 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=38982472 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=39047483 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=39085365 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=39105655 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=39460951 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+SAVE t_us=38450820 duration_us=1336967 status=OK generation=26
+EVT t_us=39981508 event_us=39979643 latency_us=1865 name=probe_reaction source=PA9
+EVENT seq=27 t_ms=39930 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=39999138 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=26 seq=26
+STATUS t_us=40039150 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40095783 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40136669 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40190181 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40215824 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40230367 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40258754 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40294917 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40336713 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40378417 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40398857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40430393 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40457850 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=40517903 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40555718 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=40598401 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+SAVE t_us=39959377 duration_us=1294576 status=OK generation=27
+STATUS t_us=41488596 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVENT seq=28 t_ms=41438 type=IMPACT value=2200 crc=OK
+STATUS t_us=41494662 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=41506605 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=27 seq=27
+STATUS t_us=41550753 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41608298 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41630710 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41688847 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41725389 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41782164 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41808879 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41830741 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41862382 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41888849 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=41925254 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=41989738 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=42025936 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=42081726 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=42463555 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+SAVE t_us=41451958 duration_us=1313415 status=OK generation=28
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=43023912 event_us=43023192 latency_us=720 name=probe_reaction source=PA9
+STATUS t_us=42999257 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=43037113 mpu=OK norm_mg=1012 ntc=OK temp_c10=250 lid=CLOSED records=28 seq=28
+STATUS t_us=43054885 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43092172 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43131866 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43191914 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43217636 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43256726 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43312163 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43337857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43352383 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43380777 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43416951 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43460818 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43496548 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43500907 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43579617 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=43631689 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+SAVE t_us=42961878 duration_us=1333842 status=OK generation=29
+STATUS t_us=44453577 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+EVT t_us=44509489 event_us=44508799 latency_us=690 name=probe_reaction source=PA9
+EVENT seq=30 t_ms=44445 type=IMPACT value=2200 crc=OK
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=44527678 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=29 seq=29
+STATUS t_us=44564632 mpu=OK norm_mg=2200 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44609834 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44652671 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44693727 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44730190 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44744829 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44771808 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44809911 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44844888 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44873921 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44911941 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=44949535 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=45024848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=45466548 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+SAVE t_us=44457538 duration_us=1329226 status=OK generation=30
+EVT t_us=45964389 event_us=45961473 latency_us=2916 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=45997712 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46026818 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46037743 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46059392 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46085241 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46107854 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46138857 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46206669 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46247861 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46285703 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46306804 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46346962 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=46384902 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+REPORT build=src-09884a344112 scenario=S3 window_us=45995893 imu_period_us=20000
+STAT name=imu n=2256 min_us=9072 avg_us=11085 max_us=22088
+STAT name=ntc n=46 min_us=1307 avg_us=1939 max_us=1994
+STAT name=lid n=22614 min_us=101 avg_us=148 max_us=2126
+STAT name=command n=576 min_us=67 avg_us=18586 max_us=71030
+STAT name=storage n=30 min_us=1015542 avg_us=1237513 max_us=1336967
+STAT name=event n=31 min_us=2193 avg_us=5017 max_us=13151
+STAT name=uart_tx n=673 min_us=1003 avg_us=28435 max_us=78110
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=31 min_us=237 avg_us=1167 max_us=6060
+STAT name=command_latency n=547 min_us=35560 avg_us=381578 max_us=1561233
+JITTER name=imu n=2255 min_us=-8122 max_us=24077 avg_abs_us=677 missed=43
+HIST name=imu 1162 933 99 56 5 0
+JITTER name=ntc n=45 min_us=-27610 max_us=36288 avg_abs_us=12256 missed=0
+HIST name=ntc 1 5 9 20 10 0
+LOAD busy_us=43332846 window_us=45995893 permille=942
+MEM stack_used=408 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=8329 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=547 rx_dropped=4359 rx_ore=0 probes=31 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=30
+STARTUP first_imu_us=181806 first_ntc_us=183046
+END_REPORT
+STATUS t_us=46983605 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47023395 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47087620 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47460552 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+SAVE t_us=45951828 duration_us=1670972 status=OK generation=31
+EVT t_us=47659842 event_us=47659605 latency_us=237 name=probe_reaction source=PA9
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=47684734 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47723421 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47745709 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47783746 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47823819 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47860899 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47916912 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47943372 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=47963714 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=48016723 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=48043283 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=48063656 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=48117172 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=48176771 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=48201311 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=48217384 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=48458555 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+SAVE t_us=47627794 duration_us=1311930 status=OK generation=32
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=49030682 event_us=49030440 latency_us=242 name=probe_reaction source=PA9
+STATUS t_us=49017631 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49048960 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49075752 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49113940 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49136561 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49176704 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49212420 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49248871 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49288824 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49316779 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49352798 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49375707 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49429242 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49457696 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=49537725 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49577721 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=49615796 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+SAVE t_us=48963437 duration_us=1267257 status=OK generation=33
+EVT t_us=50480407 event_us=50480017 latency_us=390 name=probe_reaction source=PA9
+STATUS t_us=50501947 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=50507744 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50568327 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50603574 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50641843 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50669908 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50707732 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50748711 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50801852 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50828241 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50848742 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50901848 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50928401 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=50950617 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=51002414 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+STATUS t_us=51066906 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=51463952 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+SAVE t_us=50451821 duration_us=1316590 status=OK generation=34
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+EVT t_us=52020990 event_us=52020624 latency_us=366 name=probe_reaction source=PA9
+STATUS t_us=51999228 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52037409 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52053384 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52101903 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52139933 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52177419 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52220720 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52272715 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52299777 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52320429 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52361959 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52398998 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52420551 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52474582 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52478472 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52514887 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52554844 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=52594856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+HELP status log stats save verify s1/s2/s3 suite auto period fault soak
+SAVE t_us=51961879 duration_us=1359972 status=OK generation=35
+STATUS t_us=53456524 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=54456521 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=55456553 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=56456520 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=57456547 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=58456546 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+STATUS t_us=59456551 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=30 seq=30
+REPORT build=src-09884a344112 scenario=S3 window_us=60006164 imu_period_us=20000
+STAT name=imu n=2954 min_us=9072 avg_us=10970 max_us=22088
+STAT name=ntc n=61 min_us=1307 avg_us=1944 max_us=1994
+STAT name=lid n=29562 min_us=101 avg_us=147 max_us=2126
+STAT name=command n=656 min_us=67 avg_us=19459 max_us=532752
+STAT name=storage n=35 min_us=1015542 avg_us=1258632 max_us=1670972
+STAT name=event n=35 min_us=2193 avg_us=4827 max_us=13151
+STAT name=uart_tx n=774 min_us=1003 avg_us=28687 max_us=78110
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=35 min_us=237 avg_us=1069 max_us=6060
+STAT name=command_latency n=622 min_us=35560 avg_us=386359 max_us=1702922
+JITTER name=imu n=2953 min_us=-8122 max_us=24077 avg_abs_us=578 missed=46
+HIST name=imu 1682 1081 125 60 5 0
+JITTER name=ntc n=60 min_us=-27974 max_us=36288 avg_abs_us=10507 missed=0
+HIST name=ntc 9 7 10 22 12 0
+LOAD busy_us=55218341 window_us=60006164 permille=920
+MEM stack_used=408 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=9427 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=622 rx_dropped=4947 rx_ore=0 probes=35 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=35
+STARTUP first_imu_us=181806 first_ntc_us=183046
+END_REPORT
+RUN scenario=S1 seconds=0 t_us=60943906 domain=Wokwi
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+log
+CMD received="log"
+LOG_BEGIN count=30
+RECORD seq=1 t_ms=960 type=IMPACT value=2200 crc=OK
+RECORD seq=2 t_ms=2431 type=IMPACT value=2200 crc=OK
+RECORD seq=3 t_ms=3935 type=IMPACT value=2200 crc=OK
+RECORD seq=4 t_ms=5436 type=IMPACT value=2200 crc=OK
+RECORD seq=5 t_ms=6940 type=IMPACT value=2200 crc=OK
+RECORD seq=6 t_ms=8439 type=IMPACT value=2200 crc=OK
+RECORD seq=7 t_ms=9932 type=IMPACT value=2200 crc=OK
+RECORD seq=8 t_ms=11455 type=IMPACT value=2200 crc=OK
+RECORD seq=9 t_ms=12942 type=IMPACT value=2200 crc=OK
+RECORD seq=10 t_ms=14435 type=IMPACT value=2200 crc=OK
+RECORD seq=11 t_ms=15941 type=IMPACT value=2200 crc=OK
+RECORD seq=12 t_ms=17453 type=IMPACT value=2200 crc=OK
+RECORD seq=13 t_ms=18942 type=IMPACT value=2200 crc=OK
+RECORD seq=14 t_ms=20442 type=IMPACT value=2200 crc=OK
+RECORD seq=15 t_ms=21931 type=IMPACT value=2200 crc=OK
+RECORD seq=16 t_ms=23448 type=IMPACT value=2200 crc=OK
+RECORD seq=17 t_ms=24932 type=IMPACT value=2200 crc=OK
+RECORD seq=18 t_ms=26456 type=IMPACT value=2200 crc=OK
+RECORD seq=19 t_ms=27940 type=IMPACT value=2200 crc=OK
+RECORD seq=20 t_ms=29454 type=IMPACT value=2200 crc=OK
+RECORD seq=21 t_ms=30930 type=IMPACT value=2200 crc=OK
+RECORD seq=22 t_ms=32441 type=IMPACT value=2200 crc=OK
+RECORD seq=23 t_ms=33932 type=IMPACT value=2200 crc=OK
+RECORD seq=24 t_ms=35434 type=IMPACT value=2200 crc=OK
+RECORD seq=25 t_ms=36937 type=IMPACT value=2200 crc=OK
+RECORD seq=26 t_ms=38432 type=IMPACT value=2200 crc=OK
+RECORD seq=27 t_ms=39930 type=IMPACT value=2200 crc=OK
+RECORD seq=28 t_ms=41438 type=IMPACT value=2200 crc=OK
+RECORD seq=29 t_ms=42945 type=IMPACT value=2200 crc=OK
+RECORD seq=30 t_ms=44445 type=IMPACT value=2200 crc=OK
+LOG_END> save
+CMD received="save"
+> SAVE t_us=61680454 duration_us=662760 status=OK generation=36
+verify
+CMD received="verify"
+> SAVED status=OK generation=36 records=30
+stats
+CMD received="stats"
+REPORT build=src-09884a344112 scenario=S1 window_us=1982582 imu_period_us=20000
+STAT name=imu n=99 min_us=9129 avg_us=9797 max_us=12905
+STAT name=ntc n=2 min_us=1980 avg_us=1982 max_us=1984
+STAT name=lid n=986 min_us=122 avg_us=151 max_us=591
+STAT name=command n=3 min_us=26174 avg_us=240619 max_us=655794
+STAT name=storage n=1 min_us=662760 avg_us=662760 max_us=662760
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=62 min_us=418 avg_us=12782 max_us=21703
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=4 min_us=19579 avg_us=24532 max_us=32006
+JITTER name=imu n=98 min_us=-989 max_us=1160 avg_abs_us=85 missed=0
+HIST name=imu 78 19 1 0 0 0
+JITTER name=ntc n=1 min_us=-2936 max_us=-2936 avg_abs_us=2936 missed=0
+HIST name=ntc 0 0 1 0 0 0
+LOAD busy_us=1957696 window_us=1982582 permille=987
+MEM stack_used=408 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=9449 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=4 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=181806 first_ntc_us=183046
+END_REPORT> tasks
+CMD received="tasks"TASK name=cmd priority=2 state=0 runtime_us=4352386 permille=68 stack_reserved_bytes=1216 stack_free_min_bytes=532
+TASK name=uart_tx priority=1 state=1 runtime_us=952490 permille=15 stack_reserved_bytes=320 stack_free_min_bytes=136
+TASK name=IDLE priority=0 state=1 runtime_us=6658089 permille=104 stack_reserved_bytes=384 stack_free_min_bytes=304
+TASK name=event priority=4 state=2 runtime_us=15169889 permille=239 stack_reserved_bytes=640 stack_free_min_bytes=224
+TASK name=sensor priority=3 state=2 runtime_us=27790151 permille=438 stack_reserved_bytes=832 stack_free_min_bytes=248
+TASK name=storage priority=1 state=2 runtime_us=8520657 permille=134 stack_reserved_bytes=832 stack_free_min_bytes=248
+HEAP free=0 min_ever_free=0 total=0
+OS_COUNTS at_us=63456979 native_total_us=63446698 kernel_tick_hz=1000 irq_us=10706154 tx_dropped=0
+OS_STAT name=tick_body n=63004 min_us=23 avg_us=57 max_us=374
+OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0
+OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941
+END_TASKS

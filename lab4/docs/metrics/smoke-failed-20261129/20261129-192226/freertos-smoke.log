@@ -1,0 +1,35 @@
+BOOT lab=4 build=src-36b2b0b6440a clock=SysTick64 units=us domain=Wokwi console=115200 auto=off fixture=source-v5 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=356206 domain=Wokwi
+
+CONSOLE_READY input_echo=ON backspace=ON
+Type status and press Enter.
+> auto off
+CMD received="auto off"
+> period 
+CMD received="period 20"
+> CMD received="period 20"
+tatus
+CMD received="status"
+STATUS t_us=888912 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+> STATUS t_us=888912 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+ave
+CMD received="save"
+> CMD received="save"
+> eriy
+CMD received="veriy"
+HELP status | log | stats | save | verify | s1 | s2 | s3 | suite | auto off | period 20 | fault nack | fault timeout | soak
+> HELP status | log | stats | save | verify | s1 | s2 | s3 | suite | auto off | period 20 | fault nack | fault timeout | soak
+s bench
+CMD received="os bench"
+
+> OS_STAT name=notify_dispatch n=50 min_us=123 avg_us=151 max_us=572
+asks
+CMD received="tasks"
+TASK name=cmd priority=2 state=0 runtime_us=378368 permille=108 stack_reserved_bytes=1280 stack_free_min_bytes=596 traced_cpu_us=287183
+TASK name=storage priority=1 state=1 runtime_us=513908 permille=147 stack_reserved_bytes=896 stack_free_min_bytes=288 traced_cpu_us=404007
+TASK name=uart_tx priority=1 state=1 runtime_us=56392 permille=16 stack_reserved_bytes=512 stack_free_min_bytes=152 traced_cpu_us=47353
+TASK name=IDLE priority=0 state=1 runtime_us=666646 permille=191 stack_reserved_bytes=384 stack_free_min_bytes=304 traced_cpu_us=504299
+TASK name=event priority=4 state=2 runtime_us=803138 permille=230 stack_reserved_bytes=704 stack_free_min_bytes=324 traced_cpu_us=370699
+
+FATAL assert

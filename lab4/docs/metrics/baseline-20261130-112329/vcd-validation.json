@@ -1,0 +1,121 @@
+{
+  "domain": "Wokwi",
+  "captures": [
+    {
+      "file": "freertos-baseline-s1.vcd",
+      "duration_resolution_us": 0.001,
+      "last_edge_us": 61803361.0,
+      "long_task_pulses": 0,
+      "saves": []
+    },
+    {
+      "file": "freertos-baseline-s2.vcd",
+      "duration_resolution_us": 0.001,
+      "last_edge_us": 61899501.2,
+      "long_task_pulses": 5,
+      "saves": [
+        {
+          "generation": 1,
+          "status": "OK",
+          "software_duration_us": 596009,
+          "gpio_duration_us": 595974.5,
+          "difference_us": 34.5
+        },
+        {
+          "generation": 2,
+          "status": "OK",
+          "software_duration_us": 596134,
+          "gpio_duration_us": 596100.25,
+          "difference_us": 33.75
+        },
+        {
+          "generation": 3,
+          "status": "OK",
+          "software_duration_us": 597091,
+          "gpio_duration_us": 597056.9,
+          "difference_us": 34.1
+        },
+        {
+          "generation": 4,
+          "status": "OK",
+          "software_duration_us": 602018,
+          "gpio_duration_us": 601983.0,
+          "difference_us": 35.0
+        },
+        {
+          "generation": 5,
+          "status": "OK",
+          "software_duration_us": 602015,
+          "gpio_duration_us": 601980.25,
+          "difference_us": 34.75
+        }
+      ]
+    },
+    {
+      "file": "lab3-control-baseline-s1.vcd",
+      "duration_resolution_us": 0.001,
+      "last_edge_us": 61595865.0,
+      "long_task_pulses": 1,
+      "saves": [
+        {
+          "generation": 1,
+          "status": "OK",
+          "software_duration_us": 263535,
+          "gpio_duration_us": 263516.5,
+          "difference_us": 18.5
+        }
+      ]
+    },
+    {
+      "file": "lab3-control-baseline-s2.vcd",
+      "duration_resolution_us": 0.001,
+      "last_edge_us": 61620539.95,
+      "long_task_pulses": 6,
+      "saves": [
+        {
+          "generation": 1,
+          "status": "OK",
+          "software_duration_us": 263535,
+          "gpio_duration_us": 263516.5,
+          "difference_us": 18.5
+        },
+        {
+          "generation": 2,
+          "status": "OK",
+          "software_duration_us": 261201,
+          "gpio_duration_us": 261182.55,
+          "difference_us": 18.45
+        },
+        {
+          "generation": 3,
+          "status": "OK",
+          "software_duration_us": 261178,
+          "gpio_duration_us": 261160.15,
+          "difference_us": 17.85
+        },
+        {
+          "generation": 4,
+          "status": "OK",
+          "software_duration_us": 260154,
+          "gpio_duration_us": 260136.75,
+          "difference_us": 17.25
+        },
+        {
+          "generation": 5,
+          "status": "OK",
+          "software_duration_us": 260132,
+          "gpio_duration_us": 260114.05,
+          "difference_us": 17.95
+        },
+        {
+          "generation": 6,
+          "status": "OK",
+          "software_duration_us": 260153,
+          "gpio_duration_us": 260134.8,
+          "difference_us": 18.2
+        }
+      ]
+    }
+  ],
+  "no_control_s3_vcd": true
+}

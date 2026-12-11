@@ -1,0 +1,15 @@
+{
+  "domain": "SOURCE_IDENTITY",
+  "build_id": "src-2a4f14053cf2",
+  "protected_files_unchanged": 629,
+  "changed_existing_firmware_files": [
+    "firmware/Makefile",
+    "firmware/startup_stm32c031xx.s",
+    "firmware/Platform/metrics_stm32.c",
+    "firmware/RTOS/rtos_app.c",
+    "firmware/RTOS/rtos_app.h",
+    "firmware/Core/Src/main.c"
+  ],
+  "new_firmware_file": "firmware/RTOS/rtos_irqmask.c",
+  "status": "PASS"
+}

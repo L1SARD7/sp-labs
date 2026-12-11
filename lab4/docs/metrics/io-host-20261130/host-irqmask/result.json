@@ -1,0 +1,14 @@
+{
+  "domain": "HOST_LOGIC_NOT_MCU",
+  "status": "PASS",
+  "models": [
+    "architecturally masked delivery",
+    "observed UART/PendSV ignore PRIMASK; physical tick obeys"
+  ],
+  "injection_points": 6,
+  "negative_controls": [
+    "PendSV guard disabled",
+    "NVIC gate disabled"
+  ],
+  "mcu_timing_and_baseline_claims": false
+}

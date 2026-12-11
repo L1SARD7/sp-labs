@@ -1,0 +1,4 @@
+name: STM32 independent CPS MSR NVIC and timer gating capture, no RTOS
+version: 1
+steps:
+- wait-serial: END_MASK_PATHS

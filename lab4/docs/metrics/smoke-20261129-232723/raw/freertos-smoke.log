@@ -1,0 +1,13 @@
+BOOT lab=4 build=src-59161ad21a0f clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=353141 domain=Wokwi
+CONSOLE_READY input_echo=ON backspace=ON
+status + Enter
+> auto off
+CMD received="auto off"
+> period 20
+CMD received="period 20"
+> status
+CMD received="status"
+STATUS t_us=887856 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+> FATAL assert

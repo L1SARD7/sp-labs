@@ -1,0 +1,113 @@
+BOOT lab=4 build=src-09884a344112 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=265151 domain=Wokwi
+CONSOLE_READY> auto off
+CMD received="auto off"> period 20
+CMD received="period 20"> s1
+CMD received="s1"
+RUN scenario=S1 seconds=60 t_us=410366 domain=Wokwi
+> auto off
+CMD received="auto off"> EVENT seq=1 t_ms=602 type=IMPACT value=2200 crc=OK
+EVENT seq=2 t_ms=1002 type=IMPACT value=2200 crc=OK
+EVENT seq=3 t_ms=1402 type=IMPACT value=2200 crc=OK
+EVENT seq=4 t_ms=1802 type=IMPACT value=2200 crc=OK
+EVENT seq=5 t_ms=2202 type=IMPACT value=2200 crc=OK
+EVENT seq=6 t_ms=2602 type=IMPACT value=2200 crc=OK
+EVENT seq=7 t_ms=3002 type=IMPACT value=2200 crc=OK
+EVENT seq=8 t_ms=3402 type=IMPACT value=2200 crc=OK
+EVENT seq=9 t_ms=3802 type=IMPACT value=2200 crc=OK
+EVENT seq=10 t_ms=4202 type=IMPACT value=2200 crc=OK
+EVENT seq=11 t_ms=4602 type=IMPACT value=2200 crc=OK
+EVENT seq=12 t_ms=5002 type=IMPACT value=2200 crc=OK
+EVENT seq=13 t_ms=5402 type=IMPACT value=2200 crc=OK
+EVENT seq=14 t_ms=5802 type=IMPACT value=2200 crc=OK
+EVENT seq=15 t_ms=6202 type=IMPACT value=2200 crc=OK
+EVENT seq=16 t_ms=6602 type=IMPACT value=2200 crc=OK
+EVENT seq=17 t_ms=7002 type=IMPACT value=2200 crc=OK
+EVENT seq=18 t_ms=7402 type=IMPACT value=2200 crc=OK
+EVENT seq=19 t_ms=7802 type=IMPACT value=2200 crc=OK
+EVENT seq=20 t_ms=8202 type=IMPACT value=2200 crc=OK
+EVENT seq=21 t_ms=8602 type=IMPACT value=2200 crc=OK
+EVENT seq=22 t_ms=9002 type=IMPACT value=2200 crc=OK
+EVENT seq=23 t_ms=9402 type=IMPACT value=2200 crc=OK
+EVENT seq=24 t_ms=9802 type=IMPACT value=2200 crc=OK
+EVENT seq=25 t_ms=10202 type=IMPACT value=2200 crc=OK
+EVENT seq=26 t_ms=10602 type=IMPACT value=2200 crc=OK
+EVENT seq=27 t_ms=11002 type=IMPACT value=2200 crc=OK
+EVENT seq=28 t_ms=11402 type=IMPACT value=2200 crc=OK
+EVENT seq=29 t_ms=11802 type=IMPACT value=2200 crc=OK
+EVENT seq=30 t_ms=12202 type=IMPACT value=2200 crc=OK
+log
+CMD received="log"
+LOG_BEGIN count=30
+RECORD seq=1 t_ms=602 type=IMPACT value=2200 crc=OK
+RECORD seq=2 t_ms=1002 type=IMPACT value=2200 crc=OK
+RECORD seq=3 t_ms=1402 type=IMPACT value=2200 crc=OK
+RECORD seq=4 t_ms=1802 type=IMPACT value=2200 crc=OK
+RECORD seq=5 t_ms=2202 type=IMPACT value=2200 crc=OK
+RECORD seq=6 t_ms=2602 type=IMPACT value=2200 crc=OK
+RECORD seq=7 t_ms=3002 type=IMPACT value=2200 crc=OK
+RECORD seq=8 t_ms=3402 type=IMPACT value=2200 crc=OK
+RECORD seq=9 t_ms=3802 type=IMPACT value=2200 crc=OK
+RECORD seq=10 t_ms=4202 type=IMPACT value=2200 crc=OK
+RECORD seq=11 t_ms=4602 type=IMPACT value=2200 crc=OK
+RECORD seq=12 t_ms=5002 type=IMPACT value=2200 crc=OK
+RECORD seq=13 t_ms=5402 type=IMPACT value=2200 crc=OK
+RECORD seq=14 t_ms=5802 type=IMPACT value=2200 crc=OK
+RECORD seq=15 t_ms=6202 type=IMPACT value=2200 crc=OK
+RECORD seq=16 t_ms=6602 type=IMPACT value=2200 crc=OK
+RECORD seq=17 t_ms=7002 type=IMPACT value=2200 crc=OK
+RECORD seq=18 t_ms=7402 type=IMPACT value=2200 crc=OK
+RECORD seq=19 t_ms=7802 type=IMPACT value=2200 crc=OK
+RECORD seq=20 t_ms=8202 type=IMPACT value=2200 crc=OK
+RECORD seq=21 t_ms=8602 type=IMPACT value=2200 crc=OK
+RECORD seq=22 t_ms=9002 type=IMPACT value=2200 crc=OK
+RECORD seq=23 t_ms=9402 type=IMPACT value=2200 crc=OK
+RECORD seq=24 t_ms=9802 type=IMPACT value=2200 crc=OK
+RECORD seq=25 t_ms=10202 type=IMPACT value=2200 crc=OK
+RECORD seq=26 t_ms=10602 type=IMPACT value=2200 crc=OK
+RECORD seq=27 t_ms=11002 type=IMPACT value=2200 crc=OK
+RECORD seq=28 t_ms=11402 type=IMPACT value=2200 crc=OK
+RECORD seq=29 t_ms=11802 type=IMPACT value=2200 crc=OK
+RECORD seq=30 t_ms=12202 type=IMPACT value=2200 crc=OK
+LOG_END> save
+CMD received="save"
+> SAVE t_us=13372604 duration_us=645094 status=OK generation=1
+verify
+CMD received="verify"
+> SAVED status=OK generation=1 records=30
+stats
+CMD received="stats"
+REPORT build=src-09884a344112 scenario=S1 window_us=14062603 imu_period_us=20000
+STAT name=imu n=703 min_us=9097 avg_us=9763 max_us=12736
+STAT name=ntc n=15 min_us=1308 avg_us=1923 max_us=1980
+STAT name=lid n=7028 min_us=101 avg_us=121 max_us=353
+STAT name=command n=5 min_us=23618 avg_us=159181 max_us=634928
+STAT name=storage n=1 min_us=645094 avg_us=645094 max_us=645094
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=102 min_us=418 avg_us=13440 max_us=21561
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=5 min_us=16308 avg_us=32502 max_us=58026
+JITTER name=imu n=702 min_us=-1124 max_us=1118 avg_abs_us=45 missed=0
+HIST name=imu 612 87 3 0 0 0
+JITTER name=ntc n=14 min_us=-704 max_us=685 avg_abs_us=106 missed=0
+HIST name=ntc 12 2 0 0 0 0
+LOAD busy_us=10682640 window_us=14062603 permille=759
+MEM stack_used=408 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=53 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=5 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=181806 first_ntc_us=183046
+END_REPORT> tasks
+CMD received="tasks"TASK name=cmd priority=2 state=0 runtime_us=631577 permille=42 stack_reserved_bytes=1216 stack_free_min_bytes=532
+TASK name=uart_tx priority=1 state=1 runtime_us=156831 permille=10 stack_reserved_bytes=320 stack_free_min_bytes=136
+TASK name=IDLE priority=0 state=1 runtime_us=4442113 permille=296 stack_reserved_bytes=384 stack_free_min_bytes=304
+TASK name=event priority=4 state=2 runtime_us=3239653 permille=216 stack_reserved_bytes=640 stack_free_min_bytes=272
+TASK name=sensor priority=3 state=2 runtime_us=6172568 permille=411 stack_reserved_bytes=832 stack_free_min_bytes=248
+TASK name=storage priority=1 state=2 runtime_us=350886 permille=23 stack_reserved_bytes=832 stack_free_min_bytes=288
+HEAP free=0 min_ever_free=0 total=0
+OS_COUNTS at_us=14997532 native_total_us=14996773 kernel_tick_hz=1000 irq_us=1978822 tx_dropped=0
+OS_STAT name=tick_body n=14958 min_us=23 avg_us=52 max_us=374
+OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0
+OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941
+END_TASKS

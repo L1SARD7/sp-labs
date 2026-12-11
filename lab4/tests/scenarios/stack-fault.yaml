@@ -1,0 +1,4 @@
+name: LR3 LR4 stack-fault
+version: 1
+steps:
+- wait-serial: FATAL stack_overflow

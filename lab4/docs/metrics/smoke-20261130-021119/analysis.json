@@ -1,0 +1,24 @@
+{
+  "domain": "Wokwi",
+  "build_id": "src-2a4f14053cf2",
+  "image_hashes_match": true,
+  "result": "SMOKE_FAILED_BEFORE_S2",
+  "save_status": "TIMEOUT",
+  "save_generation": 0,
+  "verify_status": "TIMEOUT",
+  "rx_wire_bytes": 59,
+  "rx_wire_matches_all_commands": true,
+  "rx_framing_errors": 0,
+  "received_commands_with_loss": [
+    "os benc",
+    "asks",
+    "tat"
+  ],
+  "missing_command_bytes": 4,
+  "save_reported_duration_us": 1479058,
+  "save_gpio_duration_us": 1479007.25,
+  "longest_storage_off_cpu_gap_us": 16662.75,
+  "spi_byte_timeout_ms": 15,
+  "inference": "RX is correct on the wire; loss is internal. The HAL byte loop checks timeout after completing a received byte; a longer-than-15ms preemption gap is a plausible false-timeout path. Old VCD did not record SPI wires, so that exact failing transfer is not established.",
+  "lab4_baseline_pass": false
+}

@@ -1,0 +1,59 @@
+{
+  "domain": "HOST_CAPTURE_MOCK_GDB_NOT_MCU",
+  "capture_protocol": "live-cli-v2",
+  "status": "PASS",
+  "script_sha256": "1193c3106b8cb8b159cbd17e4b6f1ed2fda61e36005407341512e9abfabe348e",
+  "powershell": "7.4.7 Linux; actual Windows Wokwi capture pending",
+  "checks": [
+    {
+      "fixture": "buffered-serial",
+      "status": "PASS",
+      "capture_as_expected": true,
+      "SRAM_and_registers_exact": true,
+      "serial_absent_at_interrupt": true,
+      "zip_created": true,
+      "config_unchanged": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "empty-features",
+      "status": "PASS",
+      "capture_as_expected": true,
+      "SRAM_and_registers_exact": true,
+      "serial_absent_at_interrupt": true,
+      "zip_created": true,
+      "config_unchanged": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "memory-error",
+      "status": "PASS",
+      "capture_as_expected": true,
+      "SRAM_and_registers_exact": false,
+      "serial_absent_at_interrupt": false,
+      "zip_created": true,
+      "config_unchanged": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "cli-error",
+      "status": "PASS",
+      "capture_as_expected": true,
+      "SRAM_and_registers_exact": false,
+      "serial_absent_at_interrupt": false,
+      "zip_created": true,
+      "config_unchanged": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "exec-start-error",
+      "status": "PASS",
+      "capture_as_expected": true,
+      "SRAM_and_registers_exact": false,
+      "serial_absent_at_interrupt": false,
+      "zip_created": true,
+      "config_unchanged": true,
+      "token_not_logged": true
+    }
+  ]
+}

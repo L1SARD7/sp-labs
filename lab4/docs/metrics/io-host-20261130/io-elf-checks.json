@@ -1,0 +1,61 @@
+{
+  "domain": "ELF_STATIC_NOT_MCU",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "normal",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "deabaf75a744045db8071d5963d0a273dedcd6a125ec480e7c1f7c1bc42e6d91",
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "tick100",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "b969967e1ae9e697ef298f95185073c885f3c95e477e44bce0cd9cbb382a136d",
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "os-tests",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "cd9d8a6939649e25819e7f88c4c85d0f128c1f33f44eeeda9f25d5d0b501ee40",
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "stack-fault",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "8210057fa26cbcc3f884dff3ae2f5c700e2c13e2203737b574f5e3882ef99ecf",
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "stack-unchecked",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "cae1256a7138ce5731aa87f3b04a6aa9e581440fb3e6cae9a0926d407776d27f",
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "heap-fault",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "803211dc1aabbdc6b6b8e47d3b1fc5c10d7a3932a780f7d92d982c0f333fbcff",
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "lab3-control",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "29b70b2205640eb5f38c0e349fadb3e0911b2f2322361624f221d1a456f86525"
+    }
+  ],
+  "paired_spi_sources_identical": true
+}

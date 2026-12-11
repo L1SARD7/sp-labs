@@ -1,0 +1,1249 @@
+{
+  "domain": "Wokwi",
+  "run": "20261130-150006",
+  "captures": [
+    {
+      "role": "freertos",
+      "case": "impact-s1",
+      "build_id": "src-09884a344112",
+      "image_scenario_diagram_identity": "MATCH",
+      "cli_exit_code": 0,
+      "physical_pulses": 30,
+      "pulse_width_us_min": 40000.0,
+      "pulse_width_us_max": 40000.0,
+      "pulses_fully_inside_long_task": 0,
+      "journal_impacts": 30,
+      "live_uart_events": 30,
+      "live_uart_matches_vcd": true,
+      "live_event_missing_sequences": [],
+      "crc": "ALL_OK",
+      "record_sequence": "CONSECUTIVE",
+      "record_values_mg": [
+        2200
+      ],
+      "verify": [
+        "OK",
+        "1",
+        "30"
+      ],
+      "report": {
+        "header": "REPORT build=src-09884a344112 scenario=S1 window_us=14062603 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 703,
+            "min_us": 9097,
+            "avg_us": 9763,
+            "max_us": 12736
+          },
+          "ntc": {
+            "n": 15,
+            "min_us": 1308,
+            "avg_us": 1923,
+            "max_us": 1980
+          },
+          "lid": {
+            "n": 7028,
+            "min_us": 101,
+            "avg_us": 121,
+            "max_us": 353
+          },
+          "command": {
+            "n": 5,
+            "min_us": 23618,
+            "avg_us": 159181,
+            "max_us": 634928
+          },
+          "storage": {
+            "n": 1,
+            "min_us": 645094,
+            "avg_us": 645094,
+            "max_us": 645094
+          },
+          "event": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "uart_tx": {
+            "n": 102,
+            "min_us": 418,
+            "avg_us": 13440,
+            "max_us": 21561
+          },
+          "loop_work": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "command_latency": {
+            "n": 5,
+            "min_us": 16308,
+            "avg_us": 32502,
+            "max_us": 58026
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 702,
+            "min_us": -1124,
+            "max_us": 1118,
+            "avg_abs_us": 45,
+            "missed": 0
+          },
+          "ntc": {
+            "n": 14,
+            "min_us": -704,
+            "max_us": 685,
+            "avg_abs_us": 106,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            612,
+            87,
+            3,
+            0,
+            0,
+            0
+          ],
+          "ntc": [
+            12,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 10682640,
+          "window_us": 14062603,
+          "permille": 759
+        },
+        "mem": {
+          "stack_used": 408,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 768,
+          "rx_bytes": 53,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 5,
+          "rx_dropped": 0,
+          "rx_ore": 0,
+          "probes": 0,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 1
+        },
+        "startup": {
+          "first_imu_us": 181806,
+          "first_ntc_us": 183046
+        },
+        "build": "src-09884a344112",
+        "scenario": "S1",
+        "window_us": "14062603",
+        "imu_period_us": "20000"
+      },
+      "pulse_times_us": [
+        [
+          700840.2000000001,
+          740840.2000000001
+        ],
+        [
+          1100840.2,
+          1140840.2
+        ],
+        [
+          1500840.2,
+          1540840.2
+        ],
+        [
+          1900840.2,
+          1940840.2
+        ],
+        [
+          2300840.2,
+          2340840.2
+        ],
+        [
+          2700840.2,
+          2740840.2
+        ],
+        [
+          3100840.2,
+          3140840.2
+        ],
+        [
+          3500840.2,
+          3540840.2
+        ],
+        [
+          3900840.2,
+          3940840.2
+        ],
+        [
+          4300840.2,
+          4340840.2
+        ],
+        [
+          4700840.2,
+          4740840.2
+        ],
+        [
+          5100840.2,
+          5140840.2
+        ],
+        [
+          5500840.2,
+          5540840.2
+        ],
+        [
+          5900840.2,
+          5940840.2
+        ],
+        [
+          6300840.2,
+          6340840.2
+        ],
+        [
+          6700840.2,
+          6740840.2
+        ],
+        [
+          7100840.2,
+          7140840.2
+        ],
+        [
+          7500840.2,
+          7540840.2
+        ],
+        [
+          7900840.2,
+          7940840.2
+        ],
+        [
+          8300840.2,
+          8340840.2
+        ],
+        [
+          8700840.2,
+          8740840.2
+        ],
+        [
+          9100840.200000001,
+          9140840.200000001
+        ],
+        [
+          9500840.200000001,
+          9540840.200000001
+        ],
+        [
+          9900840.200000001,
+          9940840.200000001
+        ],
+        [
+          10300840.200000001,
+          10340840.200000001
+        ],
+        [
+          10700840.200000001,
+          10740840.200000001
+        ],
+        [
+          11100840.200000001,
+          11140840.200000001
+        ],
+        [
+          11500840.200000001,
+          11540840.200000001
+        ],
+        [
+          11900840.200000001,
+          11940840.200000001
+        ],
+        [
+          12300840.200000001,
+          12340840.200000001
+        ]
+      ],
+      "record_t_ms": [
+        602,
+        1002,
+        1402,
+        1802,
+        2202,
+        2602,
+        3002,
+        3402,
+        3802,
+        4202,
+        4602,
+        5002,
+        5402,
+        5802,
+        6202,
+        6602,
+        7002,
+        7402,
+        7802,
+        8202,
+        8602,
+        9002,
+        9402,
+        9802,
+        10202,
+        10602,
+        11002,
+        11402,
+        11802,
+        12202
+      ],
+      "tx_counter_scope": "OS_COUNTS tx_dropped is current-phase only; after DONE it refers to S1, not the completed S3"
+    },
+    {
+      "role": "freertos",
+      "case": "impact-s3",
+      "build_id": "src-09884a344112",
+      "image_scenario_diagram_identity": "MATCH",
+      "cli_exit_code": 0,
+      "physical_pulses": 30,
+      "pulse_width_us_min": 40000.0,
+      "pulse_width_us_max": 40000.0,
+      "pulses_fully_inside_long_task": 30,
+      "journal_impacts": 30,
+      "live_uart_events": 22,
+      "live_uart_matches_vcd": true,
+      "live_event_missing_sequences": [
+        2,
+        3,
+        4,
+        6,
+        16,
+        21,
+        24,
+        29
+      ],
+      "crc": "ALL_OK",
+      "record_sequence": "CONSECUTIVE",
+      "record_values_mg": [
+        2200
+      ],
+      "verify": [
+        "OK",
+        "36",
+        "30"
+      ],
+      "report": {
+        "header": "REPORT build=src-09884a344112 scenario=S3 window_us=60006164 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 2954,
+            "min_us": 9072,
+            "avg_us": 10970,
+            "max_us": 22088
+          },
+          "ntc": {
+            "n": 61,
+            "min_us": 1307,
+            "avg_us": 1944,
+            "max_us": 1994
+          },
+          "lid": {
+            "n": 29562,
+            "min_us": 101,
+            "avg_us": 147,
+            "max_us": 2126
+          },
+          "command": {
+            "n": 656,
+            "min_us": 67,
+            "avg_us": 19459,
+            "max_us": 532752
+          },
+          "storage": {
+            "n": 35,
+            "min_us": 1015542,
+            "avg_us": 1258632,
+            "max_us": 1670972
+          },
+          "event": {
+            "n": 35,
+            "min_us": 2193,
+            "avg_us": 4827,
+            "max_us": 13151
+          },
+          "uart_tx": {
+            "n": 774,
+            "min_us": 1003,
+            "avg_us": 28687,
+            "max_us": 78110
+          },
+          "loop_work": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "n": 35,
+            "min_us": 237,
+            "avg_us": 1069,
+            "max_us": 6060
+          },
+          "command_latency": {
+            "n": 622,
+            "min_us": 35560,
+            "avg_us": 386359,
+            "max_us": 1702922
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 2953,
+            "min_us": -8122,
+            "max_us": 24077,
+            "avg_abs_us": 578,
+            "missed": 46
+          },
+          "ntc": {
+            "n": 60,
+            "min_us": -27974,
+            "max_us": 36288,
+            "avg_abs_us": 10507,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            1682,
+            1081,
+            125,
+            60,
+            5,
+            0
+          ],
+          "ntc": [
+            9,
+            7,
+            10,
+            22,
+            12,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 55218341,
+          "window_us": 60006164,
+          "permille": 920
+        },
+        "mem": {
+          "stack_used": 408,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 768,
+          "rx_bytes": 9427,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 622,
+          "rx_dropped": 4947,
+          "rx_ore": 0,
+          "probes": 35,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 35
+        },
+        "startup": {
+          "first_imu_us": 181806,
+          "first_ntc_us": 183046
+        },
+        "build": "src-09884a344112",
+        "scenario": "S3",
+        "window_us": "60006164",
+        "imu_period_us": "20000"
+      },
+      "pulse_times_us": [
+        [
+          1037495.3,
+          1077495.3
+        ],
+        [
+          2537495.3000000003,
+          2577495.3000000003
+        ],
+        [
+          4037495.3000000003,
+          4077495.3000000003
+        ],
+        [
+          5537495.3,
+          5577495.3
+        ],
+        [
+          7037495.3,
+          7077495.3
+        ],
+        [
+          8537495.3,
+          8577495.3
+        ],
+        [
+          10037495.3,
+          10077495.3
+        ],
+        [
+          11537495.3,
+          11577495.3
+        ],
+        [
+          13037495.3,
+          13077495.3
+        ],
+        [
+          14537495.3,
+          14577495.3
+        ],
+        [
+          16037495.3,
+          16077495.3
+        ],
+        [
+          17537495.3,
+          17577495.3
+        ],
+        [
+          19037495.3,
+          19077495.3
+        ],
+        [
+          20537495.3,
+          20577495.3
+        ],
+        [
+          22037495.3,
+          22077495.3
+        ],
+        [
+          23537495.3,
+          23577495.3
+        ],
+        [
+          25037495.3,
+          25077495.3
+        ],
+        [
+          26537495.3,
+          26577495.3
+        ],
+        [
+          28037495.3,
+          28077495.3
+        ],
+        [
+          29537495.3,
+          29577495.3
+        ],
+        [
+          31037495.3,
+          31077495.3
+        ],
+        [
+          32537495.3,
+          32577495.3
+        ],
+        [
+          34037495.3,
+          34077495.3
+        ],
+        [
+          35537495.3,
+          35577495.3
+        ],
+        [
+          37037495.300000004,
+          37077495.300000004
+        ],
+        [
+          38537495.300000004,
+          38577495.300000004
+        ],
+        [
+          40037495.300000004,
+          40077495.300000004
+        ],
+        [
+          41537495.300000004,
+          41577495.300000004
+        ],
+        [
+          43037495.300000004,
+          43077495.300000004
+        ],
+        [
+          44537495.300000004,
+          44577495.300000004
+        ]
+      ],
+      "record_t_ms": [
+        960,
+        2431,
+        3935,
+        5436,
+        6940,
+        8439,
+        9932,
+        11455,
+        12942,
+        14435,
+        15941,
+        17453,
+        18942,
+        20442,
+        21931,
+        23448,
+        24932,
+        26456,
+        27940,
+        29454,
+        30930,
+        32441,
+        33932,
+        35434,
+        36937,
+        38432,
+        39930,
+        41438,
+        42945,
+        44445
+      ],
+      "tx_counter_scope": "OS_COUNTS tx_dropped is current-phase only; after DONE it refers to S1, not the completed S3"
+    },
+    {
+      "role": "lab3-control",
+      "case": "impact-s1",
+      "build_id": "src-d7e9e9ef0d87",
+      "image_scenario_diagram_identity": "MATCH",
+      "cli_exit_code": 0,
+      "physical_pulses": 30,
+      "pulse_width_us_min": 40000.0,
+      "pulse_width_us_max": 40000.0,
+      "pulses_fully_inside_long_task": 0,
+      "journal_impacts": 30,
+      "live_uart_events": 30,
+      "live_uart_matches_vcd": true,
+      "live_event_missing_sequences": [],
+      "crc": "ALL_OK",
+      "record_sequence": "CONSECUTIVE",
+      "record_values_mg": [
+        2200
+      ],
+      "verify": [
+        "OK",
+        "2",
+        "30"
+      ],
+      "report": {
+        "header": "REPORT build=src-d7e9e9ef0d87 scenario=S1 window_us=12839285 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 614,
+            "min_us": 5679,
+            "avg_us": 5993,
+            "max_us": 12097
+          },
+          "ntc": {
+            "n": 13,
+            "min_us": 1135,
+            "avg_us": 1153,
+            "max_us": 1157
+          },
+          "lid": {
+            "n": 4465,
+            "min_us": 96,
+            "avg_us": 107,
+            "max_us": 120
+          },
+          "command": {
+            "n": 5,
+            "min_us": 2794,
+            "avg_us": 65703,
+            "max_us": 193087
+          },
+          "storage": {
+            "n": 1,
+            "min_us": 277219,
+            "avg_us": 277219,
+            "max_us": 277219
+          },
+          "event": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "uart_tx": {
+            "n": 105,
+            "min_us": 45,
+            "avg_us": 3089,
+            "max_us": 5723
+          },
+          "loop_work": {
+            "n": 4465,
+            "min_us": 195,
+            "avg_us": 1172,
+            "max_us": 293054
+          },
+          "loop_period": {
+            "n": 4464,
+            "min_us": 1999,
+            "avg_us": 2873,
+            "max_us": 295001
+          },
+          "probe_latency": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "command_latency": {
+            "n": 5,
+            "min_us": 1080,
+            "avg_us": 9439,
+            "max_us": 13455
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 613,
+            "min_us": -1010,
+            "max_us": 275002,
+            "avg_abs_us": 1880,
+            "missed": 28
+          },
+          "ntc": {
+            "n": 12,
+            "min_us": -1003,
+            "max_us": 1003,
+            "avg_abs_us": 500,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            26,
+            280,
+            304,
+            0,
+            0,
+            3
+          ],
+          "ntc": [
+            6,
+            1,
+            5,
+            0,
+            0,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 4782030,
+          "window_us": 12839285,
+          "permille": 372
+        },
+        "mem": {
+          "stack_used": 548,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 3072,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 5,
+          "rx_dropped": 0,
+          "rx_ore": 0,
+          "probes": 0,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 1
+        },
+        "startup": {
+          "first_imu_us": 182701,
+          "first_ntc_us": 183859
+        },
+        "build": "src-d7e9e9ef0d87",
+        "scenario": "S1",
+        "window_us": "12839285",
+        "imu_period_us": "20000"
+      },
+      "pulse_times_us": [
+        [
+          1547104.55,
+          1587104.55
+        ],
+        [
+          1947104.55,
+          1987104.55
+        ],
+        [
+          2347104.5500000003,
+          2387104.5500000003
+        ],
+        [
+          2747104.5500000003,
+          2787104.5500000003
+        ],
+        [
+          3147104.5500000003,
+          3187104.5500000003
+        ],
+        [
+          3547104.5500000003,
+          3587104.5500000003
+        ],
+        [
+          3947104.5500000003,
+          3987104.5500000003
+        ],
+        [
+          4347104.55,
+          4387104.55
+        ],
+        [
+          4747104.55,
+          4787104.55
+        ],
+        [
+          5147104.55,
+          5187104.55
+        ],
+        [
+          5547104.55,
+          5587104.55
+        ],
+        [
+          5947104.55,
+          5987104.55
+        ],
+        [
+          6347104.55,
+          6387104.55
+        ],
+        [
+          6747104.55,
+          6787104.55
+        ],
+        [
+          7147104.55,
+          7187104.55
+        ],
+        [
+          7547104.55,
+          7587104.55
+        ],
+        [
+          7947104.55,
+          7987104.55
+        ],
+        [
+          8347104.55,
+          8387104.55
+        ],
+        [
+          8747104.55,
+          8787104.55
+        ],
+        [
+          9147104.55,
+          9187104.55
+        ],
+        [
+          9547104.55,
+          9587104.55
+        ],
+        [
+          9947104.55,
+          9987104.55
+        ],
+        [
+          10347104.55,
+          10387104.55
+        ],
+        [
+          10747104.55,
+          10787104.55
+        ],
+        [
+          11147104.55,
+          11187104.55
+        ],
+        [
+          11547104.55,
+          11587104.55
+        ],
+        [
+          11947104.55,
+          11987104.55
+        ],
+        [
+          12347104.55,
+          12387104.55
+        ],
+        [
+          12747104.55,
+          12787104.55
+        ],
+        [
+          13147104.55,
+          13187104.55
+        ]
+      ],
+      "record_t_ms": [
+        1454,
+        1854,
+        2254,
+        2654,
+        3054,
+        3454,
+        3853,
+        4254,
+        4653,
+        5054,
+        5453,
+        5854,
+        6253,
+        6654,
+        7053,
+        7454,
+        7853,
+        8254,
+        8653,
+        9054,
+        9453,
+        9854,
+        10253,
+        10654,
+        11053,
+        11454,
+        11853,
+        12254,
+        12653,
+        13054
+      ],
+      "tx_counter_scope": "OS_COUNTS tx_dropped is current-phase only; after DONE it refers to S1, not the completed S3"
+    },
+    {
+      "role": "lab3-control",
+      "case": "impact-s3",
+      "build_id": "src-d7e9e9ef0d87",
+      "image_scenario_diagram_identity": "MATCH",
+      "cli_exit_code": 0,
+      "physical_pulses": 30,
+      "pulse_width_us_min": 40000.0,
+      "pulse_width_us_max": 40000.0,
+      "pulses_fully_inside_long_task": 30,
+      "journal_impacts": 0,
+      "live_uart_events": 0,
+      "live_uart_matches_vcd": true,
+      "live_event_missing_sequences": [],
+      "crc": "ALL_OK",
+      "record_sequence": "CONSECUTIVE",
+      "record_values_mg": [],
+      "verify": [
+        "OK",
+        "37",
+        "0"
+      ],
+      "report": {
+        "header": "REPORT build=src-d7e9e9ef0d87 scenario=S3 window_us=60000536 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 2528,
+            "min_us": 5679,
+            "avg_us": 5688,
+            "max_us": 5753
+          },
+          "ntc": {
+            "n": 60,
+            "min_us": 1135,
+            "avg_us": 1156,
+            "max_us": 1158
+          },
+          "lid": {
+            "n": 15256,
+            "min_us": 96,
+            "avg_us": 114,
+            "max_us": 127
+          },
+          "command": {
+            "n": 725,
+            "min_us": 39,
+            "avg_us": 9345,
+            "max_us": 10812
+          },
+          "storage": {
+            "n": 35,
+            "min_us": 264319,
+            "avg_us": 265423,
+            "max_us": 266250
+          },
+          "event": {
+            "n": 35,
+            "min_us": 9575,
+            "avg_us": 9980,
+            "max_us": 10105
+          },
+          "uart_tx": {
+            "n": 761,
+            "min_us": 138,
+            "avg_us": 8104,
+            "max_us": 9148
+          },
+          "loop_work": {
+            "n": 15257,
+            "min_us": 203,
+            "avg_us": 2262,
+            "max_us": 289089
+          },
+          "loop_period": {
+            "n": 15255,
+            "min_us": 1999,
+            "avg_us": 3932,
+            "max_us": 291001
+          },
+          "probe_latency": {
+            "n": 35,
+            "min_us": 180384,
+            "avg_us": 227962,
+            "max_us": 266648
+          },
+          "command_latency": {
+            "n": 630,
+            "min_us": 290644,
+            "avg_us": 502794,
+            "max_us": 1790741
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 2527,
+            "min_us": -9006,
+            "max_us": 280697,
+            "avg_abs_us": 5500,
+            "missed": 472
+          },
+          "ntc": {
+            "n": 59,
+            "min_us": -15000,
+            "max_us": 16003,
+            "avg_abs_us": 7084,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            24,
+            730,
+            1600,
+            138,
+            0,
+            35
+          ],
+          "ntc": [
+            4,
+            6,
+            15,
+            34,
+            0,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 32616491,
+          "window_us": 60000536,
+          "permille": 543
+        },
+        "mem": {
+          "stack_used": 484,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 3072,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 630,
+          "rx_dropped": 5355,
+          "rx_ore": 0,
+          "probes": 35,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 35
+        },
+        "startup": {
+          "first_imu_us": 182701,
+          "first_ntc_us": 183859
+        },
+        "build": "src-d7e9e9ef0d87",
+        "scenario": "S3",
+        "window_us": "60000536",
+        "imu_period_us": "20000"
+      },
+      "pulse_times_us": [
+        [
+          1931289.9000000001,
+          1971289.9000000001
+        ],
+        [
+          3431289.9,
+          3471289.9
+        ],
+        [
+          4931289.9,
+          4971289.9
+        ],
+        [
+          6431289.9,
+          6471289.9
+        ],
+        [
+          7931289.9,
+          7971289.9
+        ],
+        [
+          9431289.9,
+          9471289.9
+        ],
+        [
+          10931289.9,
+          10971289.9
+        ],
+        [
+          12431289.9,
+          12471289.9
+        ],
+        [
+          13931289.9,
+          13971289.9
+        ],
+        [
+          15431289.9,
+          15471289.9
+        ],
+        [
+          16931289.9,
+          16971289.9
+        ],
+        [
+          18431289.900000002,
+          18471289.900000002
+        ],
+        [
+          19931289.900000002,
+          19971289.900000002
+        ],
+        [
+          21431289.900000002,
+          21471289.900000002
+        ],
+        [
+          22931289.900000002,
+          22971289.900000002
+        ],
+        [
+          24431289.900000002,
+          24471289.900000002
+        ],
+        [
+          25931289.900000002,
+          25971289.900000002
+        ],
+        [
+          27431289.900000002,
+          27471289.900000002
+        ],
+        [
+          28931289.900000002,
+          28971289.900000002
+        ],
+        [
+          30431289.900000002,
+          30471289.900000002
+        ],
+        [
+          31931289.900000002,
+          31971289.900000002
+        ],
+        [
+          33431289.900000002,
+          33471289.900000002
+        ],
+        [
+          34931289.9,
+          34971289.9
+        ],
+        [
+          36431289.9,
+          36471289.9
+        ],
+        [
+          37931289.9,
+          37971289.9
+        ],
+        [
+          39431289.9,
+          39471289.9
+        ],
+        [
+          40931289.9,
+          40971289.9
+        ],
+        [
+          42431289.9,
+          42471289.9
+        ],
+        [
+          43931289.9,
+          43971289.9
+        ],
+        [
+          45431289.9,
+          45471289.9
+        ]
+      ],
+      "record_t_ms": [],
+      "tx_counter_scope": "OS_COUNTS tx_dropped is current-phase only; after DONE it refers to S1, not the completed S3"
+    }
+  ],
+  "scope": "S1 impact tests end after about13-14s, not baseline60s; use journal as detection evidence, live EVENT count as telemetry only."
+}

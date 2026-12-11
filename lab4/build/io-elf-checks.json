@@ -1,0 +1,89 @@
+{
+  "domain": "ELF_STATIC_NOT_MCU",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "normal",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "e4d9327e09612e0100eea928ca5debe169d4e27fa7fb477820764b61c597d220",
+      "clock_before_spi_sr": {
+        "start_and_loop_tick_reads_before_sr": 2,
+        "loop_tick_pc": "0x8000db4"
+      },
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "tick100",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "0377b9ab3681cb8b05ab4eda501b4f7c1e6ae6764f29113e3f91b987fbbae347",
+      "clock_before_spi_sr": {
+        "start_and_loop_tick_reads_before_sr": 2,
+        "loop_tick_pc": "0x8000db4"
+      },
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "os-tests",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "e45cdbc8565e4ee505f9d456e57fee97610ab9b3e2c9d016a79ffcb1db098412",
+      "clock_before_spi_sr": {
+        "start_and_loop_tick_reads_before_sr": 2,
+        "loop_tick_pc": "0x8000c18"
+      },
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "stack-fault",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "895373f9d1b6efee8d44acb8ca5ca733e49ca91d09cec417c1205f31ebdd5423",
+      "clock_before_spi_sr": {
+        "start_and_loop_tick_reads_before_sr": 2,
+        "loop_tick_pc": "0x8000af0"
+      },
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "stack-unchecked",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "49e422c55000b09c6d3b719d985afcac8c38b862a5e67451fd1d0c845d12a85d",
+      "clock_before_spi_sr": {
+        "start_and_loop_tick_reads_before_sr": 2,
+        "loop_tick_pc": "0x8000af0"
+      },
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "heap-fault",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "21d77f560f76476fc5b7630fef2c0ef3872f1cdb15c4f06e3b4364c04f3fd35f",
+      "clock_before_spi_sr": {
+        "start_and_loop_tick_reads_before_sr": 2,
+        "loop_tick_pc": "0x8000c18"
+      },
+      "fixed_pool_bytes": 960,
+      "queue_storage_bytes": 3
+    },
+    {
+      "name": "lab3-control",
+      "byte_dr_read_write": "PASS",
+      "legacy_hal_transfer_absent": true,
+      "sha256_bin": "9d839fd616e20f8e561f8fb1d49f937308e88187056efd4ebc11cca1ffbbcb91",
+      "clock_before_spi_sr": {
+        "start_and_loop_tick_reads_before_sr": 2,
+        "loop_tick_pc": "0x8000d00"
+      }
+    }
+  ],
+  "paired_spi_sources_identical": true
+}

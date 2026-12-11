@@ -1,0 +1,1207 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s1.log",
+    "sha256": "3dcb1f3d013418393d52bd25abc357f4abe366f8816a5176b55e313010aa4e6d",
+    "report_index": 0,
+    "role": "freertos",
+    "case": "impact-s1",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "30-external-40ms-impacts",
+    "metadata": {
+      "role": "freertos",
+      "case": "impact-s1",
+      "variant": "normal",
+      "kind": "30-external-40ms-impacts",
+      "started_local": "2026-11-30T15:01:05.6915127+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": "src-09884a344112",
+      "diagram": "tests/diagrams/impact.json",
+      "scenario": "tests/scenarios/impact-s1-30-rtos.yaml",
+      "firmware_sha256": "e4d9327e09612e0100eea928ca5debe169d4e27fa7fb477820764b61c597d220",
+      "firmware_hex_sha256": "b19146ce09ccab9be55c334e8d5c025cb01c8307a625d9d47f51e23a465497ed",
+      "elf_sha256": "5a34c0c8a7ddc4849dfb9b2f41a10e2cdda6a44af3aa4192b77db9514c9b7204",
+      "scenario_sha256": "66c611d03fc07d602d77523ef75b8c3cfae60bfecefdfaed1069182431d8a697",
+      "diagram_sha256": "4dea2c5d1c6604bc9740c0d893169de093cb5ef1fdabdc35d3b8fe841956cf42",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "failure_terminator": "END_FATAL",
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T15:02:01.4064039+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\freertos-impact-s1.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\freertos-impact-s1.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-09884a344112 scenario=S1 window_us=14062603 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 703,
+          "min_us": 9097,
+          "avg_us": 9763,
+          "max_us": 12736
+        },
+        "ntc": {
+          "n": 15,
+          "min_us": 1308,
+          "avg_us": 1923,
+          "max_us": 1980
+        },
+        "lid": {
+          "n": 7028,
+          "min_us": 101,
+          "avg_us": 121,
+          "max_us": 353
+        },
+        "command": {
+          "n": 5,
+          "min_us": 23618,
+          "avg_us": 159181,
+          "max_us": 634928
+        },
+        "storage": {
+          "n": 1,
+          "min_us": 645094,
+          "avg_us": 645094,
+          "max_us": 645094
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 102,
+          "min_us": 418,
+          "avg_us": 13440,
+          "max_us": 21561
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 5,
+          "min_us": 16308,
+          "avg_us": 32502,
+          "max_us": 58026
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 702,
+          "min_us": -1124,
+          "max_us": 1118,
+          "avg_abs_us": 45,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 14,
+          "min_us": -704,
+          "max_us": 685,
+          "avg_abs_us": 106,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          612,
+          87,
+          3,
+          0,
+          0,
+          0
+        ],
+        "ntc": [
+          12,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 10682640,
+        "window_us": 14062603,
+        "permille": 759
+      },
+      "mem": {
+        "stack_used": 408,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 768,
+        "rx_bytes": 53,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 5,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 1
+      },
+      "startup": {
+        "first_imu_us": 181806,
+        "first_ntc_us": 183046
+      },
+      "build": "src-09884a344112",
+      "scenario": "S1",
+      "window_us": "14062603",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s3.log",
+    "sha256": "ed0df0d10a5601acc03796a5701738ef1ea188d50ad339a00fa7b9d688c82324",
+    "report_index": 0,
+    "role": "freertos",
+    "case": "impact-s3",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "30-external-40ms-impacts",
+    "metadata": {
+      "role": "freertos",
+      "case": "impact-s3",
+      "variant": "normal",
+      "kind": "30-external-40ms-impacts",
+      "started_local": "2026-11-30T15:03:55.1513837+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": "src-09884a344112",
+      "diagram": "tests/diagrams/impact.json",
+      "scenario": "tests/scenarios/impact-s3-30-rtos.yaml",
+      "firmware_sha256": "e4d9327e09612e0100eea928ca5debe169d4e27fa7fb477820764b61c597d220",
+      "firmware_hex_sha256": "b19146ce09ccab9be55c334e8d5c025cb01c8307a625d9d47f51e23a465497ed",
+      "elf_sha256": "5a34c0c8a7ddc4849dfb9b2f41a10e2cdda6a44af3aa4192b77db9514c9b7204",
+      "scenario_sha256": "8e735f2d2a1903f9d36521ded3b19da719c7a83044af0d2169c0496e4a807754",
+      "diagram_sha256": "4dea2c5d1c6604bc9740c0d893169de093cb5ef1fdabdc35d3b8fe841956cf42",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "failure_terminator": "END_FATAL",
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T15:06:10.8955608+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\freertos-impact-s3.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\freertos-impact-s3.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-09884a344112 scenario=S3 window_us=45995893 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 2256,
+          "min_us": 9072,
+          "avg_us": 11085,
+          "max_us": 22088
+        },
+        "ntc": {
+          "n": 46,
+          "min_us": 1307,
+          "avg_us": 1939,
+          "max_us": 1994
+        },
+        "lid": {
+          "n": 22614,
+          "min_us": 101,
+          "avg_us": 148,
+          "max_us": 2126
+        },
+        "command": {
+          "n": 576,
+          "min_us": 67,
+          "avg_us": 18586,
+          "max_us": 71030
+        },
+        "storage": {
+          "n": 30,
+          "min_us": 1015542,
+          "avg_us": 1237513,
+          "max_us": 1336967
+        },
+        "event": {
+          "n": 31,
+          "min_us": 2193,
+          "avg_us": 5017,
+          "max_us": 13151
+        },
+        "uart_tx": {
+          "n": 673,
+          "min_us": 1003,
+          "avg_us": 28435,
+          "max_us": 78110
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 31,
+          "min_us": 237,
+          "avg_us": 1167,
+          "max_us": 6060
+        },
+        "command_latency": {
+          "n": 547,
+          "min_us": 35560,
+          "avg_us": 381578,
+          "max_us": 1561233
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2255,
+          "min_us": -8122,
+          "max_us": 24077,
+          "avg_abs_us": 677,
+          "missed": 43
+        },
+        "ntc": {
+          "n": 45,
+          "min_us": -27610,
+          "max_us": 36288,
+          "avg_abs_us": 12256,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          1162,
+          933,
+          99,
+          56,
+          5,
+          0
+        ],
+        "ntc": [
+          1,
+          5,
+          9,
+          20,
+          10,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 43332846,
+        "window_us": 45995893,
+        "permille": 942
+      },
+      "mem": {
+        "stack_used": 408,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 768,
+        "rx_bytes": 8329,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 547,
+        "rx_dropped": 4359,
+        "rx_ore": 0,
+        "probes": 31,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 30
+      },
+      "startup": {
+        "first_imu_us": 181806,
+        "first_ntc_us": 183046
+      },
+      "build": "src-09884a344112",
+      "scenario": "S3",
+      "window_us": "45995893",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s3.log",
+    "sha256": "ed0df0d10a5601acc03796a5701738ef1ea188d50ad339a00fa7b9d688c82324",
+    "report_index": 1,
+    "role": "freertos",
+    "case": "impact-s3",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "30-external-40ms-impacts",
+    "metadata": {
+      "role": "freertos",
+      "case": "impact-s3",
+      "variant": "normal",
+      "kind": "30-external-40ms-impacts",
+      "started_local": "2026-11-30T15:03:55.1513837+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": "src-09884a344112",
+      "diagram": "tests/diagrams/impact.json",
+      "scenario": "tests/scenarios/impact-s3-30-rtos.yaml",
+      "firmware_sha256": "e4d9327e09612e0100eea928ca5debe169d4e27fa7fb477820764b61c597d220",
+      "firmware_hex_sha256": "b19146ce09ccab9be55c334e8d5c025cb01c8307a625d9d47f51e23a465497ed",
+      "elf_sha256": "5a34c0c8a7ddc4849dfb9b2f41a10e2cdda6a44af3aa4192b77db9514c9b7204",
+      "scenario_sha256": "8e735f2d2a1903f9d36521ded3b19da719c7a83044af0d2169c0496e4a807754",
+      "diagram_sha256": "4dea2c5d1c6604bc9740c0d893169de093cb5ef1fdabdc35d3b8fe841956cf42",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "failure_terminator": "END_FATAL",
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T15:06:10.8955608+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\freertos-impact-s3.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\freertos-impact-s3.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-09884a344112 scenario=S3 window_us=60006164 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 2954,
+          "min_us": 9072,
+          "avg_us": 10970,
+          "max_us": 22088
+        },
+        "ntc": {
+          "n": 61,
+          "min_us": 1307,
+          "avg_us": 1944,
+          "max_us": 1994
+        },
+        "lid": {
+          "n": 29562,
+          "min_us": 101,
+          "avg_us": 147,
+          "max_us": 2126
+        },
+        "command": {
+          "n": 656,
+          "min_us": 67,
+          "avg_us": 19459,
+          "max_us": 532752
+        },
+        "storage": {
+          "n": 35,
+          "min_us": 1015542,
+          "avg_us": 1258632,
+          "max_us": 1670972
+        },
+        "event": {
+          "n": 35,
+          "min_us": 2193,
+          "avg_us": 4827,
+          "max_us": 13151
+        },
+        "uart_tx": {
+          "n": 774,
+          "min_us": 1003,
+          "avg_us": 28687,
+          "max_us": 78110
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 35,
+          "min_us": 237,
+          "avg_us": 1069,
+          "max_us": 6060
+        },
+        "command_latency": {
+          "n": 622,
+          "min_us": 35560,
+          "avg_us": 386359,
+          "max_us": 1702922
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2953,
+          "min_us": -8122,
+          "max_us": 24077,
+          "avg_abs_us": 578,
+          "missed": 46
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": -27974,
+          "max_us": 36288,
+          "avg_abs_us": 10507,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          1682,
+          1081,
+          125,
+          60,
+          5,
+          0
+        ],
+        "ntc": [
+          9,
+          7,
+          10,
+          22,
+          12,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 55218341,
+        "window_us": 60006164,
+        "permille": 920
+      },
+      "mem": {
+        "stack_used": 408,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 768,
+        "rx_bytes": 9427,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 622,
+        "rx_dropped": 4947,
+        "rx_ore": 0,
+        "probes": 35,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 35
+      },
+      "startup": {
+        "first_imu_us": 181806,
+        "first_ntc_us": 183046
+      },
+      "build": "src-09884a344112",
+      "scenario": "S3",
+      "window_us": "60006164",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s3.log",
+    "sha256": "ed0df0d10a5601acc03796a5701738ef1ea188d50ad339a00fa7b9d688c82324",
+    "report_index": 2,
+    "role": "freertos",
+    "case": "impact-s3",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "30-external-40ms-impacts",
+    "metadata": {
+      "role": "freertos",
+      "case": "impact-s3",
+      "variant": "normal",
+      "kind": "30-external-40ms-impacts",
+      "started_local": "2026-11-30T15:03:55.1513837+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": "src-09884a344112",
+      "diagram": "tests/diagrams/impact.json",
+      "scenario": "tests/scenarios/impact-s3-30-rtos.yaml",
+      "firmware_sha256": "e4d9327e09612e0100eea928ca5debe169d4e27fa7fb477820764b61c597d220",
+      "firmware_hex_sha256": "b19146ce09ccab9be55c334e8d5c025cb01c8307a625d9d47f51e23a465497ed",
+      "elf_sha256": "5a34c0c8a7ddc4849dfb9b2f41a10e2cdda6a44af3aa4192b77db9514c9b7204",
+      "scenario_sha256": "8e735f2d2a1903f9d36521ded3b19da719c7a83044af0d2169c0496e4a807754",
+      "diagram_sha256": "4dea2c5d1c6604bc9740c0d893169de093cb5ef1fdabdc35d3b8fe841956cf42",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "failure_terminator": "END_FATAL",
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T15:06:10.8955608+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\freertos-impact-s3.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\freertos-impact-s3.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-09884a344112 scenario=S1 window_us=1982582 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 99,
+          "min_us": 9129,
+          "avg_us": 9797,
+          "max_us": 12905
+        },
+        "ntc": {
+          "n": 2,
+          "min_us": 1980,
+          "avg_us": 1982,
+          "max_us": 1984
+        },
+        "lid": {
+          "n": 986,
+          "min_us": 122,
+          "avg_us": 151,
+          "max_us": 591
+        },
+        "command": {
+          "n": 3,
+          "min_us": 26174,
+          "avg_us": 240619,
+          "max_us": 655794
+        },
+        "storage": {
+          "n": 1,
+          "min_us": 662760,
+          "avg_us": 662760,
+          "max_us": 662760
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 62,
+          "min_us": 418,
+          "avg_us": 12782,
+          "max_us": 21703
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 4,
+          "min_us": 19579,
+          "avg_us": 24532,
+          "max_us": 32006
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 98,
+          "min_us": -989,
+          "max_us": 1160,
+          "avg_abs_us": 85,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 1,
+          "min_us": -2936,
+          "max_us": -2936,
+          "avg_abs_us": 2936,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          78,
+          19,
+          1,
+          0,
+          0,
+          0
+        ],
+        "ntc": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 1957696,
+        "window_us": 1982582,
+        "permille": 987
+      },
+      "mem": {
+        "stack_used": 408,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 768,
+        "rx_bytes": 9449,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 4,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 1
+      },
+      "startup": {
+        "first_imu_us": 181806,
+        "first_ntc_us": 183046
+      },
+      "build": "src-09884a344112",
+      "scenario": "S1",
+      "window_us": "1982582",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/lab3-control-impact-s1.log",
+    "sha256": "9d8ac9dc802f1747a26ae7ca37a06d002b7359489b2746a60ee9b833c8f411eb",
+    "report_index": 0,
+    "role": "lab3-control",
+    "case": "impact-s1",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "30-external-40ms-impacts",
+    "metadata": {
+      "role": "lab3-control",
+      "case": "impact-s1",
+      "variant": "normal",
+      "kind": "30-external-40ms-impacts",
+      "started_local": "2026-11-30T15:00:06.6095040+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": null,
+      "diagram": "tests/diagrams/impact.json",
+      "scenario": "tests/scenarios/impact-s1-30.yaml",
+      "firmware_sha256": "9d839fd616e20f8e561f8fb1d49f937308e88187056efd4ebc11cca1ffbbcb91",
+      "firmware_hex_sha256": "53dd1988d0b3fefe6dfae6a0d2711c671f4944dddda13bfe0ffe0a9cf2749089",
+      "elf_sha256": "0a3805b06845e9f5bf9698c6c4787a0167e09a180845f47f12b354b9ffd75f30",
+      "scenario_sha256": "c0bb3e3d190eeb762ca17368100428af5903e1452fb391facaaa8efc49f3e7e5",
+      "diagram_sha256": "4dea2c5d1c6604bc9740c0d893169de093cb5ef1fdabdc35d3b8fe841956cf42",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T15:01:05.6695118+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\lab3-control-impact-s1.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\lab3-control-impact-s1.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-d7e9e9ef0d87 scenario=S1 window_us=12839285 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 614,
+          "min_us": 5679,
+          "avg_us": 5993,
+          "max_us": 12097
+        },
+        "ntc": {
+          "n": 13,
+          "min_us": 1135,
+          "avg_us": 1153,
+          "max_us": 1157
+        },
+        "lid": {
+          "n": 4465,
+          "min_us": 96,
+          "avg_us": 107,
+          "max_us": 120
+        },
+        "command": {
+          "n": 5,
+          "min_us": 2794,
+          "avg_us": 65703,
+          "max_us": 193087
+        },
+        "storage": {
+          "n": 1,
+          "min_us": 277219,
+          "avg_us": 277219,
+          "max_us": 277219
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 105,
+          "min_us": 45,
+          "avg_us": 3089,
+          "max_us": 5723
+        },
+        "loop_work": {
+          "n": 4465,
+          "min_us": 195,
+          "avg_us": 1172,
+          "max_us": 293054
+        },
+        "loop_period": {
+          "n": 4464,
+          "min_us": 1999,
+          "avg_us": 2873,
+          "max_us": 295001
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 5,
+          "min_us": 1080,
+          "avg_us": 9439,
+          "max_us": 13455
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 613,
+          "min_us": -1010,
+          "max_us": 275002,
+          "avg_abs_us": 1880,
+          "missed": 28
+        },
+        "ntc": {
+          "n": 12,
+          "min_us": -1003,
+          "max_us": 1003,
+          "avg_abs_us": 500,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          26,
+          280,
+          304,
+          0,
+          0,
+          3
+        ],
+        "ntc": [
+          6,
+          1,
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 4782030,
+        "window_us": 12839285,
+        "permille": 372
+      },
+      "mem": {
+        "stack_used": 548,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 5,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 1
+      },
+      "startup": {
+        "first_imu_us": 182701,
+        "first_ntc_us": 183859
+      },
+      "build": "src-d7e9e9ef0d87",
+      "scenario": "S1",
+      "window_us": "12839285",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/lab3-control-impact-s3.log",
+    "sha256": "9954c62d65b1bfd587005a1ff96157e1be87ee6a4db9d831ca4d596af6daf4d3",
+    "report_index": 0,
+    "role": "lab3-control",
+    "case": "impact-s3",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "30-external-40ms-impacts",
+    "metadata": {
+      "role": "lab3-control",
+      "case": "impact-s3",
+      "variant": "normal",
+      "kind": "30-external-40ms-impacts",
+      "started_local": "2026-11-30T15:02:01.4114035+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": null,
+      "diagram": "tests/diagrams/impact.json",
+      "scenario": "tests/scenarios/impact-s3-30.yaml",
+      "firmware_sha256": "9d839fd616e20f8e561f8fb1d49f937308e88187056efd4ebc11cca1ffbbcb91",
+      "firmware_hex_sha256": "53dd1988d0b3fefe6dfae6a0d2711c671f4944dddda13bfe0ffe0a9cf2749089",
+      "elf_sha256": "0a3805b06845e9f5bf9698c6c4787a0167e09a180845f47f12b354b9ffd75f30",
+      "scenario_sha256": "9bc2ee43c276ba6880cecc095cb82e770dab27bb97eb8c1f02a024368e1e555e",
+      "diagram_sha256": "4dea2c5d1c6604bc9740c0d893169de093cb5ef1fdabdc35d3b8fe841956cf42",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T15:03:55.1493839+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\lab3-control-impact-s3.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\lab3-control-impact-s3.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-d7e9e9ef0d87 scenario=S3 window_us=60000536 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 2528,
+          "min_us": 5679,
+          "avg_us": 5688,
+          "max_us": 5753
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1135,
+          "avg_us": 1156,
+          "max_us": 1158
+        },
+        "lid": {
+          "n": 15256,
+          "min_us": 96,
+          "avg_us": 114,
+          "max_us": 127
+        },
+        "command": {
+          "n": 725,
+          "min_us": 39,
+          "avg_us": 9345,
+          "max_us": 10812
+        },
+        "storage": {
+          "n": 35,
+          "min_us": 264319,
+          "avg_us": 265423,
+          "max_us": 266250
+        },
+        "event": {
+          "n": 35,
+          "min_us": 9575,
+          "avg_us": 9980,
+          "max_us": 10105
+        },
+        "uart_tx": {
+          "n": 761,
+          "min_us": 138,
+          "avg_us": 8104,
+          "max_us": 9148
+        },
+        "loop_work": {
+          "n": 15257,
+          "min_us": 203,
+          "avg_us": 2262,
+          "max_us": 289089
+        },
+        "loop_period": {
+          "n": 15255,
+          "min_us": 1999,
+          "avg_us": 3932,
+          "max_us": 291001
+        },
+        "probe_latency": {
+          "n": 35,
+          "min_us": 180384,
+          "avg_us": 227962,
+          "max_us": 266648
+        },
+        "command_latency": {
+          "n": 630,
+          "min_us": 290644,
+          "avg_us": 502794,
+          "max_us": 1790741
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2527,
+          "min_us": -9006,
+          "max_us": 280697,
+          "avg_abs_us": 5500,
+          "missed": 472
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -15000,
+          "max_us": 16003,
+          "avg_abs_us": 7084,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          24,
+          730,
+          1600,
+          138,
+          0,
+          35
+        ],
+        "ntc": [
+          4,
+          6,
+          15,
+          34,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 32616491,
+        "window_us": 60000536,
+        "permille": 543
+      },
+      "mem": {
+        "stack_used": 484,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 630,
+        "rx_dropped": 5355,
+        "rx_ore": 0,
+        "probes": 35,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 35
+      },
+      "startup": {
+        "first_imu_us": 182701,
+        "first_ntc_us": 183859
+      },
+      "build": "src-d7e9e9ef0d87",
+      "scenario": "S3",
+      "window_us": "60000536",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/lab3-control-impact-s3.log",
+    "sha256": "9954c62d65b1bfd587005a1ff96157e1be87ee6a4db9d831ca4d596af6daf4d3",
+    "report_index": 1,
+    "role": "lab3-control",
+    "case": "impact-s3",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "30-external-40ms-impacts",
+    "metadata": {
+      "role": "lab3-control",
+      "case": "impact-s3",
+      "variant": "normal",
+      "kind": "30-external-40ms-impacts",
+      "started_local": "2026-11-30T15:02:01.4114035+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": null,
+      "diagram": "tests/diagrams/impact.json",
+      "scenario": "tests/scenarios/impact-s3-30.yaml",
+      "firmware_sha256": "9d839fd616e20f8e561f8fb1d49f937308e88187056efd4ebc11cca1ffbbcb91",
+      "firmware_hex_sha256": "53dd1988d0b3fefe6dfae6a0d2711c671f4944dddda13bfe0ffe0a9cf2749089",
+      "elf_sha256": "0a3805b06845e9f5bf9698c6c4787a0167e09a180845f47f12b354b9ffd75f30",
+      "scenario_sha256": "9bc2ee43c276ba6880cecc095cb82e770dab27bb97eb8c1f02a024368e1e555e",
+      "diagram_sha256": "4dea2c5d1c6604bc9740c0d893169de093cb5ef1fdabdc35d3b8fe841956cf42",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T15:03:55.1493839+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\lab3-control-impact-s3.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-150006\\lab3-control-impact-s3.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-d7e9e9ef0d87 scenario=S1 window_us=426582 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 4,
+          "min_us": 5679,
+          "avg_us": 5710,
+          "max_us": 5743
+        },
+        "ntc": {
+          "n": 1,
+          "min_us": 1135,
+          "avg_us": 1135,
+          "max_us": 1135
+        },
+        "lid": {
+          "n": 4,
+          "min_us": 116,
+          "avg_us": 118,
+          "max_us": 121
+        },
+        "command": {
+          "n": 3,
+          "min_us": 2802,
+          "avg_us": 38497,
+          "max_us": 107418
+        },
+        "storage": {
+          "n": 1,
+          "min_us": 263469,
+          "avg_us": 263469,
+          "max_us": 263469
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 34,
+          "min_us": 45,
+          "avg_us": 817,
+          "max_us": 6084
+        },
+        "loop_work": {
+          "n": 3,
+          "min_us": 12308,
+          "avg_us": 135048,
+          "max_us": 279460
+        },
+        "loop_period": {
+          "n": 3,
+          "min_us": 14000,
+          "avg_us": 136666,
+          "max_us": 281000
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 4,
+          "min_us": 8406,
+          "avg_us": 11260,
+          "max_us": 12986
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 3,
+          "min_us": -5994,
+          "max_us": 260999,
+          "avg_abs_us": 120665,
+          "missed": 17
+        },
+        "ntc": {
+          "n": 0,
+          "min_us": 0,
+          "max_us": 0,
+          "avg_abs_us": 0,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "ntc": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 403407,
+        "window_us": 426582,
+        "permille": 945
+      },
+      "mem": {
+        "stack_used": 484,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 4,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 1
+      },
+      "startup": {
+        "first_imu_us": 182701,
+        "first_ntc_us": 183859
+      },
+      "build": "src-d7e9e9ef0d87",
+      "scenario": "S1",
+      "window_us": "426582",
+      "imu_period_us": "20000"
+    }
+  }
+]

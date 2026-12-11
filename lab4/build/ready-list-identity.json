@@ -1,0 +1,39 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "purpose": "Select the highest actually nonempty Ready queue rather than the cached bitmap; guard against no actual Ready queue and against higher actual Ready tasks.",
+  "Wokwi_new_build": "pending",
+  "variants": {
+    "normal": {
+      "build": "src-b6c789797487",
+      "assert_sites": 20
+    },
+    "tick100": {
+      "build": "src-f250a5685053",
+      "assert_sites": 20
+    },
+    "os-tests": {
+      "build": "src-9b01dff00d93",
+      "assert_sites": 24
+    },
+    "stack-fault": {
+      "build": "src-dc4247b884b1",
+      "assert_sites": 17
+    },
+    "stack-unchecked": {
+      "build": "src-1ef611eaf9d0",
+      "assert_sites": 17
+    },
+    "heap-fault": {
+      "build": "src-e54a393f2363",
+      "assert_sites": 24
+    }
+  },
+  "unchanged_vs_v16": {
+    "baseline/lab3-reference/": 189,
+    "baseline/lab3-control/": 192,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  },
+  "fatal_handler_irq_settings_stacks_linker_unchanged": true
+}

@@ -1,0 +1,123 @@
+{
+  "board": "NUCLEO-C031C6",
+  "cpu_hz": 48000000,
+  "flash_limit": 32768,
+  "ram_limit": 12288,
+  "kernel": "FreeRTOS-Kernel V11.1.0",
+  "port": "GCC/ARM_CM0",
+  "measurements": "build outputs only; Wokwi test results pending",
+  "variants": {
+    "normal": {
+      "flags": "",
+      "build_id": "src-4878351b6358",
+      "directory": "build",
+      "sha256": {
+        "firmware.map": "03bd34c42bd719f639576beb2625037e1893aa6400ca3364deb4f37d9ad1eafe",
+        "firmware.hex": "6663348b319020f1322acfc3f2633735f099d0a5fc1b25ba66962769c65d35d4",
+        "firmware.elf": "bb8691bf6dad542d8a722eb6a286942dfd086e9f065c26c13dc448c3663a7555",
+        "firmware.bin": "deabaf75a744045db8071d5963d0a273dedcd6a125ec480e7c1f7c1bc42e6d91"
+      },
+      "assert_sites_sha256": "248383317343e2cd55bb725f5bb9d922837097096f4f249a505b2ea942810e15",
+      "within_real_linker_limits": true
+    },
+    "tick100": {
+      "flags": "-DLR4_TICK_HZ=100",
+      "build_id": "src-091558a8f7c5",
+      "directory": "variants/tick100",
+      "sha256": {
+        "firmware.map": "c3d1c0666a767ad9db645546782d9d63202e66ca1eac92408759a42d5d9a2f1b",
+        "firmware.hex": "9cf7a918cdb4acf38811fcd03678f331b3432553b546ea85cb8cf6c6b4aecc42",
+        "firmware.elf": "cfd8f23860eb33eb404d0bf81ea674a96886157ace3f3d0756844419f9889773",
+        "firmware.bin": "b969967e1ae9e697ef298f95185073c885f3c95e477e44bce0cd9cbb382a136d"
+      },
+      "assert_sites_sha256": "447017deeba5b09b4875be82fdc7db6ee26da33199ddf65ddcedbd834304d93b",
+      "within_real_linker_limits": true
+    },
+    "os-tests": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY",
+      "build_id": "src-264221422ea0",
+      "directory": "variants/os-tests",
+      "sha256": {
+        "firmware.map": "59745b3744dc8cceac715274233d505c71d38bb5fa40c87a6827f633d411cfd9",
+        "firmware.hex": "7f9b37522178e778208b811efa28b0c7e7695333013b3adc9a7ac2319bce8073",
+        "firmware.elf": "6571fefe8c9ddfe2c2785ee6a67c4b32f25ffb634847b6eccc4b01e626b025a6",
+        "firmware.bin": "cd9d8a6939649e25819e7f88c4c85d0f128c1f33f44eeeda9f25d5d0b501ee40"
+      },
+      "assert_sites_sha256": "bdd33eeea21f015e4646e9cffe15429d9b2a4d5f8454ac590692a04506bbb69f",
+      "within_real_linker_limits": true
+    },
+    "stack-fault": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_STACK_FAULT",
+      "build_id": "src-aacd1c42c04e",
+      "directory": "variants/stack-fault",
+      "sha256": {
+        "firmware.map": "e79f1658869c3630ee7e649d814b2070385dfc0b21c71d4812742682149ad1e8",
+        "firmware.hex": "f73727c328282031eefcc222403a824515a2074b1f64d1e83867c67fecc9f8df",
+        "firmware.elf": "ceb1ffa38d325a2f24e94522f753a4d457f91fb6a443d7bda1569c7b009b8459",
+        "firmware.bin": "8210057fa26cbcc3f884dff3ae2f5c700e2c13e2203737b574f5e3882ef99ecf"
+      },
+      "assert_sites_sha256": "1665440a866c633292f525ed50ff319a89463978b69a9cffc3f42d1baed912e3",
+      "within_real_linker_limits": true
+    },
+    "stack-unchecked": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_STACK_FAULT -DLR4_OVERFLOW_CHECK=0",
+      "build_id": "src-a1ae4de22262",
+      "directory": "variants/stack-unchecked",
+      "sha256": {
+        "firmware.map": "d43f5dfbec9592ef16d9aee9aa7566d8722eb25f923f1c20d196d08887ed63b2",
+        "firmware.hex": "cd07baf4b2ed2b188f5750b76ba6775a7ddee9a6a5b6aafb19518db21c2b18e6",
+        "firmware.elf": "4615a59d513c84c6a7e5886e96c7260e8dd2d92adfb8472e50f86622b9488465",
+        "firmware.bin": "cae1256a7138ce5731aa87f3b04a6aa9e581440fb3e6cae9a0926d407776d27f"
+      },
+      "assert_sites_sha256": "f5239c8814ba60b239995350b3056202ba94db51e71973ff9751c77e956f5152",
+      "within_real_linker_limits": true
+    },
+    "heap-fault": {
+      "flags": "-DLR4_DIAGNOSTICS -DLR4_DIAG_ONLY -DLR4_HEAP_BYTES=64 -DLR4_HEAP_FAULT",
+      "build_id": "src-8c0eefd4c65d",
+      "directory": "variants/heap-fault",
+      "sha256": {
+        "firmware.map": "b67b0d4ee7e75cf517900e1dcabe820e9ee9cd059cef5c80cbe2204099f751dc",
+        "firmware.hex": "99b98029920f479c491f6295148c176a34a29c0521b1f005156fe691b2585de5",
+        "firmware.elf": "03390b874eae36c2fa2feadaf8989c03d132b1756ed24c7c015446fdf9aa5818",
+        "firmware.bin": "803211dc1aabbdc6b6b8e47d3b1fc5c10d7a3932a780f7d92d982c0f333fbcff"
+      },
+      "assert_sites_sha256": "58cbd2314020b95b34f127d457fa56c77e3f8ca7185a85c078d4c96b3f95cff2",
+      "within_real_linker_limits": true
+    },
+    "mask-probe": {
+      "build_id": "mask-8614a4de7e27",
+      "kernel": "NONE",
+      "purpose": "PRIMASK/NVIC architecture only, not Lab4 baseline PASS",
+      "expected_mask_cases": 36,
+      "expected_nesting_cases": 12,
+      "sha256": {
+        "firmware.elf": "f9bfffc21b20b4e5bfd1ea9b178dd567a88799814ff4175e3435a3f10c96497c",
+        "firmware.hex": "b706e0fb79265e7427bf53e57b6ad0e7b0c5f256cac667af8de606df9041bf2f",
+        "firmware.bin": "8fc0931f9d0b960fcfc32db7b3d545c7c4cb8c0414f7660924a2389e22674638",
+        "firmware.map": "98ba945f965368945707c1e27bb3e40a46483221ca98a6ffbe87f2485a1834f3"
+      },
+      "within_real_linker_limits": true,
+      "flags": "standalone no kernel",
+      "directory": "diagnostics/mask-probe"
+    },
+    "mask-paths": {
+      "build_id": "paths-28cd34c92b17",
+      "kernel": "NONE",
+      "purpose": "PRIMASK/NVIC architecture only, not Lab4 baseline PASS",
+      "protocol": "paths-v1",
+      "expected_path_cases": 48,
+      "expected_gate_cases": 8,
+      "expected_guard_cases": 2,
+      "sha256": {
+        "firmware.elf": "8efd89df4f2c1b781d5b8351720940a0191a28c97a2f8ecbc33f0113fb14ad49",
+        "firmware.hex": "b84d1ece664aa9186621e2ee3bc26f85ecb9583f5f46a7d2428c980c4fefcf22",
+        "firmware.bin": "904754cc1af0fe06919d72b8db021aac32e392a8f8856afab919f9d32dd1a829",
+        "firmware.map": "dcba77c86bd6da2d355ee5e4bb5fc0d5106d2adbdeadfc978088d9c586b90f24"
+      },
+      "within_real_linker_limits": true,
+      "flags": "standalone no kernel",
+      "directory": "diagnostics/mask-paths"
+    }
+  }
+}

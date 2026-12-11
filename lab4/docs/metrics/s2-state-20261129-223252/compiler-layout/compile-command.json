@@ -1,0 +1,22 @@
+[
+  "/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/arm-none-eabi-gcc",
+  "-mcpu=cortex-m0plus",
+  "-mthumb",
+  "-std=c11",
+  "-Os",
+  "-ffunction-sections",
+  "-fdata-sections",
+  "-DLAB4_RTOS",
+  "-I/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s2-state-20261129-223252/reference-build-7c1",
+  "-I/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/RTOS",
+  "-I/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS",
+  "-I/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/include",
+  "-I/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0",
+  "-I/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/App",
+  "-I/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Contracts",
+  "-I/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/firmware/Devices",
+  "-c",
+  "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s2-state-20261129-223252/compiler-layout/layout.c",
+  "-o",
+  "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s2-state-20261129-223252/compiler-layout/layout.o"
+]

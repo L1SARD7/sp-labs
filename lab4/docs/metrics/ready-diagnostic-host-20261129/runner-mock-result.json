@@ -1,0 +1,53 @@
+{
+  "domain": "HOST_MOCK_RUNNER_AND_GDB_NOT_MCU",
+  "status": "PASS",
+  "runner_sha256": "0c1aff70140e6a8392c9a62eb220bd026da15ae8b064daef36653e50f6f94c91",
+  "checks": [
+    {
+      "fixture": "fatal-captured",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "same_results_zip": true,
+      "config_restored": true,
+      "CLI_calls": [
+        "PRIMARY",
+        "GDB"
+      ],
+      "state_captured": true
+    },
+    {
+      "fixture": "api-error-no-retry",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "same_results_zip": true,
+      "config_restored": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ],
+      "state_captured": false
+    },
+    {
+      "fixture": "capture-error-preserved",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "same_results_zip": true,
+      "config_restored": true,
+      "CLI_calls": [
+        "PRIMARY",
+        "GDB"
+      ],
+      "state_captured": false
+    },
+    {
+      "fixture": "ready-in-primary-no-replay",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "same_results_zip": true,
+      "config_restored": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ],
+      "state_captured": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+    "role":  "freertos",
+    "case":  "baseline-s2",
+    "variant":  "normal",
+    "kind":  "baseline-60s",
+    "started_local":  "2026-11-29T21:37:44.3488993+02:00",
+    "calendar_day":  "2026-11-29",
+    "cli_version":  "0.29.1 (0aa185144b92)",
+    "expected_build":  "src-7c1b4fe9e845",
+    "diagram":  "diagram.json",
+    "scenario":  "tests/scenarios/baseline-s2-rtos.yaml",
+    "firmware_sha256":  "7fbfb58ca7584996a7681235b4a637e3775ea69fc4387787c9ae31995e978884",
+    "firmware_hex_sha256":  "c6ce435eda430b239050d79ba86e7fadf2c71b1fa0ed0fc3c9823b190a213b5a",
+    "elf_sha256":  "8a75d00f4c6f3796144713d15a951cc735de623bf03ae1be23f9569344c1eba0",
+    "scenario_sha256":  "14fc62272812cdad95f3a3bae54bb7375a4a9d8a06eda5509429c8cab05f3147",
+    "diagram_sha256":  "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+    "domain":  "Wokwi",
+    "cpu_hz":  48000000,
+    "uart_baud":  115200,
+    "simulation_api":  "1.0.0-20261126-gb061761c",
+    "exit_code":  0,
+    "finished_local":  "2026-11-29T21:39:05.2083999+02:00",
+    "serial_log":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-213729\\freertos-baseline-s2.log",
+    "vcd_file":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-213729\\freertos-baseline-s2.vcd",
+    "baseline_s2_missing_checks":  [
+
+                                   ],
+    "baseline_s2_validation":  "PASS"
+}

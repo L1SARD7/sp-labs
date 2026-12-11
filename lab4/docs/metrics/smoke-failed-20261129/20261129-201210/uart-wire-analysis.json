@@ -1,0 +1,37 @@
+{
+  "domain": "Wokwi_actual_wire",
+  "build_id": "src-56db493d9ab3",
+  "rx_wire_bytes": 59,
+  "rx_wire_exact_match": true,
+  "rx_mcu_reads": 58,
+  "rx_ore": 0,
+  "rx_dropped": 0,
+  "rx_stream": "auto off\rperiod 20\rstatus\rsave\rverify\ros bench\rtasks\rstats\r",
+  "lost_command": "save -> sav",
+  "lost_e_start_vcd_us": 1117583.575,
+  "following_cr_start_vcd_us": 1117670.45,
+  "nearby_tick_body": [
+    {
+      "begin_vcd_us": 1117687.825,
+      "end_vcd_us": 1117752.875,
+      "body_us": 65.05000000004657
+    }
+  ],
+  "tx_wire_bytes": 3300,
+  "serial_log_bytes": 3298,
+  "tx_matches_except_final_END_REPORT_CRLF": true,
+  "no_fatal": true,
+  "task_rows": 6,
+  "end_tasks": true,
+  "end_report": true,
+  "completed_saves": 0,
+  "verified_generation": 0,
+  "verdict": "FAIL: one received byte was not read from RDR; no save executed; generation=0 does not prove the intended save/verify",
+  "causality_limit": "VCD shows temporal overlap with tick processing but not PRIMASK or individual RDR reads; IRQ latency is a candidate cause, not a proven simulator defect.",
+  "sha256": {
+    "freertos-smoke.vcd": "192ef3f6a82f472fcce22b08eb024962817b0c2c108e02d5bd84dc1360527f51",
+    "freertos-smoke.cli.log": "a30a626afac6bc8435d7e30a8bccfc5849a018e2a0341b9477f90f7e9fe664ef",
+    "freertos-smoke.json": "18ca8d106bed6446d14ccbb16a20a55c4cc31ae72528d3c88ec91cee558f67ea",
+    "freertos-smoke.log": "f9ae7ab4d6d771e30b02295fbc8ae0ac760ca3dd5890a52a97d8159145108b5e"
+  }
+}

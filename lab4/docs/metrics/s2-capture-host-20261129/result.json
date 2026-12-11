@@ -1,0 +1,46 @@
+{
+  "domain": "HOST_CAPTURE_SCRIPT_MOCK_GDB_NOT_MCU",
+  "status": "PASS",
+  "script_sha256": "f621da7e7f766e35fb6e15377d2c8b2a80578e1a692a1b2320eb9ba6a80972e2",
+  "powershell": "7.4.7 Linux; Windows Wokwi capture still pending",
+  "protocol_checks": [
+    "checksums, ACK/NACK retry",
+    "RLE expansion",
+    "exact register and 12KiB SRAM capture",
+    "paths with spaces",
+    "optional MMIO failure keeps captured SRAM",
+    "memory/CLI failures create ZIP and clean up"
+  ],
+  "checks": [
+    {
+      "fixture": "pass",
+      "status": "PASS",
+      "expected_exit_observed": true,
+      "captured": true,
+      "all_bytes_and_RLE_registers_exact": true,
+      "zip_created": true,
+      "token_not_logged": true,
+      "config_unchanged": true
+    },
+    {
+      "fixture": "memory-error",
+      "status": "PASS",
+      "expected_exit_observed": true,
+      "captured": false,
+      "all_bytes_and_RLE_registers_exact": false,
+      "zip_created": true,
+      "token_not_logged": true,
+      "config_unchanged": true
+    },
+    {
+      "fixture": "cli-error",
+      "status": "PASS",
+      "expected_exit_observed": true,
+      "captured": false,
+      "all_bytes_and_RLE_registers_exact": false,
+      "zip_created": true,
+      "token_not_logged": true,
+      "config_unchanged": true
+    }
+  ]
+}

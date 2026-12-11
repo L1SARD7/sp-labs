@@ -1,0 +1,88 @@
+{
+  "domain": "HOST_MOCK_NOT_MCU",
+  "status": "PASS",
+  "runner_sha256": "2a99cea680d1565e5b36e5dfb3ba72fb8ee42f1d160062432226ae868be2ae00",
+  "cases": [
+    {
+      "fixture": "legacy-fatal-captured",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "configuration_restored": true,
+      "ZIP_created": true,
+      "CLI_calls": [
+        "PRIMARY",
+        "GDB"
+      ]
+    },
+    {
+      "fixture": "api-error",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "configuration_restored": true,
+      "ZIP_created": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ]
+    },
+    {
+      "fixture": "old-ready",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "configuration_restored": true,
+      "ZIP_created": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ]
+    },
+    {
+      "fixture": "new-ready-s2",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "configuration_restored": true,
+      "ZIP_created": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ]
+    },
+    {
+      "fixture": "assert-smoke",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "configuration_restored": true,
+      "ZIP_created": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ]
+    },
+    {
+      "fixture": "assert-s2",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "configuration_restored": true,
+      "ZIP_created": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ]
+    },
+    {
+      "fixture": "unknown-word",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "configuration_restored": true,
+      "ZIP_created": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ]
+    },
+    {
+      "fixture": "stale-map",
+      "status": "PASS",
+      "primary_failure_preserved": true,
+      "configuration_restored": true,
+      "ZIP_created": true,
+      "CLI_calls": [
+        "PRIMARY"
+      ]
+    }
+  ]
+}

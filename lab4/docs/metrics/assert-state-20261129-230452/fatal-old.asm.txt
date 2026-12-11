@@ -1,0 +1,32 @@
+
+/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/assert-state-20261129-230452/reference-build-1b/firmware.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+080027b0 <fatal>:
+ 80027b0:	b570      	push	{r4, r5, r6, lr}
+ 80027b2:	0005      	movs	r5, r0
+ 80027b4:	000c      	movs	r4, r1
+ 80027b6:	b672      	cpsid	i
+ 80027b8:	480a      	ldr	r0, [pc, #40]	@ (80027e4 <fatal+0x34>)
+ 80027ba:	f7ff ffe7 	bl	800278c <board_emergency_write>
+ 80027be:	0028      	movs	r0, r5
+ 80027c0:	f7ff ffe4 	bl	800278c <board_emergency_write>
+ 80027c4:	2c00      	cmp	r4, #0
+ 80027c6:	d005      	beq.n	80027d4 <fatal+0x24>
+ 80027c8:	4807      	ldr	r0, [pc, #28]	@ (80027e8 <fatal+0x38>)
+ 80027ca:	f7ff ffdf 	bl	800278c <board_emergency_write>
+ 80027ce:	0020      	movs	r0, r4
+ 80027d0:	f7ff ffdc 	bl	800278c <board_emergency_write>
+ 80027d4:	4805      	ldr	r0, [pc, #20]	@ (80027ec <fatal+0x3c>)
+ 80027d6:	f7ff ffd9 	bl	800278c <board_emergency_write>
+ 80027da:	2200      	movs	r2, #0
+ 80027dc:	4b04      	ldr	r3, [pc, #16]	@ (80027f0 <fatal+0x40>)
+ 80027de:	601a      	str	r2, [r3, #0]
+ 80027e0:	46c0      	nop			@ (mov r8, r8)
+ 80027e2:	e7fd      	b.n	80027e0 <fatal+0x30>
+ 80027e4:	0800796e 	.word	0x0800796e
+ 80027e8:	08007977 	.word	0x08007977
+ 80027ec:	08007ccd 	.word	0x08007ccd
+ 80027f0:	e000e010 	.word	0xe000e010

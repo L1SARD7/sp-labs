@@ -1,0 +1,125 @@
+{
+  "domain": "Wokwi",
+  "cases": [
+    {
+      "role": "freertos",
+      "case": "scl-fault",
+      "physical_line": "SCL",
+      "held_low_start_us": 443833.2,
+      "held_low_end_us": 2791501.3000000003,
+      "held_low_duration_us": 2347668.1,
+      "imu_intervals_fully_inside_hold": 117,
+      "imu_held_wall_us": {
+        "min": 1500.875,
+        "avg": 1836.039102564106,
+        "max": 3849.0
+      },
+      "wire_uart_records_match": true,
+      "record_sequence": [
+        "MPU_FAULT",
+        "MPU_RECOVERED"
+      ],
+      "timing_scope": "IMU wall pulse while physical line is clamped; includes preemption and retry setup, not an isolated pure driver timeout."
+    },
+    {
+      "role": "freertos",
+      "case": "sda-fault",
+      "physical_line": "SDA",
+      "held_low_start_us": 443566.325,
+      "held_low_end_us": 2792658.6,
+      "held_low_duration_us": 2349092.275,
+      "imu_intervals_fully_inside_hold": 117,
+      "imu_held_wall_us": {
+        "min": 155.75,
+        "avg": 1499.2008547008586,
+        "max": 5253.024999999907
+      },
+      "wire_uart_records_match": true,
+      "record_sequence": [
+        "MPU_FAULT",
+        "MPU_RECOVERED"
+      ],
+      "timing_scope": "IMU wall pulse while physical line is clamped; includes preemption and retry setup, not an isolated pure driver timeout."
+    },
+    {
+      "role": "freertos",
+      "case": "startup-bus",
+      "physical_line": "SDA",
+      "held_low_start_us": 0.0,
+      "held_low_end_us": 624395.05,
+      "held_low_duration_us": 624395.05,
+      "imu_intervals_fully_inside_hold": 19,
+      "imu_held_wall_us": {
+        "min": 732.75,
+        "avg": 2357.1776315789475,
+        "max": 5615.275000000023
+      },
+      "wire_uart_records_match": true,
+      "record_sequence": [
+        "MPU_FAULT",
+        "MPU_RECOVERED"
+      ],
+      "timing_scope": "IMU wall pulse while physical line is clamped; includes preemption and retry setup, not an isolated pure driver timeout."
+    },
+    {
+      "role": "lab3-control",
+      "case": "scl-fault",
+      "physical_line": "SCL",
+      "held_low_start_us": 1333505.25,
+      "held_low_end_us": 3542722.9250000003,
+      "held_low_duration_us": 2209217.6750000003,
+      "imu_intervals_fully_inside_hold": 104,
+      "imu_held_wall_us": {
+        "min": 1800.3500000000931,
+        "avg": 1864.3526442308369,
+        "max": 3855.0
+      },
+      "wire_uart_records_match": true,
+      "record_sequence": [
+        "MPU_FAULT",
+        "MPU_RECOVERED"
+      ],
+      "timing_scope": "IMU wall pulse while physical line is clamped; includes preemption and retry setup, not an isolated pure driver timeout."
+    },
+    {
+      "role": "lab3-control",
+      "case": "sda-fault",
+      "physical_line": "SDA",
+      "held_low_start_us": 1333505.25,
+      "held_low_end_us": 3537447.75,
+      "held_low_duration_us": 2203942.5,
+      "imu_intervals_fully_inside_hold": 104,
+      "imu_held_wall_us": {
+        "min": 156.25,
+        "avg": 716.8485576923077,
+        "max": 733.5
+      },
+      "wire_uart_records_match": true,
+      "record_sequence": [
+        "MPU_FAULT",
+        "MPU_RECOVERED"
+      ],
+      "timing_scope": "IMU wall pulse while physical line is clamped; includes preemption and retry setup, not an isolated pure driver timeout."
+    },
+    {
+      "role": "lab3-control",
+      "case": "startup-bus",
+      "physical_line": "SDA",
+      "held_low_start_us": 0.0,
+      "held_low_end_us": 1445636.45,
+      "held_low_duration_us": 1445636.45,
+      "imu_intervals_fully_inside_hold": 41,
+      "imu_held_wall_us": {
+        "min": 733.4749999999767,
+        "avg": 733.6091463414629,
+        "max": 738.0
+      },
+      "wire_uart_records_match": true,
+      "record_sequence": [
+        "MPU_FAULT",
+        "MPU_RECOVERED"
+      ],
+      "timing_scope": "IMU wall pulse while physical line is clamped; includes preemption and retry setup, not an isolated pure driver timeout."
+    }
+  ]
+}

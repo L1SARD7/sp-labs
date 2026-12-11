@@ -1,0 +1,150 @@
+# Only console preparation and post-run commands are paced.
+# The firmware S3 UART_FLOOD workload and 60s window are unchanged.
+name: LR4 tick100 S3, console bytes paced 20ms, unchanged hardware flood
+version: 1
+steps:
+- wait-serial: CONSOLE_READY
+- delay: 200ms
+- write-serial:
+  - 97
+- delay: 20ms
+- write-serial:
+  - 117
+- delay: 20ms
+- write-serial:
+  - 116
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 32
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="auto off"
+- write-serial:
+  - 112
+- delay: 20ms
+- write-serial:
+  - 101
+- delay: 20ms
+- write-serial:
+  - 114
+- delay: 20ms
+- write-serial:
+  - 105
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 100
+- delay: 20ms
+- write-serial:
+  - 32
+- delay: 20ms
+- write-serial:
+  - 50
+- delay: 20ms
+- write-serial:
+  - 48
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="period 20"
+- write-serial:
+  - 115
+- delay: 20ms
+- write-serial:
+  - 51
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="s3"
+- wait-serial: DONE suite_finished=1
+- write-serial:
+  - 118
+- delay: 20ms
+- write-serial:
+  - 101
+- delay: 20ms
+- write-serial:
+  - 114
+- delay: 20ms
+- write-serial:
+  - 105
+- delay: 20ms
+- write-serial:
+  - 102
+- delay: 20ms
+- write-serial:
+  - 121
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="verify"
+- wait-serial: SAVED status=OK
+- write-serial:
+  - 108
+- delay: 20ms
+- write-serial:
+  - 111
+- delay: 20ms
+- write-serial:
+  - 103
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="log"
+- wait-serial: LOG_END
+- write-serial:
+  - 115
+- delay: 20ms
+- write-serial:
+  - 116
+- delay: 20ms
+- write-serial:
+  - 97
+- delay: 20ms
+- write-serial:
+  - 116
+- delay: 20ms
+- write-serial:
+  - 117
+- delay: 20ms
+- write-serial:
+  - 115
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="status"
+- wait-serial: mpu=OK
+- write-serial:
+  - 116
+- delay: 20ms
+- write-serial:
+  - 97
+- delay: 20ms
+- write-serial:
+  - 115
+- delay: 20ms
+- write-serial:
+  - 107
+- delay: 20ms
+- write-serial:
+  - 115
+- delay: 20ms
+- write-serial:
+  - 13
+- wait-serial: CMD received="tasks"
+- wait-serial: END_TASKS

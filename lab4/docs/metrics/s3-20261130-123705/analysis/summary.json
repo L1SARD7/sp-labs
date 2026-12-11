@@ -1,0 +1,10 @@
+{
+  "actual_reports": 2,
+  "comparison_rows": 10,
+  "task_snapshots_rows": 6,
+  "complete_capture_reports": 2,
+  "source_hashes_included": true,
+  "host_results_excluded": true,
+  "warning": "runtime_us/TASK percentages are cumulative kernel counters; compare documented snapshot intervals. STAT wall times include preemption. Native LOOP metrics are not applicable.",
+  "remaining_checks": "Validate VCD completeness, GPIO pairing, stimulus counts, chronological event CRC, TX drop counters and PRD maxima before final verdict."
+}

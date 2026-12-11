@@ -1,0 +1,52 @@
+{
+  "domain": "HOST_RUNNER_TEST_NO_SIMULATION",
+  "powershell": "7.4.7 Linux; Windows Wokwi runtime still pending",
+  "status": "PASS",
+  "checks": [
+    {
+      "fixture": "prompt-save-pass",
+      "expected_status": "PASS",
+      "observed_status": "PASS",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "plain-save-pass",
+      "expected_status": "PASS",
+      "observed_status": "PASS",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "counter-590-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "missing-verify-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    },
+    {
+      "fixture": "prompt-fatal-fail",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "expected_exit_observed": true,
+      "config_restored_exactly": true,
+      "zip_created": true,
+      "token_not_logged": true
+    }
+  ]
+}

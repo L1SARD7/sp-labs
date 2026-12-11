@@ -1,0 +1,41 @@
+{
+    "role":  "freertos",
+    "case":  "tick100-s3",
+    "variant":  "tick100",
+    "kind":  "tick-rate-60s",
+    "started_local":  "2026-11-30T16:23:29.2976311+02:00",
+    "calendar_day":  "2026-11-30",
+    "cli_version":  "0.29.1 (0aa185144b92)",
+    "expected_build":  "src-c5144e7834c1",
+    "diagram":  "diagram.json",
+    "scenario":  "tests/scenarios/tick100-s3-paced.yaml",
+    "firmware_sha256":  "0377b9ab3681cb8b05ab4eda501b4f7c1e6ae6764f29113e3f91b987fbbae347",
+    "firmware_hex_sha256":  "5b3e2fc1a061854b3dbb8c1e77404f9a4ea706b0fd54cce6d42216b4bebe4e56",
+    "elf_sha256":  "3664a7cb57a4362630567ce06eaa91c081c2d05e46d2b6b03a121d38bd23841a",
+    "scenario_sha256":  "f2305777e57b3a6ceb2829e1bab110241004c3d2aa6bc82423647c4063cbf885",
+    "diagram_sha256":  "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+    "domain":  "Wokwi",
+    "cpu_hz":  48000000,
+    "uart_baud":  115200,
+    "console_input_protocol":  "ascii-20ms-between-bytes",
+    "failure_terminator":  "END_FATAL",
+    "simulation_api":  "1.0.0-20261126-gb061761c",
+    "exit_code":  0,
+    "finished_local":  "2026-11-30T16:25:12.6731969+02:00",
+    "serial_log":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-162324\\freertos-tick100-s3.log",
+    "vcd_file":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-162324\\freertos-tick100-s3.vcd",
+    "baseline_s3_storage_validation":  {
+                                           "storage_ok":  true,
+                                           "report_count":  2,
+                                           "selected_window_us":  60013277,
+                                           "save_attempts":  35,
+                                           "save_errors":  0,
+                                           "last_saved_generation":  35,
+                                           "verified_generation":  35,
+                                           "errors":  [
+
+                                                      ],
+                                           "scope":  "Full capture and storage integrity; performance targets are assessed separately"
+                                       },
+    "tick_rate_validation":  "PASS"
+}

@@ -1,0 +1,1 @@
+irqmask-model: /workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/build/host-irqmask/irqmask-model.cpp:52: void real_switch(): Assertion `started && !mid_update && !selection_active && lr4_port_nesting==0' failed.

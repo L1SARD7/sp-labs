@@ -1,0 +1,19 @@
+{
+  "domain": "STATIC_PROBE_BUILD_AND_UNCHANGED_PRODUCT",
+  "status": "PASS",
+  "probe_build": "mask-8614a4de7e27",
+  "normal_build": "src-b6c789797487",
+  "unchanged_vs_v17": {
+    "firmware/": 213,
+    "baseline/lab3-reference/": 189,
+    "baseline/lab3-control/": 192
+  },
+  "all_six_existing_variants_exact": true,
+  "expected_mask_cases": 36,
+  "expected_nesting_cases": 12,
+  "probe_vectors_PSP_and_mask_instructions": "checked",
+  "probe_flash_bytes": 4796,
+  "probe_linker_RAM_with_PSP_and_MSP_reserve_bytes": 1648,
+  "Wokwi_probe_result": "PENDING",
+  "lab4_baseline_pass": false
+}

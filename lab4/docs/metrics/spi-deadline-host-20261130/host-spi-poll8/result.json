@@ -1,0 +1,17 @@
+{
+  "domain": "HOST_REGISTER_MODEL_NOT_MCU",
+  "status": "PASS",
+  "paired_spi_sources_identical": true,
+  "timeout_ms": 15,
+  "access_width_bytes": 1,
+  "checks": [
+    "framing and CS",
+    "preemption after completion",
+    "clock/status snapshot race after preemption",
+    "real timeout/fault rejection",
+    "no partial success",
+    "clock wrap",
+    "aliasing"
+  ],
+  "mcu_timing_and_baseline_claims": false
+}

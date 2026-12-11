@@ -1,0 +1,863 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s1.log",
+    "sha256": "66f376661f2d37b461cec9464c6496d3e5215e7f90195732ba6cdc26e3bf68a0",
+    "report_index": 0,
+    "role": "freertos",
+    "case": "baseline-s1",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "baseline-60s",
+    "metadata": {
+      "role": "freertos",
+      "case": "baseline-s1",
+      "variant": "normal",
+      "kind": "baseline-60s",
+      "started_local": "2026-11-30T11:24:52.3399944+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": "src-4878351b6358",
+      "diagram": "diagram.json",
+      "scenario": "tests/scenarios/baseline-s1-rtos.yaml",
+      "firmware_sha256": "deabaf75a744045db8071d5963d0a273dedcd6a125ec480e7c1f7c1bc42e6d91",
+      "firmware_hex_sha256": "6663348b319020f1322acfc3f2633735f099d0a5fc1b25ba66962769c65d35d4",
+      "elf_sha256": "bb8691bf6dad542d8a722eb6a286942dfd086e9f065c26c13dc448c3663a7555",
+      "scenario_sha256": "65a0eee025c8a674b32bd57f26f8b6f041102e738113bf59bb92e4f5f3028a76",
+      "diagram_sha256": "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "failure_terminator": "END_FATAL",
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T11:26:15.5674698+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\freertos-baseline-s1.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\freertos-baseline-s1.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-4878351b6358 scenario=S1 window_us=60003956 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 3000,
+          "min_us": 9039,
+          "avg_us": 9124,
+          "max_us": 9172
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1952,
+          "avg_us": 1981,
+          "max_us": 1987
+        },
+        "lid": {
+          "n": 30002,
+          "min_us": 99,
+          "avg_us": 122,
+          "max_us": 135
+        },
+        "command": {
+          "n": 1,
+          "min_us": 55025,
+          "avg_us": 55025,
+          "max_us": 55025
+        },
+        "storage": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 1,
+          "min_us": 625,
+          "avg_us": 625,
+          "max_us": 625
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2999,
+          "min_us": -145,
+          "max_us": 142,
+          "avg_abs_us": 18,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -130,
+          "max_us": 143,
+          "avg_abs_us": 23,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          2651,
+          348,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ntc": [
+          53,
+          6,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 42742797,
+        "window_us": 60003956,
+        "permille": 712
+      },
+      "mem": {
+        "stack_used": 408,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 768,
+        "rx_bytes": 22,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 181806,
+        "first_ntc_us": 183046
+      },
+      "build": "src-4878351b6358",
+      "scenario": "S1",
+      "window_us": "60003956",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s2.log",
+    "sha256": "18c12853f64e4b9dcaf3d701678921867a78dc867ae9be3c012570b337127d96",
+    "report_index": 0,
+    "role": "freertos",
+    "case": "baseline-s2",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "baseline-60s",
+    "metadata": {
+      "role": "freertos",
+      "case": "baseline-s2",
+      "variant": "normal",
+      "kind": "baseline-60s",
+      "started_local": "2026-11-30T11:27:28.7083954+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": "src-4878351b6358",
+      "diagram": "diagram.json",
+      "scenario": "tests/scenarios/baseline-s2-rtos.yaml",
+      "firmware_sha256": "deabaf75a744045db8071d5963d0a273dedcd6a125ec480e7c1f7c1bc42e6d91",
+      "firmware_hex_sha256": "6663348b319020f1322acfc3f2633735f099d0a5fc1b25ba66962769c65d35d4",
+      "elf_sha256": "bb8691bf6dad542d8a722eb6a286942dfd086e9f065c26c13dc448c3663a7555",
+      "scenario_sha256": "14fc62272812cdad95f3a3bae54bb7375a4a9d8a06eda5509429c8cab05f3147",
+      "diagram_sha256": "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "failure_terminator": "END_FATAL",
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T11:28:43.9135011+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\freertos-baseline-s2.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\freertos-baseline-s2.vcd",
+      "baseline_s2_missing_checks": [],
+      "baseline_s2_validation": "PASS"
+    },
+    "report": {
+      "header": "REPORT build=src-4878351b6358 scenario=S2 window_us=60003075 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 3000,
+          "min_us": 9040,
+          "avg_us": 9501,
+          "max_us": 17683
+        },
+        "ntc": {
+          "n": 61,
+          "min_us": 1308,
+          "avg_us": 1960,
+          "max_us": 2009
+        },
+        "lid": {
+          "n": 30001,
+          "min_us": 99,
+          "avg_us": 124,
+          "max_us": 355
+        },
+        "command": {
+          "n": 1,
+          "min_us": 55102,
+          "avg_us": 55102,
+          "max_us": 55102
+        },
+        "storage": {
+          "n": 5,
+          "min_us": 596009,
+          "avg_us": 598653,
+          "max_us": 602018
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 65,
+          "min_us": 1137,
+          "avg_us": 21420,
+          "max_us": 33571
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2999,
+          "min_us": -1319,
+          "max_us": 1107,
+          "avg_abs_us": 44,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": -27414,
+          "max_us": 8862,
+          "avg_abs_us": 653,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          2556,
+          435,
+          8,
+          0,
+          0,
+          0
+        ],
+        "ntc": [
+          49,
+          9,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 44032597,
+        "window_us": 60003075,
+        "permille": 733
+      },
+      "mem": {
+        "stack_used": 408,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 768,
+        "rx_bytes": 22,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 5
+      },
+      "startup": {
+        "first_imu_us": 181806,
+        "first_ntc_us": 183046
+      },
+      "build": "src-4878351b6358",
+      "scenario": "S2",
+      "window_us": "60003075",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/lab3-control-baseline-s1.log",
+    "sha256": "dc884e6c5ef7591c018a80e207141f6143aa90497cc281dc8efdc0e8e544dbbb",
+    "report_index": 0,
+    "role": "lab3-control",
+    "case": "baseline-s1",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "baseline-60s",
+    "metadata": {
+      "role": "lab3-control",
+      "case": "baseline-s1",
+      "variant": "normal",
+      "kind": "baseline-60s",
+      "started_local": "2026-11-30T11:23:29.7472239+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": null,
+      "diagram": "diagram.json",
+      "scenario": "tests/scenarios/baseline-s1.yaml",
+      "firmware_sha256": "29b70b2205640eb5f38c0e349fadb3e0911b2f2322361624f221d1a456f86525",
+      "firmware_hex_sha256": "3dba0df55d47c5f3e36d1b958fc4d70466a650f122df8fe35ae646e2f297c443",
+      "elf_sha256": "22c89fac3465f424dad6c9dcd9f1c03a4c4ef690d71604c4fbf46bafe91acc38",
+      "scenario_sha256": "e506a8853ea7d05a6b1c3439a6c23b015668e20a0a2d4117abcfb7a1cc98db15",
+      "diagram_sha256": "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T11:24:52.3189941+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\lab3-control-baseline-s1.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\lab3-control-baseline-s1.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-75cad88558b9 scenario=S1 window_us=60001568 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 3000,
+          "min_us": 5680,
+          "avg_us": 5687,
+          "max_us": 5692
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1136,
+          "avg_us": 1153,
+          "max_us": 1155
+        },
+        "lid": {
+          "n": 22440,
+          "min_us": 95,
+          "avg_us": 114,
+          "max_us": 127
+        },
+        "command": {
+          "n": 1,
+          "min_us": 8801,
+          "avg_us": 8801,
+          "max_us": 8801
+        },
+        "storage": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 1,
+          "min_us": 139,
+          "avg_us": 139,
+          "max_us": 139
+        },
+        "loop_work": {
+          "n": 22441,
+          "min_us": 196,
+          "avg_us": 979,
+          "max_us": 14676
+        },
+        "loop_period": {
+          "n": 22439,
+          "min_us": 1999,
+          "avg_us": 2673,
+          "max_us": 9001
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2999,
+          "min_us": -1012,
+          "max_us": 1004,
+          "avg_abs_us": 1000,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -7,
+          "max_us": 14,
+          "avg_abs_us": 2,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          0,
+          1339,
+          1660,
+          0,
+          0,
+          0
+        ],
+        "ntc": [
+          59,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 19712666,
+        "window_us": 60001568,
+        "permille": 328
+      },
+      "mem": {
+        "stack_used": 476,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 182701,
+        "first_ntc_us": 183859
+      },
+      "build": "src-75cad88558b9",
+      "scenario": "S1",
+      "window_us": "60001568",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/lab3-control-baseline-s2.log",
+    "sha256": "c9230fb95fe7f0cb2e24585705d512e57dffb91483b8ad5a763eab1acc2699d7",
+    "report_index": 0,
+    "role": "lab3-control",
+    "case": "baseline-s2",
+    "capture_complete": true,
+    "calendar_day": "2026-11-30",
+    "kind": "baseline-60s",
+    "metadata": {
+      "role": "lab3-control",
+      "case": "baseline-s2",
+      "variant": "normal",
+      "kind": "baseline-60s",
+      "started_local": "2026-11-30T11:26:15.5734697+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": null,
+      "diagram": "diagram.json",
+      "scenario": "tests/scenarios/baseline-s2.yaml",
+      "firmware_sha256": "29b70b2205640eb5f38c0e349fadb3e0911b2f2322361624f221d1a456f86525",
+      "firmware_hex_sha256": "3dba0df55d47c5f3e36d1b958fc4d70466a650f122df8fe35ae646e2f297c443",
+      "elf_sha256": "22c89fac3465f424dad6c9dcd9f1c03a4c4ef690d71604c4fbf46bafe91acc38",
+      "scenario_sha256": "6a77e18067a2e66b761ac28afc9051e1012d415d553a1317c0b4f1708364248d",
+      "diagram_sha256": "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-30T11:27:28.7043956+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\lab3-control-baseline-s2.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\lab3-control-baseline-s2.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-75cad88558b9 scenario=S2 window_us=60001554 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 2935,
+          "min_us": 5681,
+          "avg_us": 5687,
+          "max_us": 5743
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1135,
+          "avg_us": 1155,
+          "max_us": 1158
+        },
+        "lid": {
+          "n": 21665,
+          "min_us": 95,
+          "avg_us": 114,
+          "max_us": 127
+        },
+        "command": {
+          "n": 60,
+          "min_us": 8817,
+          "avg_us": 9631,
+          "max_us": 9717
+        },
+        "storage": {
+          "n": 5,
+          "min_us": 260132,
+          "avg_us": 260563,
+          "max_us": 261201
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 65,
+          "min_us": 138,
+          "avg_us": 7888,
+          "max_us": 8220
+        },
+        "loop_work": {
+          "n": 21666,
+          "min_us": 201,
+          "avg_us": 1083,
+          "max_us": 285058
+        },
+        "loop_period": {
+          "n": 21664,
+          "min_us": 1999,
+          "avg_us": 2769,
+          "max_us": 287001
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2934,
+          "min_us": -7003,
+          "max_us": 267009,
+          "avg_abs_us": 1444,
+          "missed": 65
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -1006,
+          "max_us": 1013,
+          "avg_abs_us": 967,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          54,
+          692,
+          2179,
+          4,
+          0,
+          5
+        ],
+        "ntc": [
+          2,
+          12,
+          45,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 21128116,
+        "window_us": 60001554,
+        "permille": 352
+      },
+      "mem": {
+        "stack_used": 484,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 5
+      },
+      "startup": {
+        "first_imu_us": 182701,
+        "first_ntc_us": 183859
+      },
+      "build": "src-75cad88558b9",
+      "scenario": "S2",
+      "window_us": "60001554",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/lab3-control-baseline-s3.log",
+    "sha256": "a777929ce2277b3e86c095aea2eb6b596fe4f42b07f30d51d6bc34d7dc41084d",
+    "report_index": 0,
+    "role": "lab3-control",
+    "case": "baseline-s3",
+    "capture_complete": false,
+    "calendar_day": "2026-11-30",
+    "kind": "baseline-60s",
+    "metadata": {
+      "role": "lab3-control",
+      "case": "baseline-s3",
+      "variant": "normal",
+      "kind": "baseline-60s",
+      "started_local": "2026-11-30T11:28:43.9405004+02:00",
+      "calendar_day": "2026-11-30",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": null,
+      "diagram": "diagram.json",
+      "scenario": "tests/scenarios/baseline-s3.yaml",
+      "firmware_sha256": "29b70b2205640eb5f38c0e349fadb3e0911b2f2322361624f221d1a456f86525",
+      "firmware_hex_sha256": "3dba0df55d47c5f3e36d1b958fc4d70466a650f122df8fe35ae646e2f297c443",
+      "elf_sha256": "22c89fac3465f424dad6c9dcd9f1c03a4c4ef690d71604c4fbf46bafe91acc38",
+      "scenario_sha256": "9d7446c880fddb707d04b2cd9fdf3833800c037addd7ddf36bfc63a7bbfb3797",
+      "diagram_sha256": "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 1,
+      "finished_local": "2026-11-30T11:30:00.3545782+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\lab3-control-baseline-s3.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261130-112329\\lab3-control-baseline-s3.vcd"
+    },
+    "report": {
+      "header": "REPORT build=src-75cad88558b9 scenario=S3 window_us=60000547 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 2545,
+          "min_us": 5679,
+          "avg_us": 5688,
+          "max_us": 5753
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1135,
+          "avg_us": 1155,
+          "max_us": 1158
+        },
+        "lid": {
+          "n": 15250,
+          "min_us": 95,
+          "avg_us": 114,
+          "max_us": 127
+        },
+        "command": {
+          "n": 725,
+          "min_us": 39,
+          "avg_us": 9345,
+          "max_us": 10809
+        },
+        "storage": {
+          "n": 35,
+          "min_us": 262120,
+          "avg_us": 263219,
+          "max_us": 264042
+        },
+        "event": {
+          "n": 35,
+          "min_us": 9572,
+          "avg_us": 9981,
+          "max_us": 10103
+        },
+        "uart_tx": {
+          "n": 761,
+          "min_us": 139,
+          "avg_us": 8104,
+          "max_us": 9148
+        },
+        "loop_work": {
+          "n": 15251,
+          "min_us": 202,
+          "avg_us": 2264,
+          "max_us": 286885
+        },
+        "loop_period": {
+          "n": 15249,
+          "min_us": 1999,
+          "avg_us": 3934,
+          "max_us": 288001
+        },
+        "probe_latency": {
+          "n": 35,
+          "min_us": 178385,
+          "avg_us": 225822,
+          "max_us": 264649
+        },
+        "command_latency": {
+          "n": 630,
+          "min_us": 287636,
+          "avg_us": 503120,
+          "max_us": 1788205
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2544,
+          "min_us": -11006,
+          "max_us": 278112,
+          "avg_abs_us": 5495,
+          "missed": 455
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -16999,
+          "max_us": 18004,
+          "avg_abs_us": 4409,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          24,
+          512,
+          1833,
+          140,
+          0,
+          35
+        ],
+        "ntc": [
+          22,
+          6,
+          11,
+          20,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 32636611,
+        "window_us": 60000547,
+        "permille": 543
+      },
+      "mem": {
+        "stack_used": 476,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 630,
+        "rx_dropped": 5355,
+        "rx_ore": 0,
+        "probes": 35,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 35
+      },
+      "startup": {
+        "first_imu_us": 182701,
+        "first_ntc_us": 183859
+      },
+      "build": "src-75cad88558b9",
+      "scenario": "S3",
+      "window_us": "60000547",
+      "imu_period_us": "20000"
+    }
+  }
+]

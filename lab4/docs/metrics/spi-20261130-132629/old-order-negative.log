@@ -1,0 +1,2 @@
+spi-poll8-model: /workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/build/host-spi-poll8/spi-poll8-model.c:122: main: Assertion `spi_exchange(&board,out,in,1)==IO_OK && "stale SPI status after preemption"' failed.
+

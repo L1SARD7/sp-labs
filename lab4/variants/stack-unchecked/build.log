@@ -1,0 +1,5 @@
+Memory region         Used Size  Region Size  %age Used
+             RAM:       10416 B        12 KB     84.77%
+           FLASH:       19720 B        32 KB     60.18%
+   text	   data	    bss	    dec	    hex	filename
+  19612	    108	  10312	  30032	   7550	../variants/stack-unchecked/firmware.elf

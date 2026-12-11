@@ -1,0 +1,264 @@
+indows PowerShell
+(C) Корпорация Майкрософт (Microsoft Corporation). Все права защищены.
+
+Попробуйте новую кроссплатформенную оболочку PowerShell (https://aka.ms/pscore6)
+
+PS C:\Users\misha> cd E:\vsstudio\sp_labs\lab4
+PS E:\vsstudio\sp_labs\lab4> powershell -noprofile -executionpolicy bypass -file .\tools\run-lr4.ps1 -case checks2
+Paste Wokwi CI token (hidden): ********************************************
+RESULTS_DIR=E:\vsstudio\sp_labs\lab4\results\20261129-213729
+CLI=0.29.1 (0aa185144b92)
+CHECK_SEQUENCE=smoke,baseline-s2
+RUN freertos-smoke
+SMOKE_PROTOCOL=paced-v1
+Wokwi CLI v0.29.1 (0aa185144b92)
+wokwi-cli-win-x64.exe : Diagram issues in E:\vsstudio\sp_labs\lab4\tests\diagrams\smoke.json:
+E:\vsstudio\sp_labs\lab4\tools\run-lr4.ps1:123 знак:17
++                 & $CliPath @Arguments 2>&1 | Tee-Object -FilePath $Co ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Diagram issues ...ams\smoke.json::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+тЪа [invalid-attribute] Unknown attribute "value" for part "lid" (type: wokwi-slide-switch) (lid)
+тЪа [invalid-attribute] Unknown attribute "channelNames" for part "logic" (type: wokwi-logic-analyzer) (logic)
+тЪа [invalid-attribute] Unknown attribute "value" for part "fault" (type: wokwi-slide-switch) (fault)
+Connected to Wokwi Simulation API 1.0.0-20261126-gb061761c
+Starting simulation...
+BOOT lab=4 build=src-7c1b4fe9e845 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=353074 domain=Wokwi
+
+CONSOLE_READY
+[LR3 LR4 smoke] Expected text matched: "CONSOLE_READY"
+[LR3 LR4 smoke] delay 200ms
+ input_echo=ON backspace=ON
+Type status, then Enter.
+>
+[LR3 LR4 smoke] delay 150ms
+auto off
+CMD received="auto off"
+>
+[LR3 LR4 smoke] delay 150ms
+period 20
+CMD received="period 20"
+>
+[LR3 LR4 smoke] delay 250ms
+status
+CMD received="status"
+STATUS t_us=882115 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+>
+[LR3 LR4 smoke] delay 1500ms
+save
+CMD received="save"
+> SAVE t_us=1127877 duration_us=653645 status=OK generation=1
+[LR3 LR4 smoke] delay 250ms
+verify
+CMD received="verify"
+>
+[LR3 LR4 smoke] delay 600ms
+os bench
+CMD received="os bench"
+OS_STAT name=notify_dispatch n=50 min_us=136 avg_us=137 max_us=214
+> SAVED status=OK generation=1 records=0
+[LR3 LR4 smoke] delay 500ms
+tasks
+CMD received="tasks"
+TASK name=cmd priority=2 state=0 runtime_us=416743 permille=119 stack_reserved_bytes=1280 stack_free_min_bytes=596 traced_cpu_us=324918
+TASK name=storage priority=1 state=1 runtime_us=749834 permille=215 stack_reserved_bytes=896 stack_free_min_bytes=288 traced_cpu_us=613176
+TASK name=uart_tx priority=1 state=1 runtime_us=59266 permille=16 stack_reserved_bytes=512 stack_free_min_bytes=152 traced_cpu_us=40221
+TASK name=IDLE priority=0 state=1 runtime_us=735243 permille=210 stack_reserved_bytes=384 stack_free_min_bytes=304 traced_cpu_us=562569
+TASK name=event priority=4 state=2 runtime_us=498039 permille=142 stack_reserved_bytes=704 stack_free_min_bytes=336 traced_cpu_us=113531
+TASK name=sensor priority=3 state=2 runtime_us=1025532 permille=294 stack_reserved_bytes=896 stack_free_min_bytes=408 traced_cpu_us=980513
+HEAP free=0 min_ever_free=0 total=0
+OS_COUNTS at_us=3487871 native_total_us=3487410 kernel_tick_hz=1000 irq_us=275576 switch_trace_gap_us=289552 tx_dropped=0
+OS_STAT name=tick_body n=3292 min_us=14 avg_us=39 max_us=115
+OS_STAT name=notify_dispatch n=50 min_us=136 avg_us=137 max_us=214
+OS_STARTUP scheduler_begin_us=365620 first_task_us=373126 bootstrap_us=7506
+END_TASKS
+> stats
+CMD received="stats"
+REPORT build=src-7c1b4fe9e845 scenario=S1 window_us=3614033 imu_period_us=20000
+STAT name=imu n=181 min_us=6097 avg_us=6709 max_us=14373
+STAT name=ntc n=4 min_us=1215 avg_us=1449 max_us=1691
+STAT name=lid n=580 min_us=89 avg_us=110 max_us=252
+STAT name=command n=7 min_us=18766 avg_us=93407 max_us=300574
+STAT name=storage n=1 min_us=653645 avg_us=653645 max_us=653645
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=87 min_us=275 avg_us=3726 max_us=30577
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=8 min_us=10202 avg_us=21192 max_us=31416
+JITTER name=imu n=161 min_us=-1391 max_us=1486 avg_abs_us=51 missed=0
+HIST name=imu 146 13 2 0 0 0
+JITTER name=ntc n=3 min_us=-21314 max_us=1574 avg_abs_us=7632 missed=0
+HIST name=ntc 1 0 1 0 1 0
+LOAD busy_us=2962139 window_us=3614033 permille=819
+MEM stack_used=568 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=59 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=8 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=1
+STARTUP first_imu_us=181729 first_ntc_us=182895
+END_REPORT
+[LR3 LR4 smoke] Expected text matched: "END_REPORT"
+[LR3 LR4 smoke] delay 100ms
+>
+[LR3 LR4 smoke] Scenario completed successfully
+VCD file written to: E:\vsstudio\sp_labs\lab4\results\20261129-213729\freertos-smoke.vcd
+SMOKE_VALIDATION=PASS
+PASS freertos-smoke
+RUN freertos-baseline-s2
+Wokwi CLI v0.29.1 (0aa185144b92)
+wokwi-cli-win-x64.exe : Diagram issues in E:\vsstudio\sp_labs\lab4\diagram.json:
+E:\vsstudio\sp_labs\lab4\tools\run-lr4.ps1:123 знак:17
++                 & $CliPath @Arguments 2>&1 | Tee-Object -FilePath $Co ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Diagram issues ...4\diagram.json::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+тЪа [invalid-attribute] Unknown attribute "value" for part "lid" (type: wokwi-slide-switch) (lid)
+тЪа [invalid-attribute] Unknown attribute "channelNames" for part "logic" (type: wokwi-logic-analyzer) (logic)
+тЪа [invalid-attribute] Unknown attribute "value" for part "fault" (type: wokwi-slide-switch) (fault)
+Connected to Wokwi Simulation API 1.0.0-20261126-gb061761c
+Starting simulation...
+BOOT lab=4 build=src-7c1b4fe9e845 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=353074 domain=Wokwi
+
+CONSOLE_READY
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "CONSOLE_READY"
+ input_echo=ON backspace=ON
+Type status, then Enter.
+> auto off
+CMD received="auto off"
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "CMD received="auto off""
+> period 20
+CMD received="period 20"
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "CMD received="period 20""
+> s2
+CMD received="s2"
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "CMD received="s2""
+RUN scenario=S2 seconds=60 t_us=485755 domain=Wokwi
+> STATUS t_us=1504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=2504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=3504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=4504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=5504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=6504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=7504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=8504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=9504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=10504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=10506873 duration_us=636966 status=OK generation=1
+STATUS t_us=11504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=12504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=13504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=14504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=15504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=16504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=17504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=18504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=19504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=20504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=20506907 duration_us=636929 status=OK generation=2
+STATUS t_us=21504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=22504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=23504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=24504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=25504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=26504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=27504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=28504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=29504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=30504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=30506935 duration_us=657906 status=OK generation=3
+STATUS t_us=31504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=32504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=33504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=34504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=35504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=36504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=37504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=38504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=39504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=40504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=40506945 duration_us=636888 status=OK generation=4
+STATUS t_us=41504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=42504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=43504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=44504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=45504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=46504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=47504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=48504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=49504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=50504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+SAVE t_us=50506947 duration_us=636892 status=OK generation=5
+STATUS t_us=51504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=52504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=53504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=54504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=55504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=56504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=57504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=58504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+STATUS t_us=59504266 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+REPORT build=src-7c1b4fe9e845 scenario=S2 window_us=60000514 imu_period_us=20000
+STAT name=imu n=3000 min_us=6097 avg_us=6138 max_us=8148
+STAT name=ntc n=60 min_us=1205 avg_us=1214 max_us=1216
+STAT name=lid n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command n=1 min_us=32571 avg_us=32571 max_us=32571
+STAT name=storage n=5 min_us=636888 avg_us=641116 max_us=657906
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=65 min_us=613 avg_us=14974 max_us=15785
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0
+JITTER name=imu n=2999 min_us=-107 max_us=121 avg_abs_us=4 missed=0
+HIST name=imu 2937 62 0 0 0 0
+JITTER name=ntc n=59 min_us=-191 max_us=1845 avg_abs_us=63 missed=0
+HIST name=ntc 51 7 1 0 0 0
+LOAD busy_us=41159949 window_us=60000514 permille=685
+MEM stack_used=568 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=22 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=5
+STARTUP first_imu_us=181729 first_ntc_us=182895
+END_REPORT
+RUN scenario=S1 seconds=0 t_us=60770364 domain=Wokwi
+DONE suite_finished=1
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "DONE suite_finished=1"                     monitoring=S1 auto_reports_saved_in_uart=1                                                                             verify                                                                                                                  CMD received="verify"                                                                                                   [LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "CMD received="verify""                    > SAVED status=OK
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "SAVED status=OK"
+ generation=5 records=0
+log
+CMD received="log"
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "CMD received="log""
+LOG_BEGIN count=0
+LOG_END
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "LOG_END"
+> status
+CMD received="status"
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "CMD received="status""
+STATUS t_us=61322832 mpu=OK
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "mpu=OK"
+ norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+> tasks
+CMD received="tasks"
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "CMD received="tasks""
+TASK name=event priority=4 state=1 runtime_us=380359 permille=6 stack_reserved_bytes=704 stack_free_min_bytes=356 traced_cpu_us=6109
+TASK name=sensor priority=3 state=1 runtime_us=19584083 permille=319 stack_reserved_bytes=896 stack_free_min_bytes=408 traced_cpu_us=18383235
+TASK name=cmd priority=2 state=0 runtime_us=7957753 permille=129 stack_reserved_bytes=1280 stack_free_min_bytes=560 traced_cpu_us=6162313
+TASK name=storage priority=1 state=1 runtime_us=8973866 permille=146 stack_reserved_bytes=896 stack_free_min_bytes=288 traced_cpu_us=6880154
+TASK name=uart_tx priority=1 state=1 runtime_us=141723 permille=2 stack_reserved_bytes=512 stack_free_min_bytes=144 traced_cpu_us=102621
+TASK name=IDLE priority=0 state=1 runtime_us=24330505 permille=396 stack_reserved_bytes=384 stack_free_min_bytes=304 traced_cpu_us=18908541
+HEAP free=0 min_ever_free=0 total=0
+OS_COUNTS at_us=61357511 native_total_us=61357460 kernel_tick_hz=1000 irq_us=4992459 switch_trace_gap_us=5669898 tx_dropped=0
+OS_STAT name=tick_body n=61102 min_us=13 avg_us=42 max_us=152
+OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0
+OS_STARTUP scheduler_begin_us=365628 first_task_us=373130 bootstrap_us=7502
+END_TASKS
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Expected text matched: "END_TASKS"
+[LR3 LR4 baseline-s2 FreeRTOS task metrics after run] Scenario completed successfully
+VCD file written to: E:\vsstudio\sp_labs\lab4\results\20261129-213729\freertos-baseline-s2.vcd
+BASELINE_S2_VALIDATION=PASS
+PASS freertos-baseline-s2
+RESULTS_ZIP=E:\vsstudio\sp_labs\lab4\results\20261129-213729.zip
+DONE. Send the results ZIP from: E:\vsstudio\sp_labs\lab4\results\20261129-213729
+PS E:\vsstudio\sp_labs\lab4>

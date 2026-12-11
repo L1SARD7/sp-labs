@@ -1,0 +1,21 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "variants": {
+    "normal": "src-33260437f957",
+    "tick100": "src-12c4c588e50a",
+    "os-tests": "src-6f102d6d9927",
+    "stack-fault": "src-d0b3f013398c",
+    "stack-unchecked": "src-8fd2d1a62b6f",
+    "heap-fault": "src-1a69c563d523"
+  },
+  "purpose": "In-band Ready-list failure diagnosis; not a claimed scheduler fix.",
+  "Wokwi_new_build": "pending",
+  "guard_policy": "Software bitmap, zero-input stop, independent higher-Ready-list guard and PRIMASK guard retained.",
+  "unchanged_vs_canonical_v13": {
+    "baseline/lab3-reference/": 189,
+    "baseline/lab3-control/": 192,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  }
+}

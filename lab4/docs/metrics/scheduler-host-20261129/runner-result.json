@@ -1,0 +1,38 @@
+{
+  "domain": "HOST_MOCK_RUNNER_NOT_MCU",
+  "status": "PASS",
+  "checks": [
+    {
+      "fixture": "pass",
+      "status": "PASS",
+      "smoke_then_s2": true,
+      "s2_validation": "PASS",
+      "config_unchanged": true,
+      "zip_created": true
+    },
+    {
+      "fixture": "bad-storage-count",
+      "status": "PASS",
+      "smoke_then_s2": true,
+      "s2_validation": "FAIL",
+      "config_unchanged": true,
+      "zip_created": true
+    },
+    {
+      "fixture": "missing-task",
+      "status": "PASS",
+      "smoke_then_s2": true,
+      "s2_validation": "FAIL",
+      "config_unchanged": true,
+      "zip_created": true
+    },
+    {
+      "fixture": "missing-report",
+      "status": "PASS",
+      "smoke_then_s2": true,
+      "s2_validation": "FAIL",
+      "config_unchanged": true,
+      "zip_created": true
+    }
+  ]
+}

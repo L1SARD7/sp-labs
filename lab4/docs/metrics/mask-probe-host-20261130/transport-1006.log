@@ -1,0 +1,11 @@
+RESULTS_DIR=/workspace/scratch/b468c4ec11a2/lr4_mask_nested_runner_qa/transport-1006/results/20261129-225513
+CLI=0.29.1 HOST_MOCK
+RUN architecture-probe-mask-probe
+API Error: Connection to transport closed unexpectedly: code 1006
+RESULTS_ZIP=/workspace/scratch/b468c4ec11a2/lr4_mask_nested_runner_qa/transport-1006/results/20261129-225513.zip
+Exception: /workspace/scratch/b468c4ec11a2/lr4_mask_nested_runner_qa/transport-1006/tools/Run-LR4.ps1:189
+Line |
+ 189 |              throw "Case failed: $Prefix. Send its .log, .vcd and .cli …
+     |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Case failed: architecture-probe-mask-probe. Send its .log, .vcd and
+     | .cli.log files.

@@ -1,0 +1,525 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/freertos-baseline-s1.log",
+    "sha256": "5a6eb26f867106621f9c094dfa9b79479e4a21b64c8fe08afb8848ec582030e6",
+    "report_index": 0,
+    "role": "freertos",
+    "case": "baseline-s1",
+    "calendar_day": "2026-11-29",
+    "kind": "baseline-60s",
+    "metadata": {
+      "role": "freertos",
+      "case": "baseline-s1",
+      "variant": "normal",
+      "kind": "baseline-60s",
+      "started_local": "2026-11-29T20:37:09.1618720+02:00",
+      "calendar_day": "2026-11-29",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": "src-be57aaa07b33",
+      "diagram": "diagram.json",
+      "scenario": "tests/scenarios/baseline-s1-rtos.yaml",
+      "firmware_sha256": "975fe328d963e55ebcc2b045d4f27167f4f06e0fc4a37b3315d55c0d7c02b817",
+      "firmware_hex_sha256": "31d8877a103eef4a29e6bce5eaaeb6ab15353557d03da28f9402ee9ca5cb3a38",
+      "elf_sha256": "ba66cb18e2bda11c7c217362ae05ea066b8af1d4ff712cbbdbb0cc52c5f02bfc",
+      "scenario_sha256": "65a0eee025c8a674b32bd57f26f8b6f041102e738113bf59bb92e4f5f3028a76",
+      "diagram_sha256": "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-29T20:44:26.5245558+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-203341\\freertos-baseline-s1.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-203341\\freertos-baseline-s1.vcd",
+      "derived_from_vcd": "freertos-baseline-s1.vcd",
+      "source_vcd_sha256": "52cad5e4b89b6675a4ec058778b0ed7805c9a2e4fd9357f2a8a53c9eb7b5ecee",
+      "source_serial_sha256": "07bf2393fd68b5dcca599e0b8ab4dfd289dbdb5a21c29fcbb17d693b1b796a44",
+      "note": "UART wire decode restores CR/LF omitted at CLI wait-serial boundaries; original files preserved in ../raw"
+    },
+    "report": {
+      "header": "REPORT build=src-be57aaa07b33 scenario=S1 window_us=60000893 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 3000,
+          "min_us": 7694,
+          "avg_us": 7847,
+          "max_us": 8775
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 687,
+          "avg_us": 1570,
+          "max_us": 1689
+        },
+        "lid": {
+          "n": 30001,
+          "min_us": 92,
+          "avg_us": 114,
+          "max_us": 128
+        },
+        "command": {
+          "n": 1,
+          "min_us": 53529,
+          "avg_us": 53529,
+          "max_us": 53529
+        },
+        "storage": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 1,
+          "min_us": 494,
+          "avg_us": 494,
+          "max_us": 494
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2999,
+          "min_us": 0,
+          "max_us": 0,
+          "avg_abs_us": 0,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -19087,
+          "max_us": 19086,
+          "avg_abs_us": 1944,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          2999,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ntc": [
+          53,
+          0,
+          0,
+          6,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 47139628,
+        "window_us": 60000893,
+        "permille": 785
+      },
+      "mem": {
+        "stack_used": 568,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 768,
+        "rx_bytes": 22,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 181729,
+        "first_ntc_us": 182895
+      },
+      "build": "src-be57aaa07b33",
+      "scenario": "S1",
+      "window_us": "60000893",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/lab3-control-baseline-s1.log",
+    "sha256": "97acb8964d90a5b403b5843cb269fb03fcba1e08f3870df2988e0c09d98bf106",
+    "report_index": 0,
+    "role": "lab3-control",
+    "case": "baseline-s1",
+    "calendar_day": "2026-11-29",
+    "kind": "baseline-60s",
+    "metadata": {
+      "role": "lab3-control",
+      "case": "baseline-s1",
+      "variant": "normal",
+      "kind": "baseline-60s",
+      "started_local": "2026-11-29T20:33:41.7613047+02:00",
+      "calendar_day": "2026-11-29",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": null,
+      "diagram": "diagram.json",
+      "scenario": "tests/scenarios/baseline-s1.yaml",
+      "firmware_sha256": "e8ef759cebf767524f7d3e58ac32e554fc340b9774aa49ca5fdde87e13d53e26",
+      "firmware_hex_sha256": "d10ab5eea3ab597d1073038234bafd9e9ab6e081cdcee0f56f5da2310d024c60",
+      "elf_sha256": "5425bd40b874b79fb9bcd4bc218a8ab1d32352302ba00d697d26a464789c0019",
+      "scenario_sha256": "e506a8853ea7d05a6b1c3439a6c23b015668e20a0a2d4117abcfb7a1cc98db15",
+      "diagram_sha256": "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-29T20:37:09.1478750+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-203341\\lab3-control-baseline-s1.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-203341\\lab3-control-baseline-s1.vcd",
+      "derived_from_vcd": "lab3-control-baseline-s1.vcd",
+      "source_vcd_sha256": "cd2f9470001e3a4bfe6abb2465a00c30e1172b31e16a1a383d56e9d1183778ad",
+      "source_serial_sha256": "163e40dc6c693a4156ac925105667aa95e4fb56ae7de517d4007a47d92b72c64",
+      "note": "UART wire decode restores CR/LF omitted at CLI wait-serial boundaries; original files preserved in ../raw"
+    },
+    "report": {
+      "header": "REPORT build=src-66f04bf11699 scenario=S1 window_us=60001543 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 3000,
+          "min_us": 5681,
+          "avg_us": 5687,
+          "max_us": 5692
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1135,
+          "avg_us": 1153,
+          "max_us": 1155
+        },
+        "lid": {
+          "n": 22440,
+          "min_us": 96,
+          "avg_us": 114,
+          "max_us": 128
+        },
+        "command": {
+          "n": 1,
+          "min_us": 8820,
+          "avg_us": 8820,
+          "max_us": 8820
+        },
+        "storage": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 1,
+          "min_us": 139,
+          "avg_us": 139,
+          "max_us": 139
+        },
+        "loop_work": {
+          "n": 22441,
+          "min_us": 197,
+          "avg_us": 979,
+          "max_us": 14700
+        },
+        "loop_period": {
+          "n": 22439,
+          "min_us": 1999,
+          "avg_us": 2673,
+          "max_us": 9001
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2999,
+          "min_us": -1014,
+          "max_us": 1004,
+          "avg_abs_us": 1001,
+          "missed": 0
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -8,
+          "max_us": 22,
+          "avg_abs_us": 3,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          0,
+          647,
+          2352,
+          0,
+          0,
+          0
+        ],
+        "ntc": [
+          59,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 19713316,
+        "window_us": 60001543,
+        "permille": 328
+      },
+      "mem": {
+        "stack_used": 492,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 0
+      },
+      "startup": {
+        "first_imu_us": 182700,
+        "first_ntc_us": 183859
+      },
+      "build": "src-66f04bf11699",
+      "scenario": "S1",
+      "window_us": "60001543",
+      "imu_period_us": "20000"
+    }
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/lab3-control-baseline-s2.log",
+    "sha256": "2bf42f463ce101545a9aed1bacc6255b5afa11e8ca54e539499a1067e83f34e7",
+    "report_index": 0,
+    "role": "lab3-control",
+    "case": "baseline-s2",
+    "calendar_day": "2026-11-29",
+    "kind": "baseline-60s",
+    "metadata": {
+      "role": "lab3-control",
+      "case": "baseline-s2",
+      "variant": "normal",
+      "kind": "baseline-60s",
+      "started_local": "2026-11-29T20:44:26.5301127+02:00",
+      "calendar_day": "2026-11-29",
+      "cli_version": "0.29.1 (0aa185144b92)",
+      "expected_build": null,
+      "diagram": "diagram.json",
+      "scenario": "tests/scenarios/baseline-s2.yaml",
+      "firmware_sha256": "e8ef759cebf767524f7d3e58ac32e554fc340b9774aa49ca5fdde87e13d53e26",
+      "firmware_hex_sha256": "d10ab5eea3ab597d1073038234bafd9e9ab6e081cdcee0f56f5da2310d024c60",
+      "elf_sha256": "5425bd40b874b79fb9bcd4bc218a8ab1d32352302ba00d697d26a464789c0019",
+      "scenario_sha256": "6a77e18067a2e66b761ac28afc9051e1012d415d553a1317c0b4f1708364248d",
+      "diagram_sha256": "c610dc615fb7347674dc0ff312f836a5f6498222370518f308b8f5712b9b63a4",
+      "domain": "Wokwi",
+      "cpu_hz": 48000000,
+      "uart_baud": 115200,
+      "simulation_api": "1.0.0-20261126-gb061761c",
+      "exit_code": 0,
+      "finished_local": "2026-11-29T20:46:14.5532367+02:00",
+      "serial_log": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-203341\\lab3-control-baseline-s2.log",
+      "vcd_file": "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-203341\\lab3-control-baseline-s2.vcd",
+      "derived_from_vcd": "lab3-control-baseline-s2.vcd",
+      "source_vcd_sha256": "70082a67389f4d02d2dbbeda1562ee5d411f1ff81cd12e237ea1fa30fe2550a9",
+      "source_serial_sha256": "7009083b79b7b9fe07f6e412371f0a5356b845457a6f76145c8333ddb63e2048",
+      "note": "UART wire decode restores CR/LF omitted at CLI wait-serial boundaries; original files preserved in ../raw"
+    },
+    "report": {
+      "header": "REPORT build=src-66f04bf11699 scenario=S2 window_us=60000532 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 2915,
+          "min_us": 5679,
+          "avg_us": 5687,
+          "max_us": 5744
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": 1135,
+          "avg_us": 1155,
+          "max_us": 1158
+        },
+        "lid": {
+          "n": 21484,
+          "min_us": 96,
+          "avg_us": 114,
+          "max_us": 127
+        },
+        "command": {
+          "n": 60,
+          "min_us": 8831,
+          "avg_us": 9632,
+          "max_us": 9706
+        },
+        "storage": {
+          "n": 5,
+          "min_us": 353972,
+          "avg_us": 353996,
+          "max_us": 354042
+        },
+        "event": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "uart_tx": {
+          "n": 65,
+          "min_us": 139,
+          "avg_us": 7888,
+          "max_us": 8221
+        },
+        "loop_work": {
+          "n": 21485,
+          "min_us": 202,
+          "avg_us": 1107,
+          "max_us": 377947
+        },
+        "loop_period": {
+          "n": 21483,
+          "min_us": 1999,
+          "avg_us": 2792,
+          "max_us": 379001
+        },
+        "probe_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "command_latency": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2914,
+          "min_us": -12996,
+          "max_us": 358997,
+          "avg_abs_us": 1623,
+          "missed": 85
+        },
+        "ntc": {
+          "n": 59,
+          "min_us": -1008,
+          "max_us": 1015,
+          "avg_abs_us": 986,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          54,
+          1355,
+          1491,
+          9,
+          0,
+          5
+        ],
+        "ntc": [
+          1,
+          11,
+          47,
+          0,
+          0,
+          0
+        ]
+      },
+      "load": {
+        "busy_us": 21457890,
+        "window_us": 60000532,
+        "permille": 357
+      },
+      "mem": {
+        "stack_used": 492,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 3072,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 0,
+        "rx_dropped": 0,
+        "rx_ore": 0,
+        "probes": 0,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 5
+      },
+      "startup": {
+        "first_imu_us": 182700,
+        "first_ntc_us": 183859
+      },
+      "build": "src-66f04bf11699",
+      "scenario": "S2",
+      "window_us": "60000532",
+      "imu_period_us": "20000"
+    }
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "fixture": "positive-HOST_MOCK",
+    "expected_pass": true,
+    "validation": "PASS",
+    "errors": "",
+    "status": "PASS"
+  },
+  {
+    "fixture": "zero-lid-ACTUAL",
+    "expected_pass": false,
+    "validation": "FAIL",
+    "errors": "S2 checks failed: Lid polling made progress (n>0)",
+    "status": "PASS"
+  }
+]

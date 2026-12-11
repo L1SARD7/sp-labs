@@ -1,0 +1,98 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "OS_COUNTS at_us=61573801 native_total_us=61562863 kernel_tick_hz=1000 irq_us=7575266 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "OS_STAT name=tick_body n=61503 min_us=23 avg_us=51 max_us=374"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "OS_COUNTS at_us=61587207 native_total_us=61586443 kernel_tick_hz=1000 irq_us=10273102 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "OS_STAT name=tick_body n=61127 min_us=23 avg_us=56 max_us=969"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-smoke.log",
+    "role": "freertos",
+    "case": "smoke",
+    "line": "OS_STAT name=notify_dispatch n=50 min_us=195 avg_us=205 max_us=347"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-smoke.log",
+    "role": "freertos",
+    "case": "smoke",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-smoke.log",
+    "role": "freertos",
+    "case": "smoke",
+    "line": "OS_COUNTS at_us=3417604 native_total_us=3416851 kernel_tick_hz=1000 irq_us=446270 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-smoke.log",
+    "role": "freertos",
+    "case": "smoke",
+    "line": "OS_STAT name=tick_body n=3357 min_us=23 avg_us=52 max_us=186"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-smoke.log",
+    "role": "freertos",
+    "case": "smoke",
+    "line": "OS_STAT name=notify_dispatch n=50 min_us=195 avg_us=205 max_us=347"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/checks3-20261130-143407/raw/freertos-smoke.log",
+    "role": "freertos",
+    "case": "smoke",
+    "line": "OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941"
+  }
+]

@@ -1,0 +1,49 @@
+BOOT lab=4 build=src-4878351b6358 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=261221 domain=Wokwi
+CONSOLE_READY> auto off
+CMD received="auto off"> period 20
+CMD received="period 20"> s1
+CMD received="s1"RUN scenario=S1 seconds=60 t_us=408245 domain=Wokwi
+> REPORT build=src-4878351b6358 scenario=S1 window_us=60003956 imu_period_us=20000
+STAT name=imu n=3000 min_us=9039 avg_us=9124 max_us=9172
+STAT name=ntc n=60 min_us=1952 avg_us=1981 max_us=1987
+STAT name=lid n=30002 min_us=99 avg_us=122 max_us=135
+STAT name=command n=1 min_us=55025 avg_us=55025 max_us=55025
+STAT name=storage n=0 min_us=0 avg_us=0 max_us=0
+STAT name=event n=0 min_us=0 avg_us=0 max_us=0
+STAT name=uart_tx n=1 min_us=625 avg_us=625 max_us=625
+STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0
+STAT name=probe_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=0 min_us=0 avg_us=0 max_us=0
+JITTER name=imu n=2999 min_us=-145 max_us=142 avg_abs_us=18 missed=0
+HIST name=imu 2651 348 0 0 0 0
+JITTER name=ntc n=59 min_us=-130 max_us=143 avg_abs_us=23 missed=0
+HIST name=ntc 53 6 0 0 0 0
+LOAD busy_us=42742797 window_us=60003956 permille=712
+MEM stack_used=408 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=22 journal_bytes=776 snapshot_bytes=804
+COUNTS commands=0 rx_dropped=0 rx_ore=0 probes=0 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=0
+STARTUP first_imu_us=181806 first_ntc_us=183046
+END_REPORT
+RUN scenario=S1 seconds=0 t_us=60894902 domain=Wokwi
+DONE suite_finished=1 monitoring=S1 auto_reports_saved_in_uart=1
+verify
+CMD received="verify"> SAVED status=OK generation=0 records=0
+log
+CMD received="log"LOG_BEGIN count=0
+LOG_END> status
+CMD received="status"STATUS t_us=61356883 mpu=OK norm_mg=1000 ntc=OK temp_c10=250 lid=CLOSED records=0 seq=0
+> tasks
+CMD received="tasks"TASK name=cmd priority=2 state=0 runtime_us=2027144 permille=32 stack_reserved_bytes=1216 stack_free_min_bytes=564
+TASK name=uart_tx priority=1 state=1 runtime_us=85559 permille=1 stack_reserved_bytes=320 stack_free_min_bytes=136
+TASK name=IDLE priority=0 state=1 runtime_us=22087164 permille=359 stack_reserved_bytes=384 stack_free_min_bytes=304
+TASK name=event priority=4 state=2 runtime_us=12143703 permille=197 stack_reserved_bytes=640 stack_free_min_bytes=272
+TASK name=sensor priority=3 state=2 runtime_us=24981628 permille=406 stack_reserved_bytes=832 stack_free_min_bytes=344
+TASK name=storage priority=1 state=2 runtime_us=107581 permille=1 stack_reserved_bytes=832 stack_free_min_bytes=288
+HEAP free=0 min_ever_free=0 total=0
+OS_COUNTS at_us=61436859 native_total_us=61436237 kernel_tick_hz=1000 irq_us=7271297 tx_dropped=0
+OS_STAT name=tick_body n=61379 min_us=23 avg_us=50 max_us=204
+OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0
+OS_STARTUP scheduler_begin_us=267120 first_task_us=274084 bootstrap_us=6964
+END_TASKS

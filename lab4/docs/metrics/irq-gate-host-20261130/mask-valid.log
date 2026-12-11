@@ -1,0 +1,1 @@
+HOST_IRQMASK PASS: bootstrap, opaque nested tokens, 6 injection windows, task/ISR masks, PendSV deferral, gated selection, nesting assertions; not MCU timing

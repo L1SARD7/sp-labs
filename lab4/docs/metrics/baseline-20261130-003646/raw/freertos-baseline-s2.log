@@ -1,0 +1,7 @@
+BOOT lab=4 build=src-b6c789797487 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0
+SELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4
+RUN scenario=S1 seconds=0 t_us=353142 domain=Wokwi
+CONSOLE_READY> auto off
+CMD received="auto off"> period
+FATAL guard prior=4294902019 now=134241735
+END_FATAL

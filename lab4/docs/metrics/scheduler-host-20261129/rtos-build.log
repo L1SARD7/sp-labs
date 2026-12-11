@@ -1,0 +1,17 @@
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:55:13: warning: "__USE_GNU" redefined
+   55 |     #define __USE_GNU
+      |             ^~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/bits/libc-header-start.h:33,
+                 from /usr/include/limits.h:26,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/limits.h:210,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/syslimits.h:7,
+                 from /usr/lib/gcc/x86_64-linux-gnu/14/include/limits.h:34,
+                 from firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/portmacro.h:39,
+                 from firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:52:
+/usr/include/features.h:430:10: note: this is the location of the previous definition
+  430 | # define __USE_GNU      1
+      |          ^~~~~~~~~
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c: In function ‘pxPortInitialiseStack’:
+firmware/Middlewares/FreeRTOS/portable/ThirdParty/GCC/Posix/port.c:185:32: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long int’ [-Wsign-compare]
+  185 |     ulStackSize = (ulStackSize < PTHREAD_STACK_MIN) ? PTHREAD_STACK_MIN : ulStackSize;
+      |                                ^

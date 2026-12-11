@@ -1,0 +1,80 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "name": "event",
+    "priority": "4",
+    "state": "1",
+    "runtime_us": "8966898",
+    "permille": "146",
+    "stack_reserved_bytes": "704",
+    "stack_free_min_bytes": "352",
+    "traced_cpu_us": "7369771"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "name": "cmd",
+    "priority": "2",
+    "state": "0",
+    "runtime_us": "6597684",
+    "permille": "107",
+    "stack_reserved_bytes": "1280",
+    "stack_free_min_bytes": "560",
+    "traced_cpu_us": "5037802"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "name": "uart_tx",
+    "priority": "1",
+    "state": "1",
+    "runtime_us": "73462",
+    "permille": "1",
+    "stack_reserved_bytes": "512",
+    "stack_free_min_bytes": "152",
+    "traced_cpu_us": "51072"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "name": "storage",
+    "priority": "1",
+    "state": "1",
+    "runtime_us": "6421506",
+    "permille": "104",
+    "stack_reserved_bytes": "896",
+    "stack_free_min_bytes": "296",
+    "traced_cpu_us": "4831793"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "name": "IDLE",
+    "priority": "0",
+    "state": "1",
+    "runtime_us": "18002044",
+    "permille": "293",
+    "stack_reserved_bytes": "384",
+    "stack_free_min_bytes": "304",
+    "traced_cpu_us": "12929341"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261129-203341/wire-decoded/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "name": "sensor",
+    "priority": "3",
+    "state": "2",
+    "runtime_us": "21312017",
+    "permille": "347",
+    "stack_reserved_bytes": "896",
+    "stack_free_min_bytes": "408",
+    "traced_cpu_us": "19135860"
+  }
+]

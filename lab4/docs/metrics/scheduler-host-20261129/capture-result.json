@@ -1,0 +1,23 @@
+{
+  "domain": "HOST_MOCK_CAPTURE_NOT_MCU",
+  "status": "PASS",
+  "script_sha256": "5c0b2cb9e09756f3de30f250412775545ca33e55c4d11622e40c68314a1ad4c4",
+  "checks": [
+    {
+      "fixture": "OK-detach",
+      "status": "PASS",
+      "captured": true,
+      "exact_sram": true,
+      "detach": "OK",
+      "cli_exit_zero": true
+    },
+    {
+      "fixture": "empty-detach",
+      "status": "PASS",
+      "captured": true,
+      "exact_sram": true,
+      "detach": "unsupported; resumed with c",
+      "cli_exit_zero": true
+    }
+  ]
+}

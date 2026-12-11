@@ -1,0 +1,63 @@
+RESULTS_DIR=/workspace/scratch/b468c4ec11a2/lr4_mask_nested_runner_qa/missing-end/results/20261129-225512
+CLI=0.29.1 HOST_MOCK
+RUN architecture-probe-mask-probe
+MASK_PROBE build=mask-1e4b0b752961 kernel=NONE domain=Wokwi
+MASK_CLOCK cpu_hz=48000000 setup_ok=1
+MASK_CASE kind=uart_sw thread_psp=0 priority=0 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_sw thread_psp=0 priority=1 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_sw thread_psp=0 priority=2 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_sw thread_psp=0 priority=3 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_hw thread_psp=0 priority=0 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_hw thread_psp=0 priority=1 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_hw thread_psp=0 priority=2 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_hw thread_psp=0 priority=3 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=pendsv thread_psp=0 priority=0 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=pendsv thread_psp=0 priority=1 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=pendsv thread_psp=0 priority=2 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=pendsv thread_psp=0 priority=3 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=systick thread_psp=0 priority=0 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+MASK_CASE kind=systick thread_psp=0 priority=1 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+MASK_CASE kind=systick thread_psp=0 priority=2 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+MASK_CASE kind=systick thread_psp=0 priority=3 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+MASK_CASE kind=pendsv thread_psp=0 priority=3 raw_ff=1 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=systick thread_psp=0 priority=3 raw_ff=1 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+NEST_CASE target=pendsv thread_psp=0 arrangement=0 while_masked=0 before_uart_return=0 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=pendsv thread_psp=0 arrangement=1 while_masked=0 before_uart_return=0 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=pendsv thread_psp=0 arrangement=2 while_masked=0 before_uart_return=1 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=systick thread_psp=0 arrangement=0 while_masked=0 before_uart_return=0 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=systick thread_psp=0 arrangement=1 while_masked=0 before_uart_return=0 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=systick thread_psp=0 arrangement=2 while_masked=0 before_uart_return=1 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+MASK_CASE kind=uart_sw thread_psp=1 priority=0 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_sw thread_psp=1 priority=1 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_sw thread_psp=1 priority=2 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_sw thread_psp=1 priority=3 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_hw thread_psp=1 priority=0 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_hw thread_psp=1 priority=1 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_hw thread_psp=1 priority=2 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=uart_hw thread_psp=1 priority=3 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=44 result=PASS
+MASK_CASE kind=pendsv thread_psp=1 priority=0 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=pendsv thread_psp=1 priority=1 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=pendsv thread_psp=1 priority=2 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=pendsv thread_psp=1 priority=3 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=systick thread_psp=1 priority=0 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+MASK_CASE kind=systick thread_psp=1 priority=1 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+MASK_CASE kind=systick thread_psp=1 priority=2 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+MASK_CASE kind=systick thread_psp=1 priority=3 raw_ff=0 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+MASK_CASE kind=pendsv thread_psp=1 priority=3 raw_ff=1 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=14 result=PASS
+MASK_CASE kind=systick thread_psp=1 priority=3 raw_ff=1 primask=1 while_masked=0 after_release=1 handler_primask=0 handler_ipsr=15 result=PASS
+NEST_CASE target=pendsv thread_psp=1 arrangement=0 while_masked=0 before_uart_return=0 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=pendsv thread_psp=1 arrangement=1 while_masked=0 before_uart_return=0 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=pendsv thread_psp=1 arrangement=2 while_masked=0 before_uart_return=1 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=systick thread_psp=1 arrangement=0 while_masked=0 before_uart_return=0 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=systick thread_psp=1 arrangement=1 while_masked=0 before_uart_return=0 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+NEST_CASE target=systick thread_psp=1 arrangement=2 while_masked=0 before_uart_return=1 target_total=1 uart_ipsr=44 target_primask=0 result=PASS
+MASK_SUMMARY cases=36 failed=0
+NEST_SUMMARY cases=12 failed=0
+
+RESULTS_ZIP=/workspace/scratch/b468c4ec11a2/lr4_mask_nested_runner_qa/missing-end/results/20261129-225512.zip
+Exception: /workspace/scratch/b468c4ec11a2/lr4_mask_nested_runner_qa/missing-end/tools/Run-LR4.ps1:288
+Line |
+ 288 |  … ectureOk) { throw "Architecture probe differs from the expected mask  …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Architecture probe differs from the expected mask behavior or is
+     | incomplete. Send its results ZIP.

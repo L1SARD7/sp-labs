@@ -1,0 +1,56 @@
+{
+  "domain": "HOST_CAPTURE_REVALIDATION",
+  "current_capture": {
+    "storage_ok": true,
+    "report_count": 2,
+    "selected_window_us": 60010160,
+    "save_attempts": 35,
+    "save_errors": 0,
+    "last_saved_generation": 35,
+    "verified_generation": 35,
+    "errors": [],
+    "scope": "Full capture and storage integrity; performance targets are assessed separately"
+  },
+  "old_storage_failure": {
+    "storage_ok": false,
+    "report_count": 1,
+    "selected_window_us": 60004037,
+    "save_attempts": 35,
+    "save_errors": 30,
+    "last_saved_generation": 5,
+    "verified_generation": 0,
+    "errors": [
+      "SAVE errors=30",
+      "SAVE generation did not advance",
+      "COUNTS completed saves=35",
+      "verify must match the last nonzero saved generation"
+    ],
+    "scope": "Full capture and storage integrity; performance targets are assessed separately"
+  },
+  "control": {
+    "storage_ok": true,
+    "report_count": 1,
+    "selected_window_us": 60000547,
+    "save_attempts": 35,
+    "save_errors": 0,
+    "last_saved_generation": 36,
+    "verified_generation": 36,
+    "errors": [],
+    "scope": "Full capture and storage integrity; performance targets are assessed separately"
+  },
+  "partial_only_negative": {
+    "storage_ok": false,
+    "report_count": 1,
+    "selected_window_us": 46007591,
+    "save_attempts": 35,
+    "save_errors": 0,
+    "last_saved_generation": 35,
+    "verified_generation": 35,
+    "errors": [
+      "Full S3 report",
+      "COUNTS completed saves=35"
+    ],
+    "scope": "Full capture and storage integrity; performance targets are assessed separately"
+  },
+  "requirements_unchanged": true
+}

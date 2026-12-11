@@ -1,0 +1,37 @@
+{
+  "domain": "Wokwi_ACTUAL_NOT_HOST",
+  "build": "src-33260437f957",
+  "smoke": "PASS",
+  "S2": "FAIL_FATAL_DURING_REPORT",
+  "s2_window_us": 60000830,
+  "imu_samples": 3000,
+  "imu_missed": 0,
+  "imu_max_positive_jitter_us": 391,
+  "imu_min_jitter_us": -365,
+  "lid_polls": 30001,
+  "successful_saves": 5,
+  "generations": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "end_report_seen": false,
+  "done_seen": false,
+  "verify_seen": false,
+  "end_tasks_seen": false,
+  "fatal": {
+    "prior_raw": 4294902017,
+    "prior_hex": "0xffff0101",
+    "selection_bitmap": 1,
+    "selection_primask": 1,
+    "pendsv_priority_raw": 255,
+    "systick_priority_raw": 255,
+    "current_raw": 3,
+    "current_bitmap": 3,
+    "selected_priority": 0
+  },
+  "interpretation": "IDLE-only selector input; higher priority-1 Ready task present at independent guard. Asynchronous change around selection is observed; exact initiating ISR/instruction is not identified.",
+  "verdict": "Full S2 FAIL; partial metrics must not be counted as completed report or passed benchmark."
+}

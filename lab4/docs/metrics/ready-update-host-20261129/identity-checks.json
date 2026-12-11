@@ -1,0 +1,21 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "variants": {
+    "normal": "src-1b3388997485",
+    "tick100": "src-0dd5f487d4ac",
+    "os-tests": "src-7af9557f7c23",
+    "stack-fault": "src-440cd79d832e",
+    "stack-unchecked": "src-763b8d274029",
+    "heap-fault": "src-4477fdfa2c42"
+  },
+  "backend": "application-supplied C software bitmap through FreeRTOS port macros; no hardware CLZ; independent higher-Ready-list assertion at every switch",
+  "vendor_sources": "unmodified",
+  "Wokwi_new_candidate": "pending",
+  "unchanged_vs_canonical_v10": {
+    "baseline/lab3-reference/": 189,
+    "baseline/lab3-control/": 192,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  }
+}

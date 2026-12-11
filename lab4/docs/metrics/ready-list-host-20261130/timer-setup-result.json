@@ -1,0 +1,7 @@
+{
+  "domain": "HOST_REGISTER_MODEL_NOT_MCU",
+  "status": "PASS",
+  "current": "preserves port raw priorities and VAL; correct 1kHz LOAD/CTRL",
+  "old_negative_control": "rejected",
+  "Wokwi_NVIC_implementation": "not established by this test"
+}

@@ -1,0 +1,22 @@
+{
+  "domain": "Wokwi_ACTUAL",
+  "build": "src-15edd1a09441",
+  "verdict": "FAIL_BEFORE_S2_START",
+  "s2_started": false,
+  "prior_raw": 4294902023,
+  "prior_hex": "0xffff0107",
+  "cached_bitmap_at_read": 7,
+  "highest_bit_in_snapshot": 2,
+  "PRIMASK_at_read": 1,
+  "pendsv_priority_raw": 255,
+  "systick_priority_raw": 255,
+  "return_pc": 134237321,
+  "call_pc": 134237316,
+  "site": "vTaskSwitchContext: taskSELECT_HIGHEST_PRIORITY_TASK listCURRENT_LIST_LENGTH > 0 assertion",
+  "evidence": "Exact ELF branch at 0x08004c7e reads the selected list count; cmp 0 falls through BL rtos_assert at 0x08004c84.",
+  "limit": "No SRAM capture or selected-priority register snapshot; highest cached bit2 follows the snapshot and exact C/assembly. Origin of the inconsistent cache/list relationship is not established.",
+  "fail_terminator_observed": true,
+  "VCD_exported": true,
+  "cli_exit": 1,
+  "early_failure_seconds_wall": 6.109
+}

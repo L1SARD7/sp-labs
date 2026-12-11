@@ -1,0 +1,29 @@
+{
+  "build_id": "src-d7e9e9ef0d87",
+  "matched_timestamp_conversion": true,
+  "matched_clock_wrap_ownership": "COUNTFLAG consumed under PRIMASK by clock reader or SysTick",
+  "matched_help_and_prompt_format": false,
+  "sha256": {
+    "firmware.bin": "9d839fd616e20f8e561f8fb1d49f937308e88187056efd4ebc11cca1ffbbcb91",
+    "firmware.hex": "53dd1988d0b3fefe6dfae6a0d2711c671f4944dddda13bfe0ffe0a9cf2749089",
+    "firmware.elf": "0a3805b06845e9f5bf9698c6c4787a0167e09a180845f47f12b354b9ffd75f30",
+    "firmware.map": "eb69547909133ab160c4ef90bcb12e51e6c63f2c93670395923ab93cd5274643"
+  },
+  "control_irq_priorities": {
+    "uart": 1,
+    "systick": 1,
+    "exti": 1
+  },
+  "current_rtos_irq_priorities": {
+    "uart": 1,
+    "systick": 3,
+    "exti": 1,
+    "pendsv": 3
+  },
+  "priority_comparison_note": "Both control and RTOS change UART from 0 to 1. RTOS keeps stock port lowest SysTick/PendSV; control SysTick remains 1. Previous control 66f04 is archived with its historical results.",
+  "console_format_note": "RTOS uses a short CONSOLE_READY and a compact HELP command list. Control keeps the historical prompt/help. Command semantics and REPORT fields are unchanged.",
+  "rtos_system_priority_initialization": "Stock ARM_CM0 xPortStartScheduler writes both minimum priority bytes; custom timer setup preserves them.",
+  "matched_spi_adapter": true,
+  "spi_note": "Both current control and RTOS use the identical byte SPI adapter with clock sampled before SR to prevent a timeout from a stale not-ready snapshot. Previous control src-75cad88558b9 and RTOS src-4878351b6358 are preserved with their SPI trace; original Lab3 reference is unchanged.",
+  "previous_build_id": "src-75cad88558b9"
+}

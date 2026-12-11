@@ -1,0 +1,17 @@
+{
+  "domain": "ACTUAL_Wokwi_UART_VCD",
+  "build": "src-1b3388997485",
+  "exit_code": 42,
+  "input_and_executable_hashes_match": true,
+  "fatal": "FATAL assert",
+  "fatal_count": 1,
+  "smoke": "FAIL",
+  "S2": "not started",
+  "commands_received": [
+    "auto off"
+  ],
+  "report_present": false,
+  "wire_matches_serial_payload": true,
+  "assert_site": "not present in current UART; full stopped CPU/register/RAM state needed to resolve callsite",
+  "next": "Use same firmware and exact Smoke diagram/scenario with Capture-LR4-Assert.ps1. No rebuild for this diagnostic."
+}

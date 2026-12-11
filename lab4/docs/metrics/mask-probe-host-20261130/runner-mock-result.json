@@ -1,0 +1,16 @@
+{
+  "domain": "HOST_MOCK_NOT_MCU",
+  "status": "PASS",
+  "cases": 8,
+  "runner_sha256": "bbdd5f8c643cfb05b3791b1a0d1cc325edef34c583439dc77b15d88dbb0a2ce5",
+  "checks": [
+    "36 mask and 12 nesting cases required",
+    "masked delivery rejected",
+    "incorrect nested preemption rejected",
+    "missing PSP rejected",
+    "wrong build/clock/end rejected",
+    "transport failure preserved",
+    "configuration and ZIP preserved",
+    "no Lab4 baseline PASS claimed"
+  ]
+}

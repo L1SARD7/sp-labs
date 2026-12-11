@@ -1,0 +1,19 @@
+{
+  "domain": "HOST_SCRIPT_NOT_MCU",
+  "case": "checks3",
+  "jobs": [
+    {
+      "Name": "smoke",
+      "Role": "freertos"
+    },
+    {
+      "Name": "baseline-s2",
+      "Role": "freertos"
+    },
+    {
+      "Name": "baseline-s3",
+      "Role": "freertos"
+    }
+  ],
+  "status": "PASS"
+}

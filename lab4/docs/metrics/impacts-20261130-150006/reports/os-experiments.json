@@ -1,0 +1,62 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s1.log",
+    "role": "freertos",
+    "case": "impact-s1",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s1.log",
+    "role": "freertos",
+    "case": "impact-s1",
+    "line": "OS_COUNTS at_us=14997532 native_total_us=14996773 kernel_tick_hz=1000 irq_us=1978822 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s1.log",
+    "role": "freertos",
+    "case": "impact-s1",
+    "line": "OS_STAT name=tick_body n=14958 min_us=23 avg_us=52 max_us=374"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s1.log",
+    "role": "freertos",
+    "case": "impact-s1",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s1.log",
+    "role": "freertos",
+    "case": "impact-s1",
+    "line": "OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s3.log",
+    "role": "freertos",
+    "case": "impact-s3",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s3.log",
+    "role": "freertos",
+    "case": "impact-s3",
+    "line": "OS_COUNTS at_us=63456979 native_total_us=63446698 kernel_tick_hz=1000 irq_us=10706154 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s3.log",
+    "role": "freertos",
+    "case": "impact-s3",
+    "line": "OS_STAT name=tick_body n=63004 min_us=23 avg_us=57 max_us=374"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s3.log",
+    "role": "freertos",
+    "case": "impact-s3",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/impacts-20261130-150006/raw/freertos-impact-s3.log",
+    "role": "freertos",
+    "case": "impact-s3",
+    "line": "OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941"
+  }
+]

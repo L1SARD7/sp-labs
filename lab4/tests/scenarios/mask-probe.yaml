@@ -1,0 +1,4 @@
+name: STM32 interrupt-mask architecture probe, no RTOS
+version: 1
+steps:
+- wait-serial: END_MASK_PROBE

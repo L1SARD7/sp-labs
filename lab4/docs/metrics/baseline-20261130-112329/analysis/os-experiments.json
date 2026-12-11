@@ -1,0 +1,62 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "line": "OS_COUNTS at_us=61436859 native_total_us=61436237 kernel_tick_hz=1000 irq_us=7271297 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "line": "OS_STAT name=tick_body n=61379 min_us=23 avg_us=50 max_us=204"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s1.log",
+    "role": "freertos",
+    "case": "baseline-s1",
+    "line": "OS_STARTUP scheduler_begin_us=267120 first_task_us=274084 bootstrap_us=6964"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "OS_COUNTS at_us=61549788 native_total_us=61538849 kernel_tick_hz=1000 irq_us=7547401 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "OS_STAT name=tick_body n=61477 min_us=23 avg_us=51 max_us=207"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/baseline-20261130-112329/raw/freertos-baseline-s2.log",
+    "role": "freertos",
+    "case": "baseline-s2",
+    "line": "OS_STARTUP scheduler_begin_us=267120 first_task_us=274084 bootstrap_us=6964"
+  }
+]

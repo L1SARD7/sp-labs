@@ -1,0 +1,14 @@
+RESULTS_DIR=/workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/old-ready/results/20261129-221602
+CLI=0.29.1 HOST_MOCK_NOT_MCU
+RUN freertos-smoke
+SMOKE_PROTOCOL=paced-v1
+BOOT build=HOST_MOCK_NOT_MCU
+FATAL ready prior=3233808642 now=258
+
+READY_DIAGNOSTIC=IN_PRIMARY_LOG
+RESULTS_ZIP=/workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/old-ready/results/20261129-221602.zip
+Exception: /workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/old-ready/tools/Run-LR4.ps1:187
+Line |
+ 187 |              throw "Case failed: $Prefix. Send its .log, .vcd and .cli …
+     |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Case failed: freertos-smoke. Send its .log, .vcd and .cli.log files.

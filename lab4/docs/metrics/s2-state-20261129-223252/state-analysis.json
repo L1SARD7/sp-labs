@@ -1,0 +1,244 @@
+{
+  "domain": "ACTUAL_PAUSED_Wokwi_SRAM",
+  "build_id": "src-7c1b4fe9e845",
+  "elf_sha256": "8a75d00f4c6f3796144713d15a951cc735de623bf03ae1be23f9569344c1eba0",
+  "sram_sha256": "25f705f8c35c4299564bd876531ec0623a27ea4734f617f0ec9f931322ba6dd6",
+  "layout": {
+    "TCB.size": 104,
+    "TCB.top": 0,
+    "TCB.state": 4,
+    "TCB.event": 24,
+    "TCB.priority": 44,
+    "TCB.stack": 48,
+    "TCB.name": 52,
+    "TCB.runtime": 80,
+    "TCB.notified": 88,
+    "TCB.notify_state": 96,
+    "List.size": 20,
+    "List.count": 0,
+    "List.index": 4,
+    "List.end": 8,
+    "Item.size": 20,
+    "Item.value": 0,
+    "Item.next": 4,
+    "Item.previous": 8,
+    "Item.owner": 12,
+    "Item.container": 16,
+    "Recorder.size": 2264,
+    "Recorder.stats": 1584,
+    "Perf.size": 24,
+    "Perf.count": 8,
+    "Recorder.phase_start": 2008,
+    "Recorder.phase_end": 2056
+  },
+  "core_registers": {
+    "r0": "0x8c4",
+    "r1": "0x808",
+    "r2": "0x15f5ece",
+    "r3": "0x0",
+    "r4": "0x2",
+    "r5": "0x200022d0",
+    "r6": "0x20002ad0",
+    "r7": "0x1",
+    "r8": "0x8080808",
+    "r9": "0x9090909",
+    "r10": "0x10101010",
+    "r11": "0x11111111",
+    "r12": "0x0",
+    "r13": "0x200011c0",
+    "r14": "0x8000ab9",
+    "r15": "0x80045ec",
+    "xPSR": "0x21000000"
+  },
+  "pc_symbol": [
+    "storage_task",
+    "/workspace/scratch/b468c4ec11a2/lr4_investigate/LR4_STM32_FreeRTOS/firmware/RTOS/rtos_app.c:331 (discriminator 1)"
+  ],
+  "tick": 22655,
+  "highest_ready_numeric_cache": 1,
+  "actual_highest_ready": 4,
+  "ready_lists": [
+    {
+      "priority": 0,
+      "address": 536871396,
+      "count": 1,
+      "owners": [
+        536878440
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 1,
+      "address": 536871416,
+      "count": 1,
+      "owners": [
+        536878232
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 2,
+      "address": 536871436,
+      "count": 0,
+      "owners": [],
+      "links_valid": true
+    },
+    {
+      "priority": 3,
+      "address": 536871456,
+      "count": 0,
+      "owners": [],
+      "links_valid": true
+    },
+    {
+      "priority": 4,
+      "address": 536871476,
+      "count": 1,
+      "owners": [
+        536877920
+      ],
+      "links_valid": true
+    }
+  ],
+  "delayed_lists": [
+    {
+      "address": 536871592,
+      "count": 2,
+      "owners": [
+        536878128,
+        536878024
+      ],
+      "links_valid": true
+    },
+    {
+      "address": 536871612,
+      "count": 0,
+      "owners": [],
+      "links_valid": true
+    }
+  ],
+  "suspended_list": {
+    "address": 536871276,
+    "count": 1,
+    "owners": [
+      536878336
+    ],
+    "links_valid": true
+  },
+  "pending_ready_list": {
+    "address": 536871564,
+    "count": 0,
+    "owners": [],
+    "links_valid": true
+  },
+  "tasks": [
+    {
+      "name": "event",
+      "TCB": 536877920,
+      "priority": 4,
+      "state_container": 536871476,
+      "last_delay_value": 56,
+      "saved_stack": 536878900,
+      "stack_reserved_bytes": 704,
+      "stack_free_min_bytes": 356,
+      "is_current_running": false,
+      "saved_frame_note": "saved frame represents paused task",
+      "notification_state": 1,
+      "saved_EXC_RETURN": 4294967293,
+      "saved_PC": 134241480
+    },
+    {
+      "name": "sensor",
+      "TCB": 536878024,
+      "priority": 3,
+      "state_container": 536871592,
+      "last_delay_value": 22661,
+      "saved_stack": 536877620,
+      "stack_reserved_bytes": 896,
+      "stack_free_min_bytes": 424,
+      "is_current_running": false,
+      "saved_frame_note": "saved frame represents paused task",
+      "notification_state": 0,
+      "saved_EXC_RETURN": 4294967293,
+      "saved_PC": 134241480
+    },
+    {
+      "name": "cmd",
+      "TCB": 536878128,
+      "priority": 2,
+      "state_container": 536871592,
+      "last_delay_value": 22656,
+      "saved_stack": 536876644,
+      "stack_reserved_bytes": 1280,
+      "stack_free_min_bytes": 648,
+      "is_current_running": false,
+      "saved_frame_note": "saved frame represents paused task",
+      "notification_state": 1,
+      "saved_EXC_RETURN": 4294967293,
+      "saved_PC": 134241480
+    },
+    {
+      "name": "storage",
+      "TCB": 536878232,
+      "priority": 1,
+      "state_container": 536871416,
+      "last_delay_value": 22655,
+      "saved_stack": 536875356,
+      "stack_reserved_bytes": 896,
+      "stack_free_min_bytes": 288,
+      "is_current_running": true,
+      "saved_frame_note": "TCB frame is stale for running task; do not infer its current PC/EXC_RETURN from reused memory",
+      "notification_state": 0
+    },
+    {
+      "name": "uart_tx",
+      "TCB": 536878336,
+      "priority": 1,
+      "state_container": 536871276,
+      "last_delay_value": 22335,
+      "saved_stack": 536874484,
+      "stack_reserved_bytes": 512,
+      "stack_free_min_bytes": 144,
+      "is_current_running": false,
+      "saved_frame_note": "saved frame represents paused task",
+      "notification_state": 1,
+      "saved_EXC_RETURN": 4294967293,
+      "saved_PC": 134241480
+    },
+    {
+      "name": "IDLE",
+      "TCB": 536878440,
+      "priority": 0,
+      "state_container": 536871396,
+      "last_delay_value": 0,
+      "saved_stack": 536874252,
+      "stack_reserved_bytes": 384,
+      "stack_free_min_bytes": 304,
+      "is_current_running": false,
+      "saved_frame_note": "saved frame represents paused task",
+      "notification_state": 0,
+      "saved_EXC_RETURN": 4294967293,
+      "saved_PC": 134224728
+    }
+  ],
+  "counts_from_live_recorder": {
+    "imu": 1126,
+    "ntc": 23,
+    "lid": 0,
+    "command": 1,
+    "storage": 2,
+    "event": 0,
+    "uart_tx": 25,
+    "loop_work": 0,
+    "loop_period": 0
+  },
+  "scheduler_suspended": 0,
+  "critical_nesting": 1,
+  "tx_pending": 0,
+  "tx_drops": 0,
+  "phase_start_us": 503725,
+  "phase_end_us": 60503725,
+  "mask_limit": "PRIMASK not in GDB g packet. r7=1 is prior PRIMASK as used by compiled storage_task; current mask not separately captured. ulCriticalNesting=1 in Thread/storage is suspicious but does not locate the originating instruction. All optional MMIO dumps are zero and unusable for NVIC enable claims.",
+  "invariant": "FAIL: event priority4 Ready since delay tick56 while numeric highest-ready cache is1 at tick22655. Lists are structurally consistent.",
+  "causality_limit": "Confirms stale numeric priority bookkeeping, not its instruction-level origin; software-bitmap backend is a mitigation candidate with independent Ready-list assertions, and needs actual Wokwi validation."
+}

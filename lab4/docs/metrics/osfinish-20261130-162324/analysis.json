@@ -1,0 +1,1208 @@
+{
+  "capture": "20261130-162324",
+  "domain": "Wokwi",
+  "source_zip_sha256": "a66fcb51b544570602e1468c9b72719795e17088d3be92f1abab8ecf5b30db13",
+  "identities": {
+    "freertos-stack-unchecked": {
+      "build": true,
+      "bin": true,
+      "hex": true,
+      "elf": true,
+      "scenario": true,
+      "diagram": true,
+      "cli_exit": true
+    },
+    "freertos-tick100-s3": {
+      "build": true,
+      "bin": true,
+      "hex": true,
+      "elf": true,
+      "scenario": true,
+      "diagram": true,
+      "cli_exit": true
+    }
+  },
+  "stack_unchecked": {
+    "status": "PASS",
+    "guard_changed_words": 131,
+    "hook_disabled": true,
+    "physical_uart_confirmed": true,
+    "scope": "Isolated undersized-stack experiment; no claim that unchecked overflow is safe."
+  },
+  "tick100": {
+    "storage_status": "PASS",
+    "kernel_tick_hz": 100,
+    "console_input_protocol": "ascii-20ms-between-bytes",
+    "complete_s3_reports": 2,
+    "report": {
+      "header": "REPORT build=src-c5144e7834c1 scenario=S3 window_us=60013277 imu_period_us=20000",
+      "stats": {
+        "imu": {
+          "n": 2966,
+          "min_us": 6115,
+          "avg_us": 6890,
+          "max_us": 13651
+        },
+        "ntc": {
+          "n": 61,
+          "min_us": 1301,
+          "avg_us": 1380,
+          "max_us": 1919
+        },
+        "lid": {
+          "n": 5976,
+          "min_us": 104,
+          "avg_us": 147,
+          "max_us": 1392
+        },
+        "command": {
+          "n": 707,
+          "min_us": 67,
+          "avg_us": 6643,
+          "max_us": 283945
+        },
+        "storage": {
+          "n": 35,
+          "min_us": 677927,
+          "avg_us": 711460,
+          "max_us": 791081
+        },
+        "event": {
+          "n": 35,
+          "min_us": 2027,
+          "avg_us": 5141,
+          "max_us": 13084
+        },
+        "uart_tx": {
+          "n": 806,
+          "min_us": 481,
+          "avg_us": 19161,
+          "max_us": 34282
+        },
+        "loop_work": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "loop_period": {
+          "n": 0,
+          "min_us": 0,
+          "avg_us": 0,
+          "max_us": 0
+        },
+        "probe_latency": {
+          "n": 35,
+          "min_us": 237,
+          "avg_us": 1165,
+          "max_us": 7735
+        },
+        "command_latency": {
+          "n": 675,
+          "min_us": 14195,
+          "avg_us": 289200,
+          "max_us": 1524431
+        }
+      },
+      "jitter": {
+        "imu": {
+          "n": 2965,
+          "min_us": -6806,
+          "max_us": 20013,
+          "avg_abs_us": 351,
+          "missed": 35
+        },
+        "ntc": {
+          "n": 60,
+          "min_us": -24938,
+          "max_us": 14968,
+          "avg_abs_us": 6911,
+          "missed": 0
+        }
+      },
+      "hist": {
+        "imu": [
+          2602,
+          278,
+          32,
+          50,
+          3,
+          0
+        ],
+        "ntc": [
+          24,
+          0,
+          0,
+          35,
+          1,
+          0
+        ]
+      },
+      "lines": [
+        "REPORT build=src-c5144e7834c1 scenario=S3 window_us=60013277 imu_period_us=20000",
+        "STAT name=imu n=2966 min_us=6115 avg_us=6890 max_us=13651",
+        "STAT name=ntc n=61 min_us=1301 avg_us=1380 max_us=1919",
+        "STAT name=lid n=5976 min_us=104 avg_us=147 max_us=1392",
+        "STAT name=command n=707 min_us=67 avg_us=6643 max_us=283945",
+        "STAT name=storage n=35 min_us=677927 avg_us=711460 max_us=791081",
+        "STAT name=event n=35 min_us=2027 avg_us=5141 max_us=13084",
+        "STAT name=uart_tx n=806 min_us=481 avg_us=19161 max_us=34282",
+        "STAT name=loop_work n=0 min_us=0 avg_us=0 max_us=0",
+        "STAT name=loop_period n=0 min_us=0 avg_us=0 max_us=0",
+        "STAT name=probe_latency n=35 min_us=237 avg_us=1165 max_us=7735",
+        "STAT name=command_latency n=675 min_us=14195 avg_us=289200 max_us=1524431",
+        "JITTER name=imu n=2965 min_us=-6806 max_us=20013 avg_abs_us=351 missed=35",
+        "HIST name=imu 2602 278 32 50 3 0",
+        "JITTER name=ntc n=60 min_us=-24938 max_us=14968 avg_abs_us=6911 missed=0",
+        "HIST name=ntc 24 0 0 35 1 0",
+        "LOAD busy_us=36781268 window_us=60013277 permille=612",
+        "MEM stack_used=408 heap_attempts=0 heap_used=0 stack_reserved=768 rx_bytes=9685 journal_bytes=776 snapshot_bytes=804",
+        "COUNTS commands=675 rx_dropped=5009 rx_ore=0 probes=35 event_dropped=0 sensor_errors=0 oversized_commands=0 saves=35",
+        "STARTUP first_imu_us=181806 first_ntc_us=183046",
+        "END_REPORT"
+      ],
+      "load": {
+        "busy_us": 36781268,
+        "window_us": 60013277,
+        "permille": 612
+      },
+      "mem": {
+        "stack_used": 408,
+        "heap_attempts": 0,
+        "heap_used": 0,
+        "stack_reserved": 768,
+        "rx_bytes": 9685,
+        "journal_bytes": 776,
+        "snapshot_bytes": 804
+      },
+      "counts": {
+        "commands": 675,
+        "rx_dropped": 5009,
+        "rx_ore": 0,
+        "probes": 35,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 35
+      },
+      "startup": {
+        "first_imu_us": 181806,
+        "first_ntc_us": 183046
+      },
+      "build": "src-c5144e7834c1",
+      "scenario": "S3",
+      "window_us": "60013277",
+      "imu_period_us": "20000"
+    },
+    "save_pairs": [
+      {
+        "t_us": 1425625,
+        "duration_us": 791081,
+        "status": "OK",
+        "generation": 1,
+        "gpio_start_us": 1430271.0,
+        "gpio_duration_us": 791042.0,
+        "software_minus_gpio_us": 39.0
+      },
+      {
+        "t_us": 2919402,
+        "duration_us": 717017,
+        "status": "OK",
+        "generation": 2,
+        "gpio_start_us": 2924016.75,
+        "gpio_duration_us": 716979.5,
+        "software_minus_gpio_us": 37.5
+      },
+      {
+        "t_us": 4425624,
+        "duration_us": 700807,
+        "status": "OK",
+        "generation": 3,
+        "gpio_start_us": 4430207.5,
+        "gpio_duration_us": 700769.75,
+        "software_minus_gpio_us": 37.25
+      },
+      {
+        "t_us": 5919383,
+        "duration_us": 696044,
+        "status": "OK",
+        "generation": 4,
+        "gpio_start_us": 5923935.0,
+        "gpio_duration_us": 696008.0,
+        "software_minus_gpio_us": 36.0
+      },
+      {
+        "t_us": 7424641,
+        "duration_us": 718228,
+        "status": "OK",
+        "generation": 5,
+        "gpio_start_us": 7429161.75,
+        "gpio_duration_us": 718190.75,
+        "software_minus_gpio_us": 37.25
+      },
+      {
+        "t_us": 8918436,
+        "duration_us": 714432,
+        "status": "OK",
+        "generation": 6,
+        "gpio_start_us": 8922925.75,
+        "gpio_duration_us": 714395.0,
+        "software_minus_gpio_us": 37.0
+      },
+      {
+        "t_us": 10424639,
+        "duration_us": 700830,
+        "status": "OK",
+        "generation": 7,
+        "gpio_start_us": 10429097.5,
+        "gpio_duration_us": 700793.5,
+        "software_minus_gpio_us": 36.5
+      },
+      {
+        "t_us": 11918512,
+        "duration_us": 714393,
+        "status": "OK",
+        "generation": 8,
+        "gpio_start_us": 11922938.5,
+        "gpio_duration_us": 714357.0,
+        "software_minus_gpio_us": 36.0
+      },
+      {
+        "t_us": 13424641,
+        "duration_us": 700861,
+        "status": "OK",
+        "generation": 9,
+        "gpio_start_us": 13429036.5,
+        "gpio_duration_us": 700824.25,
+        "software_minus_gpio_us": 36.75
+      },
+      {
+        "t_us": 14918514,
+        "duration_us": 696990,
+        "status": "OK",
+        "generation": 10,
+        "gpio_start_us": 14922878.0,
+        "gpio_duration_us": 696953.75,
+        "software_minus_gpio_us": 36.25
+      },
+      {
+        "t_us": 16424638,
+        "duration_us": 720862,
+        "status": "OK",
+        "generation": 11,
+        "gpio_start_us": 16428971.25,
+        "gpio_duration_us": 720825.5,
+        "software_minus_gpio_us": 36.5
+      },
+      {
+        "t_us": 17918558,
+        "duration_us": 714385,
+        "status": "OK",
+        "generation": 12,
+        "gpio_start_us": 17922859.75,
+        "gpio_duration_us": 714348.75,
+        "software_minus_gpio_us": 36.25
+      },
+      {
+        "t_us": 19424647,
+        "duration_us": 699449,
+        "status": "OK",
+        "generation": 13,
+        "gpio_start_us": 19428917.25,
+        "gpio_duration_us": 699413.25,
+        "software_minus_gpio_us": 35.75
+      },
+      {
+        "t_us": 20919541,
+        "duration_us": 677927,
+        "status": "OK",
+        "generation": 14,
+        "gpio_start_us": 20923780.5,
+        "gpio_duration_us": 677891.0,
+        "software_minus_gpio_us": 36.0
+      },
+      {
+        "t_us": 22410195,
+        "duration_us": 715748,
+        "status": "OK",
+        "generation": 15,
+        "gpio_start_us": 22414403.5,
+        "gpio_duration_us": 715711.0,
+        "software_minus_gpio_us": 37.0
+      },
+      {
+        "t_us": 23921562,
+        "duration_us": 714418,
+        "status": "OK",
+        "generation": 16,
+        "gpio_start_us": 23925738.5,
+        "gpio_duration_us": 714381.75,
+        "software_minus_gpio_us": 36.25
+      },
+      {
+        "t_us": 25411192,
+        "duration_us": 717331,
+        "status": "OK",
+        "generation": 17,
+        "gpio_start_us": 25415338.0,
+        "gpio_duration_us": 717294.5,
+        "software_minus_gpio_us": 36.5
+      },
+      {
+        "t_us": 26921540,
+        "duration_us": 697003,
+        "status": "OK",
+        "generation": 18,
+        "gpio_start_us": 26925654.5,
+        "gpio_duration_us": 696966.75,
+        "software_minus_gpio_us": 36.25
+      },
+      {
+        "t_us": 28411200,
+        "duration_us": 734746,
+        "status": "OK",
+        "generation": 19,
+        "gpio_start_us": 28415283.0,
+        "gpio_duration_us": 734709.25,
+        "software_minus_gpio_us": 36.75
+      },
+      {
+        "t_us": 29921565,
+        "duration_us": 714600,
+        "status": "OK",
+        "generation": 20,
+        "gpio_start_us": 29925616.75,
+        "gpio_duration_us": 714563.5,
+        "software_minus_gpio_us": 36.5
+      },
+      {
+        "t_us": 31411197,
+        "duration_us": 716006,
+        "status": "OK",
+        "generation": 21,
+        "gpio_start_us": 31415217.5,
+        "gpio_duration_us": 715969.25,
+        "software_minus_gpio_us": 36.75
+      },
+      {
+        "t_us": 32922560,
+        "duration_us": 696982,
+        "status": "OK",
+        "generation": 22,
+        "gpio_start_us": 32926549.0,
+        "gpio_duration_us": 696946.25,
+        "software_minus_gpio_us": 35.75
+      },
+      {
+        "t_us": 34412198,
+        "duration_us": 715784,
+        "status": "OK",
+        "generation": 23,
+        "gpio_start_us": 34416156.25,
+        "gpio_duration_us": 715747.75,
+        "software_minus_gpio_us": 36.25
+      },
+      {
+        "t_us": 35923563,
+        "duration_us": 714636,
+        "status": "OK",
+        "generation": 24,
+        "gpio_start_us": 35927490.25,
+        "gpio_duration_us": 714598.5,
+        "software_minus_gpio_us": 37.5
+      },
+      {
+        "t_us": 37409645,
+        "duration_us": 718341,
+        "status": "OK",
+        "generation": 25,
+        "gpio_start_us": 37413541.0,
+        "gpio_duration_us": 718303.75,
+        "software_minus_gpio_us": 37.25
+      },
+      {
+        "t_us": 38923554,
+        "duration_us": 694611,
+        "status": "OK",
+        "generation": 26,
+        "gpio_start_us": 38927418.75,
+        "gpio_duration_us": 694574.5,
+        "software_minus_gpio_us": 36.5
+      },
+      {
+        "t_us": 40409651,
+        "duration_us": 700849,
+        "status": "OK",
+        "generation": 27,
+        "gpio_start_us": 40413484.0,
+        "gpio_duration_us": 700813.5,
+        "software_minus_gpio_us": 35.5
+      },
+      {
+        "t_us": 41923572,
+        "duration_us": 714589,
+        "status": "OK",
+        "generation": 28,
+        "gpio_start_us": 41927374.25,
+        "gpio_duration_us": 714551.75,
+        "software_minus_gpio_us": 37.25
+      },
+      {
+        "t_us": 43409647,
+        "duration_us": 701957,
+        "status": "OK",
+        "generation": 29,
+        "gpio_start_us": 43413417.75,
+        "gpio_duration_us": 701920.75,
+        "software_minus_gpio_us": 36.25
+      },
+      {
+        "t_us": 44924595,
+        "duration_us": 714603,
+        "status": "OK",
+        "generation": 30,
+        "gpio_start_us": 44928334.25,
+        "gpio_duration_us": 714566.25,
+        "software_minus_gpio_us": 36.75
+      },
+      {
+        "t_us": 46410648,
+        "duration_us": 702025,
+        "status": "OK",
+        "generation": 31,
+        "gpio_start_us": 46414356.75,
+        "gpio_duration_us": 701988.5,
+        "software_minus_gpio_us": 36.5
+      },
+      {
+        "t_us": 47925596,
+        "duration_us": 714648,
+        "status": "OK",
+        "generation": 32,
+        "gpio_start_us": 47929273.25,
+        "gpio_duration_us": 714610.75,
+        "software_minus_gpio_us": 37.25
+      },
+      {
+        "t_us": 49411648,
+        "duration_us": 720932,
+        "status": "OK",
+        "generation": 33,
+        "gpio_start_us": 49415294.0,
+        "gpio_duration_us": 720895.25,
+        "software_minus_gpio_us": 36.75
+      },
+      {
+        "t_us": 50925589,
+        "duration_us": 696956,
+        "status": "OK",
+        "generation": 34,
+        "gpio_start_us": 50929203.0,
+        "gpio_duration_us": 696920.0,
+        "software_minus_gpio_us": 36.0
+      },
+      {
+        "t_us": 52411648,
+        "duration_us": 721030,
+        "status": "OK",
+        "generation": 35,
+        "gpio_start_us": 52415231.5,
+        "gpio_duration_us": 720993.25,
+        "software_minus_gpio_us": 36.75
+      }
+    ],
+    "physical_probe_pairs": [
+      {
+        "event_vcd_us": 1438671.0,
+        "reaction_vcd_us": 1442603.0250000001,
+        "gpio_latency_us": 3932.0250000001397,
+        "t_us": 1437803,
+        "event_us": 1434091,
+        "latency_us": 3712,
+        "gpio_minus_software_us": 220.0250000001397
+      },
+      {
+        "event_vcd_us": 2987058.0,
+        "reaction_vcd_us": 2987346.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 2982733,
+        "event_us": 2982496,
+        "latency_us": 237,
+        "gpio_minus_software_us": 51.5
+      },
+      {
+        "event_vcd_us": 4485749.0,
+        "reaction_vcd_us": 4486259.025,
+        "gpio_latency_us": 510.02500000037253,
+        "t_us": 4481610,
+        "event_us": 4481241,
+        "latency_us": 369,
+        "gpio_minus_software_us": 141.02500000037253
+      },
+      {
+        "event_vcd_us": 5991124.0,
+        "reaction_vcd_us": 5991900.75,
+        "gpio_latency_us": 776.75,
+        "t_us": 5987286,
+        "event_us": 5986639,
+        "latency_us": 647,
+        "gpio_minus_software_us": 129.75
+      },
+      {
+        "event_vcd_us": 7468863.0,
+        "reaction_vcd_us": 7469346.275,
+        "gpio_latency_us": 483.27500000037253,
+        "t_us": 7464759,
+        "event_us": 7464393,
+        "latency_us": 366,
+        "gpio_minus_software_us": 117.27500000037253
+      },
+      {
+        "event_vcd_us": 9008234.0,
+        "reaction_vcd_us": 9008583.5,
+        "gpio_latency_us": 349.5,
+        "t_us": 9004096,
+        "event_us": 9003797,
+        "latency_us": 299,
+        "gpio_minus_software_us": 50.5
+      },
+      {
+        "event_vcd_us": 10441249.0,
+        "reaction_vcd_us": 10442967.425,
+        "gpio_latency_us": 1718.425000000745,
+        "t_us": 10438443,
+        "event_us": 10436944,
+        "latency_us": 1499,
+        "gpio_minus_software_us": 219.42500000074506
+      },
+      {
+        "event_vcd_us": 11991452.0,
+        "reaction_vcd_us": 11992084.425,
+        "gpio_latency_us": 632.4250000007451,
+        "t_us": 11987592,
+        "event_us": 11987086,
+        "latency_us": 506,
+        "gpio_minus_software_us": 126.42500000074506
+      },
+      {
+        "event_vcd_us": 13437987.0,
+        "reaction_vcd_us": 13441073.25,
+        "gpio_latency_us": 3086.25,
+        "t_us": 13436678,
+        "event_us": 13433668,
+        "latency_us": 3010,
+        "gpio_minus_software_us": 76.25
+      },
+      {
+        "event_vcd_us": 14966790.0,
+        "reaction_vcd_us": 14967078.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 14962715,
+        "event_us": 14962477,
+        "latency_us": 238,
+        "gpio_minus_software_us": 50.5
+      },
+      {
+        "event_vcd_us": 16503821.0,
+        "reaction_vcd_us": 16504109.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 16499778,
+        "event_us": 16499540,
+        "latency_us": 238,
+        "gpio_minus_software_us": 50.5
+      },
+      {
+        "event_vcd_us": 17974164.0,
+        "reaction_vcd_us": 17974818.825,
+        "gpio_latency_us": 654.8249999992549,
+        "t_us": 17970451,
+        "event_us": 17969945,
+        "latency_us": 506,
+        "gpio_minus_software_us": 148.82499999925494
+      },
+      {
+        "event_vcd_us": 19477959.0,
+        "reaction_vcd_us": 19478648.275000002,
+        "gpio_latency_us": 689.2750000022352,
+        "t_us": 19474312,
+        "event_us": 19473805,
+        "latency_us": 507,
+        "gpio_minus_software_us": 182.27500000223517
+      },
+      {
+        "event_vcd_us": 20932630.0,
+        "reaction_vcd_us": 20935759.675,
+        "gpio_latency_us": 3129.675000000745,
+        "t_us": 20931454,
+        "event_us": 20928523,
+        "latency_us": 2931,
+        "gpio_minus_software_us": 198.67500000074506
+      },
+      {
+        "event_vcd_us": 22462625.0,
+        "reaction_vcd_us": 22462913.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 22458706,
+        "event_us": 22458469,
+        "latency_us": 237,
+        "gpio_minus_software_us": 51.5
+      },
+      {
+        "event_vcd_us": 24013952.0,
+        "reaction_vcd_us": 24014731.95,
+        "gpio_latency_us": 779.9499999992549,
+        "t_us": 24010490,
+        "event_us": 24009865,
+        "latency_us": 625,
+        "gpio_minus_software_us": 154.94999999925494
+      },
+      {
+        "event_vcd_us": 25435759.0,
+        "reaction_vcd_us": 25437871.85,
+        "gpio_latency_us": 2112.85000000149,
+        "t_us": 25433662,
+        "event_us": 25431680,
+        "latency_us": 1982,
+        "gpio_minus_software_us": 130.85000000149012
+      },
+      {
+        "event_vcd_us": 26996578.0,
+        "reaction_vcd_us": 27004462.0,
+        "gpio_latency_us": 7884.0,
+        "t_us": 27000349,
+        "event_us": 26992614,
+        "latency_us": 7735,
+        "gpio_minus_software_us": 149.0
+      },
+      {
+        "event_vcd_us": 28442057.0,
+        "reaction_vcd_us": 28442423.0,
+        "gpio_latency_us": 366.0,
+        "t_us": 28438340,
+        "event_us": 28438028,
+        "latency_us": 312,
+        "gpio_minus_software_us": 54.0
+      },
+      {
+        "event_vcd_us": 29949020.0,
+        "reaction_vcd_us": 29949986.425,
+        "gpio_latency_us": 966.4250000007451,
+        "t_us": 29945868,
+        "event_us": 29945028,
+        "latency_us": 840,
+        "gpio_minus_software_us": 126.42500000074506
+      },
+      {
+        "event_vcd_us": 31477247.0,
+        "reaction_vcd_us": 31477535.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 31473516,
+        "event_us": 31473278,
+        "latency_us": 238,
+        "gpio_minus_software_us": 50.5
+      },
+      {
+        "event_vcd_us": 32948726.0,
+        "reaction_vcd_us": 32949841.0,
+        "gpio_latency_us": 1115.0,
+        "t_us": 32945698,
+        "event_us": 32944787,
+        "latency_us": 911,
+        "gpio_minus_software_us": 204.0
+      },
+      {
+        "event_vcd_us": 34422673.025,
+        "reaction_vcd_us": 34428504.675,
+        "gpio_latency_us": 5831.64999999851,
+        "t_us": 34424392,
+        "event_us": 34418774,
+        "latency_us": 5618,
+        "gpio_minus_software_us": 213.64999999850988
+      },
+      {
+        "event_vcd_us": 35988364.0,
+        "reaction_vcd_us": 35988652.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 35984727,
+        "event_us": 35984489,
+        "latency_us": 238,
+        "gpio_minus_software_us": 50.5
+      },
+      {
+        "event_vcd_us": 37434671.0,
+        "reaction_vcd_us": 37435627.925000004,
+        "gpio_latency_us": 956.9250000044703,
+        "t_us": 37431578,
+        "event_us": 37430826,
+        "latency_us": 752,
+        "gpio_minus_software_us": 204.92500000447035
+      },
+      {
+        "event_vcd_us": 38971022.0,
+        "reaction_vcd_us": 38971310.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 38967447,
+        "event_us": 38967210,
+        "latency_us": 237,
+        "gpio_minus_software_us": 51.5
+      },
+      {
+        "event_vcd_us": 40433585.0,
+        "reaction_vcd_us": 40434658.175000004,
+        "gpio_latency_us": 1073.1750000044703,
+        "t_us": 40430758,
+        "event_us": 40429852,
+        "latency_us": 906,
+        "gpio_minus_software_us": 167.17500000447035
+      },
+      {
+        "event_vcd_us": 42022080.0,
+        "reaction_vcd_us": 42022595.925000004,
+        "gpio_latency_us": 515.9250000044703,
+        "t_us": 42018729,
+        "event_us": 42018364,
+        "latency_us": 365,
+        "gpio_minus_software_us": 150.92500000447035
+      },
+      {
+        "event_vcd_us": 43474699.0,
+        "reaction_vcd_us": 43475329.175000004,
+        "gpio_latency_us": 630.1750000044703,
+        "t_us": 43471492,
+        "event_us": 43470987,
+        "latency_us": 505,
+        "gpio_minus_software_us": 125.17500000447035
+      },
+      {
+        "event_vcd_us": 44979554.0,
+        "reaction_vcd_us": 44980202.675000004,
+        "gpio_latency_us": 648.6750000044703,
+        "t_us": 44976397,
+        "event_us": 44975891,
+        "latency_us": 506,
+        "gpio_minus_software_us": 142.67500000447035
+      },
+      {
+        "event_vcd_us": 46423877.0,
+        "reaction_vcd_us": 46426531.925000004,
+        "gpio_latency_us": 2654.9250000044703,
+        "t_us": 46422757,
+        "event_us": 46420268,
+        "latency_us": 2489,
+        "gpio_minus_software_us": 165.92500000447035
+      },
+      {
+        "event_vcd_us": 47961036.0,
+        "reaction_vcd_us": 47961324.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 47957648,
+        "event_us": 47957411,
+        "latency_us": 237,
+        "gpio_minus_software_us": 51.5
+      },
+      {
+        "event_vcd_us": 49482243.0,
+        "reaction_vcd_us": 49482531.5,
+        "gpio_latency_us": 288.5,
+        "t_us": 49478887,
+        "event_us": 49478650,
+        "latency_us": 237,
+        "gpio_minus_software_us": 51.5
+      },
+      {
+        "event_vcd_us": 50957386.0,
+        "reaction_vcd_us": 50957829.0,
+        "gpio_latency_us": 443.0,
+        "t_us": 50954215,
+        "event_us": 50953823,
+        "latency_us": 392,
+        "gpio_minus_software_us": 51.0
+      },
+      {
+        "event_vcd_us": 52473965.0,
+        "reaction_vcd_us": 52474449.025,
+        "gpio_latency_us": 484.0249999985099,
+        "t_us": 52470800,
+        "event_us": 52470433,
+        "latency_us": 367,
+        "gpio_minus_software_us": 117.02499999850988
+      }
+    ],
+    "physical_probe_us": {
+      "n": 35,
+      "min": 288.5,
+      "median": 632.4250000007451,
+      "avg": 1286.3328571437125,
+      "max": 7884.0
+    },
+    "gpio_minus_software_us": {
+      "n": 35,
+      "min": 50.5,
+      "median": 126.42500000074506,
+      "avg": 120.79000000085549,
+      "max": 220.0250000001397
+    },
+    "save_software_minus_gpio_us": {
+      "n": 35,
+      "min": 35.5,
+      "median": 36.5,
+      "avg": 36.635714285714286,
+      "max": 39.0
+    },
+    "flood_startup_marker": "SOURCE_V5_READY",
+    "flood_physical_workload_bytes": 9800,
+    "flood_matches_35_x_40_status_lines": true,
+    "flood_bursts": [
+      {
+        "start_vcd_us": 1430300.0,
+        "end_vcd_us": 1454518.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 2924100.0,
+        "end_vcd_us": 2948318.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 4430300.0,
+        "end_vcd_us": 4454518.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 5924000.0,
+        "end_vcd_us": 5948218.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 7429200.0,
+        "end_vcd_us": 7453418.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 8923000.0,
+        "end_vcd_us": 8947218.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 10429100.0,
+        "end_vcd_us": 10453318.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 11923000.0,
+        "end_vcd_us": 11947218.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 13429100.0,
+        "end_vcd_us": 13453318.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 14922900.0,
+        "end_vcd_us": 14947118.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 16429000.0,
+        "end_vcd_us": 16453218.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 17922900.0,
+        "end_vcd_us": 17947118.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 19429000.0,
+        "end_vcd_us": 19453218.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 20923800.0,
+        "end_vcd_us": 20948018.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 22414500.0,
+        "end_vcd_us": 22438718.025000002,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 23925800.0,
+        "end_vcd_us": 23950018.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 25415400.0,
+        "end_vcd_us": 25439618.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 26925700.0,
+        "end_vcd_us": 26949918.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 28415300.0,
+        "end_vcd_us": 28439518.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 29925700.0,
+        "end_vcd_us": 29949918.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 31415300.0,
+        "end_vcd_us": 31439518.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 32926600.0,
+        "end_vcd_us": 32950818.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 34416200.0,
+        "end_vcd_us": 34440418.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 35927500.0,
+        "end_vcd_us": 35951718.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 37413600.0,
+        "end_vcd_us": 37437818.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 38927500.0,
+        "end_vcd_us": 38951718.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 40413500.0,
+        "end_vcd_us": 40437718.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 41927400.0,
+        "end_vcd_us": 41951618.025,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 43413500.0,
+        "end_vcd_us": 43437718.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 44928400.0,
+        "end_vcd_us": 44952618.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 46414400.0,
+        "end_vcd_us": 46438618.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 47929300.0,
+        "end_vcd_us": 47953518.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 49415300.0,
+        "end_vcd_us": 49439518.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 50929300.0,
+        "end_vcd_us": 50953518.0,
+        "bytes": 280
+      },
+      {
+        "start_vcd_us": 52415300.0,
+        "end_vcd_us": 52439518.0,
+        "bytes": 280
+      }
+    ],
+    "task_rows": [
+      "TASK name=cmd priority=2 state=0 runtime_us=3479317 permille=56 stack_reserved_bytes=1216 stack_free_min_bytes=524",
+      "TASK name=uart_tx priority=1 state=1 runtime_us=641723 permille=10 stack_reserved_bytes=320 stack_free_min_bytes=136",
+      "TASK name=IDLE priority=0 state=1 runtime_us=26803421 permille=433 stack_reserved_bytes=384 stack_free_min_bytes=304",
+      "TASK name=sensor priority=3 state=2 runtime_us=22036370 permille=356 stack_reserved_bytes=832 stack_free_min_bytes=344",
+      "TASK name=event priority=4 state=2 runtime_us=3300183 permille=53 stack_reserved_bytes=640 stack_free_min_bytes=224",
+      "TASK name=storage priority=1 state=2 runtime_us=5605293 permille=90 stack_reserved_bytes=832 stack_free_min_bytes=272"
+    ],
+    "tick_body_row": "OS_STAT name=tick_body n=6137 min_us=23 avg_us=94 max_us=281",
+    "help_lines": 113
+  },
+  "comparison": {
+    "1000_hz": {
+      "build": "src-09884a344112",
+      "window_us": 60010160,
+      "imu": {
+        "n": 2930,
+        "min_us": 9066,
+        "avg_us": 10879,
+        "max_us": 22083
+      },
+      "imu_jitter": {
+        "n": 2929,
+        "min_us": -8037,
+        "max_us": 24077,
+        "avg_abs_us": 700,
+        "missed": 70
+      },
+      "probe_latency": {
+        "n": 35,
+        "min_us": 184,
+        "avg_us": 1241,
+        "max_us": 8321
+      },
+      "command_latency": {
+        "n": 624,
+        "min_us": 35239,
+        "avg_us": 354355,
+        "max_us": 1638567
+      },
+      "storage": {
+        "n": 35,
+        "min_us": 933421,
+        "avg_us": 1176089,
+        "max_us": 1597012
+      },
+      "load": {
+        "busy_us": 54396906,
+        "window_us": 60010160,
+        "permille": 906
+      },
+      "counts": {
+        "commands": 624,
+        "rx_dropped": 4726,
+        "rx_ore": 0,
+        "probes": 35,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 35
+      }
+    },
+    "100_hz": {
+      "build": "src-c5144e7834c1",
+      "window_us": 60013277,
+      "imu": {
+        "n": 2966,
+        "min_us": 6115,
+        "avg_us": 6890,
+        "max_us": 13651
+      },
+      "imu_jitter": {
+        "n": 2965,
+        "min_us": -6806,
+        "max_us": 20013,
+        "avg_abs_us": 351,
+        "missed": 35
+      },
+      "probe_latency": {
+        "n": 35,
+        "min_us": 237,
+        "avg_us": 1165,
+        "max_us": 7735
+      },
+      "command_latency": {
+        "n": 675,
+        "min_us": 14195,
+        "avg_us": 289200,
+        "max_us": 1524431
+      },
+      "storage": {
+        "n": 35,
+        "min_us": 677927,
+        "avg_us": 711460,
+        "max_us": 791081
+      },
+      "load": {
+        "busy_us": 36781268,
+        "window_us": 60013277,
+        "permille": 612
+      },
+      "counts": {
+        "commands": 675,
+        "rx_dropped": 5009,
+        "rx_ore": 0,
+        "probes": 35,
+        "event_dropped": 0,
+        "sensor_errors": 0,
+        "oversized_commands": 0,
+        "saves": 35
+      }
+    }
+  },
+  "limits": [
+    "100 Hz console setup and post-run command delivery uses paced bytes, unlike the 1000 Hz capture. The 60 s hardware S3 flood is unchanged and physically verified.",
+    "Lower measured instrumented busy load does not prove every difference is caused solely by tick frequency.",
+    "RX losses, missed samples and command latency still fail the original S3 performance targets.",
+    "OS_COUNTS tx_dropped after DONE is for the new S1 phase; it does not measure S3 TX loss.",
+    "GPIO clocks and absolute MCU epochs are not subtracted across captures."
+  ],
+  "offline_s3_validator": {
+    "storage_ok": true,
+    "report_count": 2,
+    "selected_window_us": 60013277,
+    "save_attempts": 35,
+    "save_errors": 0,
+    "last_saved_generation": 35,
+    "verified_generation": 35,
+    "errors": []
+  },
+  "next_run": {
+    "case": "comparefrequency",
+    "jobs": [
+      {
+        "case": "frequency-20",
+        "role": "lab3-control"
+      },
+      {
+        "case": "frequency-20",
+        "role": "freertos"
+      },
+      {
+        "case": "frequency-10",
+        "role": "lab3-control"
+      },
+      {
+        "case": "frequency-10",
+        "role": "freertos"
+      },
+      {
+        "case": "frequency-5",
+        "role": "lab3-control"
+      },
+      {
+        "case": "frequency-5",
+        "role": "freertos"
+      },
+      {
+        "case": "frequency-2",
+        "role": "lab3-control"
+      },
+      {
+        "case": "frequency-2",
+        "role": "freertos"
+      },
+      {
+        "case": "frequency-1",
+        "role": "lab3-control"
+      },
+      {
+        "case": "frequency-1",
+        "role": "freertos"
+      }
+    ],
+    "job_selection_verified_with_powershell": true
+  }
+}

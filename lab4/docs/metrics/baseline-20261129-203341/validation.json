@@ -1,0 +1,63 @@
+{
+  "domain": "Wokwi_ACTUAL_PARTIAL_BASELINE_BATCH",
+  "source_archive": "20261129-203341.zip",
+  "source_archive_sha256": "1f4b1e6c1248cd43a5a1e253c069a1086018ba5e42e64a9ec5a81c77416bc26d",
+  "completed_cases": 3,
+  "failed_case": "freertos-baseline-s2",
+  "unstarted": [
+    "lab3-control-baseline-s3",
+    "freertos-baseline-s3"
+  ],
+  "cases": [
+    {
+      "case": "freertos-baseline-s1",
+      "cli_exit": 0,
+      "wire_payload_agrees_with_serial_ignoring_CRLF_or_final_prefix": true,
+      "complete_reports": 1,
+      "report_windows_us": [
+        60000893
+      ],
+      "FATAL": false,
+      "last_imu_edge_us": 61613721.75,
+      "last_dispatch_edge_us": 61615248.675000004,
+      "source_sha256": "52cad5e4b89b6675a4ec058778b0ed7805c9a2e4fd9357f2a8a53c9eb7b5ecee"
+    },
+    {
+      "case": "freertos-baseline-s2",
+      "cli_exit": 42,
+      "wire_payload_agrees_with_serial_ignoring_CRLF_or_final_prefix": true,
+      "complete_reports": 0,
+      "report_windows_us": [],
+      "FATAL": false,
+      "last_imu_edge_us": 21448126.75,
+      "last_dispatch_edge_us": 89999998.5,
+      "source_sha256": "83ea48bb3bcfe06bbb3bed9208f0f59d3f8361d909b9917740d489cc63c8e12e"
+    },
+    {
+      "case": "lab3-control-baseline-s1",
+      "cli_exit": 0,
+      "wire_payload_agrees_with_serial_ignoring_CRLF_or_final_prefix": true,
+      "complete_reports": 1,
+      "report_windows_us": [
+        60001543
+      ],
+      "FATAL": false,
+      "last_imu_edge_us": 61762445.5,
+      "last_dispatch_edge_us": 61756614.5,
+      "source_sha256": "cd2f9470001e3a4bfe6abb2465a00c30e1172b31e16a1a383d56e9d1183778ad"
+    },
+    {
+      "case": "lab3-control-baseline-s2",
+      "cli_exit": 0,
+      "wire_payload_agrees_with_serial_ignoring_CRLF_or_final_prefix": true,
+      "complete_reports": 1,
+      "report_windows_us": [
+        60000532
+      ],
+      "FATAL": false,
+      "last_imu_edge_us": 61769489.75,
+      "last_dispatch_edge_us": 61776614.75,
+      "source_sha256": "70082a67389f4d02d2dbbeda1562ee5d411f1ff81cd12e237ea1fa30fe2550a9"
+    }
+  ]
+}

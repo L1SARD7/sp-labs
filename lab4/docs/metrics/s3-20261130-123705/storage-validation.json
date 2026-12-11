@@ -1,0 +1,28 @@
+{
+  "domain": "HOST_CAPTURE_VALIDATOR_NOT_MCU",
+  "runner_parse": "PASS",
+  "actual_control": {
+    "storage_ok": true,
+    "save_attempts": 35,
+    "save_errors": 0,
+    "last_saved_generation": 36,
+    "verified_generation": 36,
+    "errors": [],
+    "scope": "Full capture and storage integrity; performance targets are assessed separately"
+  },
+  "actual_rtos": {
+    "storage_ok": false,
+    "save_attempts": 35,
+    "save_errors": 30,
+    "last_saved_generation": 5,
+    "verified_generation": 0,
+    "errors": [
+      "SAVE errors=30",
+      "SAVE generation did not advance",
+      "COUNTS completed saves=35",
+      "verify must match the last nonzero saved generation"
+    ],
+    "scope": "Full capture and storage integrity; performance targets are assessed separately"
+  },
+  "false_pass_regression_rejected": true
+}

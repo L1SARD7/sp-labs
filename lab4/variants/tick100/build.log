@@ -1,0 +1,5 @@
+Memory region         Used Size  Region Size  %age Used
+             RAM:       12200 B        12 KB     99.28%
+           FLASH:       32032 B        32 KB     97.75%
+   text	   data	    bss	    dec	    hex	filename
+  31924	    108	  12096	  44128	   ac60	../variants/tick100/firmware.elf

@@ -1,0 +1,92 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-scl-fault.log",
+    "role": "freertos",
+    "case": "scl-fault",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-scl-fault.log",
+    "role": "freertos",
+    "case": "scl-fault",
+    "line": "OS_COUNTS at_us=4504856 native_total_us=4504245 kernel_tick_hz=1000 irq_us=690037 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-scl-fault.log",
+    "role": "freertos",
+    "case": "scl-fault",
+    "line": "OS_STAT name=tick_body n=4448 min_us=23 avg_us=57 max_us=661"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-scl-fault.log",
+    "role": "freertos",
+    "case": "scl-fault",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-scl-fault.log",
+    "role": "freertos",
+    "case": "scl-fault",
+    "line": "OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-sda-fault.log",
+    "role": "freertos",
+    "case": "sda-fault",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-sda-fault.log",
+    "role": "freertos",
+    "case": "sda-fault",
+    "line": "OS_COUNTS at_us=4522769 native_total_us=4522156 kernel_tick_hz=1000 irq_us=687708 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-sda-fault.log",
+    "role": "freertos",
+    "case": "sda-fault",
+    "line": "OS_STAT name=tick_body n=4463 min_us=23 avg_us=57 max_us=654"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-sda-fault.log",
+    "role": "freertos",
+    "case": "sda-fault",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-sda-fault.log",
+    "role": "freertos",
+    "case": "sda-fault",
+    "line": "OS_STARTUP scheduler_begin_us=271057 first_task_us=277998 bootstrap_us=6941"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-startup-bus.log",
+    "role": "freertos",
+    "case": "startup-bus",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-startup-bus.log",
+    "role": "freertos",
+    "case": "startup-bus",
+    "line": "OS_COUNTS at_us=1309965 native_total_us=1309368 kernel_tick_hz=1000 irq_us=292420 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-startup-bus.log",
+    "role": "freertos",
+    "case": "startup-bus",
+    "line": "OS_STAT name=tick_body n=1280 min_us=23 avg_us=69 max_us=614"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-startup-bus.log",
+    "role": "freertos",
+    "case": "startup-bus",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/faults-20261130-152127/raw/freertos-startup-bus.log",
+    "role": "freertos",
+    "case": "startup-bus",
+    "line": "OS_STARTUP scheduler_begin_us=258120 first_task_us=265084 bootstrap_us=6964"
+  }
+]

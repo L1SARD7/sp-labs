@@ -1,0 +1,413 @@
+{
+  "domain": "Wokwi",
+  "build_id": "src-4878351b6358",
+  "normal_image_sha256": "deabaf75a744045db8071d5963d0a273dedcd6a125ec480e7c1f7c1bc42e6d91",
+  "cli": "0.29.1 (0aa185144b92)",
+  "simulation_api": "1.0.0-20261126-gb061761c",
+  "run": "20261130-111026",
+  "cases": {
+    "smoke": {
+      "validation": "PASS",
+      "image_scenario_diagram_identity": "MATCH",
+      "commands_received": [
+        "auto off",
+        "period 20",
+        "status",
+        "save",
+        "verify",
+        "os bench",
+        "tasks",
+        "stats"
+      ],
+      "report": {
+        "header": "REPORT build=src-4878351b6358 scenario=S1 window_us=3644819 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 182,
+            "min_us": 9024,
+            "avg_us": 9531,
+            "max_us": 19274
+          },
+          "ntc": {
+            "n": 4,
+            "min_us": 1953,
+            "avg_us": 1966,
+            "max_us": 1973
+          },
+          "lid": {
+            "n": 1840,
+            "min_us": 97,
+            "avg_us": 120,
+            "max_us": 513
+          },
+          "command": {
+            "n": 7,
+            "min_us": 21969,
+            "avg_us": 121425,
+            "max_us": 362844
+          },
+          "storage": {
+            "n": 1,
+            "min_us": 586039,
+            "avg_us": 586039,
+            "max_us": 586039
+          },
+          "event": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "uart_tx": {
+            "n": 88,
+            "min_us": 418,
+            "avg_us": 7508,
+            "max_us": 37953
+          },
+          "loop_work": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "command_latency": {
+            "n": 8,
+            "min_us": 12582,
+            "avg_us": 29156,
+            "max_us": 59950
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 160,
+            "min_us": -843,
+            "max_us": 1196,
+            "avg_abs_us": 92,
+            "missed": 0
+          },
+          "ntc": {
+            "n": 3,
+            "min_us": 6,
+            "max_us": 420,
+            "avg_abs_us": 151,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            124,
+            34,
+            2,
+            0,
+            0,
+            0
+          ],
+          "ntc": [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 3072142,
+          "window_us": 3644819,
+          "permille": 842
+        },
+        "mem": {
+          "stack_used": 408,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 768,
+          "rx_bytes": 59,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 8,
+          "rx_dropped": 0,
+          "rx_ore": 0,
+          "probes": 0,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 1
+        },
+        "startup": {
+          "first_imu_us": 181806,
+          "first_ntc_us": 183046
+        },
+        "build": "src-4878351b6358",
+        "scenario": "S1",
+        "window_us": "3644819",
+        "imu_period_us": "20000"
+      },
+      "task_stack_min_free_bytes": {
+        "cmd": 532,
+        "uart_tx": 136,
+        "IDLE": 304,
+        "event": 272,
+        "sensor": 344,
+        "storage": 256
+      },
+      "rx_wire_byte_count": 59,
+      "rx_wire_matches_expected": true,
+      "tx_dropped": 0,
+      "saves": [
+        {
+          "t_us": "1065524",
+          "status": "OK",
+          "generation": "1",
+          "start_us": 1070176.75,
+          "end_us": 1656182.5,
+          "duration_difference_us": 33.25,
+          "software_duration_us": 586039,
+          "gpio_duration_us": 586005.75
+        }
+      ],
+      "spi": {
+        "packet_count": 295,
+        "commands": {
+          "0x9f": 1,
+          "0x03": 127,
+          "0x06": 28,
+          "0x05": 111,
+          "0x02": 27,
+          "0x20": 1
+        },
+        "all_packets_whole_bytes": true
+      },
+      "vcd_end_us": 4471712.0
+    },
+    "baseline-s2": {
+      "validation": "PASS",
+      "image_scenario_diagram_identity": "MATCH",
+      "commands_received": [
+        "auto off",
+        "period 20",
+        "s2",
+        "verify",
+        "log",
+        "status",
+        "tasks"
+      ],
+      "report": {
+        "header": "REPORT build=src-4878351b6358 scenario=S2 window_us=60003075 imu_period_us=20000",
+        "stats": {
+          "imu": {
+            "n": 3000,
+            "min_us": 9040,
+            "avg_us": 9501,
+            "max_us": 17683
+          },
+          "ntc": {
+            "n": 61,
+            "min_us": 1308,
+            "avg_us": 1960,
+            "max_us": 2009
+          },
+          "lid": {
+            "n": 30001,
+            "min_us": 99,
+            "avg_us": 124,
+            "max_us": 355
+          },
+          "command": {
+            "n": 1,
+            "min_us": 55102,
+            "avg_us": 55102,
+            "max_us": 55102
+          },
+          "storage": {
+            "n": 5,
+            "min_us": 596009,
+            "avg_us": 598653,
+            "max_us": 602018
+          },
+          "event": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "uart_tx": {
+            "n": 65,
+            "min_us": 1137,
+            "avg_us": 21420,
+            "max_us": 33571
+          },
+          "loop_work": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "loop_period": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "probe_latency": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          },
+          "command_latency": {
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0
+          }
+        },
+        "jitter": {
+          "imu": {
+            "n": 2999,
+            "min_us": -1319,
+            "max_us": 1107,
+            "avg_abs_us": 44,
+            "missed": 0
+          },
+          "ntc": {
+            "n": 60,
+            "min_us": -27414,
+            "max_us": 8862,
+            "avg_abs_us": 653,
+            "missed": 0
+          }
+        },
+        "hist": {
+          "imu": [
+            2556,
+            435,
+            8,
+            0,
+            0,
+            0
+          ],
+          "ntc": [
+            49,
+            9,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "load": {
+          "busy_us": 44032597,
+          "window_us": 60003075,
+          "permille": 733
+        },
+        "mem": {
+          "stack_used": 408,
+          "heap_attempts": 0,
+          "heap_used": 0,
+          "stack_reserved": 768,
+          "rx_bytes": 22,
+          "journal_bytes": 776,
+          "snapshot_bytes": 804
+        },
+        "counts": {
+          "commands": 0,
+          "rx_dropped": 0,
+          "rx_ore": 0,
+          "probes": 0,
+          "event_dropped": 0,
+          "sensor_errors": 0,
+          "oversized_commands": 0,
+          "saves": 5
+        },
+        "startup": {
+          "first_imu_us": 181806,
+          "first_ntc_us": 183046
+        },
+        "build": "src-4878351b6358",
+        "scenario": "S2",
+        "window_us": "60003075",
+        "imu_period_us": "20000"
+      },
+      "task_stack_min_free_bytes": {
+        "cmd": 532,
+        "uart_tx": 136,
+        "IDLE": 304,
+        "sensor": 344,
+        "event": 272,
+        "storage": 248
+      },
+      "rx_wire_byte_count": null,
+      "rx_wire_matches_expected": null,
+      "tx_dropped": 0,
+      "saves": [
+        {
+          "t_us": "10451817",
+          "status": "OK",
+          "generation": "1",
+          "start_us": 10456274.75,
+          "end_us": 11052249.25,
+          "duration_difference_us": 34.5,
+          "software_duration_us": 596009,
+          "gpio_duration_us": 595974.5
+        },
+        {
+          "t_us": "20453694",
+          "status": "OK",
+          "generation": "2",
+          "start_us": 20457942.75,
+          "end_us": 21054043.0,
+          "duration_difference_us": 33.75,
+          "software_duration_us": 596134,
+          "gpio_duration_us": 596100.25
+        },
+        {
+          "t_us": "30453664",
+          "status": "OK",
+          "generation": "3",
+          "start_us": 30457704.35,
+          "end_us": 31054761.25,
+          "duration_difference_us": 34.1,
+          "software_duration_us": 597091,
+          "gpio_duration_us": 597056.9
+        },
+        {
+          "t_us": "40452375",
+          "status": "OK",
+          "generation": "4",
+          "start_us": 40456207.75,
+          "end_us": 41058190.75,
+          "duration_difference_us": 35.0,
+          "software_duration_us": 602018,
+          "gpio_duration_us": 601983.0
+        },
+        {
+          "t_us": "50452390",
+          "status": "OK",
+          "generation": "5",
+          "start_us": 50456014.25,
+          "end_us": 51057994.5,
+          "duration_difference_us": 34.75,
+          "software_duration_us": 602015,
+          "gpio_duration_us": 601980.25
+        }
+      ],
+      "spi": null,
+      "vcd_end_us": 61899501.2
+    }
+  },
+  "remaining": "Paired S1/S2/S3 against current control, stimuli/faults/frequency/OS tests and soak; this run is not complete Lab4 validation."
+}

@@ -1,0 +1,35 @@
+{
+  "domain": "STATIC_SOURCE_BUILD_CHECKS",
+  "status": "PASS",
+  "variants": {
+    "normal": "src-7c1b4fe9e845",
+    "tick100": "src-0832240c4ac9",
+    "os-tests": "src-a22ac5130eba",
+    "stack-fault": "src-8e44d9b7abda",
+    "stack-unchecked": "src-2055ad6b65e4",
+    "heap-fault": "src-dc0b77aab94d"
+  },
+  "control_id": "src-66f04bf11699",
+  "control_executables_unchanged": true,
+  "original_archive_comparisons": {
+    "baseline/lab3-reference/": 189,
+    "firmware/Middlewares/FreeRTOS/": 44,
+    "firmware/Devices/": 8
+  },
+  "irq_priorities": {
+    "normal_freertos": {
+      "uart": 0,
+      "exti": 1,
+      "systick": 3,
+      "pendsv": 3,
+      "svc": 0
+    },
+    "unchanged_control": {
+      "uart": 0,
+      "exti": 1,
+      "systick": 1
+    }
+  },
+  "candidate_Wokwi": "pending; old be57 Smoke/S1 do not validate this candidate",
+  "mask_assert": "MCU only; startup/PendSV switched-in hook requires PRIMASK set"
+}

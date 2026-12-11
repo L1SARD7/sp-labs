@@ -1,0 +1,29 @@
+{
+  "domain": "SOURCE_AND_BUILD_STATIC_NOT_MCU",
+  "status": "PASS",
+  "compared_to": "canonical v20 src-2a4f14053cf2",
+  "protected_files_identical": 367,
+  "protected_roots": [
+    "firmware/Drivers/",
+    "firmware/Middlewares/",
+    "firmware/Devices/",
+    "firmware/Contracts/",
+    "baseline/lab3-reference/"
+  ],
+  "changed_firmware_files": [
+    "baseline/lab3-control/firmware/Platform/board.c",
+    "baseline/lab3-control/firmware/Platform/spi_poll8.c",
+    "baseline/lab3-control/firmware/Platform/spi_poll8.h",
+    "firmware/App/recorder.c",
+    "firmware/Platform/board.c",
+    "firmware/Platform/spi_poll8.c",
+    "firmware/Platform/spi_poll8.h",
+    "firmware/RTOS/rtos_app.c",
+    "firmware/RTOS/rtos_app.h",
+    "firmware/RTOS/rtos_irqmask.c"
+  ],
+  "variant_hashes_match": true,
+  "control_hashes_match": true,
+  "new_normal_build": "src-4878351b6358",
+  "new_control_build": "src-75cad88558b9"
+}

@@ -1,0 +1,33 @@
+{
+    "role":  "freertos",
+    "case":  "smoke",
+    "variant":  "normal",
+    "kind":  "diagnostic",
+    "started_local":  "2026-11-29T19:44:59.6489255+02:00",
+    "calendar_day":  "2026-11-29",
+    "cli_version":  "0.29.1 (0aa185144b92)",
+    "expected_build":  "src-d6cae8e273b5",
+    "diagram":  "tests/diagrams/smoke.json",
+    "scenario":  "tests/scenarios/smoke.yaml",
+    "firmware_sha256":  "d374c469b7a9437720852d0f2e229f8f0425237845baa48a2bed3f21cd6648e7",
+    "firmware_hex_sha256":  "d000173009ebd20af7cd1351e453eb272ddbceacc351cfe32523533dd012802e",
+    "elf_sha256":  "bf37fac522a9d01236eeb1491096ca2f7a1828342d8fc381dc53fe1259df898a",
+    "scenario_sha256":  "54361c26152818d0a5b1b6cbe4d1f706b679550a4ffb78a97bc55570ff40a719",
+    "diagram_sha256":  "73bc51842b2762adef167fd64e68b38a4e7816d131d9e2f1c7f7e0abb5953816",
+    "domain":  "Wokwi",
+    "cpu_hz":  48000000,
+    "uart_baud":  115200,
+    "simulation_api":  "1.0.0-20261126-gb061761c",
+    "exit_code":  0,
+    "finished_local":  "2026-11-29T19:45:16.9711205+02:00",
+    "serial_log":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-194459\\freertos-smoke.log",
+    "vcd_file":  "E:\\vsstudio\\sp_labs\\lab4\\results\\20261129-194459\\freertos-smoke.vcd",
+    "smoke_protocol":  "paced-v1",
+    "smoke_missing_checks":  [
+                                 "SAVED status=OK",
+                                 "CMD received=\"verify\"",
+                                 "Exactly one CMD received=\"verify\"",
+                                 "SAVE status=OK"
+                             ],
+    "smoke_validation":  "FAIL"
+}

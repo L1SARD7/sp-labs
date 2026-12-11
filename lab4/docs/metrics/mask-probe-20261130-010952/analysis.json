@@ -1,0 +1,16 @@
+{
+  "domain": "Wokwi",
+  "build_id": "mask-8614a4de7e27",
+  "simulation_api": "1.0.0-20261126-gb061761c",
+  "firmware_hashes_match": true,
+  "kernel": "NONE",
+  "mask_rows": 36,
+  "nested_rows": 12,
+  "masked_entry_cases": 26,
+  "software_systick_no_entry_cases": 10,
+  "nested_pass": 4,
+  "nested_masked_entry_cases": 2,
+  "scope": "CPSID followed by MSR(PRIMASK=1); individual set/restore paths not separated",
+  "lab4_baseline_pass": false,
+  "source_of_ticks": "software PENDSTSET with SysTick CTRL=0; no conclusion about real timer masking"
+}

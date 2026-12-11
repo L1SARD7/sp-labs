@@ -1,0 +1,105 @@
+{
+  "domain": "HOST_MOCK_NOT_MCU",
+  "checks": [
+    {
+      "case": "valid",
+      "expected_success": true,
+      "actual_exit": 0,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "mask-mismatch",
+      "expected_success": true,
+      "actual_exit": 0,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "msr-mismatch",
+      "expected_success": true,
+      "actual_exit": 0,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "gates-mismatch",
+      "expected_success": true,
+      "actual_exit": 0,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "missing-psp",
+      "expected_success": false,
+      "actual_exit": 1,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "duplicate-path",
+      "expected_success": false,
+      "actual_exit": 1,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "forged-pass",
+      "expected_success": false,
+      "actual_exit": 1,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "wrong-build",
+      "expected_success": false,
+      "actual_exit": 1,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "bad-clock",
+      "expected_success": false,
+      "actual_exit": 1,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "missing-end",
+      "expected_success": false,
+      "actual_exit": 1,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    },
+    {
+      "case": "api-1006",
+      "expected_success": false,
+      "actual_exit": 1,
+      "config_restored": true,
+      "metadata_nonbaseline": true,
+      "zip_preserved": true,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

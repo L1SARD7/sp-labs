@@ -1,0 +1,10 @@
+{
+  "domain": "Wokwi_ACTUAL",
+  "build": "src-cd9041a15d14",
+  "smoke": "PASS",
+  "S2": "FAIL_GENERIC_ASSERT_BEFORE_S2_START",
+  "s2_started": false,
+  "primary_exception": "FATAL assert",
+  "conclusion": "UART priority-1 candidate has not fixed stability. Generic assertion has no call address; exact site cannot be inferred from the serial line alone.",
+  "completed_new_S2": false
+}

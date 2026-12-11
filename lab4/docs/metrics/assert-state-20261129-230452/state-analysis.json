@@ -1,0 +1,144 @@
+{
+  "domain": "ACTUAL_PAUSED_Wokwi_ASSERT_STATE",
+  "build": "src-1b3388997485",
+  "elf_sha256": "031f259fe60a2adbb46473290a8f6d5b98c0cbe3e01901efea2e5e6b14747e77",
+  "sram_sha256": "75b67ae9329dd844d6068c954d7f5753653f30cf4d96c2fede1e183e062b0547",
+  "registers": {
+    "r0": "0x2",
+    "r1": "0x1",
+    "r2": "0x0",
+    "r3": "0xe000e010",
+    "r4": "0x0",
+    "r5": "0x800797e",
+    "r6": "0x952a4",
+    "r7": "0x0",
+    "r8": "0x8080808",
+    "r9": "0x9090909",
+    "r10": "0x10101010",
+    "r11": "0x11111111",
+    "r12": "0x4",
+    "r13": "0x20002f08",
+    "r14": "0x8002737",
+    "r15": "0x80027e2",
+    "xPSR": "0x6100000e"
+  },
+  "fatal_return_address": "0x8004bff",
+  "selector_saved_r5": "0x200001f4",
+  "selected_task": {
+    "name": "storage",
+    "TCB": 536878232,
+    "priority": 1,
+    "list": 536871420,
+    "saved_SP": 536875356,
+    "EXC_RETURN": 4294967293
+  },
+  "ready_lists": [
+    {
+      "priority": 0,
+      "address": 536871400,
+      "count": 1,
+      "owners": [
+        536878440
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 1,
+      "address": 536871420,
+      "count": 2,
+      "owners": [
+        536878232,
+        536878336
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 2,
+      "address": 536871440,
+      "count": 1,
+      "owners": [
+        536878128
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 3,
+      "address": 536871460,
+      "count": 1,
+      "owners": [
+        536878024
+      ],
+      "links_valid": true
+    },
+    {
+      "priority": 4,
+      "address": 536871480,
+      "count": 1,
+      "owners": [
+        536877920
+      ],
+      "links_valid": true
+    }
+  ],
+  "bitmap": "0x1f",
+  "tick": 241,
+  "scheduler_suspended": 0,
+  "critical_nesting": 0,
+  "task_contexts": [
+    {
+      "name": "event",
+      "TCB": 536877920,
+      "priority": 4,
+      "list": 536871480,
+      "saved_SP": 536878900,
+      "EXC_RETURN": 4294967293
+    },
+    {
+      "name": "sensor",
+      "TCB": 536878024,
+      "priority": 3,
+      "list": 536871460,
+      "saved_SP": 536877620,
+      "EXC_RETURN": 4294967293
+    },
+    {
+      "name": "cmd",
+      "TCB": 536878128,
+      "priority": 2,
+      "list": 536871440,
+      "saved_SP": 536876644,
+      "EXC_RETURN": 4294967293
+    },
+    {
+      "name": "storage",
+      "TCB": 536878232,
+      "priority": 1,
+      "list": 536871420,
+      "saved_SP": 536875356,
+      "EXC_RETURN": 4294967293
+    },
+    {
+      "name": "uart_tx",
+      "TCB": 536878336,
+      "priority": 1,
+      "list": 536871420,
+      "saved_SP": 536874516,
+      "EXC_RETURN": 4294967293
+    },
+    {
+      "name": "IDLE",
+      "TCB": 536878440,
+      "priority": 0,
+      "list": 536871400,
+      "saved_SP": 536874252,
+      "EXC_RETURN": 4294967293
+    }
+  ],
+  "assert_location": "traceTASK_SWITCHED_IN Ready-list invariant in vTaskSwitchContext; common fatal BL return0x08004bff. Saved selector r5 points to priority1 list before guard, proving selection completed. Higher lists2/3/4 are nonempty.",
+  "priority_initialization_from_exact_binary": {
+    "stock_port_raw_writes": "PendSV=0xff, SysTick=0xff before timer setup",
+    "old_timer_override_raw_write": "SysTick=0xc0 through HAL priority3 with NVIC_PRIO_BITS=2; PendSV not rewritten",
+    "runtime_MMIO_limit": "GDB peripheral dumps all zero; actual implemented register readback not established."
+  },
+  "causality_limit": "Callsite and incorrect lower-priority selection are established. The priority-encoding effect in the C031 Wokwi core remains a hypothesis; new firmware removes the override while retaining assertions and needs real validation."
+}

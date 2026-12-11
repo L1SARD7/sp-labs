@@ -1,0 +1,3 @@
+BOOT lab=4 build=src-815633a29508 variant=os-tests kernel=FreeRTOS-V11.1.0 domain=Wokwi
+
+FATAL heap_exhausted

@@ -1,0 +1,2 @@
+BOOT lab=4 build=src-1be24de8537d variant=os-tests kernel=FreeRTOS-V11.1.0 domain=Wokwi
+OVERFLOW_UNCHECKED guard_changed_words=131 hook_disabled=1

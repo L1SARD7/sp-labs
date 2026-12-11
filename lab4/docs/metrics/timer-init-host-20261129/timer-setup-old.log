@@ -1,0 +1,1 @@
+timer-setup-old: /workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/build/host/timer-setup-old.c:28: main: Assertion `priority_word==setups[i] && priority_writes==0' failed.

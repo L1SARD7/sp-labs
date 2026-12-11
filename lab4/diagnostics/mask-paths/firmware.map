@@ -1,0 +1,1038 @@
+Archive member included to satisfy reference by file (symbol)
+
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+                              /tmp/cck1JXsJ.o (__gnu_thumb1_case_uqi)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                              /tmp/cck1JXsJ.o (__aeabi_uidiv)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+                              /tmp/ccYzoQsh.o (__aeabi_idiv)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (exit)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-init.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (__libc_init_array)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-memset.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (memset)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o) (__sread)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o) (_lseek_r)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-readr.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o) (_read_r)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fwalk.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-writer.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o) (_write_r)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o) (_fflush_r)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o) (_malloc_r)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-closer.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o) (_close_r)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-reent.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o) (errno)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-impure.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o) (_impure_ptr)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mlock.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o) (__malloc_lock)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o) (_sbrk_r)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-freer.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o) (_free_r)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(close.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-closer.o) (_close)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(lseek.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o) (_lseek)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(read.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-readr.o) (_read)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(sbrk.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-sbrkr.o) (_sbrk)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(write.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-writer.o) (_write)
+/workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(_exit.o)
+                              /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o) (_exit)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crti.o
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crti.o
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crti.o
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .data.__dso_handle
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text          0x00000000       0x80 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.extab     0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.exidx     0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .debug_line_str
+                0x00000000       0xcb /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.attributes
+                0x00000000       0x1b /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .text          0x00000000        0x0 /tmp/cck1JXsJ.o
+ .data          0x00000000        0x0 /tmp/cck1JXsJ.o
+ .bss           0x00000000        0x0 /tmp/cck1JXsJ.o
+ .text          0x00000000        0x0 /tmp/ccaAupSx.o
+ .data          0x00000000        0x0 /tmp/ccaAupSx.o
+ .bss           0x00000000        0x0 /tmp/ccaAupSx.o
+ .text.SystemCoreClockUpdate
+                0x00000000       0x58 /tmp/ccaAupSx.o
+ .rodata.APBPrescTable
+                0x00000000       0x20 /tmp/ccaAupSx.o
+ .text          0x00000000       0x14 /tmp/ccZLk8ye.o
+ .data          0x00000000        0x0 /tmp/ccZLk8ye.o
+ .bss           0x00000000        0x0 /tmp/ccZLk8ye.o
+ .text          0x00000000        0x0 /tmp/ccYzoQsh.o
+ .data          0x00000000        0x0 /tmp/ccYzoQsh.o
+ .bss           0x00000000        0x0 /tmp/ccYzoQsh.o
+ .text.HAL_MspDeInit
+                0x00000000        0x2 /tmp/ccYzoQsh.o
+ .text.HAL_DeInit
+                0x00000000       0x28 /tmp/ccYzoQsh.o
+ .text.HAL_GetTickPrio
+                0x00000000        0xc /tmp/ccYzoQsh.o
+ .text.HAL_SetTickFreq
+                0x00000000       0x28 /tmp/ccYzoQsh.o
+ .text.HAL_GetTickFreq
+                0x00000000        0xc /tmp/ccYzoQsh.o
+ .text.HAL_Delay
+                0x00000000       0x24 /tmp/ccYzoQsh.o
+ .text.HAL_SuspendTick
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_ResumeTick
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_GetHalVersion
+                0x00000000        0x6 /tmp/ccYzoQsh.o
+ .text.HAL_GetREVID
+                0x00000000        0xc /tmp/ccYzoQsh.o
+ .text.HAL_GetDEVID
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_GetUIDw0
+                0x00000000        0xc /tmp/ccYzoQsh.o
+ .text.HAL_GetUIDw1
+                0x00000000        0xc /tmp/ccYzoQsh.o
+ .text.HAL_GetUIDw2
+                0x00000000        0xc /tmp/ccYzoQsh.o
+ .text.HAL_DBGMCU_EnableDBGStopMode
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_DBGMCU_DisableDBGStopMode
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_DBGMCU_EnableDBGStandbyMode
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_DBGMCU_DisableDBGStandbyMode
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_SYSCFG_EnableRemap
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_SYSCFG_DisableRemap
+                0x00000000       0x10 /tmp/ccYzoQsh.o
+ .text.HAL_SYSCFG_SetPinBinding
+                0x00000000       0x14 /tmp/ccYzoQsh.o
+ .text.HAL_SYSCFG_GetPinBinding
+                0x00000000       0x14 /tmp/ccYzoQsh.o
+ .text          0x00000000        0x0 /tmp/cc6FlHy9.o
+ .data          0x00000000        0x0 /tmp/cc6FlHy9.o
+ .bss           0x00000000        0x0 /tmp/cc6FlHy9.o
+ .text.HAL_NVIC_EnableIRQ
+                0x00000000       0x18 /tmp/cc6FlHy9.o
+ .text.HAL_NVIC_DisableIRQ
+                0x00000000       0x20 /tmp/cc6FlHy9.o
+ .text.HAL_NVIC_SystemReset
+                0x00000000       0x1c /tmp/cc6FlHy9.o
+ .text.HAL_NVIC_GetPriority
+                0x00000000       0x3c /tmp/cc6FlHy9.o
+ .text.HAL_NVIC_SetPendingIRQ
+                0x00000000       0x18 /tmp/cc6FlHy9.o
+ .text.HAL_NVIC_GetPendingIRQ
+                0x00000000       0x1c /tmp/cc6FlHy9.o
+ .text.HAL_NVIC_ClearPendingIRQ
+                0x00000000       0x1c /tmp/cc6FlHy9.o
+ .text.HAL_SYSTICK_CLKSourceConfig
+                0x00000000       0x1c /tmp/cc6FlHy9.o
+ .text.HAL_SYSTICK_Callback
+                0x00000000        0x2 /tmp/cc6FlHy9.o
+ .text.HAL_SYSTICK_IRQHandler
+                0x00000000        0x8 /tmp/cc6FlHy9.o
+ .text.HAL_MPU_Enable
+                0x00000000       0x18 /tmp/cc6FlHy9.o
+ .text.HAL_MPU_Disable
+                0x00000000       0x10 /tmp/cc6FlHy9.o
+ .text.HAL_MPU_EnableRegion
+                0x00000000       0x14 /tmp/cc6FlHy9.o
+ .text.HAL_MPU_DisableRegion
+                0x00000000       0x14 /tmp/cc6FlHy9.o
+ .text.HAL_MPU_ConfigRegion
+                0x00000000       0x4c /tmp/cc6FlHy9.o
+ .text          0x00000000        0x0 /tmp/cccTdlBj.o
+ .data          0x00000000        0x0 /tmp/cccTdlBj.o
+ .bss           0x00000000        0x0 /tmp/cccTdlBj.o
+ .text.HAL_RCC_DeInit
+                0x00000000       0xbc /tmp/cccTdlBj.o
+ .text.HAL_RCC_MCOConfig
+                0x00000000       0x64 /tmp/cccTdlBj.o
+ .text.HAL_RCC_GetHCLKFreq
+                0x00000000       0x2c /tmp/cccTdlBj.o
+ .text.HAL_RCC_GetPCLK1Freq
+                0x00000000       0x24 /tmp/cccTdlBj.o
+ .text.HAL_RCC_GetOscConfig
+                0x00000000       0x3c /tmp/cccTdlBj.o
+ .text.HAL_RCC_GetClockConfig
+                0x00000000       0x38 /tmp/cccTdlBj.o
+ .text.HAL_RCC_EnableCSS
+                0x00000000       0x14 /tmp/cccTdlBj.o
+ .text.HAL_RCC_EnableLSECSS
+                0x00000000       0x10 /tmp/cccTdlBj.o
+ .text.HAL_RCC_DisableLSECSS
+                0x00000000       0x10 /tmp/cccTdlBj.o
+ .text.HAL_RCC_CSSCallback
+                0x00000000        0x2 /tmp/cccTdlBj.o
+ .text.HAL_RCC_LSECSSCallback
+                0x00000000        0x2 /tmp/cccTdlBj.o
+ .text.HAL_RCC_NMI_IRQHandler
+                0x00000000       0x24 /tmp/cccTdlBj.o
+ .text          0x00000000        0x0 /tmp/ccuvi8jX.o
+ .data          0x00000000        0x0 /tmp/ccuvi8jX.o
+ .bss           0x00000000        0x0 /tmp/ccuvi8jX.o
+ .text.HAL_RCCEx_PeriphCLKConfig
+                0x00000000      0x114 /tmp/ccuvi8jX.o
+ .text.HAL_RCCEx_GetPeriphCLKConfig
+                0x00000000       0x44 /tmp/ccuvi8jX.o
+ .text.HAL_RCCEx_GetPeriphCLKFreq
+                0x00000000      0x144 /tmp/ccuvi8jX.o
+ .text.HAL_RCCEx_EnableLSCO
+                0x00000000       0x4c /tmp/ccuvi8jX.o
+ .text.HAL_RCCEx_DisableLSCO
+                0x00000000       0x14 /tmp/ccuvi8jX.o
+ .debug_info    0x00000000      0x5c8 /tmp/ccuvi8jX.o
+ .debug_abbrev  0x00000000      0x295 /tmp/ccuvi8jX.o
+ .debug_loclists
+                0x00000000      0x28c /tmp/ccuvi8jX.o
+ .debug_aranges
+                0x00000000       0x40 /tmp/ccuvi8jX.o
+ .debug_rnglists
+                0x00000000       0x5f /tmp/ccuvi8jX.o
+ .debug_line    0x00000000      0x65a /tmp/ccuvi8jX.o
+ .debug_str     0x00000000      0x4ff /tmp/ccuvi8jX.o
+ .comment       0x00000000       0x46 /tmp/ccuvi8jX.o
+ .debug_frame   0x00000000       0x84 /tmp/ccuvi8jX.o
+ .ARM.attributes
+                0x00000000       0x2c /tmp/ccuvi8jX.o
+ .text          0x00000000        0x0 /tmp/ccj31VMR.o
+ .data          0x00000000        0x0 /tmp/ccj31VMR.o
+ .bss           0x00000000        0x0 /tmp/ccj31VMR.o
+ .RamFunc       0x00000000       0x38 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_EndOfOperationCallback
+                0x00000000        0x2 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_OperationErrorCallback
+                0x00000000        0x2 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_IRQHandler
+                0x00000000       0x98 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_Unlock
+                0x00000000       0x24 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_Lock
+                0x00000000       0x18 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_OB_Unlock
+                0x00000000       0x28 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_OB_Lock
+                0x00000000       0x1c /tmp/ccj31VMR.o
+ .text.HAL_FLASH_OB_Launch
+                0x00000000       0x14 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_GetError
+                0x00000000        0xc /tmp/ccj31VMR.o
+ .text.FLASH_WaitForLastOperation
+                0x00000000       0x60 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_Program
+                0x00000000       0x68 /tmp/ccj31VMR.o
+ .text.HAL_FLASH_Program_IT
+                0x00000000       0x6c /tmp/ccj31VMR.o
+ .bss.pFlash    0x00000000       0x18 /tmp/ccj31VMR.o
+ .debug_info    0x00000000      0x7ef /tmp/ccj31VMR.o
+ .debug_abbrev  0x00000000      0x336 /tmp/ccj31VMR.o
+ .debug_loclists
+                0x00000000      0x3d8 /tmp/ccj31VMR.o
+ .debug_aranges
+                0x00000000       0x80 /tmp/ccj31VMR.o
+ .debug_rnglists
+                0x00000000       0x5c /tmp/ccj31VMR.o
+ .debug_line    0x00000000      0x7a3 /tmp/ccj31VMR.o
+ .debug_str     0x00000000      0x4f3 /tmp/ccj31VMR.o
+ .comment       0x00000000       0x46 /tmp/ccj31VMR.o
+ .debug_frame   0x00000000      0x130 /tmp/ccj31VMR.o
+ .ARM.attributes
+                0x00000000       0x2c /tmp/ccj31VMR.o
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .text          0x00000000      0x1d4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .debug_frame   0x00000000       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .debug_line_str
+                0x00000000       0xc2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000000       0x1e /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o)
+ .text.exit     0x00000000       0x28 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o)
+ .debug_frame   0x00000000       0x28 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.std      0x00000000       0x6c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x1c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x3c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0x3c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa8 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x30 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .bss.__sf      0x00000000      0x138 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .bss.__stdio_exit_handler
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00000000      0x138 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x28 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x38 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0xc /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x90 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x28 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x28 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x38 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x28 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-lock.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x10c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x56 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x30 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x68 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000      0x100 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_free_list
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x24 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xd4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-impure.o)
+ .data._impure_data
+                0x00000000       0x4c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x40 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x24 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-freer.o)
+ .text._free_r  0x00000000       0x94 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(close.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(close.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(close.o)
+ .text._close   0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(close.o)
+ .gnu.warning._close
+                0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(close.o)
+ .debug_frame   0x00000000       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(close.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(close.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(lseek.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(lseek.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(lseek.o)
+ .text._lseek   0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(lseek.o)
+ .gnu.warning._lseek
+                0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(lseek.o)
+ .debug_frame   0x00000000       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(lseek.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(lseek.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(read.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(read.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(read.o)
+ .text._read    0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(read.o)
+ .gnu.warning._read
+                0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(read.o)
+ .debug_frame   0x00000000       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(read.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(read.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(sbrk.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(sbrk.o)
+ .text._sbrk    0x00000000       0x1c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(sbrk.o)
+ .bss.heap_end.0
+                0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(sbrk.o)
+ .debug_frame   0x00000000       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(sbrk.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(write.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(write.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(write.o)
+ .text._write   0x00000000       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(write.o)
+ .gnu.warning._write
+                0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(write.o)
+ .debug_frame   0x00000000       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(write.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(write.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(_exit.o)
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(_exit.o)
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(_exit.o)
+ .text._exit    0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(_exit.o)
+ .debug_frame   0x00000000       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(_exit.o)
+ .ARM.attributes
+                0x00000000       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a(_exit.o)
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtend.o
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtend.o
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtend.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtend.o
+ .eh_frame      0x00000000        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtend.o
+ .text          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtn.o
+ .data          0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtn.o
+ .bss           0x00000000        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00003000         xrw
+FLASH            0x08000000         0x00008000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crti.o
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+LOAD /tmp/cck1JXsJ.o
+LOAD /tmp/ccaAupSx.o
+LOAD /tmp/ccZLk8ye.o
+LOAD /tmp/ccYzoQsh.o
+LOAD /tmp/cc6FlHy9.o
+LOAD /tmp/cccTdlBj.o
+LOAD /tmp/ccuvi8jX.o
+LOAD /tmp/ccj31VMR.o
+START GROUP
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a
+END GROUP
+START GROUP
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a
+END GROUP
+START GROUP
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libnosys.a
+END GROUP
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtend.o
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtn.o
+                0x20003000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000000                        _Min_Heap_Size = 0x0
+                0x00000300                        _Min_Stack_Size = 0x300
+                0x20002d00                        _stack_bottom = (_estack - _Min_Stack_Size)
+
+.isr_vector     0x08000000       0xc0
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000       0xc0 /tmp/ccZLk8ye.o
+                0x08000000                g_pfnVectors
+                0x080000c0                        . = ALIGN (0x4)
+
+.text           0x080000c0     0x1190
+                0x080000c0                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x080000c0       0x14 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+                0x080000c0                __gnu_thumb1_case_uqi
+ .text          0x080000d4      0x114 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                0x080000d4                __udivsi3
+                0x080000d4                __aeabi_uidiv
+                0x080001e0                __aeabi_uidivmod
+ .text          0x080001e8        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                0x080001e8                __aeabi_ldiv0
+                0x080001e8                __aeabi_idiv0
+ *(.text*)
+ .text.deregister_tm_clones
+                0x080001ec       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text.register_tm_clones
+                0x0800020c       0x28 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text.__do_global_dtors_aux
+                0x08000234       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text.frame_dummy
+                0x08000260       0x24 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text.entered  0x08000284       0x28 /tmp/cck1JXsJ.o
+ .text.put      0x080002ac       0x20 /tmp/cck1JXsJ.o
+ .text.field    0x080002cc       0x4e /tmp/cck1JXsJ.o
+ .text.pause_short
+                0x0800031a       0x18 /tmp/cck1JXsJ.o
+ *fill*         0x08000332        0x2 
+ .text.await_arrival
+                0x08000334       0x2c /tmp/cck1JXsJ.o
+ .text.observe_source
+                0x08000360       0x48 /tmp/cck1JXsJ.o
+ .text.set_mask
+                0x080003a8       0x22 /tmp/cck1JXsJ.o
+ .text.release_mask
+                0x080003ca       0x18 /tmp/cck1JXsJ.o
+ *fill*         0x080003e2        0x2 
+ .text.matrix_on_psp
+                0x080003e4       0x34 /tmp/cck1JXsJ.o
+ .text.trigger  0x08000418       0x54 /tmp/cck1JXsJ.o
+ .text.reset_source
+                0x0800046c       0x88 /tmp/cck1JXsJ.o
+ .text.configure
+                0x080004f4       0xb0 /tmp/cck1JXsJ.o
+ .text.gate_one
+                0x080005a4      0x188 /tmp/cck1JXsJ.o
+ .text.PendSV_Handler
+                0x0800072c       0x2c /tmp/cck1JXsJ.o
+                0x0800072c                PendSV_Handler
+ .text.USART2_IRQHandler
+                0x08000758       0x18 /tmp/cck1JXsJ.o
+                0x08000758                USART2_IRQHandler
+ .text.TIM17_IRQHandler
+                0x08000770        0x8 /tmp/cck1JXsJ.o
+                0x08000770                TIM17_IRQHandler
+ .text.SysTick_Handler
+                0x08000778       0x24 /tmp/cck1JXsJ.o
+                0x08000778                SysTick_Handler
+ .text.paths_matrix
+                0x0800079c      0x308 /tmp/cck1JXsJ.o
+                0x0800079c                paths_matrix
+ .text.startup.main
+                0x08000aa4      0x1a4 /tmp/cck1JXsJ.o
+                0x08000aa4                main
+ .text.SystemInit
+                0x08000c48       0x10 /tmp/ccaAupSx.o
+                0x08000c48                SystemInit
+ .text.Reset_Handler
+                0x08000c58       0x50 /tmp/ccZLk8ye.o
+                0x08000c58                Reset_Handler
+ .text.Default_Handler
+                0x08000ca8        0x2 /tmp/ccZLk8ye.o
+                0x08000ca8                TIM1_CC_IRQHandler
+                0x08000ca8                HardFault_Handler
+                0x08000ca8                NMI_Handler
+                0x08000ca8                I2C1_IRQHandler
+                0x08000ca8                DMAMUX1_IRQHandler
+                0x08000ca8                SPI1_IRQHandler
+                0x08000ca8                EXTI2_3_IRQHandler
+                0x08000ca8                ADC1_IRQHandler
+                0x08000ca8                RTC_IRQHandler
+                0x08000ca8                TIM16_IRQHandler
+                0x08000ca8                TIM3_IRQHandler
+                0x08000ca8                EXTI4_15_IRQHandler
+                0x08000ca8                RCC_IRQHandler
+                0x08000ca8                DMA1_Channel1_IRQHandler
+                0x08000ca8                Default_Handler
+                0x08000ca8                TIM14_IRQHandler
+                0x08000ca8                EXTI0_1_IRQHandler
+                0x08000ca8                SVC_Handler
+                0x08000ca8                WWDG_IRQHandler
+                0x08000ca8                DMA1_Channel2_3_IRQHandler
+                0x08000ca8                FLASH_IRQHandler
+                0x08000ca8                USART1_IRQHandler
+                0x08000ca8                TIM1_BRK_UP_TRG_COM_IRQHandler
+ .text.HAL_MspInit
+                0x08000caa        0x2 /tmp/ccYzoQsh.o
+                0x08000caa                HAL_MspInit
+ .text.HAL_InitTick
+                0x08000cac       0x50 /tmp/ccYzoQsh.o
+                0x08000cac                HAL_InitTick
+ .text.HAL_Init
+                0x08000cfc       0x28 /tmp/ccYzoQsh.o
+                0x08000cfc                HAL_Init
+ .text.HAL_IncTick
+                0x08000d24       0x18 /tmp/ccYzoQsh.o
+                0x08000d24                HAL_IncTick
+ .text.HAL_GetTick
+                0x08000d3c        0xc /tmp/ccYzoQsh.o
+                0x08000d3c                HAL_GetTick
+ .text.HAL_NVIC_SetPriority
+                0x08000d48       0x54 /tmp/cc6FlHy9.o
+                0x08000d48                HAL_NVIC_SetPriority
+ .text.HAL_SYSTICK_Config
+                0x08000d9c       0x34 /tmp/cc6FlHy9.o
+                0x08000d9c                HAL_SYSTICK_Config
+ .text.HAL_RCC_OscConfig
+                0x08000dd0      0x26c /tmp/cccTdlBj.o
+                0x08000dd0                HAL_RCC_OscConfig
+ .text.HAL_RCC_GetSysClockFreq
+                0x0800103c       0x4c /tmp/cccTdlBj.o
+                0x0800103c                HAL_RCC_GetSysClockFreq
+ .text.HAL_RCC_ClockConfig
+                0x08001088      0x158 /tmp/cccTdlBj.o
+                0x08001088                HAL_RCC_ClockConfig
+ .text.__libc_init_array
+                0x080011e0       0x48 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-init.o)
+                0x080011e0                __libc_init_array
+ .text.memset   0x08001228       0x10 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-memset.o)
+                0x08001228                memset
+ *(.glue_7)
+ .glue_7        0x08001238        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08001238        0x0 linker stubs
+ *(.eh_frame)
+ .eh_frame      0x08001238        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ *(.init)
+ .init          0x08001238        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crti.o
+                0x08001238                _init
+ .init          0x0800123c        0x8 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtn.o
+ *(.fini)
+ .fini          0x08001244        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crti.o
+                0x08001244                _fini
+ .fini          0x08001248        0x8 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtn.o
+                0x08001250                        . = ALIGN (0x4)
+                0x08001250                        _etext = .
+
+.vfp11_veneer   0x08001250        0x0
+ .vfp11_veneer  0x08001250        0x0 linker stubs
+
+.v4_bx          0x08001250        0x0
+ .v4_bx         0x08001250        0x0 linker stubs
+
+.iplt           0x08001250        0x0
+ .iplt          0x08001250        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.rodata         0x08001250      0x298
+                0x08001250                        . = ALIGN (0x4)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.gate_one.str1.1
+                0x08001250      0x234 /tmp/cck1JXsJ.o
+                                 0x92 (size before relaxing)
+ .rodata.paths_matrix.str1.1
+                0x08001484       0xac /tmp/cck1JXsJ.o
+ .rodata.main.str1.1
+                0x08001484       0xcb /tmp/cck1JXsJ.o
+ .rodata.CSWTCH.76
+                0x08001484        0x4 /tmp/cck1JXsJ.o
+ .rodata.str1.1
+                0x08001488       0x35 /tmp/cck1JXsJ.o
+ .rodata.setters
+                0x08001488        0xc /tmp/cck1JXsJ.o
+ .rodata.kinds  0x08001494       0x14 /tmp/cck1JXsJ.o
+ .rodata.AHBPrescTable
+                0x080014a8       0x40 /tmp/ccaAupSx.o
+                0x080014a8                AHBPrescTable
+                0x08001550                        . = ALIGN (0x4)
+
+.rel.dyn        0x080014e8        0x0
+ .rel.iplt      0x080014e8        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x080014e8        0x0
+                0x080014e8                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x080014e8                        __exidx_end = .
+
+.preinit_array  0x080014e8        0x0
+                0x080014e8                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x080014e8                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x080014e8        0x4
+                0x080014e8                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x080014e8        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x080014ec                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x080014ec        0x4
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x080014ec        0x4 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x080014f0                        _sidata = LOADADDR (.data)
+
+.data           0x20000000        0xc load address 0x080014f0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ .data.SystemCoreClock
+                0x20000000        0x4 /tmp/ccaAupSx.o
+                0x20000000                SystemCoreClock
+ .data.uwTickFreq
+                0x20000004        0x1 /tmp/ccYzoQsh.o
+                0x20000004                uwTickFreq
+ *fill*         0x20000005        0x3 
+ .data.uwTickPrio
+                0x20000008        0x4 /tmp/ccYzoQsh.o
+                0x20000008                uwTickPrio
+                0x2000000c                        . = ALIGN (0x4)
+                0x2000000c                        _edata = .
+
+.tm_clone_table
+                0x2000000c        0x0 load address 0x080014fc
+ .tm_clone_table
+                0x2000000c        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .tm_clone_table
+                0x2000000c        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtend.o
+
+.igot.plt       0x2000000c        0x0 load address 0x080014fc
+ .igot.plt      0x2000000c        0x0 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x2000000c                        . = ALIGN (0x4)
+
+.bss            0x20000010      0x350
+                0x20000010                        _sbss = .
+                0x20000010                        __bss_start__ = _sbss
+ *(.bss)
+ *(.bss*)
+ .bss.completed.1
+                0x20000010        0x1 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ *fill*         0x20000011        0x3 
+ .bss.object.0  0x20000014       0x18 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ *fill*         0x2000002c        0x4 
+ .bss.psp_stack
+                0x20000030      0x300 /tmp/cck1JXsJ.o
+ .bss.guard_failed
+                0x20000330        0x4 /tmp/cck1JXsJ.o
+ .bss.guard_cases
+                0x20000334        0x4 /tmp/cck1JXsJ.o
+ .bss.gate_failed
+                0x20000338        0x4 /tmp/cck1JXsJ.o
+ .bss.gate_cases
+                0x2000033c        0x4 /tmp/cck1JXsJ.o
+ .bss.path_failed
+                0x20000340        0x4 /tmp/cck1JXsJ.o
+ .bss.path_cases
+                0x20000344        0x4 /tmp/cck1JXsJ.o
+ .bss.deferred  0x20000348        0x4 /tmp/cck1JXsJ.o
+ .bss.handler_ipsr
+                0x2000034c        0x4 /tmp/cck1JXsJ.o
+ .bss.handler_mask
+                0x20000350        0x4 /tmp/cck1JXsJ.o
+ .bss.arrivals  0x20000354        0x4 /tmp/cck1JXsJ.o
+ .bss.guard     0x20000358        0x1 /tmp/cck1JXsJ.o
+ .bss.probing   0x20000359        0x1 /tmp/cck1JXsJ.o
+ *fill*         0x2000035a        0x2 
+ .bss.uwTick    0x2000035c        0x4 /tmp/ccYzoQsh.o
+                0x2000035c                uwTick
+ *(COMMON)
+                0x20000360                        . = ALIGN (0x4)
+                0x20000360                        _ebss = .
+                0x20000360                        __bss_end__ = _ebss
+
+._user_heap_stack
+                0x20000360      0x300
+                0x20000360                        . = ALIGN (0x8)
+                0x20000360                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x20000360                        . = (. + _Min_Heap_Size)
+                0x20000660                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000360      0x300 
+                0x20000660                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+                0x00000001                        ASSERT ((_ebss <= _stack_bottom), RAM data overlaps reserved stack)
+
+.ARM.attributes
+                0x00000000       0x28
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1e /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crti.o
+ .ARM.attributes
+                0x0000001e       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x2c /tmp/cck1JXsJ.o
+ .ARM.attributes
+                0x00000076       0x2c /tmp/ccaAupSx.o
+ .ARM.attributes
+                0x000000a2       0x22 /tmp/ccZLk8ye.o
+ .ARM.attributes
+                0x000000c4       0x2c /tmp/ccYzoQsh.o
+ .ARM.attributes
+                0x000000f0       0x2c /tmp/cc6FlHy9.o
+ .ARM.attributes
+                0x0000011c       0x2c /tmp/cccTdlBj.o
+ .ARM.attributes
+                0x00000148       0x1e /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .ARM.attributes
+                0x00000166       0x1e /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000184       0x1e /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000001a2       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x000001ce       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x000001fa       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtend.o
+ .ARM.attributes
+                0x00000226       0x1e /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/crtn.o
+OUTPUT(/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/diagnostics/mask-paths/firmware.elf elf32-littlearm)
+LOAD linker stubs
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc.a
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libm.a
+LOAD /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a
+
+.debug_info     0x00000000     0x43d3
+ .debug_info    0x00000000     0x20d7 /tmp/cck1JXsJ.o
+ .debug_info    0x000020d7      0x37b /tmp/ccaAupSx.o
+ .debug_info    0x00002452       0x30 /tmp/ccZLk8ye.o
+ .debug_info    0x00002482      0xa36 /tmp/ccYzoQsh.o
+ .debug_info    0x00002eb8      0xa06 /tmp/cc6FlHy9.o
+ .debug_info    0x000038be      0xb15 /tmp/cccTdlBj.o
+
+.debug_abbrev   0x00000000      0xff2
+ .debug_abbrev  0x00000000      0x4e3 /tmp/cck1JXsJ.o
+ .debug_abbrev  0x000004e3      0x12c /tmp/ccaAupSx.o
+ .debug_abbrev  0x0000060f       0x24 /tmp/ccZLk8ye.o
+ .debug_abbrev  0x00000633      0x390 /tmp/ccYzoQsh.o
+ .debug_abbrev  0x000009c3      0x2d5 /tmp/cc6FlHy9.o
+ .debug_abbrev  0x00000c98      0x35a /tmp/cccTdlBj.o
+
+.debug_loclists
+                0x00000000      0xfaa
+ .debug_loclists
+                0x00000000      0x6a6 /tmp/cck1JXsJ.o
+ .debug_loclists
+                0x000006a6       0x37 /tmp/ccaAupSx.o
+ .debug_loclists
+                0x000006dd      0x17b /tmp/ccYzoQsh.o
+ .debug_loclists
+                0x00000858      0x355 /tmp/cc6FlHy9.o
+ .debug_loclists
+                0x00000bad      0x3fd /tmp/cccTdlBj.o
+
+.debug_aranges  0x00000000      0x320
+ .debug_aranges
+                0x00000000       0xb0 /tmp/cck1JXsJ.o
+ .debug_aranges
+                0x000000b0       0x28 /tmp/ccaAupSx.o
+ .debug_aranges
+                0x000000d8       0x28 /tmp/ccZLk8ye.o
+ .debug_aranges
+                0x00000100       0xf0 /tmp/ccYzoQsh.o
+ .debug_aranges
+                0x000001f0       0xa0 /tmp/cc6FlHy9.o
+ .debug_aranges
+                0x00000290       0x90 /tmp/cccTdlBj.o
+
+.debug_rnglists
+                0x00000000      0x37a
+ .debug_rnglists
+                0x00000000      0x168 /tmp/cck1JXsJ.o
+ .debug_rnglists
+                0x00000168       0x19 /tmp/ccaAupSx.o
+ .debug_rnglists
+                0x00000181       0x19 /tmp/ccZLk8ye.o
+ .debug_rnglists
+                0x0000019a       0xbb /tmp/ccYzoQsh.o
+ .debug_rnglists
+                0x00000255       0xa3 /tmp/cc6FlHy9.o
+ .debug_rnglists
+                0x000002f8       0x82 /tmp/cccTdlBj.o
+
+.debug_line     0x00000000     0x30fe
+ .debug_line    0x00000000     0x1311 /tmp/cck1JXsJ.o
+ .debug_line    0x00001311      0x270 /tmp/ccaAupSx.o
+ .debug_line    0x00001581       0x7d /tmp/ccZLk8ye.o
+ .debug_line    0x000015fe      0x710 /tmp/ccYzoQsh.o
+ .debug_line    0x00001d0e      0x760 /tmp/cc6FlHy9.o
+ .debug_line    0x0000246e      0xc90 /tmp/cccTdlBj.o
+
+.debug_str      0x00000000     0x12a2
+ .debug_str     0x00000000     0x12a2 /tmp/cck1JXsJ.o
+                                0x939 (size before relaxing)
+ .debug_str     0x000012a2      0x2cb /tmp/ccaAupSx.o
+ .debug_str     0x000012a2       0x7a /tmp/ccZLk8ye.o
+ .debug_str     0x000012a2      0x80b /tmp/ccYzoQsh.o
+ .debug_str     0x000012a2      0x6f9 /tmp/cc6FlHy9.o
+ .debug_str     0x000012a2      0x6ca /tmp/cccTdlBj.o
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 /tmp/cck1JXsJ.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045       0x46 /tmp/ccaAupSx.o
+ .comment       0x00000045       0x46 /tmp/ccYzoQsh.o
+ .comment       0x00000045       0x46 /tmp/cc6FlHy9.o
+ .comment       0x00000045       0x46 /tmp/cccTdlBj.o
+
+.debug_frame    0x00000000      0x6fc
+ .debug_frame   0x00000000      0x1d8 /tmp/cck1JXsJ.o
+ .debug_frame   0x000001d8       0x30 /tmp/ccaAupSx.o
+ .debug_frame   0x00000208      0x1f4 /tmp/ccYzoQsh.o
+ .debug_frame   0x000003fc      0x130 /tmp/cc6FlHy9.o
+ .debug_frame   0x0000052c      0x164 /tmp/cccTdlBj.o
+ .debug_frame   0x00000690       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_frame   0x000006b0       0x2c /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-init.o)
+ .debug_frame   0x000006dc       0x20 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libg_nano.a(libc_a-memset.o)
+
+.debug_line_str
+                0x00000000      0x120
+ .debug_line_str
+                0x00000000      0x120 /tmp/ccZLk8ye.o
+                                 0x5e (size before relaxing)
+ .debug_line_str
+                0x00000120       0xc2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_line_str
+                0x00000120       0xc2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x00000120       0xc2 /workspace/scratch/b468c4ec11a2/lr4_toolchain/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)

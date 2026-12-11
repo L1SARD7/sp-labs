@@ -1,0 +1,27 @@
+{
+  "domain": "Wokwi_actual_wire",
+  "build_id": "src-d6cae8e273b5",
+  "rx_expected_bytes": 59,
+  "rx_decoded_bytes": 59,
+  "rx_exact_match": true,
+  "rx_stream": "auto off\rperiod 20\rstatus\rsave\rverify\ros bench\rtasks\rstats\r",
+  "tx_decoded_bytes": 3380,
+  "serial_log_bytes": 3378,
+  "tx_matches_serial_log_exactly": false,
+  "tx_matches_except_final_END_REPORT_CRLF": true,
+  "no_fatal": true,
+  "has_end_tasks": true,
+  "has_end_report": true,
+  "task_rows": 6,
+  "save_ok": true,
+  "verify_command_received": false,
+  "corrupted_verify": true,
+  "saved_verified": false,
+  "verdict": "FAIL: verify lost f; old runner also did not accept prompt-prefixed SAVE",
+  "source_sha256": {
+    "freertos-smoke.vcd": "e81abcb75f6937afede31ca837a4bd5cdc0c486967255dc1896e993bec191c8d",
+    "freertos-smoke.cli.log": "4ef2dbf1f4a45b95406f8cbeb27d61d98a6ddaab752e5e99ead17c05d6793066",
+    "freertos-smoke.json": "4d86199295e651e74d0c88aa121803c4b3c6c77c6c6f4a8ae5269673c3eb7940",
+    "freertos-smoke.log": "c882fd41c3773a9c6065d4da33ec96f441d18cdc753c6862f81dcbdaba45fa0c"
+  }
+}

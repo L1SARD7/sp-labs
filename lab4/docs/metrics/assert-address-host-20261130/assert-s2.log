@@ -1,0 +1,15 @@
+RESULTS_DIR=/workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/assert-s2/results/20261129-221605
+CLI=0.29.1 HOST_MOCK_NOT_MCU
+RUN freertos-baseline-s2
+BOOT build=HOST_MOCK_NOT_MCU
+FATAL guard prior=4294902017 now=134228207
+END_FATAL
+
+ASSERT_DIAGNOSTIC=IN_PRIMARY_LOG
+RESULTS_ZIP=/workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/assert-s2/results/20261129-221605.zip
+Exception: /workspace/scratch/b468c4ec11a2/lr4_assert_address_runner_qa/assert-s2/tools/Run-LR4.ps1:187
+Line |
+ 187 |              throw "Case failed: $Prefix. Send its .log, .vcd and .cli …
+     |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Case failed: freertos-baseline-s2. Send its .log, .vcd and .cli.log
+     | files.

@@ -1,0 +1,32 @@
+[
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "HEAP free=0 min_ever_free=0 total=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "OS_COUNTS at_us=61414709 native_total_us=61413980 kernel_tick_hz=1000 irq_us=10268218 tx_dropped=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "OS_STAT name=tick_body n=60935 min_us=23 avg_us=58 max_us=505"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "OS_STAT name=notify_dispatch n=0 min_us=0 avg_us=0 max_us=0"
+  },
+  {
+    "source": "/workspace/scratch/b468c4ec11a2/lr4_project/LR4_STM32_FreeRTOS/docs/metrics/s3-20261130-123705/raw/freertos-baseline-s3.log",
+    "role": "freertos",
+    "case": "baseline-s3",
+    "line": "OS_STARTUP scheduler_begin_us=267120 first_task_us=274084 bootstrap_us=6964"
+  }
+]

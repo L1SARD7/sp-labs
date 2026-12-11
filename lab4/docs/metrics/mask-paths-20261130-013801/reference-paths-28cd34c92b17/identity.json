@@ -1,0 +1,16 @@
+{
+  "build_id": "paths-28cd34c92b17",
+  "kernel": "NONE",
+  "purpose": "PRIMASK/NVIC architecture only, not Lab4 baseline PASS",
+  "protocol": "paths-v1",
+  "expected_path_cases": 48,
+  "expected_gate_cases": 8,
+  "expected_guard_cases": 2,
+  "sha256": {
+    "firmware.elf": "8efd89df4f2c1b781d5b8351720940a0191a28c97a2f8ecbc33f0113fb14ad49",
+    "firmware.hex": "b84d1ece664aa9186621e2ee3bc26f85ecb9583f5f46a7d2428c980c4fefcf22",
+    "firmware.bin": "904754cc1af0fe06919d72b8db021aac32e392a8f8856afab919f9d32dd1a829",
+    "firmware.map": "dcba77c86bd6da2d355ee5e4bb5fc0d5106d2adbdeadfc978088d9c586b90f24"
+  },
+  "within_real_linker_limits": true
+}

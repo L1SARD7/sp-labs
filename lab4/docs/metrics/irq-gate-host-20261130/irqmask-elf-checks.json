@@ -1,0 +1,76 @@
+{
+  "domain": "ELF_STATIC_BUILD_NOT_MCU",
+  "status": "PASS",
+  "checks": [
+    {
+      "variant": "normal",
+      "build_id": "src-2a4f14053cf2",
+      "flash_image_bytes": 32768,
+      "vector_interposition": "PASS",
+      "mask_interposition": "PASS",
+      "guard_encoding": "PASS",
+      "upstream_pre_scheduler_direct_callers": [],
+      "handler_installation_checks_retained": true,
+      "identity": "PASS"
+    },
+    {
+      "variant": "tick100",
+      "build_id": "src-0f8308ee9e2f",
+      "flash_image_bytes": 32752,
+      "vector_interposition": "PASS",
+      "mask_interposition": "PASS",
+      "guard_encoding": "PASS",
+      "upstream_pre_scheduler_direct_callers": [],
+      "handler_installation_checks_retained": true,
+      "identity": "PASS"
+    },
+    {
+      "variant": "os-tests",
+      "build_id": "src-34f7ca7d2b79",
+      "flash_image_bytes": 25760,
+      "vector_interposition": "PASS",
+      "mask_interposition": "PASS",
+      "guard_encoding": "PASS",
+      "upstream_pre_scheduler_direct_callers": [],
+      "handler_installation_checks_retained": true,
+      "identity": "PASS"
+    },
+    {
+      "variant": "stack-fault",
+      "build_id": "src-eecd70c94c48",
+      "flash_image_bytes": 21004,
+      "vector_interposition": "PASS",
+      "mask_interposition": "PASS",
+      "guard_encoding": "PASS",
+      "upstream_pre_scheduler_direct_callers": [
+        "sensor_task"
+      ],
+      "handler_installation_checks_retained": true,
+      "identity": "PASS"
+    },
+    {
+      "variant": "stack-unchecked",
+      "build_id": "src-74ff0d9ba507",
+      "flash_image_bytes": 20888,
+      "vector_interposition": "PASS",
+      "mask_interposition": "PASS",
+      "guard_encoding": "PASS",
+      "upstream_pre_scheduler_direct_callers": [
+        "sensor_task"
+      ],
+      "handler_installation_checks_retained": true,
+      "identity": "PASS"
+    },
+    {
+      "variant": "heap-fault",
+      "build_id": "src-398493265e93",
+      "flash_image_bytes": 26176,
+      "vector_interposition": "PASS",
+      "mask_interposition": "PASS",
+      "guard_encoding": "PASS",
+      "upstream_pre_scheduler_direct_callers": [],
+      "handler_installation_checks_retained": true,
+      "identity": "PASS"
+    }
+  ]
+}

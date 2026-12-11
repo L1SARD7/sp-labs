@@ -1,0 +1,330 @@
+{
+  "capture": "20261130-153859",
+  "source_zip_sha256": "c02881f5cba9534cf0d06b309f6d998d0fcab16d29f9323f35c98467dcd2d45d",
+  "identities": {
+    "freertos-heap-fault": {
+      "checks": {
+        "build_id": true,
+        "firmware_bin": true,
+        "firmware_hex": true,
+        "firmware_elf": true,
+        "scenario": true,
+        "diagram": true
+      },
+      "exit_code": 0,
+      "build_id": "src-815633a29508",
+      "scenario": "tests/scenarios/heap-fault.yaml",
+      "scenario_sha256": "f3edb3b6a4599ec217ffbe1e3e1f9f70dd465094cce4505bdb94a7731750cf29"
+    },
+    "freertos-os-tests": {
+      "checks": {
+        "build_id": true,
+        "firmware_bin": true,
+        "firmware_hex": true,
+        "firmware_elf": true,
+        "scenario": true,
+        "diagram": true
+      },
+      "exit_code": 0,
+      "build_id": "src-d26454201fd9",
+      "scenario": "tests/scenarios/os-tests.yaml",
+      "scenario_sha256": "ff75bfe9c3307556358e5c3e22718a2acae21e86e21ff29f947a02b07b739522"
+    },
+    "freertos-stack-fault": {
+      "checks": {
+        "build_id": true,
+        "firmware_bin": true,
+        "firmware_hex": true,
+        "firmware_elf": true,
+        "scenario": true,
+        "diagram": true
+      },
+      "exit_code": 0,
+      "build_id": "src-022aef185e57",
+      "scenario": "tests/scenarios/stack-fault.yaml",
+      "scenario_sha256": "8fb13971e071d6cdd29930b24c53b38ed586f36c0186c216eb3c6963c56064dd"
+    },
+    "freertos-stack-unchecked": {
+      "checks": {
+        "build_id": true,
+        "firmware_bin": true,
+        "firmware_hex": true,
+        "firmware_elf": true,
+        "scenario": true,
+        "diagram": true
+      },
+      "exit_code": 0,
+      "build_id": "src-1be24de8537d",
+      "scenario": "tests/scenarios/stack-unchecked.yaml",
+      "scenario_sha256": "2e61ecaf797a81d26940f5bb544022175e87d500fd39c5e9599140a747bdb9b3"
+    },
+    "freertos-tick100-s3": {
+      "checks": {
+        "build_id": true,
+        "firmware_bin": true,
+        "firmware_hex": true,
+        "firmware_elf": true,
+        "scenario": true,
+        "diagram": true
+      },
+      "exit_code": 42,
+      "build_id": "src-c5144e7834c1",
+      "scenario": "tests/scenarios/baseline-s3-rtos.yaml",
+      "scenario_sha256": "f89cbf067e0fee78d4197c86f72b68e7f72030612936c8f1c6a0f5d809c937da"
+    }
+  },
+  "wire": {
+    "freertos-heap-fault": {
+      "uart_tx_bytes": 111,
+      "uart_text": "BOOT lab=4 build=src-815633a29508 variant=os-tests kernel=FreeRTOS-V11.1.0 domain=Wokwi\r\n\r\nFATAL heap_exhausted",
+      "last_uart_byte_us": 120792.65000000001,
+      "vcd_channels": [
+        "EVENT",
+        "REACT",
+        "IMU_TASK",
+        "LONG_TASK",
+        "DISPATCH_TOGGLE",
+        "UART_TX",
+        "STRESS_EN",
+        "UART_FLOOD"
+      ]
+    },
+    "freertos-os-tests": {
+      "uart_tx_bytes": 1728,
+      "uart_text": "BOOT lab=4 build=src-d26454201fd9 variant=os-tests kernel=FreeRTOS-V11.1.0 domain=Wokwi\r\nCONSOLE_READY\r\n> OS_STAT name=notify_dispatch n=50 min_us=197 avg_us=201 max_us=310\r\nPI kind=mutex wait_us=9324 low_effective_priority=3 low_base_priority=1 high_priority=3 medium_priority=2\r\nPI kind=binary wait_us=50007 low_effective_priority=1 low_base_priority=1 high_priority=3 medium_priority=2\r\nQUEUE_TEST capacity=4 attempts=32 accepted=4 lost_or_timeout=28 drained=4 duration_us=3157\r\nQUEUE_TEST capacity=4 attempts=32 accepted=4 lost_or_timeout=28 drained=4 duration_us=143521\r\nSTARVATION duration_us=100029 idle_cpu_us=0 starving_priority=3 event_priority=4\r\nTASK name=cmd priority=2 state=0 runtime_us=123494 permille=178 stack_reserved_bytes=1472 stack_free_min_bytes=748\r\nTASK name=uart_tx priority=1 state=1 runtime_us=7566 permille=10 stack_reserved_bytes=320 stack_free_min_bytes=168\r\nTASK name=IDLE priority=0 state=1 runtime_us=186525 permille=270 stack_reserved_bytes=384 stack_free_min_bytes=304\r\nTASK name=event priority=4 state=2 runtime_us=257241 permille=372 stack_reserved_bytes=640 stack_free_min_bytes=264\r\nTASK name=sensor priority=3 state=2 runtime_us=97717 permille=141 stack_reserved_bytes=512 stack_free_min_bytes=168\r\nTASK name=storage priority=1 state=2 runtime_us=14325 permille=20 stack_reserved_bytes=448 stack_free_min_bytes=96\r\nHEAP free=0 min_ever_free=0 total=0\r\nOS_COUNTS at_us=691251 native_total_us=690506 kernel_tick_hz=1000 irq_us=124340 tx_dropped=0\r\nOS_STAT name=tick_body n=689 min_us=23 avg_us=62 max_us=203\r\nOS_STAT name=notify_dispatch n=50 min_us=197 avg_us=201 max_us=310\r\nOS_STARTUP scheduler_begin_us=113704 first_task_us=120308 bootstrap_us=6604\r\nEND_TASKS\r\nDONE os_tests_finished=1",
+      "last_uart_byte_us": 886464.4,
+      "vcd_channels": [
+        "EVENT",
+        "REACT",
+        "IMU_TASK",
+        "LONG_TASK",
+        "DISPATCH_TOGGLE",
+        "UART_TX",
+        "STRESS_EN",
+        "UART_FLOOD"
+      ]
+    },
+    "freertos-stack-fault": {
+      "uart_tx_bytes": 111,
+      "uart_text": "BOOT lab=4 build=src-022aef185e57 variant=os-tests kernel=FreeRTOS-V11.1.0 domain=Wokwi\r\n\r\nFATAL stack_overflow",
+      "last_uart_byte_us": 122518.0,
+      "vcd_channels": [
+        "EVENT",
+        "REACT",
+        "IMU_TASK",
+        "LONG_TASK",
+        "DISPATCH_TOGGLE",
+        "UART_TX",
+        "STRESS_EN",
+        "UART_FLOOD"
+      ]
+    },
+    "freertos-stack-unchecked": {
+      "uart_tx_bytes": 107,
+      "uart_text": "BOOT lab=4 build=src-1be24de8537d variant=os-tests kernel=FreeRTOS-V11.1.0 domain=Wokwi\r\nOVERFLOW_UNCHECKED",
+      "last_uart_byte_us": 124512.85,
+      "vcd_channels": [
+        "EVENT",
+        "REACT",
+        "IMU_TASK",
+        "LONG_TASK",
+        "DISPATCH_TOGGLE",
+        "UART_TX",
+        "STRESS_EN",
+        "UART_FLOOD"
+      ]
+    },
+    "freertos-tick100-s3": {
+      "uart_tx_bytes": 347,
+      "uart_text": "BOOT lab=4 build=src-c5144e7834c1 clock=SysTick64 units=us domain=Wokwi console=115200 kernel=FreeRTOS-V11.1.0\r\nSELFTEST mpu=OK ntc=OK lid=CLOSED flash=OK mpu_range_g=4\r\nRUN scenario=S1 seconds=0 t_us=265151 domain=Wokwi\r\nCONSOLE_READY\r\n> auto ff\r\nCMD received=\"auto ff\"\r\nHELP status log stats save verify s1/s2/s3 suite auto period fault soak\r\n> ",
+      "last_uart_byte_us": 352283.65,
+      "vcd_channels": [
+        "EVENT",
+        "REACT",
+        "IMU_TASK",
+        "LONG_TASK",
+        "DISPATCH_TOGGLE",
+        "UART_TX",
+        "STRESS_EN",
+        "UART_FLOOD"
+      ]
+    }
+  },
+  "results": {
+    "os_tests": {
+      "status": "PASS",
+      "priority_inheritance": [
+        {
+          "kind": "mutex",
+          "wait_us": 9324,
+          "low_effective_priority": 3,
+          "low_base_priority": 1,
+          "high_priority": 3,
+          "medium_priority": 2
+        },
+        {
+          "kind": "binary",
+          "wait_us": 50007,
+          "low_effective_priority": 1,
+          "low_base_priority": 1,
+          "high_priority": 3,
+          "medium_priority": 2
+        }
+      ],
+      "queue": [
+        {
+          "capacity": 4,
+          "attempts": 32,
+          "accepted": 4,
+          "lost_or_timeout": 28,
+          "drained": 4,
+          "duration_us": 3157,
+          "mode": "nonblocking"
+        },
+        {
+          "capacity": 4,
+          "attempts": 32,
+          "accepted": 4,
+          "lost_or_timeout": 28,
+          "drained": 4,
+          "duration_us": 143521,
+          "mode": "timeout_5ms"
+        }
+      ],
+      "starvation": {
+        "duration_us": 100029,
+        "idle_cpu_us": 0,
+        "starving_priority": 3,
+        "event_priority": 4
+      },
+      "notify_dispatch": {
+        "name": "notify_dispatch",
+        "n": 50,
+        "min_us": 197,
+        "avg_us": 201,
+        "max_us": 310
+      },
+      "tick_body": {
+        "name": "tick_body",
+        "n": 689,
+        "min_us": 23,
+        "avg_us": 62,
+        "max_us": 203
+      },
+      "task_stack_snapshot": [
+        {
+          "name": "cmd",
+          "priority": 2,
+          "state": 0,
+          "runtime_us": 123494,
+          "permille": 178,
+          "stack_reserved_bytes": 1472,
+          "stack_free_min_bytes": 748
+        },
+        {
+          "name": "uart_tx",
+          "priority": 1,
+          "state": 1,
+          "runtime_us": 7566,
+          "permille": 10,
+          "stack_reserved_bytes": 320,
+          "stack_free_min_bytes": 168
+        },
+        {
+          "name": "IDLE",
+          "priority": 0,
+          "state": 1,
+          "runtime_us": 186525,
+          "permille": 270,
+          "stack_reserved_bytes": 384,
+          "stack_free_min_bytes": 304
+        },
+        {
+          "name": "event",
+          "priority": 4,
+          "state": 2,
+          "runtime_us": 257241,
+          "permille": 372,
+          "stack_reserved_bytes": 640,
+          "stack_free_min_bytes": 264
+        },
+        {
+          "name": "sensor",
+          "priority": 3,
+          "state": 2,
+          "runtime_us": 97717,
+          "permille": 141,
+          "stack_reserved_bytes": 512,
+          "stack_free_min_bytes": 168
+        },
+        {
+          "name": "storage",
+          "priority": 1,
+          "state": 2,
+          "runtime_us": 14325,
+          "permille": 20,
+          "stack_reserved_bytes": 448,
+          "stack_free_min_bytes": 96
+        }
+      ],
+      "counts": {
+        "at_us": 691251,
+        "native_total_us": 690506,
+        "kernel_tick_hz": 1000,
+        "irq_us": 124340,
+        "tx_dropped": 0
+      }
+    },
+    "stack_fault": {
+      "status": "EXPECTED_HOOK_OBSERVED",
+      "marker": "FATAL stack_overflow"
+    },
+    "heap_fault": {
+      "status": "EXPECTED_HOOK_OBSERVED",
+      "marker": "FATAL heap_exhausted"
+    },
+    "stack_unchecked": {
+      "status": "INCOMPLETE",
+      "reason": "scenario ended on OVERFLOW_UNCHECKED before guard_changed_words and hook_disabled reached UART_TX"
+    },
+    "tick100_s3": {
+      "status": "NOT_STARTED",
+      "reason": "auto off received as auto ff; wait for exact command echo stalled before S3",
+      "cli_exit_code": 42
+    }
+  },
+  "scope": [
+    "Current diagnostic variant IDs only; normal product firmware is unchanged.",
+    "notify_dispatch measures notification dispatch in this microbenchmark, not full context-switch CPU cost or console command latency.",
+    "Queue mode is identified by the fixed os all script order in rtos_app.c.",
+    "Stack and malloc hook prefixes are physically observed; their scenarios ended before any later trailer.",
+    "A CLI success on the unchecked prefix alone is not accepted as a completed corruption experiment.",
+    "100 Hz has no S3 report and cannot be compared with the 1000 Hz S3 capture yet.",
+    "Next tick100 scenario paces human console bytes only; hardware 35x280-byte 115200 baud flood is unchanged and UART loss is not claimed fixed."
+  ],
+  "local_update_verification": {
+    "immutable_source_and_build_files_checked": 1353,
+    "immutable_changes": [],
+    "powershell_ast_errors": 0,
+    "osfinish_jobs": [
+      "stack-unchecked",
+      "tick100-s3"
+    ],
+    "unchanged_console_command_bytes": 46,
+    "console_commands": [
+      "auto off",
+      "period 20",
+      "s3",
+      "verify",
+      "log",
+      "status",
+      "tasks"
+    ],
+    "rejected_original_unchecked_prefix_only": true,
+    "rejected_zero_changed_guard": true,
+    "rejected_fatal_even_with_guard_row": true,
+    "rejected_original_tick100_without_s3": true,
+    "complete_synthetic_parser_row_accepted": true,
+    "scope": "Offline parser validation, not new MCU execution."
+  }
+}
